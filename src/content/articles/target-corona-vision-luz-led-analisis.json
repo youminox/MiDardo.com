@@ -1,0 +1,248 @@
+{
+  "id": 13,
+  "slug": "target-corona-vision-luz-led-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-soportes-accesorios",
+  "title": "Target Corona Vision: Análisis de la Luz LED 360° Magnética",
+  "metaDescription": "Review de la luz para diana más popular en Amazon: 123 LEDs sin sombras, montaje magnético en 10 segundos y compatibilidad con surrounds.",
+  "primaryKeyword": "target corona vision luz led diana analisis",
+  "secondaryKeywords": [
+    "target corona vision luz led diana analisis amazon",
+    "target corona vision luz led diana analisis opiniones",
+    "Target Corona Vision precio",
+    "comparativa iluminacion soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir target corona vision luz led diana analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Target Corona Vision",
+    "Winmau Plasma LED",
+    "Mission Torus 270"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "850g aprox. (estructura ligera ABS)",
+    "tipOrBoardType": "Cualquier diana de sisal con aro metálico exterior",
+    "materialOrTungsten": "123 LEDs SMD 360° + 4 patas con imanes de neodimio",
+    "recommendedLevel": "Todo jugador de sisal en casa o club",
+    "keyAlert": "No funciona con imanes en dianas electrónicas ni dentro de armarios estrechos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1438,
+  "requiresImage": true,
+  "image": "/images/articles/target-corona-vision-luz-led-analisis.webp",
+  "imageAlt": "Detalle de las patas magnéticas del aro de luz LED Target Corona Vision acopladas a una diana de sisal",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Target Corona Vision es la luz LED para diana más práctica y vendida del mercado gracias a su montaje magnético en diez segundos sin taladrar la pared. Sus 123 LEDs dispuestos en un anillo completo de 360° eliminan por completo las sombras de los dardos sobre el sisal, encaja perfectamente con surrounds estándar de espuma EVA y se retira al instante cuando quieres rotar la diana.",
+  "comparisonTable": {
+    "caption": "Target Corona Vision frente a sus rivales directos de iluminación LED",
+    "headers": [
+      "Modelo",
+      "Ángulo LED",
+      "Tipo de fijación",
+      "Instalación",
+      "Sirve en electrónica",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Target Corona Vision",
+        "360° (123 LEDs)",
+        "Imanes al aro de la diana",
+        "10 segundos (sin taladro)",
+        "No (solo con mod)",
+        "75 € – 92 €"
+      ],
+      [
+        "Winmau Plasma LED",
+        "360° (2000 lúmenes)",
+        "Atornillado a la pared",
+        "15 min (con taladro)",
+        "Sí",
+        "85 € – 105 €"
+      ],
+      [
+        "Mission Torus 270",
+        "270° (abierto abajo)",
+        "Pinzas traseras a diana",
+        "2 minutos",
+        "No",
+        "60 € – 75 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Corona Vision",
+      "badge": "Estándar de Referencia",
+      "bestFor": "Cualquier jugador con diana de sisal que quiera luz profesional 360° sin taladrar la pared.",
+      "materialOrTech": "Aro ligero con tira de 123 LEDs + 4 patas magnéticas",
+      "tipOrBoardType": "Sisal estándar 17,75\" (Winmau, Target, Unicorn, One80)",
+      "priceRange": "75 € – 92 €",
+      "keySpecs": [
+        "123 LEDs de alto brillo integrados en un anillo circular de 360 grados",
+        "Cuatro patas equipadas con imanes potentes que se adhieren al borde metálico de la diana",
+        "Cable de alimentación de 3 metros con interruptor de encendido integrado",
+        "Compatible con protectores surround de pared y soportes trípode"
+      ],
+      "pros": [
+        "Cero agujeros en la pared: la pones y la quitas en diez segundos",
+        "Iluminación uniforme sin sombras incluso con tres dardos agrupados en T20",
+        "Permite rotar la diana de sisal cada dos semanas sin desmontar herrajes"
+      ],
+      "cons": [
+        "Al ser de plástico ligero sujeto por imanes, un impacto directo de un dardo puede desplazarla",
+        "No se sujeta por sí sola en dianas electrónicas de plástico"
+      ],
+      "analysis": "La Target Corona Vision resuelve un problema molesto de la forma más simple imaginable. En lugar de obligarte a medir y atornillar soportes alrededor de la diana, aprovecha el anillo de acero que rodea todas las dianas de sisal para fijarse mediante cuatro patas con imanes de neodimio. Una vez encendida, la transformación de la habitación es inmediata: los 123 LEDs apuntan hacia el tablero desde todos los ángulos, haciendo que los colores del sisal resalten con nitidez y eliminando cualquier sombra detrás de las plumas. Aunque su estructura es de plástico ABS para pesar poco y no vencer la fuerza de los imanes, aguanta perfectamente los roces ocasionales y se desmonta en un segundo si guardas la diana o la rotas.",
+      "queryES": "Target Corona Vision luz LED diana",
+      "queryUS": "Target Corona Vision LED Dartboard Lighting"
+    },
+    {
+      "name": "Winmau Plasma LED",
+      "badge": "Alternativa Rígida",
+      "bestFor": "Salas fijas donde se busca estructura metálica atornillada a prueba de golpes o uso en diana electrónica.",
+      "materialOrTech": "Aro de aluminio fijo atornillado a pared (2000 lúmenes)",
+      "tipOrBoardType": "Universal (sisal o electrónica)",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "Estructura de aluminio atornillada directamente al muro",
+        "2000 lúmenes en blanco neutro de 4000K",
+        "Inmune a golpes directos de dardos desviados",
+        "Compatible con dianas electrónicas"
+      ],
+      "pros": [
+        "Rigidez total sin posibilidad de moverse",
+        "Sirve tanto en sisal como en electrónica"
+      ],
+      "cons": [
+        "Exige taladrar la pared en varios puntos",
+        "No se puede usar en un soporte trípode"
+      ],
+      "analysis": "Si sabes que tu diana no se moverá jamás de esa pared o si quieres iluminar una diana electrónica, el Winmau Plasma LED es más rígido que el Corona Vision. Sin embargo, para el usuario medio o pisos de alquiler, el montaje magnético de Target resulta muchísimo más cómodo.",
+      "queryES": "Winmau Plasma LED luz diana",
+      "queryUS": "Winmau Plasma LED Dartboard Light"
+    },
+    {
+      "name": "Mission Torus 270",
+      "badge": "Alternativa Abierta",
+      "bestFor": "Quienes prefieren ahorrar algo de dinero y dejar la parte inferior libre para sacar los dardos.",
+      "materialOrTech": "Arco de aluminio 270° con pinzas traseras",
+      "tipOrBoardType": "Sisal estándar",
+      "priceRange": "60 € – 75 €",
+      "keySpecs": [
+        "Diseño en arco de 270 grados abierto por debajo",
+        "Fijación mediante pinzas mecánicas en la trasera de la diana",
+        "Alimentación USB práctica",
+        "Construcción metálica ligera"
+      ],
+      "pros": [
+        "Acceso más cómodo por debajo al recoger dardos",
+        "Más barata que la Corona Vision"
+      ],
+      "cons": [
+        "No ilumina desde abajo en los dobles inferiores",
+        "Requiere ajustar las pinzas entre la diana y la pared"
+      ],
+      "analysis": "La Mission Torus 270 es la opción ideal si el aro completo te parece molesto al sacar dardos bajos o si buscas gastar unos 15-20 euros menos manteniendo buena calidad lumínica.",
+      "queryES": "Mission Torus 270 luz diana",
+      "queryUS": "Mission Torus 270 Dartboard Light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "montaje-magnetico-10-segundos",
+      "heading": "Cómo funciona el montaje magnético y qué pasa si tienes surround",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir la caja de la Target Corona Vision encuentras el aro LED en una sola pieza, cuatro patas curvadas con imanes en la base y el transformador de corriente. Las patas se encajan a presión en las ranuras del aro y se apoyan directamente sobre el canto metálico de tu diana de sisal.",
+        "¿Y si tienes puesto un protector de pared surround? No hay ningún problema: las patas están diseñadas con una curvatura que abraza el grosor estándar del surround (como el Winmau Pro-Line o Target Pro Tour), quedando los imanes pegados al aro de la diana por el interior sin levantar el protector."
+      ]
+    },
+    {
+      "id": "calidad-luz-123-leds",
+      "heading": "123 LEDs sin sombras ni deslumbramiento desde la línea de tiro",
+      "level": 2,
+      "paragraphs": [
+        "El aro tiene unos 66 centímetros de diámetro y sitúa los 123 diodos LED inclinados hacia el interior, apuntando a la superficie de sisal. Desde los 2,37 metros de la línea de lanzamiento, el borde exterior negro oculta los puntos de luz directa para que nunca te deslumbren.",
+        "La diferencia al jugar de noche o en habitaciones interiores es espectacular: desaparece por completo la sombra que proyecta el primer dardo sobre el Triple 20 y se distinguen al instante las fibras y alambres del Bullseye."
+      ],
+      "callout": {
+        "label": "Nota sobre el enchufe",
+        "text": "El adaptador de Target suele incluir cabezales intercambiables (enchufe europeo tipo C y británico tipo G). El cable mide unos 3 metros, suficiente para bajar hasta un enchufe bajo."
+      }
+    },
+    {
+      "id": "resistencia-impactos",
+      "heading": "Qué ocurre cuando un dardo desviado golpea el aro",
+      "level": 2,
+      "paragraphs": [
+        "Es la pregunta del millón: ¿se rompe si le das un dardazo al aro? Las patas y la carcasa de la Corona Vision están hechas de plástico ABS ligero y algo flexible. Si un dardo muy desviado golpea el aro, lo habitual es que los imanes se suelten o se desplace ligeramente el conjunto absorbiendo el golpe sin romperse.",
+        "Para volver a jugar basta con recolocar la pata magnética en su sitio. Solo un impacto directo y muy violento justo sobre la tira LED interior podría dañar algún diodo concreto."
+      ]
+    },
+    {
+      "id": "compatibilidad-dianas-armarios",
+      "heading": "Compatibilidad con Blade 6, Target Tor, trípodes y armarios",
+      "level": 2,
+      "paragraphs": [
+        "La Target Corona Vision es compatible con prácticamente todas las dianas de sisal de torneo del mercado: Winmau Blade 6 (estándar, Dual Core y Triple Core), Target Tor, One80 Gladiator y Unicorn Eclipse. También funciona perfectamente sobre un soporte trípode como el Winmau Xtreme Stand 2.",
+        "Donde NO encaja es dentro de un armario de madera con puertas abatibles (por su diámetro de 66 cm) ni directamente sobre dianas electrónicas de plástico, ya que estas carecen del anillo metálico exterior donde se agarran los imanes."
+      ],
+      "bullets": [
+        "Diámetro exterior del aro: ~66 cm",
+        "Compatible con surrounds estándar de ~12 cm de ancho",
+        "Compatible con trípodes portátiles sin herramientas extra"
+      ]
+    },
+    {
+      "id": "corona-vision-vs-plasma",
+      "heading": "Target Corona Vision frente a Winmau Plasma: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Ambos ofrecen una iluminación excelente de 360 grados sin sombras. La elección depende de cómo esté montada tu diana: si vives de alquiler, usas trípode o simplemente no quieres hacer cuatro agujeros más en la pared, la Corona Vision gana por comodidad absoluta.",
+        "Solo elegiría el Winmau Plasma si quieres instalarlo sobre una diana electrónica o si prefieres una estructura metálica atornillada que no se mueva nunca ni aunque la golpees con fuerza."
+      ],
+      "callout": {
+        "label": "Ideal para streaming y apps",
+        "text": "Si grabas tus partidas o usas apps de cámara en el móvil, la luz blanca uniforme de la Corona Vision evita parpadeos en vídeo y mejora la detección de los segmentos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica antes de comprar la Target Corona Vision",
+    "paragraphs": [
+      "La Target Corona Vision es uno de los mejores accesorios de relación utilidad-precio que puedes añadir a tu zona de dardos en casa. Por unos 80 euros transformas cualquier rincón mal iluminado en una pista con visibilidad de torneo sin sacar el taladro de la caja.",
+      "Solo asegúrate de tener una diana de sisal con aro metálico exterior (como Winmau Blade 6 o Target Tor) y unos 70 centímetros libres alrededor del tablero para que el aro quepa cómodamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Target Corona Vision incluye la diana o el protector de pared?",
+      "answer": "No, salvo que compres un pack específico de tienda, la caja incluye únicamente el aro de luz LED, las 4 patas magnéticas y la fuente de alimentación con cable de 3 metros."
+    },
+    {
+      "question": "¿Los imanes aguantan bien sin caerse?",
+      "answer": "Sí, los imanes de neodimio tienen mucha fuerza de tracción sobre el fleje de acero de la diana. No se mueven con los lanzamientos normales a la diana."
+    },
+    {
+      "question": "¿Se puede usar sin surround protector?",
+      "answer": "Sí, puedes montarla directamente sobre la diana desnuda o con un surround puesto; las patas magnéticas están preparadas para ambos casos."
+    },
+    {
+      "question": "¿Consume mucha electricidad?",
+      "answer": "Muy poca. Al ser iluminación LED de bajo voltaje (12V), el consumo eléctrico es mínimo incluso jugando varias horas cada día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-led-diana-sin-sombras",
+    "mejores-protectores-pared-surround-diana",
+    "mejores-soportes-tripode-diana-sin-taladrar",
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis"
+  ]
+}

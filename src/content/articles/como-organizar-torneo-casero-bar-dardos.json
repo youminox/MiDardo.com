@@ -1,0 +1,257 @@
+{
+  "id": 174,
+  "slug": "como-organizar-torneo-casero-bar-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo Organizar un Torneo de Dardos (Cuadro KO y Grupos)",
+  "metaDescription": "Guía completa para montar un campeonato de 8, 16 o 32 jugadores: formatos al mejor de 3 legs, tiempos estimados y manejo de marcadores.",
+  "primaryKeyword": "como organizar un torneo de dardos en casa o bar",
+  "secondaryKeywords": [
+    "como organizar un torneo de dardos en casa o bar guia",
+    "como organizar un torneo de dardos en casa o bar dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como organizar un torneo de dardos en casa o bar con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Dartsmate Elite",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Libre por jugador",
+    "tipOrBoardType": "1 a 4 dianas (Sisal o Electrónica)",
+    "materialOrTungsten": "Cuadro KO, doble KO o fase de grupos",
+    "recommendedLevel": "Organizadores de bar, club o reunión en casa",
+    "keyAlert": "Calcula siempre unos 15-20 minutos por partido al mejor de 3 legs en 501 para evitar retrasos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1678,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para organizar un torneo de dardos exitoso en casa o en un bar debes elegir el formato según el número de jugadores y dianas disponibles. Con 8 o 12 personas y una sola diana, una fase de grupos rápida o un cuadro de Doble KO garantiza que nadie quede eliminado en diez minutos. Con 16 o 32 jugadores, lo más ágil es dividir en grupos de 4 y pasar a cuadro eliminatorio al mejor de 3 piernas (Best of 3) en 501 o Cricket.",
+  "comparisonTable": {
+    "caption": "Formatos y tiempos estimados según número de participantes",
+    "headers": [
+      "Jugadores",
+      "Formato recomendado",
+      "Dianas ideales",
+      "Distancia de partido",
+      "Duración total aproximada"
+    ],
+    "rows": [
+      [
+        "8 jugadores",
+        "2 grupos de 4 + Semis y Final",
+        "1 o 2 dianas",
+        "Al mejor de 3 legs (Bo3)",
+        "2 a 2.5 horas (1 diana)"
+      ],
+      [
+        "12 jugadores",
+        "Doble KO (cuadro ganadores y repesca)",
+        "2 dianas",
+        "Bo3 (Final Bo5)",
+        "2.5 a 3 horas"
+      ],
+      [
+        "16 jugadores",
+        "4 grupos de 4 + Cuartos, Semis, Final",
+        "2 o 3 dianas",
+        "Bo3 en grupos / Bo5 final",
+        "3 a 3.5 horas (2 dianas)"
+      ],
+      [
+        "32 jugadores",
+        "Cuadro KO directo (o Doble KO)",
+        "4 dianas",
+        "Bo3 primeras rondas / Bo5 final",
+        "3.5 a 4 horas (4 dianas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartsmate Elite",
+      "badge": "Agilidad en Torneo",
+      "bestFor": "Evitar errores de resta y acelerar partidos cuando el marcador lo lleva quien perdió antes",
+      "weightGrams": "850 g",
+      "tipOrBoardType": "Marcador electrónico de pared",
+      "materialOrTech": "Teclado físico + pantalla LED de alta visibilidad",
+      "priceRange": "75€ - 110€",
+      "keySpecs": [
+        "Actualización instantánea del resto en 501, 301 y juegos por sets",
+        "Teclas dedicadas para puntuaciones frecuentes (180, 140, 100)",
+        "Historial de piernas y cálculo automático de medias",
+        "Pantalla legible desde todo el bar o salón sin reflejos"
+      ],
+      "pros": [
+        "Reduce a la mitad el tiempo muerto entre turnos frente a una pizarra",
+        "Evita discusiones sobre errores de resta en rondas decisivas",
+        "Muy intuitivo para cualquier voluntario que haga de chalker"
+      ],
+      "cons": [
+        "Inversión superior a una pizarra borrable",
+        "Requiere enchufe cercano a cada diana"
+      ],
+      "analysis": "El mayor cuello de botella en un torneo de bar o en casa con amigos no suele ser el nivel de juego, sino los anotadores improvisados tardando veinte segundos en restar 79 de 234 en una pizarra. Instalar un Dartsmate Elite junto a la diana principal agiliza cada pierna y elimina de raíz las discusiones por errores matemáticos bajo presión. Además, al mostrar los dígitos LED en grande, el público del bar o los demás participantes pueden seguir la emoción del cierre sin amontonarse detrás del oche.",
+      "queryES": "Dartsmate Elite marcador dardos",
+      "queryUS": "Dartsmate Elite dart scorer"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana Principal de Torneo",
+      "bestFor": "Soportar horas seguidas de campeonato con mínimos rebotes y rotación rápida",
+      "weightGrams": "5 kg",
+      "tipOrBoardType": "Sisal profesional doble núcleo",
+      "materialOrTech": "Sisal keniano Dual Core + alambre 60° sin grapas",
+      "priceRange": "80€ - 100€",
+      "keySpecs": [
+        "Doble densidad de sisal para soportar uso continuo de muchos jugadores",
+        "Alambre ultrafino sin grapas que minimiza rebotes injustos",
+        "Sistema Rota-Lock para nivelar perfectamente en segundos",
+        "Aro numérico mate antideslumbrante"
+      ],
+      "pros": [
+        "Todos los jugadores aceptan su calidad como estándar oficial",
+        "Reduce quejas por rebotes en partidos eliminatorios tensos",
+        "Aguanta un torneo de 32 jugadores sin desgaste visible"
+      ],
+      "cons": [
+        "Requiere surround protector para evitar golpes en la pared del bar",
+        "Necesita buena iluminación superior o aro LED"
+      ],
+      "analysis": "En un torneo, la calidad de la diana marca el ambiente general. Si los participantes sufren tres rebotes seguidos en un alambre grueso con grapas durante un partido decisivo, aparecen las quejas. La Winmau Blade 6 Dual Core ofrece una superficie homogénea, silenciosa y con alambre ultrafino que garantiza la máxima deportividad. Su sistema Rota-Lock permite dejarla nivelada en cualquier pared de bar o soporte portátil en menos de un minuto.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elegir-formato-ko-doble-ko-o-grupos",
+      "heading": "KO directo, Doble KO o fase de grupos: qué formato elegir",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al organizar un campeonato amateur es montar un cuadro de eliminación directa (KO simple) con 8 o 16 amigos. La mitad de los asistentes pierde su primer partido en quince minutos y se queda mirando toda la tarde sin volver a tirar un dardo.",
+        "Para grupos pequeños o medianos, la fase de grupos (todos contra todos en liguillas de 4 jugadores) o el cuadro de Doble KO (donde tras perder un partido pasas al cuadro de perdedores y aún puedes llegar a la final) garantizan al menos dos o tres partidos por persona."
+      ],
+      "bullets": [
+        "Grupos de 4 + Eliminatoria: ideal para 8, 12 o 16 jugadores; todos juegan mínimo 3 partidos.",
+        "Doble KO: perfecto si quieres dinamismo rápido con un mínimo de 2 partidos garantizados.",
+        "KO Directo: resérvalo solo para torneos grandes de 32+ jugadores con poco tiempo.",
+        "Regla de desempate en grupos: diferencia de piernas (+/-) y luego enfrentamiento directo."
+      ],
+      "callout": {
+        "label": "Experiencia del jugador",
+        "text": "Si cobras inscripción o montas una noche especial, garantiza siempre al menos dos partidos por jugador; repetirán en el siguiente torneo."
+      }
+    },
+    {
+      "id": "reglas-y-distancia-de-partido",
+      "heading": "Modalidad de juego y reglas claras antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Define por escrito o en una pizarra visible las reglas exactas antes de sortear el cuadro. En torneos de nivel mixto, jugar 501 Double Out desde la primera ronda puede eternizar los partidos si hay principiantes atascados veinte turnos en Doble 1.",
+        "Una solución muy inteligente en torneos caseros o de bar es usar 301 o 501 Straight Out (cierre sencillo) en fase de grupos, o bien aplicar un límite máximo de rondas (por ejemplo, 20 rondas o 60 dardos; si nadie cierra, gana quien quede más cerca de cero o por tiro al centro)."
+      ],
+      "bullets": [
+        "Fija el formato habitual: 501 Double Out al mejor de 3 piernas (el primero que gane 2).",
+        "Para rondas finales (Semifinales y Final), sube a Best of 5 (primero a 3 piernas).",
+        "El orden de salida del primer leg se decide tirando un dardo al centro (Bull).",
+        "Si el primer dardo en el Bull entra en centro verde o rojo, se retira antes de que tire el rival."
+      ],
+      "callout": {
+        "label": "Control de tiempos",
+        "text": "Establecer un tope de 15 o 20 rondas en grupos evita que un partido atascado en Doble 1 retrase todo el cuadro 45 minutos."
+      }
+    },
+    {
+      "id": "calculo-tiempos-y-gestion-dianas",
+      "heading": "Cómo calcular los tiempos y rotar las dianas sin atascos",
+      "level": 2,
+      "paragraphs": [
+        "Un partido amateur de 501 al mejor de 3 piernas dura de media entre 15 y 20 minutos incluyendo el tiro al centro y la recogida de dardos. Si tienes 16 jugadores en 4 grupos de 4 (eso son 24 partidos en fase de grupos) y solo dispones de 2 dianas, necesitarás unas 3 horas y media solo para completar los grupos y las eliminatorias.",
+        "Para evitar tiempos muertos, anuncia siempre el partido actual y el 'siguiente en espera' (On Deck) para que los jugadores estén preparados con sus dardos montados. Si pasan cinco minutos desde la llamada sin presentarse, se aplica pérdida de pierna o partido."
+      ],
+      "bullets": [
+        "Calcula 3 partidos por hora en cada diana disponible.",
+        "Prohíbe calentar más de 3 dardos por jugador en la diana oficial antes de empezar el cruce.",
+        "El perdedor de cada partido se queda obligatoriamente de anotador (chalker) en el siguiente.",
+        "Si hay 3 o más dianas, numéralas claramente con carteles grandes (Pista 1, Pista 2...)."
+      ],
+      "callout": {
+        "label": "Regla del perdedor anota",
+        "text": "Dejar por escrito que el perdedor anota el siguiente partido evita tener que buscar voluntarios cada veinte minutos."
+      }
+    },
+    {
+      "id": "software-y-plantillas-para-llevar-el-cuadro",
+      "heading": "Aplicaciones y herramientas para gestionar el cuadro sin líos",
+      "level": 2,
+      "paragraphs": [
+        "Olvídate de dibujar llaves torcidas en una servilleta. Hoy existen herramientas gratuitas que generan cuadros de grupos, Doble KO y eliminatorias en diez segundos desde el móvil o portátil, permitiendo proyectar los cruces o compartir un enlace en el grupo de WhatsApp del torneo.",
+        "Para anotar cada partido en pista, puedes combinar pizarras tradicionales o un marcador electrónico dedicado como Dartsmate, o usar tablets sencillas con apps como DartCounter o Nakka en modo local."
+      ],
+      "bullets": [
+        "Challonge.com: gratuito y perfecto para cuadros de 8, 16 o 32 con Doble KO o grupos.",
+        "DartConnect / Nakka: ideales si quieres registrar medias y cierres de todo el torneo.",
+        "Cartulina grande o pizarra en el bar para que todos vean cómo avanza la llave.",
+        "Grupo temporal de WhatsApp para avisar qué jugadores entran en cada pista."
+      ],
+      "callout": {
+        "label": "Respaldo offline",
+        "text": "Lleva siempre una copia impresa del cuadro en blanco por si falla el Wi-Fi del local a mitad de la tarde."
+      }
+    },
+    {
+      "id": "premios-ambiente-y-detalles-finales",
+      "heading": "Premios, iluminación y detalles que hacen inolvidable el torneo",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta un premio en metálico enorme para que la gente compita con ilusión. En torneos caseros o de bar funcionan muy bien pequeños trofeos, juegos de plumas integradas, vales de consumición o un premio especial al 'Mayor Cierre' (High Checkout) y al 'Primer 180' del día.",
+        "Revisa dos horas antes que todas las dianas tengan la misma altura (1.73 m), la línea de tiro bien pegada a 2.37 m, buena iluminación sin sombras y un espacio cómodo detrás del lanzador para que el público no tropiece con quien está tirando."
+      ],
+      "bullets": [
+        "Premia también el High Finish (cierre más alto) para motivar hasta el último leg.",
+        "Asegura al menos 1.5 metros libres detrás de la línea del oche.",
+        "Ten un juego de dardos de reserva y plumas extra por si alguien rompe material.",
+        "Mantén música ambiental a volumen moderado que no tape la voz del chalker."
+      ],
+      "callout": {
+        "label": "Iluminación uniforme",
+        "text": "Si montas varias dianas en un bar, asegúrate de que ninguna quede a oscuras o con un foco dando reflejos directos en los ojos del lanzador."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos jugadores caben en una tarde de torneo con una sola diana?",
+      "answer": "Con una sola diana, el límite cómodo para terminar en 3 o 4 horas es de 8 a 12 jugadores. Si se apuntan 16 personas con una única diana, conviene reducir los partidos a 301 al mejor de 3 legs o jugar KO directo con repesca corta."
+    },
+    {
+      "question": "¿Cómo se decide quién empieza tirando en cada partido?",
+      "answer": "Mediante un tiro al centro (Bull). Cada jugador lanza un dardo; quien quede más cerca del centro rojo empieza la primera pierna (y también la pierna de desempate si llegan 1-1 en un Best of 3)."
+    },
+    {
+      "question": "¿Qué hago si hay jugadores muy buenos y otros principiantes en el mismo torneo?",
+      "answer": "Puedes usar formato por parejas ciegas (un jugador avanzado emparejado por sorteo con uno principiante) o aplicar un pequeño hándicap de salida, por ejemplo que los principiantes salgan desde 401 y los avanzados desde 501."
+    },
+    {
+      "question": "¿Es obligatorio tener árbitro o chalker en cada partido?",
+      "answer": "En un torneo organizado es muy recomendable para evitar errores y agilizar el ritmo. La norma más justa y práctica es que el jugador que pierde un partido se quede como anotador del siguiente encuentro en esa misma diana."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "target-omni-vs-scolia-home-2",
+    "target-tor-diana-analisis"
+  ]
+}

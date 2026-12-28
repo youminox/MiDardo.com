@@ -1,0 +1,259 @@
+{
+  "id": 182,
+  "slug": "glosario-diccionario-terminos-dardos-espanol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Glosario Completo de Dardos: Ton-80, Bust, Madhouse y Más",
+  "metaDescription": "Diccionario en español e inglés con las 45 expresiones esenciales del mundo de los dardos para entender narraciones PDC y jerga de liga.",
+  "primaryKeyword": "glosario terminos vocabulario de dardos",
+  "secondaryKeywords": [
+    "glosario terminos vocabulario de dardos guia",
+    "glosario terminos vocabulario de dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver glosario terminos vocabulario de dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Outshot Dart Mat",
+    "Winmau Blade 6"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Vocabulario técnico y reglamento)",
+    "tipOrBoardType": "Aplica a Sisal (PDC/WDF) y Electrónica",
+    "materialOrTungsten": "Terminología oficial español / inglés",
+    "recommendedLevel": "Principiantes a Jugadores de liga",
+    "keyAlert": "La mayoría de torneos internacionales mezclan jerga británica (Ton, Leg, Oche) con términos locales de cada país."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "10 min de lectura",
+  "wordCount": 2067,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vocabulario de los dardos combina términos reglamentarios de la PDC y la WDF con jerga histórica de los pubs británicos. Palabras como Oche (línea de tiro), Leg (juego individual), Ton (tirada de 100 o más puntos), Bust (pasarse al intentar cerrar) o Madhouse (el temido Doble 1) son imprescindibles para seguir una retransmisión profesional o jugar una liga sin perderte en el marcador.",
+  "comparisonTable": {
+    "caption": "Guía rápida de los términos más buscados en retransmisiones PDC y ligas",
+    "headers": [
+      "Término",
+      "Traducción / Equivalente",
+      "Significado real en partida",
+      "Cuándo se usa"
+    ],
+    "rows": [
+      [
+        "Oche",
+        "Línea de tiro",
+        "Borde físico a 2,37 m (acero) o 2,44 m (electrónica)",
+        "Al colocarse para lanzar"
+      ],
+      [
+        "Ton / Ton-80",
+        "Centena / 180",
+        "Ton = 100+ puntos; Ton-80 = máxima puntuación de 180",
+        "En rondas de anotación alta"
+      ],
+      [
+        "Bust",
+        "Pasarse",
+        "Anotar más de lo que resta o quedar en 1 punto en Double Out",
+        "Durante un intento de cierre"
+      ],
+      [
+        "Madhouse",
+        "Casa de los locos",
+        "El Doble 1 (D1), el cierre más temido y frustrante",
+        "Cuando solo queda 2 para ganar"
+      ],
+      [
+        "Nine-darter",
+        "Partida perfecta",
+        "Cerrar un leg de 501 en el mínimo absoluto de 9 dardos",
+        "Hito histórico en 501 Double Out"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Outshot Dart Mat",
+      "badge": "Alfombra educativa",
+      "bestFor": "Memorizar los cierres (checkouts) y tener el oche marcado al milímetro.",
+      "weightGrams": "2,5 kg aprox.",
+      "tipOrBoardType": "Alfombra protectora de suelo con tabla de cierres",
+      "materialOrTech": "Polímero antideslizante con impresión de alta visibilidad",
+      "priceRange": "45 € – 60 € / $50 – $65",
+      "keySpecs": [
+        "Incluye tabla completa de checkouts de 170 a 41 impresa en el diseño",
+        "Marcas oficiales de distancia para acero (2,37 m) y soft tip (2,44 m)",
+        "Protege parquet y tarima frente a rebotes de punta de acero",
+        "Base de goma antideslizante enrollable"
+      ],
+      "pros": [
+        "Te enseña de forma visual las rutas de cierre mientras juegas en casa",
+        "Evita tener que pegar cinta adhesiva en el suelo para marcar el oche",
+        "Amortigua el impacto si cae un dardo de punta de acero"
+      ],
+      "cons": [
+        "No tiene un tope físico elevado para apoyar la puntera del pie",
+        "Requiere un espacio libre de casi 3 metros de largo"
+      ],
+      "analysis": "Para quien está asimilando tanto la jerga como la estrategia real del 501, la Winmau Outshot Dart Mat resuelve dos problemas de golpe: protege el suelo de casa y convierte cada sesión en una clase práctica de checkouts. Al tener impresas las combinaciones oficiales justo a tus pies, dejas de dudar entre qué número buscar cuando te quedan 82 o 96 puntos, acelerando la memorización natural del juego.",
+      "queryES": "Winmau Outshot Dart Mat alfombra dardos",
+      "queryUS": "Winmau Outshot Dart Mat"
+    },
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Estándar de torneo",
+      "bestFor": "Practicar en casa con la geometría exacta de los torneos PDC.",
+      "weightGrams": "4,8 kg aprox.",
+      "tipOrBoardType": "Diana de sisal reglamentaria",
+      "materialOrTech": "Sisal de África Oriental con alambre de 60 grados",
+      "priceRange": "55 € – 68 € / $60 – $75",
+      "keySpecs": [
+        "Alambre ultrafino en ángulo de 60 grados que minimiza los bounce-outs",
+        "Sistema de nivelación trasero Rota-Lock en tres puntos",
+        "Anillo numérico antirreflejos de alta legibilidad",
+        "Medidas reglamentarias WDF para entrenar cada término del glosario"
+      ],
+      "pros": [
+        "Durabilidad excelente para uso doméstico intensivo",
+        "Muy fácil de rotar para alargar la vida útil del segmento 20",
+        "Reducción real de rebotes frente a dianas con alambre redondo"
+      ],
+      "cons": [
+        "No incluye dardos ni protector de pared (surround)",
+        "Solo apta para dardos de punta de acero o puntas conversoras"
+      ],
+      "analysis": "De poco sirve aprender qué es un Big Fish (cierre de 170) o un Robin Hood si entrenas sobre una diana de cartón o alambre grueso que expulsa tus dardos. La Winmau Blade 6 ofrece la densidad de sisal y el alambre angular necesarios para que los tiros agrupados en el Triple 20 entren limpios, replicando exactamente las condiciones que ves en televisión.",
+      "queryES": "Winmau Blade 6 diana dardos",
+      "queryUS": "Winmau Blade 6 dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocabulario-del-tablero-y-la-zona-de-tiro",
+      "heading": "Vocabulario del tablero, la línea y los elementos del juego",
+      "level": 2,
+      "paragraphs": [
+        "Cuando entras por primera vez en un club o escuchas una retransmisión inglesa, lo primero que llama la atención es que casi ninguna parte de la zona de juego se llama por su nombre literal en español. El oche (pronunciado 'oki') es la línea desde la que lanzas, y en torneos presenciales suele ser un listón elevado de madera o goma para apoyar la puntera del zapato sin mirar abajo.",
+        "Dentro de la diana también existen nombres propios muy arraigados. Los segmentos grandes de puntuación sencilla se dividen en inner single (parte interior, entre el bull y el triple) y outer single (parte exterior, entre el triple y el doble). El aro rojo del centro vale 50 puntos y se llama Bullseye o Double Bull, mientras que el anillo verde que lo rodea vale 25 y recibe el nombre de Outer Bull o simplemente 25."
+      ],
+      "bullets": [
+        "Bed: cada una de las zonas de puntuación delimitadas por alambres (por ejemplo, la cama del Triple 20).",
+        "Wire: el alambre metálico que separa los segmentos; en las dianas modernas es ultrafino en forma de cuchilla.",
+        "Spider: la araña metálica completa de alambres que forma la cuadrícula sobre el sisal.",
+        "Surround: el aro de espuma protectora que rodea la diana para salvar la pared de los dardos perdidos.",
+        "Flight / Shaft / Barrel: pluma, caña y barril, las tres piezas principales tras la punta (point o tip)."
+      ],
+      "callout": {
+        "label": "Curiosidad de reglamento",
+        "text": "Puedes inclinarte todo lo que quieras por delante del oche al lanzar, siempre que ninguno de tus pies pise la línea ni toque el suelo por delante de ella antes de que el dardo suelte tu mano."
+      }
+    },
+    {
+      "id": "jerga-de-puntuacion-tons-y-jugadas-miticas",
+      "heading": "Jerga de puntuación: del Ton-40 al Big Fish",
+      "level": 2,
+      "paragraphs": [
+        "En dardos, la palabra Ton significa 100 puntos, heredada del argot británico de la velocidad y la moneda. Por eso escucharás constantemente al árbitro cantar 'Ton' (100), 'Ton-40' (140) o el legendario 'One hundred and eighty!' para el 180, conocido coloquialmente como Ton-80 o Maximum. A las puntuaciones bajas también se les suele poner mote para quitar hierro a una mala visita.",
+        "Un ejemplo clásico es el 'Bag of Nails' o 'Breakfast' (26 puntos: un 20, un 5 y un 1), la combinación más común del planeta cuando apuntas al 20 y los dardos se abren ligeramente a izquierda y derecha. En el extremo opuesto está el 'Big Fish', nombre popular del cierre de 170 puntos (Triple 20, Triple 20, Bullseye), la jugada más alta posible en una sola visita de 501."
+      ],
+      "bullets": [
+        "Shanghai: acertar en la misma visita el sencillo, el doble y el triple del mismo número (por ejemplo, S20, D20 y T20 suman 120).",
+        "Three in a bed: meter los tres dardos exactamente en el mismo segmento, normalmente en el Triple 20.",
+        "Hat Trick: clavar los tres dardos en el centro (Bullseye), muy celebrado en dianas electrónicas.",
+        "Whitewash: ganar un partido dejando el marcador de sets o legs del rival a cero."
+      ],
+      "callout": {
+        "label": "El club del 9-darter",
+        "text": "Un Nine-darter consiste en bajar de 501 a 0 en 9 dardos exactos. La ruta clásica es 180 + 180 + 141 (T20, T19, D12), aunque existen varias combinaciones válidas."
+      }
+    },
+    {
+      "id": "terminos-de-cierre-y-reglas-de-competicion",
+      "heading": "Términos de cierre, formato de partido y errores comunes",
+      "level": 2,
+      "paragraphs": [
+        "La estructura de un partido de dardos se mide en Legs y Sets. Un Leg es un juego completo (por ejemplo, bajar de 501 a 0). En muchos torneos se juega al mejor de 11 legs, mientras que en el Campeonato del Mundo de la PDC se agrupan en Sets: normalmente necesitas ganar 3 legs para llevarte 1 set.",
+        "Al llegar a la zona de definición aparecen conceptos tácticos clave. Un Checkout u Outshot es la combinación exacta para terminar el leg con un doble. Si te pasas de la cuenta o te quedas en 1 punto (imposible de cerrar con doble), haces un Bust y tu puntuación vuelve a la que tenías al inicio de ese turno. Quedarse en 2 puntos obliga a tirar al Doble 1, bautizado universalmente como Madhouse."
+      ],
+      "bullets": [
+        "Double In / Double Out: empezar el marcador con un doble (solo en torneos como el World Grand Prix) y cerrar obligatoriamente con doble o Bullseye.",
+        "Bogey Number: números imposibles de cerrar en 3 dardos (169, 168, 166, 165, 163, 162 y 159).",
+        "Bull-off / Middle for Diddle: lanzamiento previo de un dardo al centro para decidir quién sale primero.",
+        "Break of Throw: ganar un leg en el que sacaba tu rival, equivalente a romper el servicio en tenis."
+      ],
+      "callout": {
+        "label": "Por qué le llaman Madhouse",
+        "text": "El Doble 1 está arriba a la izquierda, pegado al 20 y al 18. Si fallas por fuera es cero; si fallas por dentro es un 1 sencillo y haces Bust. De ahí la locura."
+      }
+    },
+    {
+      "id": "accidentes-en-la-diana-robin-hood-y-bounce-out",
+      "heading": "Accidentes en la diana: Robin Hood, Bounce-out y Marker",
+      "level": 2,
+      "paragraphs": [
+        "No todo lo que pasa en el tablero tiene que ver con la puntería pura; la física de los choques entre dardos genera sus propias palabras. El más vistoso es el famoso Robin Hood: ocurre cuando el segundo o tercer dardo entra literalmente clavado en la parte trasera de la caña o en la pluma del dardo anterior, quedando suspendido en el aire.",
+        "A pesar de lo espectacular que resulta, en las reglas oficiales un dardo en Robin Hood vale cero puntos porque su punta no está tocando la superficie de la diana. Lo mismo sucede con un Bounce-out (rebote tras golpear un alambre o el sisal duro) o cuando un dardo cae al suelo antes de que el jugador lo retire, salvo en ciertas máquinas electrónicas que registran el impacto antes de caer."
+      ],
+      "bullets": [
+        "Bounce-out: dardo que rebota y cae al suelo; en punta de acero no puntúa bajo ninguna circunstancia.",
+        "Marker: dardo que ya está clavado en el objetivo deseado (por ejemplo, en el T20) y sirve de apoyo visual o físico para los siguientes.",
+        "Deflection: pequeño desvío que sufre un dardo al rozar la pluma o el barril de otro ya clavado.",
+        "Dead eye / Wiring: expresión para describir un dardo que roza el alambre por fuera del segmento buscado."
+      ],
+      "callout": {
+        "label": "Norma de retirada",
+        "text": "Según la WDF, la puntuación solo es válida si la punta del dardo toca el sisal cuando el jugador acude a recogerlos; si cae antes, el tiro es nulo."
+      }
+    },
+    {
+      "id": "jerga-espanola-y-latinoamericana-en-el-bar",
+      "heading": "Jerga en español y modismos de liga electrónica y acero",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica convivimos con una mezcla muy natural entre el inglés de la PDC y expresiones propias del circuito de bares y ligas de diana electrónica. Es habitual escuchar 'doblado' o 'cerrar por doble' en lugar de checkout, hablar de 'la mosca' o 'el bull' para referirse al centro, o decir 'me he pasado' en lugar de bust.",
+        "En Cricket —la modalidad reina de las dianas electrónicas— también hay un lenguaje propio. 'Abrir' un número significa darle tres veces para habilitarlo, 'cerrar' es que ambos rivales tengan tres marcas en ese número para anularlo, y 'picar' o 'meter puntos' consiste en aprovechar un número abierto antes de que el contrario lo bloquee. Dominar ambos idiomas te permite integrarte tanto en un torneo local de bar como en el chat de una final mundial."
+      ],
+      "bullets": [
+        "Mosca / Centro: el Bullseye (50) y el anillo exterior (25); en Cricket valen 2 y 1 marca respectivamente.",
+        "Visitar / Ronda / Mano: el turno completo de tres dardos de un jugador.",
+        "Puntería o 'tirar a cerrar': cambiar la ruta de anotación del 20/19 hacia el cálculo de un doble final.",
+        "Cut-Throat: variante de Cricket donde los puntos que anotas se suman como penalización a los rivales que aún no cerraron ese número."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si empiezas en una liga nueva, pregunta siempre antes de empezar si el 501 es Open Out o Double Out y si el centro vale 50/25 o 50/50 en Cricket."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto vale realmente un Robin Hood en competición oficial?",
+      "answer": "Vale exactamente cero puntos. Aunque el espectador lo aplauda por la precisión que implica dar justo en el centro de la caña anterior, el reglamento exige que la punta del dardo haga contacto directo con las fibras de sisal de la diana para contabilizar la puntuación."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre un Leg y un Set en dardos?",
+      "answer": "Un Leg es una partida individual completa, normalmente bajando de 501 puntos a 0 con doble final. Un Set es un bloque mayor compuesto por varios legs: en la mayoría de torneos de la PDC, el primer jugador que gana 3 legs se adjudica 1 set, y el partido se disputa al mejor de 5, 7 o más sets."
+    },
+    {
+      "question": "¿Por qué al número 180 le llaman Ton-80?",
+      "answer": "En la jerga británica de los dardos, 'Ton' equivale a 100 puntos. De ahí nacieron combinaciones abreviadas como 'Ton-40' para 140 puntos o 'Ton-80' para referirse a los 180 puntos máximos de tres triples de 20, aunque el árbitro siempre lo cante como 'One hundred and eighty'."
+    },
+    {
+      "question": "¿Qué significa exactamente el término Oche?",
+      "answer": "El Oche es la línea de lanzamiento reglamentaria situada a 2,37 metros en punta de acero y 2,44 metros en diana electrónica desde la cara frontal del tablero. Su pronunciación en inglés suena como 'oki' y su origen se asocia a antiguas medidas de distancia en tabernas inglesas."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "cuesoul-dardos-sistemas-rost-amazon",
+    "dardos-soft-tip-18-gramos-tungsteno"
+  ]
+}

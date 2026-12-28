@@ -1,0 +1,221 @@
+{
+  "id": 234,
+  "slug": "como-sacar-punta-acero-rota-diana-sisal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-sisal-profesionales",
+  "title": "Cómo Sacar una Punta de Acero Partida de una Diana de Sisal",
+  "metaDescription": "Pasos seguros con alicates de punta fina y qué hacer si la punta se rompió al ras dentro del barril o del tablero sin dañar el sisal.",
+  "primaryKeyword": "como sacar una punta de acero rota en la diana",
+  "secondaryKeywords": [
+    "como sacar una punta de acero rota en la diana guia",
+    "como sacar una punta de acero rota en la diana dardos",
+    "como mejorar en dianas sisal profesionales"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como sacar una punta de acero rota en la diana con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Swiss Point Storm",
+    "Mission R-Point Expert Repointing Tool"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Mantenimiento y reparación)",
+    "tipOrBoardType": "Diana de sisal y barriles Steel Tip",
+    "materialOrTungsten": "Puntas de acero prensadas o Swiss Point",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Si la punta se partió al ras dentro del sisal y no puedes agarrarla, NO escarbes con cuchillos: puedes empujarla hacia dentro o usar imán/alicates finos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1596,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si una punta de acero se parte y queda asomando del tablero de sisal, sujétala firme con unos alicates de punta fina y extráela girando suavemente en línea recta sin hacer palanca lateral. Si se partió al ras del sisal y no hay agarre, nunca cortes ni escarbes las fibras: empújala con cuidado hacia el fondo con un punzón fino para enterrarla sin daño. Si el trozo quedó atascado dentro del barril, usa la llave especial Swiss Point o ácido alumbre en puntas prensadas.",
+  "comparisonTable": {
+    "caption": "Qué hacer según dónde se haya partido la punta de acero",
+    "headers": [
+      "Escenario de rotura",
+      "Herramienta recomendada",
+      "Método seguro",
+      "Qué NO hacer nunca"
+    ],
+    "rows": [
+      [
+        "Asoma 3 mm o más en la diana",
+        "Alicates de punta fina estriados",
+        "Sujetar fuerte y girar tirando recto",
+        "Doblar hacia los lados haciendo palanca"
+      ],
+      [
+        "Al ras dentro del sisal",
+        "Punzón fino o clavo romo",
+        "Empujar 1 cm hacia el interior del tablero",
+        "Escarbar con cúter o tijeras en el sisal"
+      ],
+      [
+        "Punta Swiss Point rota en el barril",
+        "Llave hexagonal Swiss Point",
+        "Enganchar la base hexagonal y desenroscar",
+        "Taladrar la rosca interna del tungsteno"
+      ],
+      [
+        "Punta prensada rota al ras del barril",
+        "Polvo de alumbre (alumbre potásico)",
+        "Hervir en agua con alumbre para disolver acero",
+        "Intentar sacarla a golpes con martillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Swiss Point Storm",
+      "badge": "Diseñadas para rotura segura",
+      "bestFor": "Evitar que una punta rota inutilice el barril gracias a su muesca de rotura controlada",
+      "weightGrams": "1,2 g aprox.",
+      "materialOrTech": "Acero endurecido con punto de fractura exterior",
+      "tipOrBoardType": "Puntas Swiss Point roscadas",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Ranura de seguridad que rompe siempre por fuera de la rosca",
+        "Base hexagonal para extraer el resto con la llave SP en 10 segundos",
+        "Perfil cónico continuo que evita enganches con el barril",
+        "Disponibles en 26 mm, 30 mm y 35 mm"
+      ],
+      "pros": [
+        "Nunca pierdes el barril si una punta se parte contra el suelo",
+        "Cambio en segundos sin prensa hidráulica",
+        "Protege las plumas gracias al diseño sin escalón"
+      ],
+      "cons": [
+        "Solo funciona en barriles Target compatibles con Swiss Point",
+        "Algo más frágiles ante caídas muy fuertes sobre suelo de piedra"
+      ],
+      "analysis": "La gran pesadilla de cualquier jugador es que una punta de acero se parta al ras de la nariz del barril tras un rebote contra el suelo de baldosa. Las Target Swiss Point Storm están diseñadas precisamente con una micro-muesca estratégica para que, en caso de fractura, la punta rompa dejando siempre al descubierto su base hexagonal. Con la pequeña llave incluida en los dardos Target puedes desenroscar el trozo roto en segundos y poner una punta nueva sin pasar por el taller.",
+      "queryES": "Target Swiss Point Storm puntas",
+      "queryUS": "Target Swiss Point Storm dart points"
+    },
+    {
+      "name": "Mission R-Point Expert Repointing Tool",
+      "badge": "Prensa profesional",
+      "bestFor": "Extraer puntas prensadas tradicionales rotas o desgastadas de cualquier barril",
+      "weightGrams": "420 g aprox.",
+      "materialOrTech": "Prensa mecánica de acero mecanizado",
+      "tipOrBoardType": "Herramienta para puntas Steel Tip",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Mordaza de sujeción firme que agarra trozos de punta cortos",
+        "Compatible con el 99% de barriles de punta prensada",
+        "Permite instalar puntas nuevas completamente rectas",
+        "Construcción robusta de larga duración"
+      ],
+      "pros": [
+        "Saca puntas partidas siempre que queden al menos 3-4 mm fuera del barril",
+        "Amortizas su coste si juegas en club o cambias puntas a menudo",
+        "Evita torcer la punta al apretar"
+      ],
+      "cons": [
+        "No sirve si la punta se partió completamente al ras sin nada fuera",
+        "Precio elevado para un uso puntual de una sola vez"
+      ],
+      "analysis": "Cuando una punta tradicional prensada se parte dejando un pequeño muñón de unos milímetros asomando del barril, intentar sacarla con unos alicates normales suele acabar rayando el tungsteno sin mover la punta ni un milímetro. La Mission R-Point Expert Repointing Tool sujeta ese resto con una mordaza de acero y aplica tracción axial progresiva mediante un husillo roscado, extrayendo el fragmento sin dañar el barril y dejándolo listo para prensar la punta nueva.",
+      "queryES": "Mission R-Point Expert Repointing Tool prensa dardos",
+      "queryUS": "Mission R-Point Expert dart repointing tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sacar-punta-asoma-diana",
+      "heading": "1. Paso a paso cuando la punta rota asoma del sisal",
+      "paragraphs": [
+        "Es el caso más sencillo y habitual. Si una punta de acero se ha partido dentro de la diana pero sobresalen al menos 3 o 4 milímetros por fuera del tablero, detén la partida antes de que otro dardo golpee el fragmento y lo hunda más.",
+        "Coge unos alicates de punta fina (mejor con mordaza estriada), agarra el trozo metálico lo más cerca posible del sisal para no doblarlo y tira hacia atrás mientras realizas un leve giro alterno a izquierda y derecha. Saldrá limpio y las fibras volverán a cerrarse solas."
+      ],
+      "bullets": [
+        "No uses pinzas de depilar ni cortauñas; resbalan y pueden partir aún más corto el metal.",
+        "Si el sisal está muy apretado alrededor, presiona suavemente el tablero alrededor de la punta con los dedos de la otra mano mientras tiras."
+      ],
+      "callout": {
+        "label": "Precaución importante",
+        "text": "Si ves un trozo de punta metálica clavado en la diana, avisa antes de tirar: golpearlo con otro dardo puede provocar un rebote violento o dañar la punta nueva."
+      }
+    },
+    {
+      "id": "punta-partida-al-ras-sisal",
+      "heading": "2. Qué hacer si la punta se quedó al ras y no puedes agarrarla",
+      "paragraphs": [
+        "Si el acero se fracturó justo a ras de la superficie y los alicates no tienen donde morder, el peor error que puedes cometer es coger un cuchillo o un destornillador para escarbar un cráter en el sisal hasta sacarlo. Destruirás un círculo de fibras que nunca volverá a recuperar su densidad.",
+        "En su lugar, utiliza un punzón muy fino o un clavo delgado con la punta roma para empujar el fragmento partido unos 10-15 milímetros hacia el interior del tablero. Una diana profesional tiene unos 38-40 mm de profundidad de sisal; ese pequeño trozo quedará enterrado en el fondo sin molestar jamás a las puntas futuras y el sector quedará intacto."
+      ],
+      "bullets": [
+        "Comprueba antes con un imán potente si la punta está suelta y sube un par de milímetros.",
+        "Empuja en línea recta perpendicular al tablero hasta que notes que ya no estorba en la superficie."
+      ]
+    },
+    {
+      "id": "punta-rota-dentro-del-barril",
+      "heading": "3. Cómo sacar el trozo roto dentro del barril (Swiss Point vs prensadas)",
+      "paragraphs": [
+        "La segunda parte del problema ocurre en tu mano: parte de la punta se ha quedado dentro del barril. Si juegas con barriles Target Swiss Point, estás de suerte. La fractura casi siempre deja accesible el hexágono de la base: introduce la llave Swiss Point, gira en sentido antihorario y el muñón saldrá sin esfuerzo.",
+        "En barriles tradicionales de punta prensada, si sobresalen al menos 3 mm podrás sacarlo con una prensa repointing tool. Si quedó completamente al ras del metal sin ningún saliente, existe un truco químico infalible usado en talleres: hervir el barril en agua saturada con alumbre potásico (disponible en farmacias o droguerías)."
+      ],
+      "bullets": [
+        "El alumbre potásico disuelve el acero de la punta rota pero NO afecta en absoluto al tungsteno ni al latón del barril.",
+        "El proceso suele tardar entre 2 y 4 horas a fuego suave y deja el orificio del barril completamente limpio."
+      ]
+    },
+    {
+      "id": "metodo-alumbre-paso-a-paso",
+      "heading": "4. Cómo funciona el método del alumbre sin dañar el barril",
+      "paragraphs": [
+        "Si te decides por el baño de alumbre, desmonta primero la caña y la pluma del barril afectado. Coloca el barril en un cazo viejo (no uses ollas de cocina habituales) con agua y añade dos cucharadas soperas de polvo de alumbre potásico hasta disolverlo a fuego medio-bajo.",
+        "Verás aparecer pequeñas burbujas saliendo del agujero de la punta: es la reacción disolviendo el hierro del acero. Mantén el agua caliente reponiendo líquido si se evapora; ten en cuenta que si el barril tiene recubrimiento PVD o pintura estética, el baño prolongado podría matizar ligeramente el acabado."
+      ],
+      "bullets": [
+        "Usa guantes y buena ventilación durante el proceso.",
+        "Una vez disuelta la punta, enjuaga bien el barril con agua limpia y sécalo antes de prensar una punta nueva."
+      ]
+    },
+    {
+      "id": "por-que-se-parten-puntas-acero",
+      "heading": "5. Cómo evitar que vuelvan a partirse tus puntas de acero",
+      "paragraphs": [
+        "Las puntas de acero no suelen partirse por clavarse en el sisal, sino por fatiga tras chocar contra alambres gruesos o al caer al suelo desde 1,73 metros sobre baldosas duras. Las puntas muy largas (38-40 mm) o con muescas profundas en la base sufren mayor palanca lateral.",
+        "Colocar una alfombrilla de goma o espuma justo debajo de la diana amortigua las caídas en caso de rebote y alarga enormemente la vida de tus puntas. También conviene revisar si alguna punta ha quedado ligeramente doblada tras un golpe fuerte y sustituirla antes de que rompa en mitad de un partido."
+      ],
+      "bullets": [
+        "Una alfombra o tapete de dardos debajo del tablero protege suelo y puntas.",
+        "Evita puntas con ranuras demasiado profundas si juegas sobre suelo de cerámica sin protección."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pasa algo si dejo enterrada una punta rota dentro de la diana de sisal?",
+      "answer": "En absoluto. Si la empujas unos 15 mm hacia el fondo, quedará alojada cerca de la tabla trasera de madera (donde normalmente no llegan las puntas de 26-30 mm). Es muchísimo menos dañino para el tablero que intentar excavar el sisal con un cuchillo para sacarla."
+    },
+    {
+      "question": "¿Puedo usar un taladro con broca fina para sacar la punta del barril?",
+      "answer": "No es recomendable. Las puntas de dardos están fabricadas en acero endurecido, mucho más duro que una broca doméstica normal. Lo más probable es que la broca resbale, se parta dentro y termines estropeando el interior del barril de tungsteno de forma irreversible."
+    },
+    {
+      "question": "¿El polvo de alumbre estropea los barriles de colores o negros?",
+      "answer": "El alumbre no ataca al tungsteno, pero el calor prolongado y la reacción química pueden opacar o alterar ligeramente pinturas decorativas, barnices o ciertos recubrimientos PVD. Si el barril es de tungsteno natural plateado saldrá impecable; si es pintado, prueba primero con prensa mecánica si queda algo de saliente."
+    },
+    {
+      "question": "¿Por qué se rompen más las puntas Swiss Point que las normales?",
+      "answer": "Las Swiss Point incorporan intencionadamente una ranura de fractura en la base para que, ante un golpe extremo, rompan por fuera y puedas sacarlas con la llave sin perder el barril. Además, al ir roscadas y no prensadas, tienen una sección algo menor en el cuello, aunque en uso normal sobre sisal y con alfombrilla en el suelo duran muchísimo."
+    }
+  ],
+  "relatedSlugs": [
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis",
+    "winmau-blade-6-triple-core-analisis",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "puntas-conversoras-2ba-soft-tip-a-acero"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 142,
+  "slug": "reglas-701-1001-dardos-parejas-equipos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Reglas del 701 y 1001 en Dardos por Parejas y Equipos",
+  "metaDescription": "Orden oficial de lanzamiento, comunicación táctica entre compañeros y gestión de cierres cuando jugáis 2 contra 2 o equipos de 4.",
+  "primaryKeyword": "reglas 701 y 1001 dardos parejas equipos",
+  "secondaryKeywords": [
+    "reglas 701 y 1001 dardos parejas equipos guia",
+    "reglas 701 y 1001 dardos parejas equipos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas 701 y 1001 dardos parejas equipos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Dartsmate Elite",
+    "Karella CB-90"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Reglamento de liga y torneo",
+    "tipOrBoardType": "Sisal (acero) y electrónica",
+    "materialOrTungsten": "Modalidades 701 (2v2) y 1001 (4v4)",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Si te equivocas en el orden de rotación de tu equipo o pareja, la tirada se anula y puedes perder el turno."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1502,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las modalidades de 701 y 1001 siguen exactamente la misma mecánica de cuenta atrás y cierre (Double Out o Master Out según la liga) que el 501 individual, pero amplían la puntuación inicial para partidas por parejas (2 contra 2) o por equipos (3 o 4 jugadores por bando). Cada jugador lanza sus tres dardos por turno siguiendo una rotación fija alternada entre ambos equipos: A1, B1, A2, B2. La clave táctica reside en dejarle a tu compañero un cierre cómodo en zona de dobles pares.",
+  "comparisonTable": {
+    "caption": "Comparativa de formatos habituales en 501, 701 y 1001 por equipos",
+    "headers": [
+      "Modalidad",
+      "Formato habitual",
+      "Orden de rotación",
+      "Cierre estándar en acero"
+    ],
+    "rows": [
+      [
+        "501",
+        "Individual (1 vs 1) o parejas cortas",
+        "A1 - B1 - A1 - B1",
+        "Double Out (o Straight Out en amistoso)"
+      ],
+      [
+        "701",
+        "Parejas (2 vs 2) o tríos",
+        "A1 - B1 - A2 - B2",
+        "Double Out (muy usado en ligas locales)"
+      ],
+      [
+        "1001",
+        "Equipos completos (4 vs 4)",
+        "A1 - B1 - A2 - B2 - A3 - B3 - A4 - B4",
+        "Double Out (a veces Double In + Double Out)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartsmate Elite",
+      "badge": "Marcador de club",
+      "bestFor": "Llevar la cuenta exacta en partidas de 701 y 1001 sin errores de resta",
+      "weightGrams": "950 g aprox.",
+      "materialOrTech": "Marcador electrónico digital con pantalla LED de alta visibilidad",
+      "tipOrBoardType": "Accesorio para dianas de sisal",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Soporta modos 301, 501, 701 y 1001 con cálculo automático",
+        "Muestra medias por dardo, historial de rondas y sugerencias de cierre",
+        "Teclado numérico grande fácil de pulsar entre turnos",
+        "Montaje en pared junto a la diana de sisal"
+      ],
+      "pros": [
+        "Elimina discusiones por errores de cálculo mental en partidas largas",
+        "Muestra estadísticas de equipo al terminar el leg",
+        "Muy visible desde la línea de tiro gracias a sus dígitos LED"
+      ],
+      "cons": [
+        "Precio elevado frente a una pizarra tradicional o app móvil",
+        "Requiere toma de corriente cercana"
+      ],
+      "analysis": "En partidas de 1001 con ocho personas alrededor de la diana, es muy fácil perder la cuenta o equivocarse al restar en una pizarra de tiza entre bromas y turnos rápidos. Un marcador dedicado como el Dartsmate Elite mantiene visible el marcador restante y el promedio de cada bando, agilizando las ligas de parejas y equipos en casa o en el local.",
+      "queryES": "Dartsmate Elite marcador electronico dardos",
+      "queryUS": "Dartsmate Elite electronic dart scorer"
+    },
+    {
+      "name": "Karella CB-90",
+      "badge": "Diana electrónica para grupos",
+      "bestFor": "Jugar 701 y 1001 por equipos en casa con cambio de turno automático",
+      "weightGrams": "5,2 kg aprox.",
+      "materialOrTech": "Diana electrónica tipo armario para hasta 16 jugadores",
+      "tipOrBoardType": "Diana electrónica (soft tip)",
+      "priceRange": "140 € – 180 €",
+      "keySpecs": [
+        "Permite configurar hasta 16 jugadores o jugar en modo equipo",
+        "Modos 301, 501, 701 y 1001 integrados con opciones Double In/Out",
+        "Puertas abatibles con soportes para 12 dardos",
+        "Pantallas LED independientes para comparar puntuaciones"
+      ],
+      "pros": [
+        "Gestiona automáticamente el orden de lanzamiento de cada jugador",
+        "Ideal para tardes de dardos en grupo de 4 a 8 amigos",
+        "Incluye juego completo de dardos para empezar"
+      ],
+      "cons": [
+        "Punta blanda únicamente; no admite dardos de acero",
+        "Ocupa más pared que una diana sin puertas"
+      ],
+      "analysis": "Si organizas ligas caseras de 701 o 1001 en formato electrónico, la Karella CB-90 resuelve de raíz el problema de recordar a quién le toca lanzar. Su modo por equipos asigna automáticamente los turnos alternos y avisa en pantalla del jugador activo antes de habilitar los sensores.",
+      "queryES": "Karella CB-90 diana electronica",
+      "queryUS": "Karella CB-90 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-oficial-lanzamiento-parejas-equipos",
+      "heading": "Orden oficial de lanzamiento en 701 y 1001",
+      "level": 2,
+      "paragraphs": [
+        "La regla fundamental en cualquier partida por parejas o equipos es mantener estricto el orden de rotación declarado antes de empezar el leg. Si el Equipo A alinea a Juan (A1) y Marta (A2), y el Equipo B alinea a Carlos (B1) y Lucía (B2), la secuencia obligatoria es A1, B1, A2, B2, repitiendo ese ciclo hasta el cierre.",
+        "En una partida de 1001 con cuatro jugadores por equipo la lógica es idéntica: A1, B1, A2, B2, A3, B3, A4, B4. Un error frecuente en partidas amistosas es que dos compañeros del mismo equipo tiren seguidos o se salten un turno al cambiar de ronda. En competición oficial, lanzar fuera de orden anula los puntos de esa tirada."
+      ],
+      "bullets": [
+        "El orden del primer leg se decide habitualmente con un lanzamiento al centro (bull) por parte de un representante de cada equipo.",
+        "En el segundo leg empieza lanzando el equipo que no abrió el primero, manteniendo o invirtiendo el orden interno según el reglamento del torneo.",
+        "Ningún jugador puede lanzar dos turnos seguidos dentro del mismo equipo."
+      ]
+    },
+    {
+      "id": "diferencias-entre-701-y-1001",
+      "heading": "Por qué se juega a 701 por parejas y 1001 por equipos",
+      "level": 2,
+      "paragraphs": [
+        "Si cuatro personas jugaran un 501 normal (dos contra dos), cada jugador apenas lanzaría tres o cuatro veces antes de llegar a zona de cierre. Subir el marcador inicial a 701 alarga la fase de anotación lo suficiente para que ambos miembros de la pareja aporten rondas de T20 o T19 antes de preparar el doble.",
+        "El 1001 cumple la misma función cuando juegan equipos de cuatro jugadores. Con ocho personas rotando sobre la diana, empezar en 1001 garantiza que todos lancen varias rondas completas y da margen para remontadas emocionantes en la recta final."
+      ],
+      "callout": {
+        "label": "Variante Double In",
+        "text": "En algunas ligas de pub, el 701 o 1001 se juega con Double In y Double Out: el primer jugador del equipo debe clavar un doble (o el bull) antes de que el marcador empiece a descontar puntos."
+      }
+    },
+    {
+      "id": "comunicacion-tactica-entre-companeros",
+      "heading": "Comunicación táctica: cómo jugar para tu compañero",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del 501 individual, donde solo piensas en tus propios dobles favoritos, en parejas y equipos juegas pensando en el jugador que viene después de tu rival. Antes de subir al oche cuando el marcador baja de 200 puntos, conviene acordar rápidamente qué objetivo buscas.",
+        "Si sabes que tu compañero domina el D16 o el D8, pero sufre mucho en el D10 o el D12, evita dejarle un 40 que pueda romperse en 20 o 10; intenta cuadrar 32, 64 o 48. Del mismo modo, si te queda un solo dardo en la mano y necesitas preparar el cierre, pregunta en voz baja si prefiere 32, 40 o 36."
+      ],
+      "bullets": [
+        "No aconsejes desde atrás mientras tu compañero ya está apuntando en el oche; habla solo antes de que arme el brazo.",
+        "Si tu compañero falla un doble y deja un número impar (como 15 o 9), anímalo sin reproches: la presión en equipo se multiplica.",
+        "Cuando el rival está en zona de cierre (por debajo de 170), prioriza bajar a una cifra cerrable en un turno."
+      ]
+    },
+    {
+      "id": "gestion-cierres-en-equipo",
+      "heading": "Gestión inteligente de cierres y regla del bust",
+      "level": 2,
+      "paragraphs": [
+        "La regla del bust (pasarse de puntuación o quedarse en 1 en Double Out) funciona igual que en individual: si un jugador se pasa, el marcador del equipo vuelve exactamente a la cifra que tenía antes de iniciar ese turno, perdiendo los dardos restantes de su mano.",
+        "Por eso, en partidas de 701 o 1001 es vital no arriesgar un bust innecesario cuando el equipo contrario todavía está por encima de 200 puntos. Si te quedan 54 puntos y tu primer dardo entra en el 14 simple dejando 40, y el segundo se va al 20 dejando 20, evalúa si tiras al D10 o si prefieres asegurar el D10 sabiendo que un simple 10 le deja D5 a tu compañero."
+      ],
+      "bullets": [
+        "Evita dejar cifras bogey (169, 168, 166, 165, 163, 162, 159) cuando bajes de 230 puntos.",
+        "Si quedáis en 170 o menos, comunica el camino antes de tirar para que el marcador y tu equipo sigan la misma línea."
+      ]
+    },
+    {
+      "id": "reglas-etiqueta-banquillo",
+      "heading": "Etiqueta en el oche cuando hay ocho jugadores esperando",
+      "level": 2,
+      "paragraphs": [
+        "En una partida de 1001 con ocho personas alrededor de la diana, el ritmo y la concentración dependen del respeto al espacio de tiro. Mantente detrás de la línea imaginaria del lanzador y evita moverte dentro de su campo de visión periférica.",
+        "Ten tus tres dardos preparados antes de que termine el jugador contrario para no retrasar el cambio de turno. Un ritmo fluido mantiene calientes los brazos de los cuatro integrantes del equipo incluso cuando pasan dos o tres minutos entre tus lanzamientos."
+      ],
+      "bullets": [
+        "Recoge tus dardos rápido tras validar la puntuación con el marcador.",
+        "No celebres en exceso un fallo del rival; guarda la energía para apoyar los aciertos de tu equipo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En el 701 por parejas se suma la puntuación de los dos en el mismo marcador?",
+      "answer": "Sí, cada pareja comparte un único marcador que empieza en 701 (o 1001 en equipos de cuatro) y va bajando hasta llegar exactamente a cero. Ambos compañeros descuentan puntos de esa misma cuenta común."
+    },
+    {
+      "question": "¿Qué pasa si un jugador del equipo no puede seguir jugando a mitad del 1001?",
+      "answer": "En ligas oficiales normalmente no se permite sustituir a un jugador una vez iniciado el leg, salvo lesión justificada según las normas del torneo. En partidas amistosas podéis acordar que un compañero ocupe su turno o continuar con tres jugadores manteniendo el ritmo."
+    },
+    {
+      "question": "¿Se puede ganar un 701 o 1001 cerrando con el Bullseye?",
+      "answer": "Sí. En el reglamento oficial de Double Out, el centro rojo (Bullseye, 50 puntos) cuenta como doble válido para cerrar cualquier partida de 501, 701 o 1001. El anillo verde exterior (25 puntos) no sirve para cerrar."
+    },
+    {
+      "question": "¿Es obligatorio hacer Double In en 701 y 1001?",
+      "answer": "No siempre. La mayoría de ligas modernas y partidas en casa se juegan con inicio abierto (Straight In) y cierre en doble (Double Out) para que sean más dinámicas. El Double In suele reservarse para formatos tradicionales de pub o torneos específicos."
+    }
+  ],
+  "relatedSlugs": [
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "como-proteger-pared-y-suelo-parquet-dardos"
+  ]
+}

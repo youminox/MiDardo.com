@@ -1,0 +1,225 @@
+{
+  "id": 216,
+  "slug": "centro-gravedad-balance-dardos-delantero-central-trasero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Centro de Gravedad del Dardo: Cómo Medirlo y Qué Efecto Tiene",
+  "metaDescription": "Test casero con el borde de un dedo para localizar el balance exacto de tu barril y cómo desplazarlo cambiando longitud de caña o pluma.",
+  "primaryKeyword": "centro de gravedad balance dardos delantero central trasero",
+  "secondaryKeywords": [
+    "centro de gravedad balance dardos delantero central trasero guia",
+    "centro de gravedad balance dardos delantero central trasero dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver centro de gravedad balance dardos delantero central trasero con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Bolide 03",
+    "Harrows Add-a-Gram 2g"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18 g - 26 g según modalidad",
+    "tipOrBoardType": "Punta de acero y punta blanda (soft tip)",
+    "materialOrTungsten": "90% tungsteno (torpedo, recto o bomb)",
+    "recommendedLevel": "Principiante a avanzado",
+    "keyAlert": "El centro de gravedad real cambia al montar cañas largas o plumas pesadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1479,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El centro de gravedad (balance) de un dardo es el punto exacto donde el peso queda repartido al 50% entre la parte delantera y la trasera. Puedes medirlo en casa en cinco segundos apoyando el barril montado sobre la yema del dedo índice o el canto de una regla hasta que quede horizontal. Un balance delantero (front-weighted) ayuda a que el dardo entre clavado hacia abajo con estabilidad, el central es el más neutro para casi cualquier agarre y el trasero favorece a quienes sujetan muy atrás.",
+  "comparisonTable": {
+    "caption": "Tipos de balance en dardos, forma de barril y comportamiento en vuelo",
+    "headers": [
+      "Tipo de balance",
+      "Forma habitual del barril",
+      "Ángulo de entrada típico",
+      "Agarre recomendado"
+    ],
+    "rows": [
+      [
+        "Delantero (Front-weighted)",
+        "Torpedo o lágrima (más ancho delante)",
+        "Punta inclinada hacia abajo / plano",
+        "Agarre delantero o medio-delantero"
+      ],
+      [
+        "Central (Center-balanced)",
+        "Cilíndrico recto uniforme",
+        "Equilibrado, fácil de ajustar con pluma",
+        "Cualquier agarre (muy polivalente)"
+      ],
+      [
+        "Trasero (Rear-weighted)",
+        "Cónico inverso o con pesas Add-a-Gram",
+        "Cola más caída, vuelo más flotante",
+        "Agarre trasero cerca de la caña"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Bolide 03",
+      "badge": "Balance Delantero Torpedo",
+      "bestFor": "Jugadores de agarre delantero que buscan un barril con peso adelantado que estabilice la trayectoria",
+      "weightGrams": "22 g / 24 g (steel tip)",
+      "tipOrBoardType": "Punta de acero con sistema Swiss Point",
+      "materialOrTech": "90% tungsteno con fresado radial + chorro de arena",
+      "priceRange": "52 € - 64 €",
+      "keySpecs": [
+        "Perfil torpedo ligeramente ensanchado en la zona frontal",
+        "Centro de gravedad adelantado que guía la punta hacia el objetivo",
+        "Grip continuo de agarre medio-alto sin resultar agresivo",
+        "Compatible con puntas Swiss Point intercambiables de 26 a 40 mm"
+      ],
+      "pros": [
+        "Trayectoria muy recta y predecible si agarras cerca de la punta",
+        "Permite cambiar el largo de la punta en segundos para afinar el balance",
+        "Excelente relación calidad-precio en 90% tungsteno"
+      ],
+      "cons": [
+        "Menos cómodo si tienes un agarre muy retrasado junto a la caña",
+        "Las puntas de recambio deben ser específicamente Swiss Point"
+      ],
+      "analysis": "El Target Bolide 03 es un ejemplo de libro de cómo el perfil del barril define el centro de gravedad. Al concentrar más diámetro de tungsteno en el tercio delantero, el dardo tiende de forma natural a tirar de la punta hacia la diana sin cabeceos laterales. Quienes sufren de dardos que vuelan muy planos o se desvían al soltar encuentran en este formato torpedo una guía física muy clara para apoyar el pulgar y el índice justo detrás de la parte ancha.",
+      "queryES": "Target Bolide 03 dardos",
+      "queryUS": "Target Bolide 03 darts"
+    },
+    {
+      "name": "Harrows Add-a-Gram 2g",
+      "badge": "Ajuste Trasero 2BA",
+      "bestFor": "Probar un balance más retrasado y ganar 2 gramos sin comprar un juego nuevo de dardos",
+      "weightGrams": "+2,0 g por dardo",
+      "tipOrBoardType": "Rosca universal 2BA (acero y blanda)",
+      "materialOrTech": "Latón mecanizado CNC",
+      "priceRange": "6 € - 9 €",
+      "keySpecs": [
+        "Se enrosca entre la parte trasera del barril y la caña",
+        "Desplaza el centro de gravedad hacia atrás unos milímetros",
+        "Suma 2 gramos exactos a cada dardo",
+        "Válido para casi cualquier caña estándar 2BA"
+      ],
+      "pros": [
+        "Forma baratísima de experimentar con el balance trasero",
+        "Alarga ligeramente el barril si te sientes apretado de espacio",
+        "Fácil de poner y quitar en menos de un minuto"
+      ],
+      "cons": [
+        "Aumenta la longitud total del conjunto en unos 6-7 mm",
+        "En barriles muy gruesos se nota un pequeño escalón estético"
+      ],
+      "analysis": "Si tienes unos barriles rectos de 20 gramos y notas que al soltarlos la punta cae demasiado pronto o te falta sensación de peso en la parte trasera donde apoyas los dedos, las pesas Harrows Add-a-Gram de 2 gramos son el laboratorio perfecto. Al colocarlas detrás del barril, no solo añades masa total, sino que mueves el punto de equilibrio hacia la caña, suavizando la parábola de vuelo.",
+      "queryES": "Harrows Add-a-Gram 2g",
+      "queryUS": "Harrows Add-a-Gram 2g dart weights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-centro-gravedad-en-casa",
+      "heading": "El test del dedo: cómo localizar el balance exacto en cinco segundos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas ninguna máquina ni ficha técnica para saber dónde está el centro de gravedad real de tus dardos. Monta el dardo completo tal como lo lanzas —con su punta, su caña y su pluma puestas— y apóyalo transversalmente sobre el canto de una tarjeta, una regla o la yema del dedo índice.",
+        "Deslízalo milímetro a milímetro hasta encontrar el punto donde queda perfectamente horizontal sin caer hacia la punta ni hacia la pluma. Si ese punto cae en el tercio delantero del barril, tienes balance delantero; si cae en el centro del barril, es neutro; si queda cerca de la rosca trasera, es trasero."
+      ],
+      "bullets": [
+        "Mídelo siempre con el dardo montado completo, nunca solo el barril desnudo.",
+        "Comprueba los tres dardos del juego para verificar que están equilibrados igual.",
+        "Marca mentalmente si tu dedo pulgar queda delante, justo encima o detrás de ese punto."
+      ]
+    },
+    {
+      "id": "relacion-entre-agarre-y-centro-gravedad",
+      "heading": "La regla de oro: dónde agarras frente a dónde está el balance",
+      "level": 2,
+      "paragraphs": [
+        "En teoría balística y en práctica de diana, la mayoría de jugadores consigue la mayor consistencia cuando su punto de agarre principal (sobre todo el pulgar) coincide cerca del centro de gravedad o ligeramente detrás de él.",
+        "Si agarras un dardo muy por detrás mientras el peso está concentrado en la punta, el dardo tiende a hacer palanca hacia abajo al soltar, exigiendo un lanzamiento más tenso. Si agarras muy delante en un dardo con peso atrás, la cola suele colear en el aire."
+      ],
+      "bullets": [
+        "Agarre delantero: suele funcionar mejor con barriles torpedo o balance adelantado.",
+        "Agarre central: se adapta casi a cualquier barril cilíndrico recto.",
+        "Agarre trasero: agradece barriles rectos con caña corta o peso retrasado."
+      ],
+      "callout": {
+        "label": "Señal de desajuste",
+        "text": "Si tus dardos entran en la diana con la pluma muy caída hacia abajo o muy levantada de forma errática aunque tu brazo salga recto, revisa la relación entre tu agarre y el centro de gravedad."
+      }
+    },
+    {
+      "id": "como-cambiar-balance-sin-comprar-barriles",
+      "heading": "Cómo desplazar el balance cambiando puntas, cañas y plumas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar sesenta euros en otro juego de tungsteno, recuerda que las piezas pequeñas que rodean al barril actúan como contrapesos reales. Poner una punta de acero más larga (de 26 mm a 38 mm) o más gruesa adelanta ligeramente el centro de gravedad y cambia el efecto palanca.",
+        "En el extremo contrario, pasar de una caña corta de nailon (0,7 g) a una caña larga de aluminio (1,8 g) o a una pluma integrada rígida más pesada retrasa el punto de equilibrio varios milímetros y frena el cabeceo."
+      ],
+      "bullets": [
+        "Adelantar balance: puntas más largas/pesadas + cañas cortas de nailon o carbono ligero.",
+        "Atrasar balance: cañas largas, cañas de aluminio o pesas Add-a-Gram traseras.",
+        "Estabilizar vuelo sin mover mucho peso: plumas No.2 estándar frente a plumas Slim."
+      ]
+    },
+    {
+      "id": "efecto-en-angulo-de-entrada-diana",
+      "heading": "Cómo afecta el balance al ángulo con que se clava el dardo",
+      "level": 2,
+      "paragraphs": [
+        "A los aficionados les obsesiona ver cómo se clavan los dardos de los profesionales en televisión: algunos entran con la pluma apuntando hacia arriba (estilo Phil Taylor o Luke Humphries) y otros entran casi planos o ligeramente caídos (estilo Gary Anderson).",
+        "El balance delantero favorece una entrada con la punta ligeramente inclinada hacia abajo si lanzas con parábola media, mientras que un conjunto equilibrado al centro o atrás con pluma amplia tiende a planear más paralelo al suelo, tapando un poco menos el hueco del Triple 20 si tiras desde abajo."
+      ],
+      "bullets": [
+        "Entrada con cola arriba: útil para apoyar el segundo y tercer dardo encima (stacking).",
+        "Entrada plana o cola algo baja: deja ver mejor la línea del Triple 20 por debajo.",
+        "Ningún ángulo es mejor en abstracto: lo importante es que los tres dardos entren siempre igual."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-por-balance",
+      "heading": "Errores comunes al obsesionarse con el centro de gravedad",
+      "level": 2,
+      "paragraphs": [
+        "El mayor error es copiar exactamente la configuración de un profesional solo porque te gusta cómo se clava su dardo. Si tienes un lanzamiento rápido y tenso, un torpedo muy adelantado pensado para un tirador lento y parabólico puede irse alto todo el rato.",
+        "Cambia una sola variable cada vez —por ejemplo, prueba una semana con cañas cortas y la siguiente con intermedias— en lugar de alterar puntas, cañas y plumas el mismo día."
+      ],
+      "bullets": [
+        "No mezcles cambios de longitud de caña y forma de pluma en la misma sesión de prueba.",
+        "Dale al menos 3-4 días de adaptación a cualquier ajuste antes de juzgarlo.",
+        "Prioriza siempre la comodidad táctil del agarre por encima de la teoría."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un dardo con el agujero trasero más profundo tiene balance delantero?",
+      "answer": "Sí. Muchos fabricantes vacían más el interior trasero del barril para alojar la rosca 2BA y dejan el tungsteno macizo delante. Aunque por fuera parezca un barril recto, al hacer el test del dedo notarás que el centro de gravedad está claramente adelantado."
+    },
+    {
+      "question": "¿Qué balance es mejor para un jugador principiante?",
+      "answer": "El balance central en un barril recto cilíndrico de 90% tungsteno suele ser la apuesta más segura. Permite variar tu posición de dedos con naturalidad durante los primeros meses sin forzar ningún ángulo extraño en el vuelo."
+    },
+    {
+      "question": "¿Las plumas integradas como K-Flex o Condor Axe cambian el centro de gravedad?",
+      "answer": "Sí, ligeramente. Al ser piezas moldeadas algo más pesadas en la cola que una combinación ultraligera de caña de nailon y pluma fina, tienden a retrasar un par de milímetros el punto de equilibrio y aportan mayor estabilidad trasera."
+    },
+    {
+      "question": "¿Cómo sé si mi dardo necesita caña más corta o más larga según su balance?",
+      "answer": "Si el dardo entra muy caído de cola o sientes que la parte trasera pesa demasiado, prueba una caña más corta. Si entra clavado muy vertical con la pluma hacia el techo y te cuesta controlar la altura, alargar la caña suele suavizar el ángulo."
+    }
+  ],
+  "relatedSlugs": [
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "mejores-dardos-tungsteno-punta-acero",
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "mejores-plumas-integradas-dardos",
+    "mejores-protectores-pared-surround-diana"
+  ]
+}

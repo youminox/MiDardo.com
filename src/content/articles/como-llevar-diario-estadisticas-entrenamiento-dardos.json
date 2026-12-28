@@ -1,0 +1,202 @@
+{
+  "id": 204,
+  "slug": "como-llevar-diario-estadisticas-entrenamiento-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Llevar un Registro Estadístico para Detectar Fallos",
+  "metaDescription": "Qué 4 métricas semanales debes anotar (First-9, % dobles, 100+ por leg y ratio de fallos en 5/1) para entrenar exactamente lo que necesitas.",
+  "primaryKeyword": "como medir progreso diario entrenamiento dardos",
+  "secondaryKeywords": [
+    "como medir progreso diario entrenamiento dardos guia",
+    "como medir progreso diario entrenamiento dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como medir progreso diario entrenamiento dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Dartsmate Elite",
+    "Scolia Home 2"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Método de entrenamiento y análisis)",
+    "tipOrBoardType": "Válido para sisal (501) y electrónica (PPD/MPR)",
+    "materialOrTungsten": "4 KPIs semanales: First-9, % Dobles, 100+, Ratio 5/1",
+    "recommendedLevel": "Intermedio y competitivo",
+    "keyAlert": "Mirar solo tu media de 3 dardos (3DA) engaña: puedes tener buena anotación y perder partidos por un 8 % en dobles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1378,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir tu progreso real en dardos sin engañarte con un único número, registra cuatro métricas semanales: tu media en los primeros nueve dardos (First-9), tu porcentaje de acierto en dobles (Doubles %), la frecuencia de visitas de 100+ puntos por leg y el ratio de desvíos hacia el 5 y el 1 cuando apuntas al 20. Comparando estos cuatro indicadores cada domingo sabrás exactamente si debes entrenar anotación pura, alineación lateral o cierres.",
+  "comparisonTable": {
+    "caption": "Las 4 métricas clave del diario de entrenamiento y qué fallo técnico revelan",
+    "headers": [
+      "Métrica semanal",
+      "Cómo se calcula",
+      "Objetivo intermedio sólido",
+      "Qué indica si está baja"
+    ],
+    "rows": [
+      [
+        "First-9 Average",
+        "Media de los 9 primeros dardos de cada leg de 501",
+        "58 – 70+ puntos",
+        "Falta de arranque en ritmo o mala entrada al T20"
+      ],
+      [
+        "Porcentaje de Dobles (%)",
+        "Dobles acertados / intentos totales a doble x 100",
+        "18 % – 28 %",
+        "Tensión en cierres o desconocimiento de rutas"
+      ],
+      [
+        "Visitas 100+ por leg",
+        "Número de visitas de 100–180 divididas entre legs jugados",
+        "0,8 – 1,5 por leg",
+        "Poca agrupación de segundo y tercer dardo en triples"
+      ],
+      [
+        "Ratio de fallos en 5 / 1",
+        "Dardos en 5 o 1 por cada 30 dardos tirados al 20",
+        "Menos de 4 – 6 de 30",
+        "Alineación lateral o suelta inestable de muñeca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartsmate Elite",
+      "badge": "Marcador sin distracciones",
+      "bestFor": "Llevar el tanteo y consultar medias de 3 dardos sin depender del móvil",
+      "weightGrams": "450 g aprox.",
+      "materialOrTech": "Marcador electrónico de pared con pantalla LED de alta visibilidad",
+      "tipOrBoardType": "Accesorio de puntuación para dianas de sisal",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Calcula automáticamente media por dardo y por visita",
+        "Memoria para varios juegos (501, 301, Cricket) y estadísticas básicas",
+        "Teclado físico grande para teclear rápido entre visitas",
+        "Montaje en pared junto a la diana"
+      ],
+      "pros": [
+        "Evita distracciones con notificaciones del teléfono mientras entrenas",
+        "Muy rápido para apuntar en partidas contra un amigo",
+        "Lectura clara desde la línea de tiro"
+      ],
+      "cons": [
+        "No exporta gráficas históricas detalladas a la nube como una app o cámara",
+        "Requiere teclear manualmente cada visita"
+      ],
+      "analysis": "Si quieres llevar un registro estadístico constante sin estar desbloqueando el móvil cada tres dardos, un marcador dedicado como el Dartsmate Elite agiliza muchísimo las sesiones de 501. Al terminar un bloque de diez legs, te muestra al instante la media real y te permite apuntar en una libreta tus cifras de First-9 y dobles en menos de un minuto.",
+      "queryES": "Dartsmate Elite marcador dardos",
+      "queryUS": "Dartsmate Elite dart scorer"
+    },
+    {
+      "name": "Scolia Home 2",
+      "badge": "Analítica automática",
+      "bestFor": "Jugadores serios que quieren mapas de calor y estadísticas sin teclear nada",
+      "weightGrams": "2,2 kg aprox.",
+      "materialOrTech": "Sistema de 3 cámaras de visión artificial con procesamiento automático",
+      "tipOrBoardType": "Autoscoring para dianas de sisal",
+      "priceRange": "650 € – 800 €",
+      "keySpecs": [
+        "Detección automática de cada dardo clavado en menos de 1 segundo",
+        "Registro histórico completo de First-9, % de dobles y dispersión por segmento",
+        "Mapas de calor para ver si fallas más hacia el 5 o hacia el 1",
+        "Juego online integrado con estadísticas verificadas"
+      ],
+      "pros": [
+        "Elimina el sesgo de olvidar apuntar sesiones malas",
+        "Muestra con precisión milimétrica tu dispersión lateral y vertical",
+        "Ahorra tiempo al no tener que teclear puntuaciones"
+      ],
+      "cons": [
+        "Inversión económica muy alta orientada a jugadores muy dedicados",
+        "Requiere entorno iluminado compatible y conexión a internet"
+      ],
+      "analysis": "Para quienes entrenan cinco días a la semana y quieren datos objetivos sin esfuerzo manual, Scolia Home 2 es la herramienta definitiva. Su mayor valor estadístico no es solo calcular tu media, sino los mapas de dispersión: en cuestión de una semana ves en pantalla si tus errores al T20 se van arriba al alambre o si derivan sistemáticamente hacia el sector del 5, permitiéndote ajustar postura o técnica con datos reales.",
+      "queryES": "Scolia Home 2 autoscoring dardos",
+      "queryUS": "Scolia Home 2 dart system"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué mirar solo tu media general de 3 dardos te engaña",
+      "paragraphs": [
+        "La inmensa mayoría de aplicaciones y jugadores se obsesionan con un único dato: la media de 3 dardos (3-Dart Average). El problema es que esa cifra mezcla dos habilidades completamente distintas: la capacidad de anotar alto en los primeros turnos y la eficacia para cerrar con un doble cuando la presión sube.",
+        "Puedes promediar 70 puntos durante todo un leg porque metes un 140 y dos 100, y sin embargo acabar bajando tu media final a 52 tras fallar nueve dardos seguidos al D16. Si solo miras el 52 final, pensarás que has tirado mal todo el partido cuando en realidad tu problema estuvo exclusivamente en el cierre."
+      ],
+      "bullets": [
+        "Un leg ganado en 18 dardos con 3 fallos al doble da una sensación distinta a uno con 15 fallos.",
+        "Anotar sin cerrar no gana partidos en 501 Double Out.",
+        "Separar las métricas evita frustraciones injustas."
+      ]
+    },
+    {
+      "heading": "First-9 y 100+ por leg: medir tu potencia de anotación pura",
+      "paragraphs": [
+        "El First-9 Average calcula tu media únicamente durante las tres primeras visitas de cada leg (los nueve primeros dardos, cuando casi nunca estás cerrando). Es el termómetro más limpio de tu puntería sobre el Triple 20 o Triple 19 sin la interferencia de los dobles.",
+        "Junto al First-9, anota cuántas visitas de 100 o más puntos haces por leg jugado. Si tu First-9 sube de 55 a 64 en un mes pero tus 100+ siguen cerca de cero, significa que metes muchos 60 y 85 constantes (buena regularidad), pero todavía te falta agrupar dos triples en la misma visita."
+      ]
+    },
+    {
+      "heading": "Porcentaje real de dobles: el dato que más partidos decide",
+      "paragraphs": [
+        "Para calcular tu porcentaje de dobles correctamente, cuenta cada dardo lanzado con intención de cerrar (no solo el que entra) y divide los aciertos entre los intentos totales. En niveles amateurs intermedios, moverse entre el 15 % y el 25 % ya es competitivo; por debajo del 12 % indica una fuga enorme de piernas.",
+        "Llevar este registro te ayuda además a descubrir qué doble se te da mejor de verdad bajo cansancio. Muchas veces creemos que nuestro mejor doble es el D20 por costumbre, pero tras anotar cien intentos descubrimos que en D16 o D8 cerramos un 8 % más alto."
+      ],
+      "callout": {
+        "label": "Regla de honestidad estadística",
+        "text": "Anota también los días malos. Si solo guardas las sesiones en las que haces 180, tu diario te dará una media falsa y te frustrarás el día del torneo."
+      }
+    },
+    {
+      "heading": "El ratio de fallos en 5 y 1: tu detector de errores técnicos",
+      "paragraphs": [
+        "Cuando tiras al sector del 20, fallar ligeramente arriba o abajo (dentro del 20 simple) es aceptable mientras mantengas la línea vertical. En cambio, clavar dardos en el 5 o en el 1 significa que tu brazo o tu muñeca se están desviando lateralmente.",
+        "Dedica una serie de 30 dardos (10 visitas) al 20 dos veces por semana y anota cuántos caen en el 5 y cuántos en el 1. Si metes cinco en el 5 y ninguno en el 1, sabes al instante que estás soltando ligeramente cruzado hacia la izquierda o que tu pie delantero está mal alineado respecto al centro de la diana."
+      ],
+      "bullets": [
+        "Muchos fallos al 5 (diestro): suele ser suelta tardía o brazo cruzado.",
+        "Muchos fallos al 1 (diestro): apertura prematura o giro de muñeca hacia fuera.",
+        "Equilibrio entre 5 y 1: falta de estabilidad general en el codo."
+      ]
+    },
+    {
+      "heading": "Plantilla semanal de 15 minutos para entrenar con tus datos",
+      "paragraphs": [
+        "No necesitas hojas de cálculo complejas ni pasarte media hora rellenando casillas. Una libreta pequeña junto a la diana o una nota en el móvil con cuatro columnas semanales basta. Cada domingo revisa cuál de las cuatro métricas se ha quedado estancada y dedica el 60 % de tu tiempo de entrenamiento de la semana siguiente a corregir ese punto concreto.",
+        "Si el % de dobles cayó, haz bloques de Bob's 27 o cierres del 41 al 100. Si aumentaron los fallos en 5 y 1, vuelve a ejercicios de alineación en la línea central (20-Bull-3) antes de buscar triples."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia conviene revisar las estadísticas para no obsesionarse?",
+      "answer": "Lo ideal es anotar los datos al final de cada sesión, pero evaluarlos solo una vez por semana (cada 7 días). En un solo día influyen el cansancio o la suerte; en bloques semanales ves tendencias reales de mejora."
+    },
+    {
+      "question": "¿Sirven estas mismas métricas si juego en diana electrónica al Cricket?",
+      "answer": "En Cricket la métrica reina es el MPR (Marcas Por Ronda) en lugar del First-9, pero el principio es idéntico: separa tu MPR en los números altos (20, 19, 18) de tu eficacia cerrando el Bull final y controla los fallos laterales al 5 y al 1."
+    },
+    {
+      "question": "¿Qué porcentaje de dobles es realista alcanzar entrenando 3 horas a la semana?",
+      "answer": "Con entrenamiento estructurado de cierres durante 2 o 3 meses, un jugador constante suele pasar de un 10 % inicial a estabilizarse entre el 18 % y el 25 %, suficiente para ganar muchas partidas en ligas locales."
+    }
+  ],
+  "relatedSlugs": [
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear"
+  ]
+}

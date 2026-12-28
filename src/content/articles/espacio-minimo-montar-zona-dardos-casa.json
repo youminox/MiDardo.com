@@ -1,0 +1,235 @@
+{
+  "id": 47,
+  "slug": "espacio-minimo-montar-zona-dardos-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-soportes-accesorios",
+  "title": "Cuánto Espacio Mínimo Necesitas para una Zona de Dardos",
+  "metaDescription": "Dimensiones exactas de largo, ancho y altura de techo recomendadas para lanzar cómodo sin golpear lámparas, puertas ni muebles.",
+  "primaryKeyword": "cuanto espacio se necesita para jugar a los dardos en casa",
+  "secondaryKeywords": [
+    "cuanto espacio se necesita para jugar a los dardos en casa guia",
+    "cuanto espacio se necesita para jugar a los dardos en casa dardos",
+    "como mejorar en iluminacion soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver cuanto espacio se necesita para jugar a los dardos en casa con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Laser Oche",
+    "Target Corona Vision"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Instalación)",
+    "tipOrBoardType": "Sisal (2,37 m) y Electrónica (2,44 m)",
+    "materialOrTungsten": "Pared sólida o soporte trípode",
+    "recommendedLevel": "Doméstico y competición",
+    "keyAlert": "Suma siempre 90 cm detrás del oche para apoyar el pie trasero y balancearte"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1587,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar una zona de dardos cómoda en casa necesitas un mínimo de 3,30 metros de largo libre (2,37 m o 2,44 m de tiro más 90 cm detrás de la línea para tu postura y recogida), un ancho de al menos 1,20 a 1,50 metros centrado en la diana y una altura de techo mínima de 2,30 metros para evitar golpear lámparas durante el arco superior del dardo.",
+  "comparisonTable": {
+    "caption": "Medidas mínimas vs ideales para tu zona de dardos en casa",
+    "headers": [
+      "Dimensión",
+      "Mínimo funcional",
+      "Espacio ideal cómodo"
+    ],
+    "rows": [
+      [
+        "Largo total (pared a espalda del jugador)",
+        "3,25 m – 3,35 m",
+        "3,60 m – 4,00 m"
+      ],
+      [
+        "Ancho libre centrado en la diana",
+        "1,20 m (60 cm por lado)",
+        "1,50 m – 1,80 m"
+      ],
+      [
+        "Altura libre de techo en la línea de tiro",
+        "2,25 m – 2,30 m",
+        "2,40 m o más"
+      ],
+      [
+        "Altura centro del Bull desde el suelo",
+        "1,73 m exactos",
+        "1,73 m exactos"
+      ],
+      [
+        "Distancia diana a línea de tiro (oche)",
+        "2,37 m (acero) / 2,44 m (electrónica)",
+        "2,37 m / 2,44 m desde cara frontal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Laser Oche",
+      "badge": "Sin marcas en suelo",
+      "bestFor": "Salones o pasillos compartidos donde no quieres pegar cinta ni dejar una alfombra fija",
+      "weightGrams": "250 g (proyector)",
+      "tipOrBoardType": "Compatible con acero y electrónica",
+      "materialOrTech": "Láser rojo regulable montado en pared o armario",
+      "priceRange": "30 € – 42 €",
+      "keySpecs": [
+        "Proyecta una línea láser nítida sobre cualquier tipo de suelo",
+        "Ángulo ajustable para calibrar exactamente a 2,37 m o 2,44 m",
+        "Alimentación mediante pilas AA o adaptador opcional",
+        "Montaje con dos tornillos debajo de la diana"
+      ],
+      "pros": [
+        "Mantiene el suelo completamente despejado cuando no juegas",
+        "Permite cambiar rápidamente entre distancia de acero y electrónica",
+        "Visible incluso con luz ambiental moderada"
+      ],
+      "cons": [
+        "No protege el parquet frente a caídas de dardos",
+        "En suelos muy brillantes o con sol directo pierde contraste"
+      ],
+      "analysis": "El Winmau Laser Oche resuelve el mayor quebradero de cabeza en pisos pequeños: marcar la distancia reglamentaria sin estropear el suelo del salón ni tropezar con un listón de madera. Se atornilla justo debajo de la diana o en el propio mueble portadiana y proyecta una línea roja continua que regulas con una llave Allen hasta clavarla en los 2,37 o 2,44 metros. Cuando terminas tu sesión, apagas el interruptor y la habitación recupera su aspecto normal. Conviene combinarlo con una alfombrilla enrollable si tienes suelo de madera delicado.",
+      "queryES": "Winmau Laser Oche dardos",
+      "queryUS": "Winmau Laser Oche darts"
+    },
+    {
+      "name": "Target Corona Vision",
+      "badge": "Iluminación 360°",
+      "bestFor": "Habitaciones con luz cenital pobre o lámparas colgantes que estorban la trayectoria",
+      "weightGrams": "1,1 kg",
+      "tipOrBoardType": "Aro magnético para dianas de sisal y algunas electrónicas",
+      "materialOrTech": "Aro de policarbonato con 123 LED blancos de alta eficiencia",
+      "priceRange": "75 € – 90 €",
+      "keySpecs": [
+        "Iluminación perimetral de 360 grados sin sombras sobre los dardos",
+        "Se acopla mediante cuatro patas imantadas al aro metálico de la diana",
+        "Compatible con protectores de pared (surround) estándar",
+        "Cable largo de 3 metros con interruptor integrado"
+      ],
+      "pros": [
+        "Elimina la necesidad de tener una lámpara de techo justo encima de la diana",
+        "Permite ver con total claridad los alambres del triple 20 y los dobles inferiores",
+        "Instalación en menos de dos minutos sin taladrar la pared"
+      ],
+      "cons": [
+        "Solo funciona en dianas con borde metálico exterior o adaptador específico",
+        "Requiere un enchufe cercano para el transformador"
+      ],
+      "analysis": "Si montas tu zona de dardos en un rincón estrecho o un dormitorio con techo bajo, el Target Corona Vision es mucho más práctico que instalar un foco en el techo. Al rodear la diana a apenas unos centímetros de la pared, suprime las sombras de los dardos clavados y libera por completo el espacio aéreo entre tus manos y el tablero. Además, sus patas magnéticas aguantan vibraciones sin moverse y dejan espacio suficiente para encajar un protector de espuma alrededor de la diana.",
+      "queryES": "Target Corona Vision luz diana",
+      "queryUS": "Target Corona Vision dartboard light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "largo-total-necesario",
+      "heading": "Largo total necesario: de la cara de la diana a tu espalda",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente mide únicamente los 2,37 metros del oche y se olvida de que la diana sobresale entre 4 y 5 centímetros de la pared, o hasta 10 centímetros si usas un armario o soporte independiente. La distancia reglamentaria se mide siempre desde la cara frontal del tablero, nunca desde la pared.",
+        "A esos 2,37 o 2,44 metros debes sumar como mínimo 90 centímetros detrás de la línea. Un jugador adulto inclina el torso hacia delante y extiende la pierna trasera para equilibrarse; si tienes un sofá o una estantería pegada a los talones, acabarás modificando tu postura natural."
+      ],
+      "bullets": [
+        "Pared + grosor de diana (5 cm) + distancia steel tip (2,37 m) + zona de postura (0,90 m) = 3,32 m.",
+        "Si juegas en diana electrónica con mueble o soporte, calcula al menos 3,45 metros totales.",
+        "Deja margen extra si sueles dar un paso atrás al recoger los dardos o si juegas con amigos."
+      ],
+      "callout": {
+        "label": "Regla de medición",
+        "text": "Para verificar la diagonal exacta en steel tip, la distancia desde el centro del Bull hasta la línea del oche en el suelo debe ser de 2,93 metros exactos."
+      }
+    },
+    {
+      "id": "ancho-libre-seguridad",
+      "heading": "Ancho mínimo para lanzar sin sensación de encajonamiento",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una diana estándar mide 45 centímetros de diámetro (y unos 70 cm con protector surround), no puedes colocarla en un hueco de 75 centímetros entre dos armarios. El brazo que lanza y los hombros necesitan espacio lateral para no rozar paredes ni perder referencia visual.",
+        "Un ancho libre de 1,20 metros centrados en el Bull es el mínimo funcional para un jugador diestro o zurdo. Sin embargo, si tienes 1,50 metros despejados evitarás que los rebotes laterales golpeen ventanas, marcos de puertas o televisores."
+      ],
+      "bullets": [
+        "Evita instalar la diana junto a una puerta abatible que pueda abrirse mientras alguien lanza.",
+        "Si hay un pasillo lateral, coloca un protector de pared amplio para frenar lanzamientos desviados al doble 11 o doble 6.",
+        "Mantén muebles frágiles o vitrinas fuera de un radio de 1 metro a izquierda y derecha del tablero."
+      ]
+    },
+    {
+      "id": "altura-techo-arco-vuelo",
+      "heading": "Altura del techo, lámparas y trayectoria parabólica",
+      "level": 2,
+      "paragraphs": [
+        "El centro del Bull se coloca a 1,73 metros del suelo, por lo que el borde superior de una diana con surround alcanza aproximadamente los 2,08 metros. Si tienes un techo estándar de 2,40 o 2,50 metros no tendrás problema alguno.",
+        "El peligro aparece en buhardillas, sótanos o habitaciones con lámparas colgantes situadas justo a medio camino. En un tiro parabólico suave, el dardo sube por encima de los 2,15 metros a mitad de trayectoria; si hay una lámpara a 2,10 metros, acabarás golpeándola."
+      ],
+      "bullets": [
+        "Altura mínima recomendable en toda la zona de vuelo: 2,25 a 2,30 metros.",
+        "Sustituye lámparas colgantes por plafones planos o un aro LED perimetral en la propia diana.",
+        "Ten especial cuidado en buhardillas con techo inclinado si colocas la diana en la pared baja."
+      ]
+    },
+    {
+      "id": "proteccion-pared-suelo",
+      "heading": "Protección obligatoria de pared y suelo en espacios reducidos",
+      "level": 2,
+      "paragraphs": [
+        "En habitaciones pequeñas donde la diana convive con suelo de tarima, parquet o cerámica, un rebote en el alambre puede clavar una punta de acero en el suelo o saltar hacia los muebles. Proteger los primeros 1,5 metros desde la pared ahorra reparaciones costosas.",
+        "Un protector de espuma EVA alrededor de la diana cubre el 95% de los tiros desviados cerca de los dobles, mientras que una alfombrilla de goma o moqueta protege el suelo frente a caídas verticales."
+      ],
+      "bullets": [
+        "Usa un surround de espuma de al menos 12 cm de ancho perimetral.",
+        "Coloca una alfombra de dardos o tapete de goma bajo la zona de caída frontal.",
+        "Si vives de alquiler y no puedes taladrar, recurre a un soporte de trípode portátil."
+      ]
+    },
+    {
+      "id": "soluciones-pisos-pequenos",
+      "heading": "Cómo aprovechar pasillos, dormitorios o garajes estrechos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu salón no tiene una pared despejada, un pasillo ancho de al menos 1,15 metros o el fondo de un dormitorio pueden funcionar perfectamente siempre que nadie cruce por la línea de tiro durante la partida. La clave es usar accesorios desmontables que no invadan la habitación.",
+        "Los soportes de trípode permiten guardar la diana en un armario al acabar, y un oche láser elimina cintas adhesivas antiestéticas en el suelo."
+      ],
+      "bullets": [
+        "Comprueba que no haya puertas de paso dentro del recorrido de 2,37 metros.",
+        "En paredes compartidas con vecinos, añade un panel acústico o soporte antivibración detrás de la diana.",
+        "Asegura buena ventilación y una toma de corriente cercana si utilizas diana electrónica o aro LED."
+      ],
+      "callout": {
+        "label": "Aislamiento acústico",
+        "text": "Una diana de sisal atornillada directamente a un tabique hueco transmite el golpe seco a la habitación contigua; intercala una plancha de corcho o espuma de alta densidad si juegas de noche."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo jugar si solo tengo 3 metros de pared a pared en la habitación?",
+      "answer": "Es muy justo pero viable en diagonal o pegando la espalda a la pared opuesta si mides la distancia exacta desde la cara de la diana. Con 3 metros exactos tendrás 2,37 metros de tiro y apenas 58 centímetros para tu cuerpo detrás del oche, lo que te obligará a lanzar con los pies casi paralelos a la línea."
+    },
+    {
+      "question": "¿La distancia de 2,37 metros se mide desde la pared o desde la diana?",
+      "answer": "Siempre desde la cara frontal donde impactan los dardos, nunca desde la pared trasera. Si dejas caer una plomada desde la superficie de la diana hasta el suelo, ese punto en el suelo es el cero desde el cual debes medir los 2,37 metros (acero) o 2,44 metros (electrónica)."
+    },
+    {
+      "question": "¿Qué altura mínima debe tener el techo de un sótano para jugar a los dardos?",
+      "answer": "Con un techo de 2,25 metros ya puedes lanzar con comodidad salvo que tengas un tiro extremadamente parabólico o seas muy alto (más de 1,95 m). Por debajo de 2,15 metros, la parte superior del marco de la diana quedará prácticamente pegada al techo y te sentirás incómodo."
+    },
+    {
+      "question": "¿Cuánto espacio extra ocupa un trípode portátil frente a colgar la diana en la pared?",
+      "answer": "Un trípode abierto ocupa entre 65 y 85 centímetros de diámetro en la base y adelanta la cara de la diana unos 20 a 30 centímetros respecto a la pared trasera. Por tanto, necesitarás sumar esos centímetros adicionales a los 3,30 metros mínimos de largo total."
+    }
+  ],
+  "relatedSlugs": [
+    "como-iluminar-diana-dardos-casa-sin-sombras",
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "mejores-luces-led-diana-sin-sombras",
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos"
+  ]
+}

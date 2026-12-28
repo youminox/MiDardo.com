@@ -1,0 +1,235 @@
+{
+  "id": 48,
+  "slug": "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Formas de Barril de Dardos: Recto, Torpedo, Bomba y Scalloped",
+  "metaDescription": "Cómo influye la geometría del barril en tu colocación de dedos y qué forma se adapta a agarres delanteros, centrales o traseros.",
+  "primaryKeyword": "formas de barril de dardos recto torpedo bomba",
+  "secondaryKeywords": [
+    "formas de barril de dardos recto torpedo bomba guia",
+    "formas de barril de dardos recto torpedo bomba dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver formas de barril de dardos recto torpedo bomba con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Bolide 01",
+    "Winmau Sniper 90%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21-26 g (acero) / 18-20 g (plástico)",
+    "tipOrBoardType": "Punta de acero y punta 2BA",
+    "materialOrTungsten": "85%-90% tungsteno",
+    "recommendedLevel": "Iniciación a avanzado",
+    "keyAlert": "El centro de gravedad cambia por completo entre un barril recto y un torpedo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma del barril determina dónde se concentra el peso y cómo repites el agarre en cada tiro. El barril recto distribuye la masa de forma uniforme y se adapta a cualquier agarre; el torpedo concentra el peso delante para jugadores de agarre frontal; la forma bomba ofrece un cuerpo corto y ancho muy estable; y el barril festoneado (scalloped) talla un hueco cóncavo que guía los dedos siempre al mismo punto exacto.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las cuatro geometrías principales de barril",
+    "headers": [
+      "Geometría",
+      "Centro de gravedad",
+      "Agarre ideal",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Recto (Straight / Pencil)",
+        "Centrado / equilibrado",
+        "Delantero, central o trasero",
+        "Máxima facilidad para agrupar en espacios estrechos"
+      ],
+      [
+        "Torpedo (Tapered)",
+        "Adelantado (front-loaded)",
+        "Delantero o medio-delantero",
+        "Trayectoria recta y clavado firme hacia abajo"
+      ],
+      [
+        "Bomba (Bomb / Teardrop)",
+        "Delantero-central concentrado",
+        "Para 3 o 4 dedos en barril corto",
+        "Sensación de masa compacta y suelta estable"
+      ],
+      [
+        "Festoneado (Scalloped)",
+        "Variable según diseño",
+        "Trasero o de punto fijo",
+        "Referencia táctil idéntica en cada lanzamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Bolide 01 90% Tungsteno Swiss Point",
+      "badge": "Barril Recto Versátil",
+      "bestFor": "Jugadores que buscan un barril recto equilibrado con agarre radial preciso",
+      "weightGrams": "21 g / 23 g / 25 g",
+      "tipOrBoardType": "Punta de acero intercambiable Swiss Point",
+      "materialOrTech": "Tungsteno al 90% con mecanizado radial y chorro de arena",
+      "priceRange": "50 € – 65 €",
+      "keySpecs": [
+        "Perfil recto cilíndrico de diámetro fino (~6,6 mm en 23 g)",
+        "Equilibrio central neutro válido para cualquier posición de dedos",
+        "Sistema Swiss Point para cambiar longitud o color de punta en segundos",
+        "Acabado mate de agarre medio-alto sin resultar agresivo"
+      ],
+      "pros": [
+        "Excelente capacidad de agrupación en el triple 20 gracias a su perfil fino",
+        "No condiciona dónde colocas el pulgar y el índice",
+        "Cambio rápido de puntas si se parte una o quieres probar puntas más largas"
+      ],
+      "cons": [
+        "Exige usar la llave específica Swiss Point para cambiar puntas",
+        "Sin referencia cóncava si necesitas un tope físico para los dedos"
+      ],
+      "analysis": "El Target Bolide 01 representa el molde clásico del barril recto moderno. Al tener el diámetro constante de principio a fin y un equilibrio completamente centrado, resulta el punto de partida más seguro cuando aún estás definiendo si agarras más adelante o más atrás. Su mecanizado arenado ofrece suficiente fricción para que el dardo no resbale sin engancharse en los dedos al soltar. Además, dentro de la misma gama Bolide existen variantes tipo torpedo y bomba (02, 03, 04 y 05), lo que facilita comparar geometrías manteniendo exactamente el mismo tacto de tungsteno al 90%.",
+      "queryES": "Target Bolide 01 dardos",
+      "queryUS": "Target Bolide 01 darts"
+    },
+    {
+      "name": "Winmau Sniper 90% Tungsteno",
+      "badge": "Scalloped de Precisión",
+      "bestFor": "Lanzadores que fallan por cambiar la posición del pulgar entre visita y visita",
+      "weightGrams": "22 g / 23 g / 24 g",
+      "tipOrBoardType": "Punta de acero fija estándar",
+      "materialOrTech": "Tungsteno 90% con perfil festoneado (scalloped) modelado por ordenador",
+      "priceRange": "48 € – 62 €",
+      "keySpecs": [
+        "Hendido cóncavo marcado en el centro-trasero del barril",
+        "Anillos de agarre finos dentro del rebaje para mayor control",
+        "Forma frontal ligeramente cónica que ayuda a evitar rebotes",
+        "Incluye cañas Prism Force y plumas Prism Alpha"
+      ],
+      "pros": [
+        "Obliga a colocar el pulgar exactamente en el mismo milímetro cada tiro",
+        "Ideal para generar empuje desde atrás sin deslizar los dedos",
+        "Buen equilibrio entre control táctil y liberación limpia"
+      ],
+      "cons": [
+        "Si el hueco no coincide con tu ancho de dedo, resulta incómodo",
+        "Algo más ancho en la zona frontal que un barril recto puro"
+      ],
+      "analysis": "El Winmau Sniper es uno de los mejores ejemplos de barril festoneado (scalloped) para entender cómo funciona esta geometría. Su rebaje cóncavo actúa como un asiento natural para la yema del pulgar y el dedo índice, eliminando las dudas sobre dónde sujetar el dardo en momentos de presión. Esto aporta muchísima consistencia en lanzamientos desde atrás o centro-atrás. Antes de elegirlo, conviene tener claro que te gusta notar un escalón físico en el barril, ya que quienes prefieren deslizar los dedos libremente suelen sentirse más cómodos con un perfil recto.",
+      "queryES": "Winmau Sniper 90 dardos",
+      "queryUS": "Winmau Sniper 90 darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "barril-recto-estandar",
+      "heading": "Barril recto: el estándar universal para agrupar",
+      "level": 2,
+      "paragraphs": [
+        "El barril recto o cilíndrico mantiene prácticamente el mismo diámetro desde el cono frontal hasta la rosca trasera de la caña. Es la forma más utilizada en el circuito profesional porque reparte el tungsteno de manera homogénea y permite colocar los dedos en cualquier zona.",
+        "Su mayor virtud es el grosor reducido: un barril recto de 22 o 24 gramos al 90% de tungsteno ronda los 6,3 a 6,7 milímetros de diámetro, dejando hueco de sobra para meter tres dardos juntos dentro de los 8 milímetros del triple 20."
+      ],
+      "bullets": [
+        "Perfecto si aún no tienes definido tu punto de agarre fijo.",
+        "Admite agarres con tres o cuatro dedos repartidos a lo largo del cuerpo.",
+        "Ofrece la menor probabilidad de colisión lateral al buscar agrupaciones cerradas."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Más del 70% de los jugadores del circuito PDC compiten con barriles de perfil recto o con una conicidad mínima."
+      }
+    },
+    {
+      "id": "barril-torpedo-empuje-delantero",
+      "heading": "Barril torpedo: peso adelantado y vuelo directo",
+      "level": 2,
+      "paragraphs": [
+        "El barril torpedo es más ancho en el primer tercio delantero y se estrecha progresivamente hacia la caña. Al concentrar más tungsteno en la parte frontal, el centro de gravedad se desplaza hacia la punta, tirando del dardo hacia la diana como una flecha.",
+        "Favorece especialmente a quienes sujetan el dardo por delante o por la mitad y realizan un lanzamiento rápido y tenso. Además, ayuda a que el dardo no cabecee si utilizas plumas pequeñas o estrechas."
+      ],
+      "bullets": [
+        "Ideal para agarre delantero (front gripper) que busca sentir masa bajo el pulgar.",
+        "Reduce el efecto péndulo si sueltas el dardo con un movimiento seco de muñeca.",
+        "La parte trasera más fina facilita que los dardos ya clavados desvíen menos al siguiente."
+      ]
+    },
+    {
+      "id": "barril-bomba-compacto",
+      "heading": "Barril bomba o lágrima: compacto, corto y estable",
+      "level": 2,
+      "paragraphs": [
+        "La forma bomba (bomb o teardrop) lleva la idea del torpedo un paso más allá: acorta la longitud total del barril (a veces entre 38 y 43 mm) y ensancha el cuerpo central o delantero hasta superar los 7,5 u 8 milímetros.",
+        "Aunque su mayor diámetro resta algo de espacio físico en el triple, muchos jugadores encuentran en él una estabilidad brutal porque todo el peso queda concentrado en un bloque compacto que se controla casi como una canica."
+      ],
+      "bullets": [
+        "Muy recomendable si sientes que los barriles largos de 50 mm se te mueven en la mano.",
+        "Suele funcionar bien con agarres de dos o tres dedos muy juntos.",
+        "Requiere algo más de precisión visual para evitar toques entre barriles dentro del triple."
+      ]
+    },
+    {
+      "id": "barril-festoneado-scalloped",
+      "heading": "Barril festoneado (scalloped): la referencia táctil fija",
+      "level": 2,
+      "paragraphs": [
+        "Un barril festoneado o scalloped incorpora uno o dos rebajes cóncavos mecanizados en el cuerpo. Su función no es aerodinámica, sino ergonómica: ofrecer una muesca donde encajar el pulgar o el índice sin tener que mirar el dardo.",
+        "Resulta muy útil para jugadores de agarre trasero que empujan el dardo desde la parte posterior, o para quienes sufren pérdida de consistencia porque cada vez sujetan el barril unos milímetros más adelante o más atrás."
+      ],
+      "bullets": [
+        "Garantiza la misma posición de dedos en partidos largos o bajo presión.",
+        "El escalón trasero sirve de tope para generar impulso sin apretar en exceso.",
+        "Conviene probarlo bien antes, ya que un rebaje mal ubicado respecto a tus dedos resulta molesto."
+      ]
+    },
+    {
+      "id": "como-elegir-segun-tu-agarre",
+      "heading": "Cómo elegir la forma correcta según tu agarre natural",
+      "level": 2,
+      "paragraphs": [
+        "Observa cómo sujetas el dardo sin forzar la postura durante diez lanzamientos. Si tus dedos van cerca de la punta, un torpedo o un recto con agarre frontal te darán estabilidad. Si agarras justo en el centro, un barril recto estándar es casi imbatible.",
+        "Si sujetas muy atrás, rozando la unión con la caña, busca un recto largo o un scalloped trasero que te dé un punto de empuje limpio sin que la cola del dardo baile al soltar."
+      ],
+      "bullets": [
+        "Agarre delantero: torpedo o bomba corta.",
+        "Agarre central: recto cilíndrico de 48 a 52 mm.",
+        "Agarre trasero: recto largo o festoneado (scalloped) en el último tercio."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si vienes de un dardo de latón muy grueso y quieres mejorar agrupación, cambia a un barril recto o torpedo de 90% tungsteno manteniendo un peso similar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un barril torpedo hace que el dardo se clave hacia arriba o hacia abajo?",
+      "answer": "Al tener el centro de gravedad adelantado, el barril torpedo tiende a bajar la punta durante el vuelo y clavarse con la cola algo más elevada si lanzas suave, o recto si lanzas fuerte. Puedes compensar fácilmente ese ángulo cambiando la longitud de la caña o el tamaño de la pluma."
+    },
+    {
+      "question": "¿Los barriles bomba sirven para jugar en dianas de sisal de acero?",
+      "answer": "Sí, de hecho algunos campeones del mundo han ganado títulos con barriles cortos tipo bomba. La única desventaja es que su mayor grosor ocupa más superficie del triple y exige buscar ángulos de entrada limpios, apoyando un dardo sobre otro."
+    },
+    {
+      "question": "¿Qué longitud de barril es la más habitual?",
+      "answer": "La mayoría de barriles rectos modernos miden entre 48 y 52 milímetros de largo. Los modelos bomba suelen bajar a 38-44 milímetros, mientras que algunos barriles rectos diseñados para agarres de cuatro dedos alcanzan los 54-56 milímetros."
+    },
+    {
+      "question": "¿Puedo usar un barril scalloped si agarro el dardo con cuatro dedos?",
+      "answer": "Depende de dónde esté tallado el rebaje. Si el hueco está pensado solo para el pulgar y el índice en la parte trasera, los otros dos dedos pueden quedar apoyados en la zona delantera sin problema, aunque un barril recto suele ofrecer más libertad para agarres largos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-elegir-peso-dardos-tabla-16g-30g",
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "mejores-dardos-tungsteno-punta-acero",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "reglas-cricket-dardos-como-jugar-cerrar"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 138,
+  "slug": "como-jugar-baseball-y-golf-dardos-reglas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo Jugar a Baseball Darts (9 Entradas) y Golf Darts",
+  "metaDescription": "Dos modalidades alternativas excelentes para variar tus entrenamientos de precisión del 1 al 9 o del 1 al 18 premiando dobles y triples.",
+  "primaryKeyword": "reglas baseball darts y golf darts",
+  "secondaryKeywords": [
+    "reglas baseball darts y golf darts guia",
+    "reglas baseball darts y golf darts dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas baseball darts y golf darts con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Viper 800",
+    "Winmau Blade 6"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Cualquier peso reglamentario",
+    "tipOrBoardType": "Sisal (acero) o diana electrónica",
+    "materialOrTungsten": "Reglas de entrenamiento y partido",
+    "recommendedLevel": "Principiante a avanzado",
+    "keyAlert": "En Golf Darts siempre cuenta únicamente el último dardo válido de tu turno, no el mejor de los tres."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Baseball Darts y Golf Darts son dos juegos clásicos para variar los entrenamientos más allá del 501 y el Cricket. En Baseball se juegan 9 entradas consecutivas apuntando del número 1 al 9 (un número por entrada): cada simple suma 1 carrera, el doble 2 y el triple 3, ganando quien acumule más puntos. En Golf se recorren 9 o 18 hoyos en orden (del 1 al 18): solo puntúa el último dardo válido lanzado en ese hoyo, buscando la puntuación más baja posible como en el golf real.",
+  "comparisonTable": {
+    "caption": "Comparativa de reglas entre Baseball Darts y Golf Darts",
+    "headers": [
+      "Aspecto",
+      "Baseball Darts",
+      "Golf Darts"
+    ],
+    "rows": [
+      [
+        "Objetivo principal",
+        "Sumar la máxima puntuación en 9 entradas",
+        "Terminar los 9 o 18 hoyos con el menor puntaje"
+      ],
+      [
+        "Números objetivo",
+        "Del 1 al 9 (una entrada por número)",
+        "Del 1 al 9 (9 hoyos) o del 1 al 18 (18 hoyos)"
+      ],
+      [
+        "Dardos que puntúan",
+        "Los 3 dardos que acierten el número activo",
+        "Solo el último dardo lanzado en el turno"
+      ],
+      [
+        "Mejor impacto posible",
+        "Triple del número (3 carreras por dardo; 9 máximo)",
+        "Doble del hoyo (1 golpe / Hole-in-One)"
+      ],
+      [
+        "Penalización por fallo",
+        "0 carreras en ese dardo",
+        "6 golpes (si fallas los 3 o si decides tirar el último y fallas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Diana ideal para entrenar",
+      "bestFor": "Practicar Baseball y Golf con alambre ultrafino que reduce rebotes en triples y dobles",
+      "weightGrams": "4,8 kg aprox.",
+      "materialOrTech": "Sisal de África Oriental y alambre Density Control",
+      "tipOrBoardType": "Diana de sisal (punta de acero)",
+      "priceRange": "55 € – 68 €",
+      "keySpecs": [
+        "Alambre en ángulo de 60 grados sin grapas en los dobles y triples",
+        "Numeración antirreflejo de alta visibilidad alrededor de todo el aro",
+        "Sistema Rota-Lock de tres ruedas para nivelado perfecto",
+        "Dimensiones oficiales de competición WDF"
+      ],
+      "pros": [
+        "Maximiza el área útil en dobles exteriores, clave en Golf Darts",
+        "Rotación sencilla para repartir el desgaste entre el 1 y el 18",
+        "Excelente durabilidad para uso diario"
+      ],
+      "cons": [
+        "Requiere marcador manual o app móvil para llevar la cuenta",
+        "No incluye surround ni dardos"
+      ],
+      "analysis": "Tanto en Baseball como en Golf Darts pasas mucho tiempo apuntando a números laterales y dobles pequeños como el D1, D4 o D13 que apenas tocas en 501. Una diana de sisal con alambre ultrafino como la Winmau Blade 6 marca la diferencia porque evita que el alambre grueso escupa los dardos en el anillo exterior. Además, como vas a castigar todos los sectores del 1 al 18, la diana se desgasta de forma muy homogénea.",
+      "queryES": "Winmau Blade 6 diana sisal",
+      "queryUS": "Winmau Blade 6 dartboard"
+    },
+    {
+      "name": "Viper 800",
+      "badge": "Opción electrónica",
+      "bestFor": "Jugar Baseball y Golf con recuento automático en diana soft tip",
+      "weightGrams": "3,2 kg aprox.",
+      "materialOrTech": "Segmentos de nylon de tamaño reglamentario 15,5\"",
+      "tipOrBoardType": "Diana electrónica",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "57 juegos preprogramados con más de 300 variantes",
+        "Marcador LCD luminoso para hasta 16 jugadores",
+        "Zona de diana de 15,5 pulgadas estándar",
+        "Incluye juegos de dardos de punta blanda y puntas de repuesto"
+      ],
+      "pros": [
+        "Automatiza el cambio de entrada y el cálculo de puntos sin pizarra",
+        "Perfecta para partidas rápidas en grupo o en familia",
+        "Cero cuentas manuales en modalidades de Golf"
+      ],
+      "cons": [
+        "Más ruidosa al impacto que una diana de sisal",
+        "Las variantes programadas pueden diferir ligeramente de las reglas de pub"
+      ],
+      "analysis": "Si sueles jugar en grupo y prefieres olvidarte de la tiza y la pizarra, muchas dianas electrónicas de gama media como la Viper 800 incluyen modos equivalentes a Baseball y Golf entre sus juegos integrados. Basta con seleccionar la modalidad y seguir los números que ilumina o indica la pantalla en cada turno.",
+      "queryES": "Viper 800 diana electronica",
+      "queryUS": "Viper 800 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-jugar-baseball-darts",
+      "heading": "Reglas completas de Baseball Darts paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El Baseball Darts simula un partido de béisbol de 9 entradas. En la primera entrada todos los jugadores lanzan tres dardos al número 1; en la segunda al número 2, y así sucesivamente hasta llegar a la novena entrada en el número 9. Quien termine con mayor número de carreras tras las nueve entradas gana la partida.",
+        "Cada dardo que impacte dentro del sector objetivo suma carreras según la zona exacta: el anillo simple (tanto interior como exterior) vale 1 carrera, el anillo doble vale 2 carreras y el anillo triple vale 3 carreras. La puntuación máxima teórica en una sola entrada es de 9 carreras (tres triples), y el récord perfecto de una partida son 81 puntos."
+      ],
+      "bullets": [
+        "Cualquier dardo que caiga fuera del número de la entrada actual suma 0, sin penalización.",
+        "Regla opcional de Séptima Entrada (7th Inning Stretch): si fallas los tres dardos en la séptima entrada (al número 7), tu marcador se divide a la mitad.",
+        "Si hay empate al terminar la novena entrada, se juegan entradas extra en el 10, 11, 12… hasta romper la igualdad."
+      ]
+    },
+    {
+      "id": "como-jugar-golf-darts",
+      "heading": "Reglas completas de Golf Darts (9 o 18 hoyos)",
+      "level": 2,
+      "paragraphs": [
+        "El Golf Darts traslada la tensión del campo de golf a la diana. Se puede jugar a 9 hoyos (números 1 al 9) o a un recorrido completo de 18 hoyos (números 1 al 18). En cada hoyo dispones de hasta tres dardos por turno, pero la regla de oro es que únicamente cuenta el último dardo que lances.",
+        "Aquí el objetivo cambia por completo respecto al Baseball: gana quien sume menos golpes al final del recorrido. Por eso la toma de decisiones es tan importante como la puntería."
+      ],
+      "bullets": [
+        "Doble del hoyo = 1 golpe (Hole-in-One / Eagle).",
+        "Triple del hoyo = 2 golpes (Birdie).",
+        "Simple interior (entre el bull y el triple) = 3 golpes (Par).",
+        "Simple exterior (entre el triple y el doble) = 4 golpes (Bogey).",
+        "Fallo fuera del número del hoyo en tu último dardo (o fallar los 3) = 6 golpes (Doble Bogey o penalización máxima)."
+      ],
+      "callout": {
+        "label": "Regla clave del plantarse",
+        "text": "En Golf Darts puedes plantarte tras tu primer o segundo dardo. Si clavas el triple (2 golpes) con el primer dardo, recoge tus dardos y anótate 2; si tiras el segundo buscando el doble y fallas el sector, te llevarás 6 golpes."
+      }
+    },
+    {
+      "id": "variantes-populares-reglas-casa",
+      "heading": "Variantes populares para hacer las partidas más estratégicas",
+      "level": 2,
+      "paragraphs": [
+        "Como ocurre con muchos juegos de bar y entrenamiento, existen pequeñas variantes que conviene pactar antes de lanzar el primer dardo para evitar discusiones a mitad de partida.",
+        "En Baseball, algunos grupos permiten elegir cualquier bloque de 9 números consecutivos (por ejemplo del 10 al 18 o del 12 al 20) cuando quieren entrenar los sectores altos de puntuación que más se usan en 501 y Cricket."
+      ],
+      "bullets": [
+        "Golf con Par 72: en vez de sumar golpes absolutos, anotas la diferencia respecto al par (un par 3 en cada hoyo) para jugar con hándicap.",
+        "Golf sin opción de plantarse: obliga a lanzar siempre los tres dardos, premiando a los jugadores más valientes.",
+        "Baseball con robo de bases: en torneos amistosos, si haces tres triples seguidos sumas un bonus de 10 puntos."
+      ]
+    },
+    {
+      "id": "por-que-entrenar-con-baseball-y-golf",
+      "heading": "Por qué estos dos juegos mejoran tu nivel en 501 y Cricket",
+      "level": 2,
+      "paragraphs": [
+        "Entrenar siempre tirando al T20 acaba volviéndose monótono y deja desatendidos los ángulos laterales de la diana. Tanto Baseball como Golf te obligan a calibrar el brazo en sectores con inclinaciones muy distintas, como el 4, el 11, el 6 o el 14.",
+        "Golf Darts destaca especialmente para trabajar la gestión de presión en dobles y triples: igual que en un cierre de 501, debes decidir en décimas de segundo si arriesgas por el doble o aseguras un simple cómodo."
+      ],
+      "bullets": [
+        "Baseball desarrolla la consistencia de agrupación en el mismo segmento con los tres dardos.",
+        "Golf entrena la puntería al primer dardo y la capacidad de cambiar de objetivo cada turno.",
+        "Ambos son ideales para competir en casa entre amigos con niveles dispares."
+      ]
+    },
+    {
+      "id": "consejos-tacticos-puntuar-mejor",
+      "heading": "Consejos tácticos para ganar más partidas",
+      "level": 2,
+      "paragraphs": [
+        "En Baseball Darts, apunta siempre al triple desde el primer dardo, pero no fuerces el tiro si ves que el primero ha entrado en el simple tapando parte del triple; asegúrate de mantener al menos 3 o 4 carreras por entrada para superar los 35 puntos finales.",
+        "En Golf Darts, la disciplina lo es todo. Si tu primer dardo cae en el simple interior (3 golpes) y vas por delante en el marcador, plantarte suele ser la jugada ganadora. Reserva los intentos arriesgados al doble para cuando vayas por detrás o necesites remontar en los últimos hoyos."
+      ],
+      "bullets": [
+        "En Golf, apunta primero al doble si estás confiado: si fallas hacia dentro aún puedes caer en el simple exterior.",
+        "Lleva un registro de tu mejor marca personal en 9 entradas y en 18 hoyos para medir tu evolución semanal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En Baseball Darts cuenta el simple pequeño y el simple grande por igual?",
+      "answer": "Sí, en el reglamento estándar de Baseball Darts tanto el simple interior (el triángulo entre el bull y el triple) como el simple exterior (entre el triple y el doble) valen exactamente 1 carrera. Solo el doble (2) y el triple (3) multiplican la puntuación."
+    },
+    {
+      "question": "¿Qué pasa en Golf Darts si mi primer dardo falla y el segundo entra en el simple exterior?",
+      "answer": "Puedes plantarte con ese segundo dardo y anotarte 4 golpes, o intentar mejorar lanzando el tercer dardo hacia el triple o el doble. Si decides tirar el tercero y fallas el número del hoyo, tu puntuación para ese hoyo será automáticamente de 6 golpes."
+    },
+    {
+      "question": "¿Se puede jugar a Baseball o Golf Darts en solitario?",
+      "answer": "Perfectamente. De hecho, son dos de las mejores rutinas individuales para medir tu progreso real. En Baseball intenta superar los 30 puntos en 9 entradas al principio, y en Golf proponte bajar de 60 golpes en el recorrido completo de 18 hoyos."
+    },
+    {
+      "question": "¿Cómo se juega cuando somos más de cuatro personas?",
+      "answer": "Ambos juegos admiten tantos jugadores como queráis sin alargar demasiado la partida, porque cada jugador lanza solo tres dardos por entrada u hoyo. Basta con apuntar los nombres en columnas en una pizarra o libreta y avanzar ordenadamente del 1 al 9 o al 18."
+    }
+  ],
+  "relatedSlugs": [
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "cada-cuanto-rotar-diana-sisal-durar-mas",
+    "como-colgar-y-nivelar-diana-sisal-pared"
+  ]
+}

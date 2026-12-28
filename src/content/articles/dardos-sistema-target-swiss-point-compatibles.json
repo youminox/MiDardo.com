@@ -1,0 +1,319 @@
+{
+  "id": 93,
+  "slug": "dardos-sistema-target-swiss-point-compatibles",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "dardos-punta-acero",
+  "title": "Mejores Dardos con Tecnología Target Swiss Point",
+  "metaDescription": "Cambia longitud y agarre de tus puntas de acero en 15 segundos sin prensa: comparativa de modelos Luke Littler, Bolide, Cult Envy, Exo y Nathan Aspinall.",
+  "primaryKeyword": "dardos con sistema target swiss point",
+  "secondaryKeywords": [
+    "dardos con sistema target swiss point amazon",
+    "dardos con sistema target swiss point opiniones",
+    "Target Luke Littler Gen 1 precio",
+    "comparativa dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir dardos con sistema target swiss point en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Target Luke Littler Gen 1",
+    "Target Luke Littler Loadout",
+    "Target Bolide Swiss Point",
+    "Target Exo 90%",
+    "Target Cult Envy"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 26g",
+    "tipOrBoardType": "Punta de acero roscada Swiss Point",
+    "materialOrTungsten": "90% Tungsteno",
+    "recommendedLevel": "Intermedio a Profesional",
+    "keyAlert": "Solo acepta puntas patentadas Target Swiss Point; no uses puntas estándar a presión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1878,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema Target Swiss Point permite sustituir las puntas de acero en menos de 15 segundos usando una pequeña llave de bolsillo, sin necesidad de prensa hidráulica ni repointing profesional. Los mejores modelos compatibles actuales son el Target Bolide (la opción más versátil por sus cinco formas de barril), el Target Luke Littler Loadout (mejor relación calidad-precio al 90% de tungsteno), el Luke Littler Gen 1 (agarre Pixel de máxima precisión), el Target Exo 90% (entrada económica al sistema) y el Target Cult Envy (acabado de gama alta).",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores dardos compatibles con Target Swiss Point",
+    "headers": [
+      "Modelo",
+      "Tungsteno",
+      "Forma Barril",
+      "Tipo de Grip",
+      "Punta de Serie",
+      "Gama / Enfoque"
+    ],
+    "rows": [
+      [
+        "Target Luke Littler Gen 1",
+        "90%",
+        "Recto largo",
+        "Pixel Grip + radial",
+        "26mm Swiss Point",
+        "Pro / Firma jugador"
+      ],
+      [
+        "Target Luke Littler Loadout",
+        "90%",
+        "Recto largo",
+        "Anillado radial limpio",
+        "26mm Swiss Point",
+        "Media / Calidad-Precio"
+      ],
+      [
+        "Target Bolide Swiss Point",
+        "90%",
+        "5 perfiles (01 a 05)",
+        "Arenado + anillado",
+        "26mm Swiss Point",
+        "Media / Versatilidad total"
+      ],
+      [
+        "Target Exo 90%",
+        "90%",
+        "Recto / Torpedo (01-03)",
+        "Anillado clásico",
+        "26mm Swiss Point",
+        "Entrada al 90% SP"
+      ],
+      [
+        "Target Cult Envy",
+        "90%",
+        "Recto / Cónico",
+        "Fresado CNC Elysian",
+        "26mm Gold Swiss Point",
+        "Alta / Precisión CNC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Luke Littler Gen 1",
+      "badge": "Top Ventas Pro",
+      "bestFor": "Jugadores con agarre de 3 o 4 dedos que buscan tracción Pixel Grip en barril largo",
+      "weightGrams": "22g, 23g, 24g",
+      "tipOrBoardType": "Target Swiss Point 26mm negro",
+      "materialOrTech": "90% Tungsteno con Dual Pixel Grip y PVD negro",
+      "priceRange": "95 € - 115 € / $105 - $125",
+      "keySpecs": [
+        "90% tungsteno con barril recto de 52 mm",
+        "Tecnología Dual Pixel Grip en parte delantera y media",
+        "Microanillado trasero con acentos púrpura",
+        "Incluye llave Swiss Point y cañas Pro Grip"
+      ],
+      "pros": [
+        "El Pixel Grip ofrece una adherencia multidireccional sin ser abrasivo",
+        "Longitud generosa ideal para apoyar dedos en todo el barril",
+        "Cambio rápido a puntas de 30mm o 35mm si buscas más espacio en el triple"
+      ],
+      "cons": [
+        "Precio elevado por tratarse de un modelo oficial de campeonato",
+        "El recubrimiento negro puede marcarse con choques frecuentes"
+      ],
+      "analysis": "Los Target Luke Littler Gen 1 se convirtieron en un fenómeno mundial no solo por el éxito del jugador inglés, sino por lo bien resuelto que está su barril. Con 52 milímetros de longitud en un cilindro recto al 90% de tungsteno, ofrece espacio de sobra para cualquier tipo de agarre. La zona delantera y central incorpora el característico Dual Pixel Grip de Target, un mecanizado de microceldas que fija las yemas con precisión quirúrgica, mientras que la cola suaviza el tacto mediante anillos radiales finos. Combinado con puntas Swiss Point de 30mm o 35mm —como suele usar el propio Littler en escenario—, permite inclinar el dardo hacia arriba y dejar el Triple 20 abierto para el segundo y tercer lanzamiento.",
+      "queryES": "Target Luke Littler Gen 1 Swiss Point dardos",
+      "queryUS": "Target Luke Littler Gen 1 Swiss Point darts"
+    },
+    {
+      "name": "Target Luke Littler Loadout",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes quieren la geometría de Littler con un anillado tradicional a mitad de precio",
+      "weightGrams": "22g, 23g, 24g",
+      "tipOrBoardType": "Target Swiss Point 26mm negro",
+      "materialOrTech": "90% Tungsteno con ranuras radiales",
+      "priceRange": "52 € - 62 € / $55 - $68",
+      "keySpecs": [
+        "90% tungsteno con idéntica longitud de 52 mm que los Gen 1",
+        "Anillado radial continuo de tacto medio (3.5/5)",
+        "Incluye llave Swiss Point de serie",
+        "Cañas Pro Grip cortas y plumas Loadout No.2"
+      ],
+      "pros": [
+        "Ahorro cercano al 45% frente al modelo Gen 1 manteniendo el 90% de tungsteno",
+        "Suelta extremadamente limpia sin enganches",
+        "Excelente equilibrio para probar puntas largas Swiss Point"
+      ],
+      "cons": [
+        "Menor nivel de tracción que el Pixel Grip en manos muy secas",
+        "Estética más sobria sin fresados complejos"
+      ],
+      "analysis": "El modelo Loadout es la compra más inteligente de la línea Luke Littler para el jugador práctico. Conserva exactamente la misma densidad del 90% de tungsteno, la longitud de 52 mm y la compatibilidad total con Swiss Point, pero sustituye el complejo fresado Pixel por un anillado radial uniforme de principio a fin. Esto no solo reduce el coste de fabricación de forma notable, sino que además gusta más a los jugadores clásicos que prefieren sentir anillos limpios bajo los dedos y una salida rápida en el momento del release.",
+      "queryES": "Target Luke Littler Loadout 90 Swiss Point",
+      "queryUS": "Target Luke Littler Loadout 90 Swiss Point darts"
+    },
+    {
+      "name": "Target Bolide Swiss Point",
+      "badge": "Más Versátil",
+      "bestFor": "Cualquier jugador gracias a sus 5 formas de barril (recto, cónico, torpedo y bomba)",
+      "weightGrams": "21g - 26g según perfil",
+      "tipOrBoardType": "Target Swiss Point 26mm plata o negro",
+      "materialOrTech": "90% Tungsteno con acabado arenado (Sandblasted)",
+      "priceRange": "50 € - 65 € / $55 - $70",
+      "keySpecs": [
+        "Cinco geometrías numeradas del 01 al 05",
+        "Textura arenada que aporta fricción extra entre anillos",
+        "Disponible en versión natural (plata) y Void (PVD negro)",
+        "Incluye herramienta Swiss Point y cañas Pro Grip"
+      ],
+      "pros": [
+        "Encuentras tu forma ideal sin salir de la misma familia técnica",
+        "El tacto arenado ofrece agarre muy estable incluso con humedad",
+        "Relación prestaciones-precio sobresaliente dentro de Target"
+      ],
+      "cons": [
+        "El acabado arenado se pule un poco en la zona de agarre tras meses de uso",
+        "El Bolide 05 (bomba) requiere adaptación si vienes de barriles rectos"
+      ],
+      "analysis": "La serie Target Bolide es la puerta de entrada favorita de miles de jugadores al universo Swiss Point. En lugar de ofrecer un único barril, divide la gama en cinco perfiles: Bolide 01 y 02 para quienes buscan cilindros rectos o ligeramente cónicos, 03 para balance frontal, 04 para perfil fino y 05 para los amantes del barril corto tipo torpedo/bomba. Su tratamiento superficial arenado (sandblasted) proporciona un tacto mate muy agradable que evita brillos bajo los focos de la diana y suma un punto extra de adherencia.",
+      "queryES": "Target Bolide Swiss Point 90 dardos",
+      "queryUS": "Target Bolide Swiss Point 90 tungsten darts"
+    },
+    {
+      "name": "Target Exo 90%",
+      "badge": "Entrada Económica",
+      "bestFor": "Presupuestos ajustados que quieren 90% tungsteno y puntas intercambiables",
+      "weightGrams": "21g, 22g, 23g, 24g",
+      "tipOrBoardType": "Target Swiss Point 26mm plata",
+      "materialOrTech": "90% Tungsteno natural sin recubrimiento",
+      "priceRange": "42 € - 50 € / $45 - $55",
+      "keySpecs": [
+        "90% tungsteno con acabado natural pulido",
+        "Tres perfiles clásicos (01, 02 y 03)",
+        "Anillado radial tradicional de agarre medio",
+        "Compatible con toda la gama de puntas Swiss Point"
+      ],
+      "pros": [
+        "El dardo más barato del mercado con 90% tungsteno y Swiss Point",
+        "Sin recubrimientos que se rayen o salten con el uso",
+        "Muy fácil de adaptar para jugadores intermedios"
+      ],
+      "cons": [
+        "Agarre algo suave (3/5) para quienes buscan tracción extrema",
+        "Diseño visual muy minimalista"
+      ],
+      "analysis": "Si quieres probar la comodidad de cambiar puntas en 15 segundos sin gastar más de 50 euros, el Target Exo 90% es la respuesta directa. Ofrece tungsteno de alta pureza sin florituras estéticas ni recubrimientos PVD costosos, centrándose en ofrecer tres formas bien equilibradas con anillado limpio y sistema Swiss Point completo.",
+      "queryES": "Target Exo 90 Swiss Point dardos",
+      "queryUS": "Target Exo 90 Swiss Point darts"
+    },
+    {
+      "name": "Target Cult Envy",
+      "badge": "Gama Alta CNC",
+      "bestFor": "Jugadores exigentes que valoran acabados PVD y fresado multidireccional",
+      "weightGrams": "21g - 26g",
+      "tipOrBoardType": "Target Swiss Point 26mm dorado",
+      "materialOrTech": "90% Tungsteno con fresado CNC y PVD negro/oro",
+      "priceRange": "85 € - 100 € / $90 - $110",
+      "keySpecs": [
+        "Fresado geométrico de alta precisión en todo el barril",
+        "Recubrimiento PVD bicolor negro y dorado",
+        "Cañas Pro Grip EVO de aluminio y nailon",
+        "Incluye llave Swiss Point"
+      ],
+      "pros": [
+        "Agarre firme en cualquier dirección sin sensación cortante",
+        "Estética premium con gran resistencia al desgaste",
+        "Equilibrio impecable para tiros tensos y directos"
+      ],
+      "cons": [
+        "Precio elevado frente al Bolide",
+        "Las cañas Pro Grip EVO son más pesadas en cola que las de plástico"
+      ],
+      "analysis": "Los Target Cult Envy representan el escalón superior en fresado de precisión dentro del catálogo Swiss Point. Su patrón de celdas geométricas atrapa los dedos con suavidad pero sin margen al deslizamiento, mientras que las cañas híbridas Pro Grip EVO desplazan ligeramente el centro de equilibrio para ofrecer un vuelo muy estable.",
+      "queryES": "Target Cult Envy 90 Swiss Point dardos",
+      "queryUS": "Target Cult Envy 90 Swiss Point darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-swiss-point",
+      "heading": "Cómo funciona realmente el mecanismo Target Swiss Point",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las puntas de acero tradicionales que se introducen a presión hidráulica dentro del barril, el sistema Swiss Point incorpora una pequeña rosca cónica patentada en la base de la punta junto con una muesca de seguridad diseñada estratégicamente.",
+        "Con la llave metálica incluida en la caja, desenroscas las puntas antiguas y aprietas las nuevas en cuestión de segundos. Si alguna vez se rompe una punta por un rebote contra el suelo duro, esa muesca deja un pequeño cuello accesible para poder extraer el trozo roto con la misma herramienta sin inutilizar el barril."
+      ],
+      "bullets": [
+        "Cambio completo de las tres puntas en menos de 15 segundos.",
+        "No requiere herramientas de banco ni experiencia previa.",
+        "Compatible con puntas lisas, con ranuras, Storm o largos de 26mm a 40mm."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Lleva siempre un juego de puntas Swiss Point de repuesto y la llave en tu estuche: te salvarán una partida de liga si partes una punta."
+      }
+    },
+    {
+      "id": "ventajas-cambiar-longitud-punta",
+      "heading": "Por qué cambiar la longitud de punta mejora tu juego",
+      "level": 2,
+      "paragraphs": [
+        "Probar distintos largos de punta solía requerir comprar herramientas caras o acudir a una tienda especializada. Con Swiss Point puedes pasar de 26 mm estándar a 30 mm o 35 mm en medio de un entrenamiento para comprobar cómo cambia el ángulo en que el dardo se clava en la diana.",
+        "Unas puntas más largas alejan el grosor del barril de la superficie de sisal, dejando más espacio libre alrededor del Triple 20 y reduciendo los desvíos cuando los barriles chocan entre sí."
+      ]
+    },
+    {
+      "id": "mito-fragilidad-puntas-swiss",
+      "heading": "¿Son más frágiles las puntas Swiss Point que las fijas?",
+      "level": 2,
+      "paragraphs": [
+        "El punto de rotura controlada que permite extraer una punta partida también implica que, ante un impacto directo contra baldosas o cemento tras un rebote, la punta Swiss Point puede partirse antes que una punta fija gruesa. Es un diseño intencionado para proteger la rosca interna del barril de tungsteno.",
+        "Para evitar roturas innecesarias, basta con colocar una alfombra protectora de dardos (oche mat) bajo la diana si juegas sobre suelo de piedra o cerámica."
+      ]
+    },
+    {
+      "id": "tipos-puntas-compatibles",
+      "heading": "Tipos de puntas de repuesto que puedes montar",
+      "level": 2,
+      "paragraphs": [
+        "El ecosistema ofrece opciones para cada necesidad: puntas Fire o Diamond Pro con microfresado para quienes apoyan el dedo índice en la punta, puntas Storm que eliminan el escalón entre la punta y el barril protegiendo las plumas, y puntas Nano con anillos sutiles para agarrar mejor en dianas algo gastadas."
+      ]
+    },
+    {
+      "id": "mantenimiento-rosca-swiss",
+      "heading": "Mantenimiento básico para que no se aflojen jugando",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la rosca cónica ajusta con firmeza, los impactos repetidos contra el sisal pueden aflojar mínimamente una punta tras varias sesiones. Acostúmbrate a comprobar el apriete con la llave una vez a la semana sin forzar en exceso: un cuarto de vuelta firme es suficiente para mantenerlas bloqueadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer juego de dardos Target Swiss Point",
+    "paragraphs": [
+      "Si es tu primer contacto con el sistema, céntrate primero en la forma del barril y el tipo de agarre que ya conoces, no en el diseño de las puntas. El Target Bolide es la apuesta más segura porque abarca cinco siluetas distintas con un precio contenido y un acabado arenado muy polivalente. Si buscas un cilindro recto largo para agarre de tres o cuatro dedos y quieres ahorrar frente a las ediciones de firma, el Luke Littler Loadout te ofrece el mismo rendimiento en tungsteno al 90% por casi la mitad que el Gen 1.",
+      "Reserva modelos como el Luke Littler Gen 1 o el Cult Envy si buscas fresados avanzados tipo Pixel o Elysian y valoras tener un acabado de colección. En cualquier caso, añade al carrito un pack de puntas Swiss Point de 30 mm o 35 mm para experimentar desde el primer día con el verdadero potencial del sistema."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar puntas de acero normales en dardos Target Swiss Point?",
+      "answer": "No. Los barriles Swiss Point tienen una cavidad roscada interna incompatible con las puntas lisas a presión. Si intentas introducir una punta estándar dañarás la rosca del barril de tungsteno."
+    },
+    {
+      "question": "¿Qué longitud de punta Swiss Point viene instalada de fábrica?",
+      "answer": "La inmensa mayoría de los modelos Target Swiss Point incluyen de serie puntas de 26 mm, que es la medida estándar más equilibrada para la mayoría de jugadores."
+    },
+    {
+      "question": "¿Las puntas Swiss Point se desenroscan solas al sacar los dardos de la diana?",
+      "answer": "No si están correctamente apretadas con la herramienta incluida. Al girar ligeramente el dardo al extraerlo del sisal en sentido horario, la rosca incluso tiende a mantenerse firme; solo conviene revisar el apriete de vez en cuando."
+    },
+    {
+      "question": "¿Qué hago si se parte una punta Swiss Point a ras del barril?",
+      "answer": "Gracias a la muesca de ingeniería del sistema, siempre queda un pequeño tramo accesible en la entrada del barril. La propia llave Swiss Point tiene una ranura extractora que encaja en ese resto roto para desenroscarlo en segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "como-elegir-peso-dardos-tabla-16g-30g",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear"
+  ]
+}

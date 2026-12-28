@@ -1,0 +1,231 @@
+{
+  "id": 51,
+  "slug": "limite-peso-diana-electronica-18g-vs-20g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-plastico",
+  "title": "Límite de Peso en Dianas Electrónicas: 16g vs 18g vs 20g",
+  "metaDescription": "Cuánto peso soporta realmente una diana doméstica o Gran Board sin partir segmentos ni descalibrar los sensores de impacto.",
+  "primaryKeyword": "peso maximo dardos diana electronica 18g 20g",
+  "secondaryKeywords": [
+    "peso maximo dardos diana electronica 18g 20g guia",
+    "peso maximo dardos diana electronica 18g 20g dardos",
+    "como mejorar en dardos punta plastico"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver peso maximo dardos diana electronica 18g 20g con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Supergrip Soft Tip",
+    "Gran Board 3s"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "16 g – 20 g (peso total montado)",
+    "tipOrBoardType": "Punta 2BA plástico en diana electrónica",
+    "materialOrTungsten": "80%-90% tungsteno (evitar >21 g)",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Superar los 20-21 g totales parte segmentos de plástico y daña la matriz de sensores"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1571,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de dianas electrónicas domésticas y tableros Bluetooth como Gran Board soportan un peso máximo recomendado de 18 a 20 gramos por dardo completo (barril + caña + pluma + punta). Mientras que las máquinas recreativas de bar admiten hasta 20-21 gramos gracias a sus segmentos reforzados, usar dardos de 22 a 26 gramos en una diana electrónica parte los alvéolos de plástico y termina perforando o descalibrando la lámina de sensores.",
+  "comparisonTable": {
+    "caption": "Límites de peso recomendados según el tipo de diana electrónica",
+    "headers": [
+      "Tipo de diana electrónica",
+      "Peso ideal",
+      "Límite máximo seguro",
+      "Riesgo si te pasas"
+    ],
+    "rows": [
+      [
+        "Diana doméstica económica (Carrefour/Amazon básica)",
+        "14 g – 16 g",
+        "18 g totales",
+        "Rotura rápida de segmentos y falsos contactos"
+      ],
+      [
+        "Diana Bluetooth avanzada (Gran Board 3s / Dash)",
+        "18 g – 19 g",
+        "20 g totales",
+        "Desgaste de la goma interna y puntas partidas"
+      ],
+      [
+        "Diana de armario semiprofesional (Karella CB-90)",
+        "18 g",
+        "20 g totales",
+        "Pérdida de sensibilidad en la membrana"
+      ],
+      [
+        "Máquina recreativa de bar / liga (Radikal, Phoenix)",
+        "18 g – 20 g",
+        "21 g (según reglamento)",
+        "Sanción en torneo y rebotes por exceso de energía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Supergrip Soft Tip 90% Tungsteno",
+      "badge": "Estándar 18g Pro",
+      "bestFor": "Jugadores de diana electrónica que buscan máximo agarre en el peso seguro de 18 o 20 gramos",
+      "weightGrams": "18 g / 20 g (peso completo montado)",
+      "tipOrBoardType": "Punta de plástico 2BA",
+      "materialOrTech": "90% tungsteno con anillado profundo Supergrip",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Disponible en 18 g y 20 g de peso total montado",
+        "Anillos profundos en todo el barril para un agarre firme",
+        "Cuerpo fino de 90% tungsteno que entra limpio en los triples",
+        "Incluye cañas Supergrip y plumas Marathon de 100 micras"
+      ],
+      "pros": [
+        "Peso calibrado de fábrica pensando en el límite de 18-20 g",
+        "Agarre excelente incluso con manos secas",
+        "Mantiene muy buena relación entre calidad de tungsteno y precio"
+      ],
+      "cons": [
+        "El fresado profundo puede resultar algo áspero al principio",
+        "Las cañas incluidas tienen aros que conviene revisar tras golpes"
+      ],
+      "analysis": "Los Harrows Supergrip Soft Tip son un ejemplo claro de cómo debe fabricarse un dardo de punta de plástico de competición. A diferencia de los fabricantes que indican solo el peso del barril, Harrows calibra el conjunto completo alrededor de los 18 o 20 gramos para respetar los límites de las ligas y proteger las dianas domésticas. Su perfil de tungsteno al 90% es lo bastante fino para agrupar tres dardos en el triple 20 sin golpear los bordes de los alvéolos, mientras que el agarre marcado evita que tengas que lanzar con fuerza excesiva para controlar el dardo.",
+      "queryES": "Harrows Supergrip Soft Tip 18g",
+      "queryUS": "Harrows Supergrip Soft Tip darts"
+    },
+    {
+      "name": "Gran Board 3s (Diana Electrónica Bluetooth)",
+      "badge": "Referencia Online",
+      "bestFor": "Entrenamiento y partidas online en casa con sensores silenciosos y repuestos accesibles",
+      "weightGrams": "No aplica (tablero electrónico)",
+      "tipOrBoardType": "Segmentos de 15,5 pulgadas para punta blanda",
+      "materialOrTech": "Polímero de alta absorción acústica y matriz Bluetooth",
+      "priceRange": "240 € – 290 €",
+      "keySpecs": [
+        "Tamaño reglamentario de 15,5 pulgadas idéntico al de competición",
+        "Almohadilla interna absorbente que reduce el ruido al impactar",
+        "Conexión Bluetooth con app GranBoard para jugar online",
+        "Todos los segmentos y la matriz son reemplazables como repuesto"
+      ],
+      "pros": [
+        "Aguanta sesiones intensivas con dardos de hasta 20 g sin perder precisión",
+        "Iluminación LED perimetral interactiva y registro de estadísticas",
+        "Fácil mantenimiento si tras años de uso se rompe un segmento"
+      ],
+      "cons": [
+        "Precio elevado frente a una diana electrónica convencional",
+        "Sensible a dardos pesados por encima de 20 g si se lanza muy fuerte"
+      ],
+      "analysis": "La Gran Board 3s es la diana doméstica de referencia para quienes compiten en soft tip desde casa. Sus materiales están un escalón por encima de las dianas de juguete: los segmentos tienen mayor elasticidad y el acolchado trasero amortigua el golpe seco del plástico. Aun así, el propio fabricante recomienda no superar los 20 gramos de peso total por dardo. Respetar ese margen con dardos de 18 o 19 gramos alarga años la vida útil de los segmentos del 20 y del Bull, evitando que la matriz de sensores quede marcada.",
+      "queryES": "Gran Board 3s diana electronica",
+      "queryUS": "Gran Board 3s electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-barril-vs-total",
+      "heading": "Peso del barril frente a peso total montado: la trampa habitual",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un juego de dardos para tu diana electrónica, revisa si el fabricante indica el peso del barril solo o el peso del dardo completo. En soft tip, una caña, una pluma y una punta de plástico suman entre 1,8 y 2,5 gramos extra.",
+        "Esto significa que si compras un barril etiquetado como 20 g (solo barril), cuando lo montes con una caña mediana y una pluma integrada estarás lanzando casi 22,5 gramos. Ese pequeño exceso ya supera el umbral seguro de muchas dianas domésticas y de varias ligas oficiales."
+      ],
+      "bullets": [
+        "Barril de 16 g + accesorios (~2 g) = 18 g totales (ideal para casa y cualquier máquina).",
+        "Barril de 18 g + accesorios (~2 g) = 20 g totales (límite estándar en la mayoría de torneos).",
+        "Pesa siempre tu dardo montado en una báscula de precisión de 0,1 g si compites."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "En ligas electrónicas europeas y americanas el límite reglamentario suele situarse entre 18 y 20 gramos de peso total completo, incluyendo punta, caña y pluma."
+      }
+    },
+    {
+      "id": "16g-vs-18g-vs-20g-sensaciones",
+      "heading": "16g vs 18g vs 20g: qué cambia en tu lanzamiento",
+      "level": 2,
+      "paragraphs": [
+        "Un dardo de 16 gramos resulta muy rápido y ligero, pensado para dianas económicas de plástico fino o para niños y jugadores con un brazo muy veloz. Sin embargo, para adultos acostumbrados al acero puede sentirse demasiado liviano y sensible a cualquier temblor al soltar.",
+        "Los 18 gramos son el punto dulce universal del soft tip: ofrecen suficiente masa para sentir el dardo en los dedos y cuidar la diana. Los 20 gramos aportan un extra de inercia muy agradecido para quienes alternan con steel tip, siempre que la diana tenga segmentos robustos."
+      ],
+      "bullets": [
+        "16 g: menor impacto, vuelo tenso y nulo castigo sobre la diana.",
+        "18 g: el estándar de equilibrio para ligas españolas y dianas Bluetooth.",
+        "20 g: máxima inercia permitida; exige puntas de calidad para que no se doblen al clavar."
+      ]
+    },
+    {
+      "id": "por-que-se-rompen-los-segmentos",
+      "heading": "Qué ocurre dentro de la diana cuando superas los 20 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Detrás de los segmentos de plástico de una diana electrónica hay una lámina de goma amortiguadora y una membrana conductora de doble capa con pistas impresas. Cada vez que lanzas un dardo, la punta empuja el segmento contra esa membrana para cerrar el circuito y marcar el punto.",
+        "Si el dardo pesa 23 o 25 gramos, la energía cinética del impacto se dispara. Los primeros síntomas son pestañas partidas en los bordes del triple 20, puntas que quedan atascadas al fondo y, con los meses, sectores que se quedan pillados marcando puntos solos."
+      ],
+      "bullets": [
+        "Nunca uses dardos de acero con puntas de plástico enroscadas si superan los 21 g.",
+        "Evita lanzar a fuerza bruta desde 2,44 metros con barriles pesados.",
+        "Revisa periódicamente la parte trasera de los segmentos por si hay puntas rotas atrapadas."
+      ]
+    },
+    {
+      "id": "puntas-blandas-y-desgaste",
+      "heading": "Cómo influye el peso en la rotura de puntas de plástico",
+      "level": 2,
+      "paragraphs": [
+        "A mayor peso del barril, mayor carga soporta el cuello de la punta 2BA cada vez que el dardo cae al suelo tras un rebote o entra inclinado en un agujero. Con dardos de 20 gramos, las puntas baratas se doblan en dos o tres partidas.",
+        "Para jugar con 18-20 gramos sin estar cambiando puntas cada diez minutos, merece la pena montar puntas reforzadas de nailon japonés (como L-Style Lippoint o Condor Tip) que mantienen la rigidez sin volverse quebradizas."
+      ],
+      "bullets": [
+        "Las puntas cortas (~22-25 mm) resisten mejor el peso de 20 g que las puntas extralargas.",
+        "Desenrosca y cambia cualquier punta doblada antes de que parta dentro del barril.",
+        "Las puntas con ligero texturizado agarran mejor en dianas de bar muy gastadas."
+      ]
+    },
+    {
+      "id": "elegir-peso-segun-tu-diana",
+      "heading": "Qué peso elegir según la diana que tienes en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una diana electrónica sencilla de menos de 60 euros, quédate entre 14 y 16 gramos reales; sus plásticos son más rígidos y no tienen buena amortiguación. Si juegas en una Gran Board, Karella CB-90 o diana de bar, muévete con total tranquilidad entre 18 y 19,5 gramos totales.",
+        "Si vienes del steel tip con dardos de 24 gramos y quieres entrenar en electrónica, no intentes forzar la diana usando tus barriles pesados: compra un juego específico de 18-19 g con la misma forma de barril para proteger tu tablero."
+      ],
+      "bullets": [
+        "Diana básica de plástico fino: máximo 16-18 g totales.",
+        "Gran Board / Karella / bar: 18-20 g totales.",
+        "Si buscas sensación de más peso sin pasarte de gramos, elige un barril ligeramente más largo o con centro adelantado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar dardos de 20 gramos en una Gran Board 3s o Gran Board Dash?",
+      "answer": "Sí, tanto la Gran Board 3s como la Dash aceptan dardos de hasta 20 gramos de peso total sin problemas. Solo asegúrate de no lanzar con una fuerza desmedida y de usar puntas 2BA de buena calidad para que no se partan dentro de los segmentos."
+    },
+    {
+      "question": "¿Qué pasa si tiro con dardos de 22 gramos en una diana electrónica?",
+      "answer": "Al principio funcionará, pero acelerarás muchísimo el desgaste de la diana. Los segmentos del 20 y del Bull acabarán agrietándose por la base y la membrana electrónica perderá sensibilidad o generará lecturas fantasma en pocos meses."
+    },
+    {
+      "question": "¿Es mejor comprar dardos de 18 g o de 20 g para empezar en punta de plástico?",
+      "answer": "Los 18 gramos son la opción más recomendable y segura. Te permiten jugar en cualquier diana doméstica o recreativa de bar sin infringir reglamentos, cuidan el tablero y ofrecen un equilibrio muy natural para aprender a lanzar recto."
+    },
+    {
+      "question": "¿Los gramos indicados en la caja de unos dardos soft tip incluyen la caña y la pluma?",
+      "answer": "Depende de la marca. Marcas como Harrows o Target suelen indicar en muchos modelos soft tip el peso total aproximado del dardo montado (18g o 20g Full Weight), mientras que otras marcas especifican solo el peso del barril (Barrel Only). Comprueba siempre la ficha técnica."
+    }
+  ],
+  "relatedSlugs": [
+    "cuesoul-dardos-sistemas-rost-amazon",
+    "dardos-soft-tip-18-gramos-tungsteno",
+    "puntas-conversoras-2ba-soft-tip-a-acero",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "tungsteno-vs-laton-vs-niquel-plata-dardos"
+  ]
+}

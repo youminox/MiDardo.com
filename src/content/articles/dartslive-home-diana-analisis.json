@@ -1,0 +1,290 @@
+{
+  "id": 169,
+  "slug": "dartslive-home-diana-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Dartslive Home: Análisis, App Oficial y Juego Online",
+  "metaDescription": "Review de la diana doméstica oficial de Dartslive: tamaño real de máquina recreativa, reducción de ruido, suscripción online y rivalidad con Gran Board 3s.",
+  "primaryKeyword": "dartslive home analisis opiniones",
+  "secondaryKeywords": [
+    "dartslive home analisis opiniones amazon",
+    "dartslive home analisis opiniones opiniones",
+    "Dartslive Home precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir dartslive home analisis opiniones en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Dartslive Home",
+    "Gran Board 3s",
+    "Karella CB-90"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "3.16 kg",
+    "tipOrBoardType": "Electrónica Bluetooth 15.5 pulgadas (Soft Tip)",
+    "materialOrTungsten": "Segmentos silenciosos + App iOS/Android",
+    "recommendedLevel": "Jugadores de soft tip y competición online",
+    "keyAlert": "No incluye pantalla integrada: requiere tablet, móvil o TV conectada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "10 min de lectura",
+  "wordCount": 2046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Dartslive Home es la versión doméstica oficial del gigante japonés de las máquinas recreativas de dardos. Ofrece exactamente las mismas medidas de torneo (15.5 pulgadas), colores y tacto de segmentos que una máquina Dartslive2 o Dartslive3 de salón, pero en un chasis ligero con Bluetooth y amortiguación de ruido mejorada. Su punto fuerte es la app oficial para jugar online contra rivales de todo el mundo, aunque frente a la Gran Board 3s carece de aro LED integrado y funciona mediante suscripción para ciertas funciones avanzadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de Dartslive Home frente a sus principales rivales electrónicas",
+    "headers": [
+      "Modelo",
+      "Tamaño de diana",
+      "Conectividad y App",
+      "Iluminación LED",
+      "Nivel de ruido",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Dartslive Home",
+        "15.5\" (Soft Tip oficial)",
+        "Bluetooth + App Dartslive Home",
+        "No (requiere luz externa)",
+        "Muy bajo (amortiguada)",
+        "240€ - 290€"
+      ],
+      [
+        "Gran Board 3s",
+        "15.5\" (Soft Tip oficial)",
+        "Bluetooth + App GranBoard",
+        "Sí (LED perimetral reactivo)",
+        "Muy bajo",
+        "250€ - 310€"
+      ],
+      [
+        "Karella CB-90",
+        "13.5\" (2 agujeros torneo)",
+        "Sin app (pantalla LCD propia)",
+        "No",
+        "Medio",
+        "160€ - 210€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartslive Home",
+      "badge": "Ecosistema Oficial",
+      "bestFor": "Jugadores de máquina recreativa que quieren entrenar en casa con la misma física y app",
+      "weightGrams": "3.16 kg",
+      "tipOrBoardType": "Electrónica 15.5 pulgadas (5 agujeros)",
+      "materialOrTech": "Bluetooth 5.0 + almohadillas internas reductoras de impacto",
+      "priceRange": "240€ - 290€",
+      "keySpecs": [
+        "Superficie oficial de 15.5 pulgadas idéntica a las máquinas Dartslive",
+        "Alimentación versátil mediante cable USB-C o 2 pilas AAA",
+        "Segmentos con acolchado interno de absorción acústica",
+        "Integración con cuenta oficial Dartslive, sonido original y juego online"
+      ],
+      "pros": [
+        "Sensación de clavado y estética idénticas a las máquinas de bar",
+        "Muy silenciosa gracias a la goma amortiguadora tras los segmentos",
+        "App con efectos visuales, sonidos originales y matchmaking global"
+      ],
+      "cons": [
+        "No integra anillo LED alrededor de la diana",
+        "Algunas funciones premium y estadísticas online requieren suscripción"
+      ],
+      "analysis": "La Dartslive Home traslada al salón de casa la experiencia exacta de las máquinas Dartslive que dominan las ligas de punta de plástico en Asia, América y parte de Europa. Lo primero que sorprende al lanzarle es lo silenciosa que resulta: los segmentos cuentan con un amortiguador posterior que apaga el golpe seco habitual de las dianas electrónicas baratas, algo vital si vives en un piso con vecinos. El diámetro de 15.5 pulgadas respeta el tamaño oficial de soft tip, por lo que no hay transición rara entre entrenar en casa y competir en local. Como contrapartida, no trae luces LED propias ni marcador integrado; necesitas vincularla por Bluetooth a una tablet o Smart TV para disfrutar de sus animaciones y partidas online.",
+      "queryES": "Dartslive Home diana electronica",
+      "queryUS": "Dartslive Home electronic dartboard"
+    },
+    {
+      "name": "Gran Board 3s",
+      "badge": "Mejor Rival Directa",
+      "bestFor": "Jugadores online que quieren luces LED reactivas y comunidad global gratuita",
+      "weightGrams": "2.8 kg",
+      "tipOrBoardType": "Electrónica 15.5 pulgadas",
+      "materialOrTech": "Bluetooth + aro LED RGB + detección de fallos externos",
+      "priceRange": "250€ - 310€",
+      "keySpecs": [
+        "Anillo LED RGB alrededor de la diana con efectos en triples y cierres",
+        "App GranBoard gratuita con mayor base de jugadores en Europa y América",
+        "Sensores en el anillo exterior para registrar dardos fallados fuera",
+        "Repuestos individuales fáciles de encontrar (segmentos, matriz y goma)"
+      ],
+      "pros": [
+        "Juego online gratuito sin cuotas mensuales obligatorias",
+        "Espectacular respuesta visual del aro LED durante la partida",
+        "Gran disponibilidad de piezas de repuesto en tiendas especializadas"
+      ],
+      "cons": [
+        "El aro LED requiere cable USB conectado para encenderse",
+        "La estética de la app es menos sobria que la de Dartslive"
+      ],
+      "analysis": "La Gran Board 3s es la gran competidora histórica de la Dartslive Home y, para muchos jugadores en España y Latinoamérica, la opción más equilibrada por costes recurrentes. Su principal ventaja frente a Dartslive reside en dos puntos: incorpora de fábrica un espectacular aro LED que reacciona al paso de los dardos o al conseguir un Hat Trick, y ofrece acceso gratuito al modo multijugador online con videollamada integrada sin pagar suscripción mensual. Además, los sensores en el borde negro exterior detectan cuándo un dardo falla fuera de la puntuación, evitando tener que pulsar botones en el móvil.",
+      "queryES": "Gran Board 3s diana bluetooth",
+      "queryUS": "Gran Board 3s electronic dartboard"
+    },
+    {
+      "name": "Karella CB-90",
+      "badge": "Alternativa Sin App",
+      "bestFor": "Quienes prefieren una diana de 2 agujeros con armario y marcador integrado",
+      "weightGrams": "5.2 kg",
+      "tipOrBoardType": "Electrónica 13.5 pulgadas (2 agujeros)",
+      "materialOrTech": "Mueble con puertas + 5 pantallas LED integradas",
+      "priceRange": "160€ - 210€",
+      "keySpecs": [
+        "Tamaño de 2 agujeros (13.5\") equivalente a las dianas de sisal europeas",
+        "Armario protector con puertas para guardar hasta 12 dardos",
+        "38 juegos y más de 200 variantes con marcador para 16 jugadores",
+        "Modo Cyber-Match integrado con 5 niveles de máquina"
+      ],
+      "pros": [
+        "No depende de tablet, móvil ni conexión a internet",
+        "Los triples y dobles de 2 agujeros exigen mayor puntería que los de 15.5 pulgadas",
+        "Puertas integradas que ocultan la diana cuando no se usa"
+      ],
+      "cons": [
+        "Sin juego online ni animaciones en pantalla grande",
+        "Más ruidosa que una Dartslive Home o Gran Board 3s"
+      ],
+      "analysis": "La Karella CB-90 representa una filosofía completamente distinta a la de Dartslive Home. En lugar de apostar por la conectividad Bluetooth y el tamaño americano de 15.5 pulgadas, ofrece una diana europea de 2 agujeros (triples y dobles estrechos) montada dentro de un armario clásico con cinco marcadores LED integrados. Es la elección lógica si buscas encender y jugar en segundos sin emparejar dispositivos, o si entrenas para ligas europeas de diana estrecha en lugar de máquinas recreativas tipo Dartslive.",
+      "queryES": "Karella CB-90 diana electronica",
+      "queryUS": "Karella CB-90 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "experiencia-dartslive-en-casa",
+      "heading": "Qué ofrece la Dartslive Home frente a una máquina de bar",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya jugado habitualmente en locales con máquinas Dartslive2 o Dartslive3 reconocerá al instante el tacto de esta versión doméstica. Los segmentos mantienen la misma geometría de cinco agujeros en los triples y dobles (15.5 pulgadas de diámetro total de juego) y la misma respuesta elástica al impacto de dardos de punta blanda hasta 20 gramos.",
+        "La diferencia está en el chasis: es un disco ligero de poco más de tres kilos que se cuelga fácilmente con dos tornillos o un soporte universal, eliminando el mueble pesado pero conservando toda la identidad sonora y gráfica a través de tu propia pantalla."
+      ],
+      "bullets": [
+        "Mismo tamaño reglamentario de 15.5 pulgadas que las máquinas comerciales.",
+        "Sonidos oficiales de 'Hat Trick', 'Low Ton' y 'Bullseye' idénticos al salón recreativo.",
+        "Funciona con 2 pilas AAA para partidas sin cables o vía USB-C para sesiones largas.",
+        "Anillo exterior sólido que protege la zona perimetral de fallos."
+      ],
+      "callout": {
+        "label": "Peso máximo del dardo",
+        "text": "Respeta el límite recomendado de hasta 20 gramos totales en soft tip para no fatigar la matriz ni dañar los segmentos con el tiempo."
+      }
+    },
+    {
+      "id": "reduccion-de-ruido-y-pisos",
+      "heading": "Reducción de ruido: apta para pisos y entrenamiento nocturno",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores quebraderos de cabeza de las dianas electrónicas convencionales es el estruendo plástico que generan al clavar el dardo, capaz de atravesar paredes medianeras. Dartslive diseñó la serie Home (evolución directa de la 200S) con una capa interna de absorción acústica que reduce drásticamente el golpe seco.",
+        "Aunque ninguna diana de plástico es tan silenciosa como un tablero de sisal de pelo, la diferencia frente a una diana económica de 50 euros es abismal. Si la montas sobre un soporte de goma o un trípode independiente en lugar de atornillarla a un tabique fino, podrás entrenar por la noche sin molestar a los vecinos."
+      ],
+      "bullets": [
+        "Amortiguación interna tras cada sector para absorber la vibración del impacto.",
+        "Compatible con soportes de suelo tipo trípode para aislar el sonido de la pared.",
+        "El plástico de los segmentos evita el crujido agudo al extraer el dardo.",
+        "Recomendable usar puntas flexibles de calidad como L-Style Lippoint o Condor Tip."
+      ],
+      "callout": {
+        "label": "Aislamiento extra",
+        "text": "Colocar arandelas de goma entre la parte trasera de la diana y la pared elimina hasta el 40% adicional de vibración estructural."
+      }
+    },
+    {
+      "id": "app-oficial-y-juego-online",
+      "heading": "La app Dartslive Home, juego online y suscripción",
+      "level": 2,
+      "paragraphs": [
+        "Para usar la Dartslive Home es obligatorio descargar su aplicación oficial en iOS o Android (también puede proyectarse en televisor mediante cable HDMI o duplicación de pantalla). La interfaz es limpia, intuitiva y reproduce las animaciones características de 01, Cricket y modos de práctica como Count-Up.",
+        "El modo local contra amigos o contra la máquina es gratuito, pero para acceder a estadísticas avanzadas en la nube, gráficos de evolución y ciertas funciones del juego online competitivo en red, Dartslive aplica un modelo de suscripción mensual. Conviene tenerlo en cuenta en el presupuesto anual frente a rivales con online gratuito."
+      ],
+      "bullets": [
+        "Conexión Bluetooth rápida y estable sin cortes durante la partida.",
+        "Cámara del móvil o tablet utilizable como webcam en duelos online.",
+        "Modo práctica con seguimiento de rating y cálculo de PPD / MPR.",
+        "Posibilidad de vincular perfiles y personalizar efectos visuales."
+      ],
+      "callout": {
+        "label": "Antes de comprar",
+        "text": "Comprueba que tu móvil o tablet tenga Bluetooth 4.0 o superior y un soporte cercano al oche para ver la pantalla con comodidad."
+      }
+    },
+    {
+      "id": "comparativa-dartslive-home-vs-gran-board-3s",
+      "heading": "Dartslive Home vs Gran Board 3s: cuál te conviene más",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre la Dartslive Home y la Gran Board 3s se resume en qué ecosistema valoras más. Si sueles jugar torneos en bares con máquinas Dartslive y buscas replicar exactamente su respuesta física, sonidos y sistema de puntuación en casa, la Dartslive Home es imbatible en fidelidad.",
+        "En cambio, si quieres jugar ligas online internacionales todas las noches sin pagar cuotas mensuales y te atrae el espectáculo visual de un aro LED reactivo alrededor de la diana, la Gran Board 3s ofrece un paquete más completo fuera de la caja."
+      ],
+      "bullets": [
+        "Elige Dartslive Home por fidelidad al ecosistema oficial Dartslive y estética sobria.",
+        "Elige Gran Board 3s por su aro LED integrado y juego online sin suscripción.",
+        "Ambas comparten un nivel de silencio y calidad de plástico de primer nivel.",
+        "En ambas encontrarás repuestos de segmentos individuales si alguno se rompe tras años de uso."
+      ],
+      "callout": {
+        "label": "Iluminación",
+        "text": "Si compras la Dartslive Home, añade una barra superior como la One80 Illumina o un foco orientable para evitar sombras en los dobles."
+      }
+    },
+    {
+      "id": "mantenimiento-y-puntas-recomendadas",
+      "heading": "Mantenimiento de segmentos y puntas recomendadas",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener la matriz de sensores intacta durante años, evita lanzar con demasiada fuerza o usar puntas de plástico rígidas de mala calidad que se parten dentro de los agujeros. Si alguna punta se queda atascada en un segmento, nunca la empujes hacia dentro con otro dardo, ya que podrías perforar la membrana conductora trasera.",
+        "Utiliza un extractor de puntas económicas o unas pinzas finas para retirarla hacia fuera, o bien abre la tapa trasera cuando acumules varias puntas rotas para limpiarlas de forma segura."
+      ],
+      "bullets": [
+        "Usa puntas de rosca 2BA de calidad como L-Style Premium Lippoint o Target Pixel.",
+        "No utilices jamás dardos de punta de acero ni puntas de conversión metálicas.",
+        "Limpia el polvo acumulado en las ranuras cada pocas semanas con aire comprimido.",
+        "Desconecta el cable USB o apaga el interruptor tras finalizar la sesión."
+      ],
+      "callout": {
+        "label": "Prohibido el metal",
+        "text": "Un solo lanzamiento con punta metálica puede inutilizar la lámina de sensores electrónicos de forma permanente."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Dartslive Home en Amazon",
+    "paragraphs": [
+      "Antes de confirmar tu compra de la Dartslive Home, verifica que tu espacio de juego dispone de una tablet, móvil o televisor donde visualizar la app, ya que la diana no incorpora ningún marcador físico en el marco. Si piensas jugar partidas online con frecuencia, sitúa la tablet en un soporte lateral a media altura para que la cámara frontal enfoque tu zona de lanzamiento sin estorbar en el oche. Además, recuerda que al no incluir iluminación propia, combinarla con una luz superior o un aro compatible mejora muchísimo la lectura de los triples cuando entrenas de noche.",
+      "Por último, compara el coste total a medio plazo frente a la Gran Board 3s o la Karella CB-90. Si tu prioridad es el tamaño americano de 15.5 pulgadas con el sello oficial de Dartslive y la mejor amortiguación acústica para jugar en casa sin molestar, es una compra excelente y muy duradera. Si en tu club local competís en diana estrecha de 2 agujeros y no te interesa el juego por internet, una Karella CB-90 o CB-50 se adaptará mejor al tamaño real de tu liga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito pagar suscripción para usar la Dartslive Home?",
+      "answer": "No para los modos básicos locales (01, Cricket, práctica y partidas en casa con amigos), que son gratuitos en la app. Sin embargo, para desbloquear funciones avanzadas de estadísticas y acceso completo al sistema online competitivo se requiere suscripción de pago."
+    },
+    {
+      "question": "¿Sirven los dardos normales de bar en la Dartslive Home?",
+      "answer": "Sí, cualquier dardo de punta de plástico (soft tip) de rosca estándar 2BA funciona perfectamente, siempre que su peso total no supere los 20 gramos para cuidar la vida útil de los segmentos."
+    },
+    {
+      "question": "¿Es compatible con iPad, Android y Smart TV?",
+      "answer": "Es compatible con dispositivos iOS y Android mediante Bluetooth. Para verla en un televisor grande, puedes conectar tu móvil o tablet a la TV por cable HDMI o mediante duplicación inalámbrica de pantalla."
+    },
+    {
+      "question": "¿Se pueden comprar segmentos de repuesto si se rompe alguno?",
+      "answer": "Sí, Dartslive comercializa paquetes de segmentos individuales (sencillos, dobles, triples y bull) así como la lámina de matriz interna para reparar la diana tras años de uso intensivo."
+    }
+  ],
+  "relatedSlugs": [
+    "gran-board-3s-diana-bluetooth-analisis",
+    "karella-cb-90-diana-electronica-armario",
+    "mejores-dianas-electronicas-casa",
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis"
+  ]
+}

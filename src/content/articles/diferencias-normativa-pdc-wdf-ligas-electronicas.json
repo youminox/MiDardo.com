@@ -1,0 +1,253 @@
+{
+  "id": 154,
+  "slug": "diferencias-normativa-pdc-wdf-ligas-electronicas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Diferencias entre PDC, WDF y Ligas Electrónicas (FEDE/Radikal)",
+  "metaDescription": "Circuitos, distancias, dianas oficiales, reglas de salida y cómo conviven el ecosistema steel tip británico y el soft tip en España y Latam.",
+  "primaryKeyword": "diferencias pdc wdf y ligas electronicas dardos",
+  "secondaryKeywords": [
+    "diferencias pdc wdf y ligas electronicas dardos guia",
+    "diferencias pdc wdf y ligas electronicas dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver diferencias pdc wdf y ligas electronicas dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Triple Core",
+    "Gran Board 3s"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Hasta 50 g (PDC/WDF) vs 18-20 g (Soft Tip)",
+    "tipOrBoardType": "Sisal (Acero) vs Plástico (Electrónica)",
+    "materialOrTungsten": "Reglamentos de competición",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "No confundas la distancia de tiro: 2,37 m en PDC/WDF frente a 2,44 m en la mayoría de ligas electrónicas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1677,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La PDC (Professional Darts Corporation) es el circuito profesional televisado más exigente del mundo en punta de acero, mientras que la WDF (World Darts Federation) agrupa a las federaciones nacionales y el deporte amateur/olímpico tradicional también en sisal a 2,37 m. Por su parte, las ligas electrónicas como FEDE o Radikal Darts en España y Latinoamérica se juegan en máquinas de plástico (soft tip) a 2,44 m de distancia, con límites de peso de unos 18-20 g y un protagonismo enorme del Cricket y el juego online.",
+  "comparisonTable": {
+    "caption": "Comparativa de normativas: PDC, WDF y Ligas Electrónicas (FEDE / Radikal)",
+    "headers": [
+      "Aspecto",
+      "PDC (Profesional)",
+      "WDF (Federado Steel)",
+      "Ligas Electrónicas (FEDE/Radikal)"
+    ],
+    "rows": [
+      [
+        "Tipo de diana",
+        "Sisal (punta acero)",
+        "Sisal (punta acero)",
+        "Electrónica (punta plástico)"
+      ],
+      [
+        "Distancia de tiro (Oche)",
+        "2,37 m",
+        "2,37 m",
+        "2,44 m"
+      ],
+      [
+        "Altura del Bullseye",
+        "1,73 m",
+        "1,73 m",
+        "1,73 m"
+      ],
+      [
+        "Peso máximo del dardo",
+        "50 g (largo máx. 30,5 cm)",
+        "50 g (largo máx. 30,5 cm)",
+        "18 g - 20 g (según máquina)"
+      ],
+      [
+        "Modalidad reina",
+        "501 Double Out",
+        "501 Double Out",
+        "501 (Master/Double Out) y Cricket"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Estándar PDC",
+      "bestFor": "Entrenar en casa con la diana oficial de los torneos de la PDC",
+      "weightGrams": "5,2 kg aprox.",
+      "materialOrTech": "Sisal africano de triple densidad con fibra de carbono",
+      "tipOrBoardType": "Diana de pelo reglamentaria (acero)",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diana oficial homologada por la PDC",
+        "Alambre ultrafino angular de 60 grados sin grapas",
+        "Aro numérico antirreflejos cortado con láser",
+        "Sistema de nivelación trasera Rota-Lock"
+      ],
+      "pros": [
+        "Mínimos rebotes gracias al alambre superfino",
+        "Capacidad de autorreparación sobresaliente en el triple 20",
+        "Acabado de torneo televisado"
+      ],
+      "cons": [
+        "Precio elevado frente a la Dual Core",
+        "Solo apta para punta de acero"
+      ],
+      "analysis": "La Winmau Blade 6 Triple Core es la referencia absoluta si quieres replicar en casa las condiciones exactas de la PDC y los torneos WDF de máximo nivel. Su triple capa de sisal permite que la punta penetre sin esfuerzo en la capa exterior blanda y quede firmemente sujeta en el núcleo interior más denso, alargando la vida útil de la diana.",
+      "queryES": "Winmau Blade 6 Triple Core diana",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    },
+    {
+      "name": "Gran Board 3s",
+      "badge": "Referencia Soft Tip",
+      "bestFor": "Entrenar online con medidas oficiales de liga electrónica",
+      "weightGrams": "2,8 kg aprox.",
+      "materialOrTech": "Segmentos silenciosos de 15,5 pulgadas y conectividad Bluetooth",
+      "tipOrBoardType": "Diana electrónica (punta de plástico)",
+      "priceRange": "240 € – 290 €",
+      "keySpecs": [
+        "Tamaño americano estándar de 15,5 pulgadas",
+        "Sensor de rebotes y área exterior activa",
+        "App oficial con partidas online en 501 y Cricket",
+        "Iluminación LED perimetral integrada"
+      ],
+      "pros": [
+        "Muy silenciosa comparada con máquinas recreativas",
+        "Comunidad online activa a cualquier hora",
+        "Compatible con ligas y entrenamientos en casa"
+      ],
+      "cons": [
+        "Requiere tablet o móvil para ver el marcador",
+        "Límite de peso estricto de 18-20 g en los dardos"
+      ],
+      "analysis": "Si compites en ligas electrónicas tipo FEDE o Radikal y quieres entrenar en casa con conectividad online, la Gran Board 3s es una de las mejores opciones del mercado. Aunque su diana mide 15,5 pulgadas (el estándar americano/asiático), te permite practicar el lanzamiento a 2,44 m y dominar el Cricket y el 501 sin molestar a los vecinos.",
+      "queryES": "Gran Board 3s diana bluetooth",
+      "queryUS": "Gran Board 3s bluetooth dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pdc-vs-wdf-steel-tip",
+      "heading": "PDC y WDF: dos caras del mismo deporte en punta de acero",
+      "level": 2,
+      "paragraphs": [
+        "Para quien sigue el Mundial de Alexandra Palace por televisión, la PDC es sinónimo de dardos. Se trata de una entidad privada profesional con sede en Reino Unido que organiza los torneos con mayores premios del planeta, la Premier League y las giras Pro Tour. Su normativa es extremadamente estricta en formato 501 Double Out y exige que los jugadores ganen la tarjeta profesional (Tour Card) en la Q-School.",
+        "La WDF (World Darts Federation), por su parte, funciona como la federación internacional que agrupa a las federaciones nacionales de cada país (como la Federación Española de Dardos). Organiza el Mundial de Lakeside, los abiertos nacionales puntuables y selecciones por países. Aunque durante años coexistió con la extinta BDO, hoy la WDF representa el camino federado amateur y semiprofesional hacia la élite."
+      ],
+      "bullets": [
+        "Ambas usan diana de sisal a 1,73 m de altura y 2,37 m de distancia.",
+        "Ambas aplican la regla de 501 Double Out en competiciones oficiales.",
+        "En WDF es obligatorio vestir con código estricto y no permite ciertos patrocinios televisivos."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Muchos jugadores actuales de la PDC empezaron compitiendo en abiertos de la WDF y campeonatos nacionales antes de dar el salto al circuito profesional."
+      }
+    },
+    {
+      "id": "ecosistema-ligas-electronicas",
+      "heading": "El fenómeno de las ligas electrónicas (FEDE, Radikal, Bullshooter)",
+      "level": 2,
+      "paragraphs": [
+        "Mientras en Reino Unido y Países Bajos la cultura de pub gira alrededor del sisal, en España, Francia, Alemania, Estados Unidos y buena parte de Latinoamérica el motor popular de los dardos han sido las máquinas electrónicas de bar. Organizaciones como FEDE, Radikal Darts, Connection o Phoenix mueven decenas de miles de jugadores federados en ligas semanales.",
+        "Estas competiciones utilizan dianas de plástico perforado (soft tip) conectadas en red o mediante tarjetas de jugador. A diferencia de la PDC, donde el 501 es prácticamente la única disciplina, las ligas electrónicas combinan el 501 con el Cricket, un juego táctico donde cerrar números del 20 al 15 y el Bull resulta tan importante como anotar triples altos."
+      ],
+      "bullets": [
+        "Distancia oficial habitual de 2,44 m (8 pies) frente a 2,37 m del acero.",
+        "El Cricket tiene el mismo peso competitivo que el 501 en muchos torneos.",
+        "Permiten juego online a distancia mediante cámaras integradas en la máquina."
+      ],
+      "callout": {
+        "label": "Diferencia en el Bull",
+        "text": "En muchas máquinas electrónicas de competición, tanto el Bull exterior como el interior valen 50 puntos en 501 (Full Bull), mientras que en PDC/WDF el verde vale 25 y el rojo 50."
+      }
+    },
+    {
+      "id": "diferencias-tecnicas-dardo-y-diana",
+      "heading": "Diferencias técnicas: peso, grosor y lectura del impacto",
+      "level": 2,
+      "paragraphs": [
+        "En PDC y WDF puedes lanzar dardos de hasta 50 gramos, aunque el estándar profesional se mueve entre 21 y 26 gramos. Si un dardo se clava en el sisal pero se cae antes de que el jugador lo retire, no puntúa; y si una punta se parte o rebota fuera, tampoco suma nada.",
+        "En las máquinas electrónicas ocurre lo contrario: el dardo debe pesar un máximo de entre 18 y 20 gramos completos para no dañar la matriz de sensores. Además, si la punta de plástico activa el sensor del segmento antes de caer al suelo por un rebote, el punto queda registrado en el marcador de forma válida. Eso cambia bastante la psicología de tiro en cierres ajustados."
+      ],
+      "bullets": [
+        "Acero: si el dardo cae antes de recogerlo, el punto se anula.",
+        "Electrónica: si la máquina pita y registra el impacto, vale aunque rebote.",
+        "Tamaño del doble/triple: las dianas de 15,5 pulgadas tienen segmentos más anchos que las de 13,2 pulgadas europeas."
+      ],
+      "callout": {
+        "label": "Ojo con los 2 agujeros vs 3 agujeros",
+        "text": "En Europa predominan las máquinas de 2 agujeros en el triple (como Radikal, medida de 13,2 pulgadas), muy cercanas al tamaño real del sisal, frente a las americanas de 3 agujeros."
+      }
+    },
+    {
+      "id": "reglas-salida-cierre-y-desempate",
+      "heading": "Reglas de cierre: Double Out frente a Master Out",
+      "level": 2,
+      "paragraphs": [
+        "En la PDC y la WDF todos los legs de 501 terminan exclusivamente en Double Out (doble exterior o Bullseye rojo de 50). No existe otra forma de cerrar una partida.",
+        "En las ligas electrónicas, dependiendo de la categoría (primera, segunda, tercera o mixta), es frecuente encontrar formatos Open In / Open Out para principiantes, o Master Out para categorías intermedias y altas. El Master Out permite cerrar tanto con un doble como con un triple o el Bull, lo que abre rutas de cierre totalmente distintas a las tablas clásicas de la PDC."
+      ],
+      "bullets": [
+        "Double Out (PDC/WDF): obliga a dominar cierres como D16, D20 o D8.",
+        "Master Out (Electrónica): permite cerrar 60 con un Triple 20 directo.",
+        "Límite de rondas: muchas máquinas cortan el 501 en la ronda 15 o 20 y gana quien tenga menos puntos."
+      ],
+      "callout": {
+        "label": "Consejo de transición",
+        "text": "Si pasas de liga electrónica Master Out a punta de acero, entrena mucho los dobles antes de competir: cerrar un leg con D1 o D2 cambia por completo el ritmo del partido."
+      }
+    },
+    {
+      "id": "convivencia-espana-latam",
+      "heading": "Cómo conviven ambos mundos en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez es más habitual que un mismo jugador compita entre semana en liga electrónica de bar y los fines de semana participe en abiertos de punta de acero. Figuras españolas como Cristo Reyes o José Justicia, y referentes latinoamericanos en campeonatos panamericanos, han demostrado que ambas disciplinas se retroalimentan.",
+        "La clave para alternar sin volverse loco es usar exactamente la misma forma de barril en ambos juegos: por ejemplo, un juego de 18 g soft tip para la máquina y otro idéntico de 22 g steel tip para el sisal, ajustando únicamente la distancia de tiro de 2,44 m a 2,37 m."
+      ],
+      "bullets": [
+        "Usa barriles gemelos en peso acero/plástico para conservar el mismo agarre.",
+        "Alternar entre Cricket y 501 mejora tu puntería en triples bajos (19, 18, 17, 16, 15).",
+        "Respetar siempre la distancia exacta evita vicios de parábola."
+      ],
+      "callout": {
+        "label": "Tendencia actual",
+        "text": "El crecimiento del acero en España y Latam está impulsando que muchos locales combinen dianas de sisal con máquinas electrónicas."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se tira más lejos en diana electrónica que en punta de acero?",
+      "answer": "La diferencia histórica viene de Estados Unidos, donde las máquinas electrónicas estandarizaron la línea a 8 pies exactos (2,44 metros) para compensar unos segmentos de plástico ligeramente más anchos en las dianas de 15,5 pulgadas. En Reino Unido, la normativa del sisal fijó la medida en 7 pies y 9,25 pulgadas (2,37 metros)."
+    },
+    {
+      "question": "¿Puedo usar dardos de punta de acero con puntas convertibles de plástico en liga electrónica?",
+      "answer": "Técnicamente puedes enroscar puntas de plástico 2BA en un barril diseñado para puntas convertibles, pero debes comprobar en la báscula que el dardo completo (barril + caña + pluma + punta) no supere los 18 o 20 gramos que permite la organización de tu liga."
+    },
+    {
+      "question": "¿Qué nivel es más difícil: PDC/WDF o las categorías altas de Radikal/FEDE?",
+      "answer": "En la cima absoluta, la PDC es inalcanzable por su nivel de profesionalización y medias superiores a 100 puntos por entrada. Sin embargo, las divisiones de honor de ligas electrónicas en España y torneos internacionales de soft tip cuentan con jugadores que promedian por encima de 90 en 501 y superan las 4 marcas por ronda en Cricket."
+    },
+    {
+      "question": "¿Vale lo mismo el Bullseye en electrónica que en sisal?",
+      "answer": "En punta de acero (PDC/WDF) el anillo verde exterior vale 25 puntos y el centro rojo 50. En la mayoría de torneos electrónicos de 501 se configura en modo Split Bull (25/50), pero en muchas ligas amateurs o de bar se juega a Full Bull, donde toda la diana central suma 50 puntos."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que"
+  ]
+}

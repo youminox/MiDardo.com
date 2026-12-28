@@ -1,0 +1,227 @@
+{
+  "id": 122,
+  "slug": "reglas-juego-killer-asesino-dardos-grupos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Reglas del Juego Killer (El Asesino) en Dardos para Grupos",
+  "metaDescription": "El juego estrella de fiestas y reuniones de 3 a 8 personas: cómo asignar números con la mano no hábil, activar el modo Killer y eliminar vidas.",
+  "primaryKeyword": "reglas juego killer asesino dardos",
+  "secondaryKeywords": [
+    "reglas juego killer asesino dardos guia",
+    "reglas juego killer asesino dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas juego killer asesino dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau MvG Brass",
+    "Viper 777"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18g – 24g (apto para todo tipo de dardos)",
+    "tipOrBoardType": "Diana de sisal o electrónica",
+    "materialOrTungsten": "Latón o tungsteno (ideal juegos de visita)",
+    "recommendedLevel": "Todos los niveles (grupos de 3 a 8 jugadores)",
+    "keyAlert": "Asigna siempre los números lanzando con la mano no hábil: así equilibras la partida entre novatos y jugadores habituales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1630,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Killer (El Asesino) es el juego de dardos por excelencia para grupos de 3 a 8 personas. Al inicio, cada jugador lanza un dardo con su mano no hábil para obtener su número propio y empieza con cero vidas (o tres vidas según la variante). En cada turno de tres dardos debes acertar en el doble de tu propio número para sumar vidas hasta llegar a 3 (o 5) y convertirte en 'Killer'. Una vez activo el modo asesino, disparas a los dobles de los rivales para quitarles vidas hasta eliminarlos.",
+  "comparisonTable": {
+    "caption": "Resumen de fases y puntuación en el juego Killer (variante clásica con vidas)",
+    "headers": [
+      "Fase del juego",
+      "Objetivo del turno",
+      "Efecto de cada acierto",
+      "Regla de penalización"
+    ],
+    "rows": [
+      [
+        "1. Asignación inicial",
+        "1 dardo con mano no hábil",
+        "Te quedas con ese número (sin repetir)",
+        "Si fallas la diana, vuelves a tirar"
+      ],
+      [
+        "2. Carga de vidas",
+        "Tu propio doble (o número)",
+        "Sumas 1 vida por doble (hasta el máximo, 3 o 5)",
+        "Si te pasas del máximo, pierdes la vida extra"
+      ],
+      [
+        "3. Modo Killer activo",
+        "Dobles de los rivales",
+        "Restas 1 vida al dueño de ese número",
+        "Si aciertas tu propio doble siendo Killer, pierdes 1 vida"
+      ],
+      [
+        "4. Eliminación",
+        "Llegar a 0 vidas",
+        "El jugador queda eliminado de la partida",
+        "Gana el último jugador que conserve al menos 1 vida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau MvG Brass (Set de Latón)",
+      "badge": "Ideal para invitados",
+      "bestFor": "Tener juegos extra resistentes cuando vienen amigos a casa",
+      "weightGrams": "22g / 24g",
+      "materialOrTech": "Latón torneado con anillado negro y plumas Prism",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "18 € – 25 € / $20 – $28",
+      "keySpecs": [
+        "Set económico perfecto para prestar a visitas sin miedo a caídas",
+        "Incluye caja protectora y recambios básicos de cañas",
+        "Diseño inspirado en Michael van Gerwen con agarre medio",
+        "Peso equilibrado válido para jugadores ocasionales"
+      ],
+      "pros": [
+        "Precio muy bajo para equipar a grupos grandes",
+        "El latón soporta golpes contra el suelo mejor que barriles finos",
+        "Agarre cómodo para todo tipo de manos"
+      ],
+      "cons": [
+        "Barril más grueso que uno de tungsteno",
+        "No orientado a competición seria de 501"
+      ],
+      "analysis": "Cuando organizas una partida de Killer con cinco o seis amigos, lo último que quieres es prestar tus dardos principales de 90% tungsteno a alguien que puede lanzarlos contra el rodapié o el suelo de baldosa. Los Winmau MvG Brass cumplen justo esa función de dardos de cortesía: son económicos, tienen un tacto agradable gracias a sus anillos pintados en negro y ofrecen un peso estable de 22 g o 24 g que cualquiera controla en dos minutos. Si juegas en casa con diana de sisal, tener un par de sets de latón guardados en un cajón evita disgustos y hace que las tardes de grupo sean mucho más relajadas.",
+      "queryES": "Winmau MvG Brass dardos",
+      "queryUS": "Winmau MvG Brass steel tip darts"
+    },
+    {
+      "name": "Viper 777 Diana Electrónica",
+      "badge": "Modo Killer automático",
+      "bestFor": "Jugar al Killer en grupo sin llevar la cuenta en pizarra",
+      "weightGrams": "Dardos soft tip hasta 18 g",
+      "materialOrTech": "Polímero de alta resistencia con pantalla LCD",
+      "tipOrBoardType": "Diana electrónica (Soft Tip)",
+      "priceRange": "48 € – 62 € / $55 – $69",
+      "keySpecs": [
+        "Admite hasta 8 jugadores simultáneos en pantalla",
+        "Incluye variantes preprogramadas de Killer y Eliminación",
+        "Tamaño reglamentario de 15,5 pulgadas",
+        "Anillo atrapadardos integrado alrededor de los números"
+      ],
+      "pros": [
+        "Gestiona automáticamente las vidas y turnos de todo el grupo",
+        "Segura para paredes y suelos cuando juegan principiantes",
+        "Buena visibilidad de marcadores desde la línea de tiro"
+      ],
+      "cons": [
+        "Solo compatible con dardos de punta de plástico",
+        "Pantalla monocroma sencilla"
+      ],
+      "analysis": "Aunque Killer nació en los pubs ingleses sobre dianas de pelo y pizarra de tiza, llevar las vidas de siete u ocho personas entre risas y bebidas suele acabar en discusiones sobre quién tocó qué doble. La Viper 777 resuelve ese problema de raíz porque incorpora el modo Killer de serie con soporte para hasta 8 jugadores. Tú solo te preocupas de lanzar tus tres dardos y la propia diana suma o resta las vidas con avisos sonoros, evitando errores de cálculo y manteniendo el ritmo ágil de la reunión.",
+      "queryES": "Viper 777 diana electronica",
+      "queryUS": "Viper 777 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "asignacion-numeros-mano-no-habil",
+      "heading": "Paso 1: Cómo repartir los números de forma justa",
+      "level": 2,
+      "paragraphs": [
+        "La magia del Killer empieza antes incluso de anotar el primer punto. Para evitar que los jugadores más experimentados escojan números cómodos como el 20 o el 16, todos los participantes deben lanzar un único dardo utilizando su mano no hábil (la izquierda si eres diestro, o la derecha si eres zurdo).",
+        "El sector en el que se clave ese dardo pasa a ser tu territorio durante toda la partida. Si dos jugadores caen en el mismo número o el dardo rebota fuera del área puntuable, el último en tirar repite el lanzamiento hasta que cada integrante tenga un número único."
+      ],
+      "bullets": [
+        "No importa si el dardo entra en el sencillo, el doble o el triple: solo cuenta el número del sector.",
+        "Anota en una pizarra el nombre de cada jugador junto a su número asignado.",
+        "Dibuja tres o cinco casillas vacías al lado de cada nombre para ir marcando las vidas."
+      ]
+    },
+    {
+      "id": "activar-modo-killer",
+      "heading": "Paso 2: Cómo cargar vidas y activar el modo Killer",
+      "level": 2,
+      "paragraphs": [
+        "En la versión clásica (la más tensa y divertida), todos arrancan con cero vidas y un objetivo claro: alcanzar el máximo de vidas pactado (normalmente 3 vidas, o 5 si queréis partidas más largas). Para sumar una vida debes acertar en el anillo exterior de tu propio número, es decir, en el doble.",
+        "En cuanto completas todas tus casillas (por ejemplo, tres aciertos en tu doble), te conviertes oficialmente en 'Killer'. Desde ese instante puedes empezar a atacar a los demás jugadores, incluso si todavía te quedan dardos en esa misma mano."
+      ],
+      "bullets": [
+        "Regla de 'Suicidio' o rebose: si ya tienes 2 vidas sobre 3 y aciertas un doble, llegas a 3. Si vuelves a dar a tu doble siendo Killer, pierdes una vida y dejas de ser asesino hasta recuperarla.",
+        "Variante rápida para principiantes: en reuniones con gente que nunca ha tirado, podéis permitir que los sencillos sumen 1 vida, los dobles 2 y los triples 3."
+      ],
+      "callout": {
+        "label": "Regla clave",
+        "text": "Si un jugador pierde una vida cuando ya era Killer, pierde también su condición de asesino. Antes de volver a atacar a sus rivales, tendrá que gastar dardos en recuperar su última vida."
+      }
+    },
+    {
+      "id": "atacar-y-eliminar-rivales",
+      "heading": "Paso 3: Cómo eliminar vidas y ganar la partida",
+      "level": 2,
+      "paragraphs": [
+        "Una vez activado el modo Killer, la dinámica cambia por completo y aparecen las alianzas temporales. En tu turno de tres dardos apuntas al doble de cualquier rival que tenga vidas acumuladas (o que ya sea también Killer) para restarle una vida por cada acierto.",
+        "Un jugador puede perder vidas incluso antes de haber llegado a ser asesino si ya había sumado una o dos casillas. Cuando alguien se queda con cero vidas tras haber sido atacado, queda eliminado; el último superviviente en pie se lleva la partida."
+      ],
+      "bullets": [
+        "En grupos grandes, suele convenir atacar primero al jugador que está a un doble de convertirse en Killer para frenarlo a tiempo.",
+        "Si un rival no tiene ninguna vida acumulada (0 vidas), en muchas casas se respeta una 'tregua de inicio': no puede ser eliminado hasta que consiga al menos su primera vida."
+      ]
+    },
+    {
+      "id": "variante-ciega-y-electronicas",
+      "heading": "Variantes populares: Killer ciego y modo automático",
+      "level": 2,
+      "paragraphs": [
+        "Si buscáis darle una vuelta extra de humor y misterio, existe el 'Killer Ciego' (Blind Killer). En esta modalidad, los números se sortean sacando papelitos doblados de un vaso o una gorra: nadie sabe qué número pertenece a cada jugador, así que los primeros turnos son un auténtico tiroteo a ciegas hasta que alguien delata su número al defenderse o celebrarlo.",
+        "En dianas electrónicas modernas el sistema suele simplificar el juego otorgando 3 vidas iniciales a todos desde el segundo cero, o asignando el modo Killer directamente tras acertar una sola vez en tu segmento, lo que acorta cada ronda a unos diez minutos."
+      ],
+      "bullets": [
+        "Killer tradicional (0 a 3 vidas): dura entre 15 y 25 minutos para 5 jugadores.",
+        "Killer directo (todos empiezan con 3 vidas y apuntan al número sencillo): ideal para niños o principiantes absolutos."
+      ]
+    },
+    {
+      "id": "consejos-tacticos-killer",
+      "heading": "Estrategia básica para sobrevivir en una mesa con varios Killers",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Killer es un juego social, aplicar un poco de cabeza marca la diferencia. Si te toca un número situado en la parte baja de la diana (como el 3, el 17 o el 19), tendrás menos tráfico accidental que quien cayó en el 20, pero recuerda que los dobles inferiores exigen mantener el codo arriba para no quedarte corto.",
+        "Cuando ya seas Killer y tengas que elegir objetivo, evita dejar herido con 1 vida al mejor tirador de la sala si sabes que le toca lanzar justo después de ti: es preferible rematar a un jugador antes de que recupere su turno."
+      ],
+      "callout": {
+        "label": "Consejo de grupo",
+        "text": "Pactad siempre antes del primer dardo si los triples del rival restan vidas o no. En la regla purista solo valen los dobles, lo que hace el juego mucho más técnico y emocionante."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas personas pueden jugar al Killer en dardos?",
+      "answer": "El juego funciona desde 3 jugadores en adelante, aunque el punto dulce está entre 4 y 8 participantes. Con solo 2 personas pierde su gracia táctica, mientras que con más de 8 los turnos se vuelven demasiado largos y los últimos en tirar tardan mucho en entrar en juego."
+    },
+    {
+      "question": "¿Qué pasa si un jugador tiene 0 vidas al empezar y le dan a su doble?",
+      "answer": "En la regla estándar de bar, no puedes bajar de 0 vidas ni quedar eliminado antes de haber conseguido tu primera vida; simplemente sigues en 0. Otra opción muy habitual es empezar todos con 1 vida base para que cualquiera pueda quedar fuera desde el primer minuto."
+    },
+    {
+      "question": "¿Se puede jugar al Killer sin obligar a acertar dobles?",
+      "answer": "Sí, especialmente si hay principiantes en el grupo. Podéis jugar en 'modo sencillo' donde cualquier impacto dentro del sector del número suma o resta 1 vida (y el doble cuenta por 2). Así nadie se atasca media hora intentando cerrar su primer doble."
+    },
+    {
+      "question": "¿Qué ocurre si acierto mi propio doble cuando ya soy Killer?",
+      "answer": "Por regla general, golpear tu propio doble mientras eres Killer se penaliza restándote una vida a ti mismo (y perdiendo el estatus de Killer hasta volver a llenarla). Esto añade tensión cuando te toca un número cercano al de un rival al que estás atacando."
+    }
+  ],
+  "relatedSlugs": [
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis"
+  ]
+}

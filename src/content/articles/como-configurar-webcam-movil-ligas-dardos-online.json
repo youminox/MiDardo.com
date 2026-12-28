@@ -1,0 +1,204 @@
+{
+  "id": 276,
+  "slug": "como-configurar-webcam-movil-ligas-dardos-online",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-electronicas-smart",
+  "title": "Cómo Colocar tu Webcam o Móvil para Jugar Ligas Online",
+  "metaDescription": "Ángulo correcto, iluminación sin reflejos, soportes económicos y estabilidad de imagen exigida en torneos online de punta de acero.",
+  "primaryKeyword": "configurar webcam movil jugar dardos online",
+  "secondaryKeywords": [
+    "configurar webcam movil jugar dardos online guia",
+    "configurar webcam movil jugar dardos online dardos",
+    "como mejorar en dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver configurar webcam movil jugar dardos online con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Corona Vision",
+    "Winmau Xtreme Stand 2"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Configuración de cámara y luz)",
+    "tipOrBoardType": "Diana de sisal / electrónica en ligas online",
+    "materialOrTungsten": "Webcam USB 1080p o smartphone + aro LED",
+    "recommendedLevel": "Jugadores de Nakka, Lidarts, DartConnect o WebcamDarts",
+    "keyAlert": "Una cámara frontal demasiado baja o una luz de techo dura provocan sombras y errores de lectura que pueden costarte reclamaciones en torneo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para jugar ligas de dardos online en plataformas como Nakka, Lidarts o DartConnect sin discusiones con el rival, coloca la webcam o el móvil a unos 60-90 centímetros de la diana, ligeramente elevado y en ángulo lateral de unos 25 a 35 grados. Así muestras todo el tablero completo sin que tu brazo tape los números al lanzar ni proyectes sombras sobre los dobles, manteniendo una resolución mínima de 720p a 30 fps y buena iluminación uniforme.",
+  "comparisonTable": {
+    "caption": "Opciones habituales de cámara para ligas online de dardos",
+    "headers": [
+      "Configuración",
+      "Calidad de lectura",
+      "Estabilidad",
+      "Coste adicional"
+    ],
+    "rows": [
+      [
+        "Móvil antiguo con DroidCam / Camo",
+        "Muy alta (1080p real)",
+        "Media (requiere trípode firme)",
+        "0 € – 18 € (solo soporte)"
+      ],
+      [
+        "Webcam USB 1080p (ej. Logitech C920)",
+        "Alta y sin cortes de batería",
+        "Muy alta en brazo articulado",
+        "45 € – 75 €"
+      ],
+      [
+        "Portátil sobre mesa lateral",
+        "Baja (lejos y con ángulo pobre)",
+        "Baja (se mueve al teclear)",
+        "0 € (no recomendada en torneo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Corona Vision",
+      "badge": "Iluminación imprescindible",
+      "bestFor": "Eliminar al 100 % las sombras de los dardos en cámara durante partidas nocturnas.",
+      "weightGrams": "950 g aprox.",
+      "tipOrBoardType": "Aro LED magnético de 360°",
+      "materialOrTech": "123 LEDs blancos sin parpadeo (flicker-free)",
+      "priceRange": "75 € – 90 € / $80 – $95",
+      "keySpecs": [
+        "Iluminación continua de 360° alrededor de toda la diana",
+        "Se acopla con patas magnéticas directamente al aro metálico de la diana",
+        "Sin sombras proyectadas por los dardos clavados en triples o dobles",
+        "Compatible con surrounds estándar y dianas de sisal de 451 mm"
+      ],
+      "pros": [
+        "Mejora drásticamente la nitidez de cualquier webcam barata",
+        "Evita el parpadeo típico de bombillas domésticas en vídeo",
+        "Montaje en dos minutos sin taladrar la pared"
+      ],
+      "cons": [
+        "Requiere toma de corriente cercana",
+        "Si golpeas un aro con un tiro muy desviado puede vibrar"
+      ],
+      "analysis": "En ligas online, la luz importa más que tener una cámara de 4K. Una webcam normalita iluminada con un Target Corona Vision ofrece una imagen cristalina donde el rival distingue sin dudas si el dardo entró en el doble 16 o se quedó fuera. Al rodear la diana por completo, borra las sombras largas que confunden a los jugadores a través de la pantalla.",
+      "queryES": "Target Corona Vision luz LED diana",
+      "queryUS": "Target Corona Vision dartboard lighting"
+    },
+    {
+      "name": "Winmau Xtreme Stand 2",
+      "badge": "Soporte estable",
+      "bestFor": "Colgar la diana y fijar un brazo de cámara sin vibraciones en paredes delicadas.",
+      "weightGrams": "8,5 kg aprox.",
+      "tipOrBoardType": "Trípode portátil regulable para dianas",
+      "materialOrTech": "Acero tubular con brazo estabilizador",
+      "priceRange": "95 € – 120 € / $105 – $130",
+      "keySpecs": [
+        "Altura regulable con bloqueo de seguridad a 1,73 m exactos",
+        "Incluye brazo de apoyo trasero para reducir el balanceo al clavar",
+        "Plegable para guardar tras terminar la liga",
+        "Compatible con cualquier diana de sisal estándar"
+      ],
+      "pros": [
+        "Permite orientar la diana hacia la mejor ventana o toma de corriente",
+        "Aísla el ruido de impacto de las paredes vecinas",
+        "Muy útil si juegas en habitaciones pequeñas"
+      ],
+      "cons": [
+        "Oscila ligeramente al sacar los dardos si no ajustas el estabilizador",
+        "Ocupa espacio en el suelo delante de la pared"
+      ],
+      "analysis": "Muchos jugadores improvisan la zona de juego online en un despacho o dormitorio donde no pueden atornillar soportes de cámara a la pared. El Winmau Xtreme Stand 2 permite situar la diana en el ángulo exacto respecto al escritorio del ordenador, facilitando además sujetar un brazo de pinza para el móvil o la webcam sin taladros.",
+      "queryES": "Winmau Xtreme Stand 2 soporte diana",
+      "queryUS": "Winmau Xtreme Stand 2 dartboard stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicion-y-angulo-perfecto-de-la-camara",
+      "heading": "Posición, altura y ángulo correcto respecto a la diana",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al empezar en ligas online es dejar la cámara del portátil apuntando desde lejos, cerca del suelo de tiro. Desde esa distancia los alambres se ven borrosos y cada vez que lanzas cruzas todo el plano tapando la diana.",
+        "La colocación ideal sitúa la lente entre 60 y 90 centímetros de la diana, ligeramente por encima del nivel del Bullseye y desplazada unos 25 a 35 grados hacia el lateral (a la izquierda si eres diestro, para que tu cuerpo nunca bloquee la vista al recoger). Debe verse el anillo numérico completo del 1 al 20 con un pequeño margen alrededor."
+      ],
+      "bullets": [
+        "Evita ángulos demasiado extremos (>45°) porque deforman los segmentos y ocultan dardos detrás de otros.",
+        "Nunca fijes el soporte de cámara directamente sobre el surround o el tablero: temblará con cada impacto."
+      ]
+    },
+    {
+      "id": "como-usar-tu-movil-como-webcam",
+      "heading": "Cómo usar tu smartphone como webcam sin gastar dinero",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier teléfono de los últimos cinco años tiene mejor sensor que una webcam económica de 25 euros. Para aprovecharlo en plataformas web como Nakka o Lidarts en el ordenador, puedes usar aplicaciones como Camo, DroidCam o Iriun Webcam conectadas por cable USB o Wi-Fi.",
+        "Si juegas directamente desde el navegador del propio móvil en un trípode, recuerda poner el teléfono en modo No Molestar para que una llamada o notificación entrante no corte la transmisión en mitad de un cierre decisivo."
+      ],
+      "callout": {
+        "label": "Consejo de batería",
+        "text": "Transmite siempre con el móvil enchufado a un cargador o powerbank y desactiva el bloqueo automático de pantalla; una partida al mejor de 7 legs consume bastante batería."
+      }
+    },
+    {
+      "id": "iluminacion-y-exposicion-sin-brillos",
+      "heading": "Iluminación sin reflejos ni parpadeos en vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Una diana iluminada solo con la lámpara del techo genera sombras oscuras justo debajo del alambre del 20 y provoca que las partes blancas brillen quemadas en cámara. Si todavía no tienes un aro LED 360°, coloca un foco o flexo LED apuntando desde un lateral opuesto a la cámara, nunca de frente.",
+        "Además, si usas software de webcam o DroidCam, desactiva la exposición automática si notas que la imagen cambia de brillo cada vez que te acercas a recoger los dardos. Fijar el enfoque en modo manual sobre la superficie del sisal evita que la cámara intente reenfocar tu mano."
+      ]
+    },
+    {
+      "id": "estabilidad-soportes-y-longitud-de-cable",
+      "heading": "Soportes económicos y gestión de cables",
+      "level": 2,
+      "paragraphs": [
+        "Un trípode de suelo alto (mínimo 1,70 m) o un brazo articulado de escritorio anclado a una estantería cercana ofrecen la máxima estabilidad. Los soportes de pinza tipo cuello de cisne baratos suelen vibrar durante varios segundos si alguien camina cerca o si hay corriente.",
+        "Si conectas una webcam USB al ordenador que está a tres metros de la pared, no compres cables alargadores pasivos muy largos sin amplificación: por encima de 3 metros muchas webcams pierden señal o bajan a 15 fps."
+      ],
+      "bullets": [
+        "Trípode de aluminio alto con rótula de bola para orientar en horizontal o vertical.",
+        "Cable USB activo de 5 metros si el PC queda lejos de la línea de tiro."
+      ]
+    },
+    {
+      "id": "normas-de-etiqueta-y-puntuacion-en-torneo",
+      "heading": "Normas habituales de cámara en ligas online",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de ligas serias exigen que la cámara permanezca encendida y enfocando la diana durante toda la partida, no solo al final de cada turno. Si te acercas a comprobar un dardo dudoso, deja los tres dardos clavados un segundo antes de retirarlos para que el rival pueda ver el resultado en pantalla.",
+        "Antes de empezar el primer leg, pregunta siempre por el chat o micrófono si tu tablero se ve nítido y si el ángulo permite leer bien los dobles superiores (D20, D18, D12)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué velocidad de internet hace falta para jugar dardos con webcam?",
+      "answer": "No necesitas fibra ultrarrápida: con una conexión estable de 5 a 10 Mbps de subida es más que suficiente para enviar vídeo fluido a 720p y 30 fps. Lo más importante es evitar caídas de Wi-Fi usando cable Ethernet o buena cobertura cerca del router."
+    },
+    {
+      "question": "¿Es mejor grabar en 720p o en 1080p?",
+      "answer": "En la mayoría de plataformas como Nakka o Lidarts, 720p a 30 fps con buena iluminación se ve perfectamente y consume menos ancho de banda y procesador. Solo sube a 1080p si tu conexión es muy estable y el rival suele pedir más detalle."
+    },
+    {
+      "question": "¿Hace falta una segunda cámara enfocándome a mí al lanzar?",
+      "answer": "En ligas amistosas y torneos abiertos estándar basta con una sola cámara enfocando la diana. Únicamente algunos campeonatos de primera división o torneos con premio económico exigen una segunda vista lateral que muestre la línea del oche y tu lanzamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "target-omni-vs-scolia-home-2",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "winmau-mvg-exact-dardos-analisis",
+    "anillos-practica-entrenamiento-punteria-dardos"
+  ]
+}

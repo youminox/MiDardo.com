@@ -1,0 +1,356 @@
+{
+  "id": 173,
+  "slug": "mission-darts-mejores-modelos-luces",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "iluminacion-soportes-accesorios",
+  "title": "Mission Darts: Diana Samurai, Luces Torus y Dardos Sabre",
+  "metaDescription": "Analizamos la propuesta de Mission Darts en Amazon: iluminación abierta Torus 270 y plegable Torus 100, diana Samurai 4 y barriles Sabre y Josh Rock.",
+  "primaryKeyword": "mission darts dianas luces y dardos",
+  "secondaryKeywords": [
+    "mission darts dianas luces y dardos amazon",
+    "mission darts dianas luces y dardos opiniones",
+    "Mission Samurai 4 precio",
+    "comparativa iluminacion soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir mission darts dianas luces y dardos en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Mission Samurai 4",
+    "Mission Torus 270",
+    "Mission Torus 100",
+    "Mission Sabre",
+    "Mission Josh Rock"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g - 24g (dardos) / 5 kg (diana)",
+    "tipOrBoardType": "Sisal profesional + LED abierto + Steel Tip",
+    "materialOrTungsten": "90% Tungsteno / Aluminio ligero / Sisal África",
+    "recommendedLevel": "Intermedio, viajero y competición",
+    "keyAlert": "La luz Torus 270 deja abierta la parte inferior para recoger dardos caídos sin chocar con el aro."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "12 min de lectura",
+  "wordCount": 2416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mission Darts se ha consolidado en pocos años como una de las marcas más innovadoras del sector gracias a soluciones prácticas que atacan problemas reales de los jugadores. Su catálogo en Amazon brilla especialmente en iluminación con la Mission Torus 270 (abierta por abajo para retirar dardos con comodidad) y la portátil plegable Torus 100, junto a la diana de sisal Mission Samurai 4 y barriles de altísimo mecanizado como los Mission Sabre o la línea oficial de Josh Rock.",
+  "comparisonTable": {
+    "caption": "Catálogo destacado de Mission Darts disponible en Amazon",
+    "headers": [
+      "Producto Mission",
+      "Tipo",
+      "Ventaja principal",
+      "Perfil de usuario",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Mission Torus 270",
+        "Luz LED 270°",
+        "Parte inferior abierta sin obstáculos",
+        "Setup fijo en casa o club",
+        "75€ - 95€"
+      ],
+      [
+        "Mission Torus 100",
+        "Luz LED portátil",
+        "Plegable y alimentada por USB",
+        "Viajes, hoteles y torneos",
+        "45€ - 60€"
+      ],
+      [
+        "Mission Samurai 4",
+        "Diana sisal pro",
+        "Sisal africano + alambre ultrafino",
+        "Entrenamiento diario y liga",
+        "60€ - 80€"
+      ],
+      [
+        "Mission Sabre",
+        "Dardos 90% tungsteno",
+        "Fresado negro y azul con gran grip",
+        "Agarre medio-alto (4/5)",
+        "50€ - 65€"
+      ],
+      [
+        "Mission Josh Rock",
+        "Dardos pro 95%",
+        "95% tungsteno, diseño del campeón juvenil",
+        "Competición y agrupación estrecha",
+        "75€ - 95€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mission Torus 270",
+      "badge": "Mejor Luz Abierta",
+      "bestFor": "Jugadores que quieren luz sin sombras pero detestan golpear un aro cerrado abajo",
+      "weightGrams": "1.1 kg",
+      "tipOrBoardType": "Iluminación LED 270 grados",
+      "materialOrTech": "Aluminio aeroespacial con tira LED blanca fría/neutra",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Diseño en herradura abierta de 270° con acceso libre por la base",
+        "Fijación trasera con clips elásticos universales para cualquier diana",
+        "Luz LED continua sin parpadeos ni sombras molestas",
+        "Compatible con surrounds de espuma EVA y soportes de pared"
+      ],
+      "pros": [
+        "Cero golpes en el brazo o muñeca al sacar dardos del doble 3 o 19",
+        "Campo visual más natural que un círculo completo cerrado",
+        "Instalación en dos minutos sin herramientas complejas"
+      ],
+      "cons": [
+        "Ligeramente menos rígida que un aro magnético completo si la golpeas fuerte",
+        "El cable de alimentación sale por un lateral y hay que sujetarlo a la pared"
+      ],
+      "analysis": "La Mission Torus 270 resolvió una de las mayores quejas de los aros LED de 360 grados: lo incómodo que resulta meter la mano por debajo para recoger un dardo en el doble 3 o en un surround cerrado. Al dejar abiertos los 90 grados inferiores, mantienes exactamente la misma iluminación envolvente sobre todos los triples y dobles superiores y laterales, pero con total libertad de movimiento por abajo. Se sujeta directamente al tablero mediante tres patillas metálicas con resorte que agarran cualquier diana de sisal estándar, incluso con surround puesto.",
+      "queryES": "Mission Torus 270 luz diana",
+      "queryUS": "Mission Torus 270 dartboard light"
+    },
+    {
+      "name": "Mission Torus 100",
+      "badge": "Luz Plegable de Viaje",
+      "bestFor": "Jugadores que viajan a torneos o entrenan en habitaciones sin toma de pared fija",
+      "weightGrams": "420 g",
+      "tipOrBoardType": "Luz LED portátil plegable",
+      "materialOrTech": "Marco articulado ligero con alimentación USB",
+      "priceRange": "45€ - 60€",
+      "keySpecs": [
+        "Estructura plegable que cabe dentro de una mochila o maleta de mano",
+        "Alimentación por cable USB (compatible con power bank portátil)",
+        "Se monta en segundos sobre el borde superior de cualquier diana",
+        "Iluminación superior directa suficiente para eliminar sombras de foco de techo"
+      ],
+      "pros": [
+        "Única solución seria de iluminación portátil para torneos y viajes",
+        "Funciona con cualquier batería externa USB sin buscar enchufes",
+        "Muy ligera y resistente para llevar junto a tu estuche de dardos"
+      ],
+      "cons": [
+        "Ilumina solo desde el arco superior (menos envolvente que la Torus 270)",
+        "No incluye power bank en la caja estándar"
+      ],
+      "analysis": "La Mission Torus 100 es un invento brillante para quien no tiene una zona fija o viaja a campeonatos de fin de semana. Se pliega hasta ocupar menos que un libro pequeño, pesa apenas 420 gramos y se alimenta mediante un cable USB estándar conectado a un cargador de móvil o a una batería portátil. Al colgarla en la parte superior de una diana mal iluminada de un bar o una habitación de hotel, proyecta una luz blanca limpia directa sobre el tablero y te permite entrenar en condiciones dignas en cualquier parte.",
+      "queryES": "Mission Torus 100 luz portatil dardos",
+      "queryUS": "Mission Torus 100 folding dartboard light"
+    },
+    {
+      "name": "Mission Samurai 4",
+      "badge": "Sisal Muy Competitivo",
+      "bestFor": "Quienes buscan una diana profesional sin grapas más económica que la Blade 6",
+      "weightGrams": "4.8 kg",
+      "tipOrBoardType": "Diana de sisal profesional sin grapas",
+      "materialOrTech": "Sisal africano de alta calidad + alambre ultrafino",
+      "priceRange": "60€ - 80€",
+      "keySpecs": [
+        "Sisal africano de densidad uniforme con buena recuperación de fibras",
+        "Araña ultrafina sin grapas en toda la superficie incluido el bull",
+        "Aro numérico metálico mate de alta legibilidad",
+        "Colores vivos con alto contraste para sistemas de luz LED"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio frente a dianas de 90-100 euros",
+        "Muy pocos rebotes gracias al perfil fino del alambre",
+        "Acabado visual limpio sin logotipos estridentes que distraigan"
+      ],
+      "cons": [
+        "Sistema de fijación trasero tradicional con topes (menos rápido que Rota-Lock)",
+        "Algo menos conocida en España que Winmau, aunque igual de capaz"
+      ],
+      "analysis": "La Mission Samurai 4 (evolución de la Samurai II) es una de las joyas tapadas del mercado de dianas de sisal. Fabricada con sisal africano de hebra limpia y un alambre angular libre de grapas, ofrece una superficie de juego silenciosa y con una tasa de rebotes mínima. Lo que más gusta en clubes es su estética sobria y unos colores rojo y verde muy saturados que destacan de maravilla bajo la Torus 270. Si buscas calidad de torneo ahorrando entre 20 y 30 euros respecto a las gamas altas de Winmau o Target, la Samurai 4 cumple con nota.",
+      "queryES": "Mission Samurai 4 diana dardos",
+      "queryUS": "Mission Samurai 4 dartboard"
+    },
+    {
+      "name": "Mission Sabre",
+      "badge": "Mecanizado de Alto Grip",
+      "bestFor": "Jugadores que buscan un barril recto con estética negra/azul y agarre firme",
+      "weightGrams": "22g / 24g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "90% Tungsteno con PVD negro y fresado azul",
+      "priceRange": "50€ - 65€",
+      "keySpecs": [
+        "90% tungsteno de alta densidad en perfil recto clásico",
+        "Combinación de anillos profundos y cortes longitudinales en relieve",
+        "Recubrimiento PVD negro combinado con detalles metálicos azules",
+        "Incluye cañas Mission Sabre de policarbonato reforzado y plumas de 100 micras"
+      ],
+      "pros": [
+        "Agarre táctil muy marcado (4/5) que da seguridad en dedos húmedos",
+        "Punta afilada en negro con buen agarre en el sisal",
+        "Diseño visual moderno muy cuidado en los detalles"
+      ],
+      "cons": [
+        "El recubrimiento negro puede mostrar marcas de impacto tras meses de uso",
+        "Cañas de serie correctas, aunque muchos jugadores prefieren pasar a integradas"
+      ],
+      "analysis": "Dentro de la gama media-alta de dardos de la marca, los Mission Sabre destacan por un fresado muy bien resuelto. Su barril al 90% de tungsteno combina anillos transversales con muescas longitudinales que crean pequeños bloques de agarre muy agradables al tacto. No pinchan como un corte tipo sierra agresivo, pero ofrecen una tracción segura tanto si empujas desde atrás como si sujetas en el centro. Son una excelente puerta de entrada al estilo de mecanizado de Mission.",
+      "queryES": "Mission Sabre dardos tungsteno",
+      "queryUS": "Mission Sabre 90 tungsten darts"
+    },
+    {
+      "name": "Mission Josh Rock",
+      "badge": "Modelo Pro 95% Tungsteno",
+      "bestFor": "Jugadores avanzados que buscan máxima densidad de tungsteno y barril fino",
+      "weightGrams": "22g / 24g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "95% Tungsteno + recubrimiento PVD azul y oro",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Aleación premium al 95% de tungsteno para un diámetro ultrafino",
+        "Mecanizado de precisión con anillos finos y fresado geométrico en la parte delantera",
+        "Barril recto desarrollado según las especificaciones exactas de Josh Rock",
+        "Acabado PVD azul y dorado con logotipo láser de la firma"
+      ],
+      "pros": [
+        "Perfil extraordinariamente delgado que deja mucho hueco en el triple 20",
+        "Balance neutro con referencia táctil clara para repetir el agarre",
+        "Calidad de fabricación digna de circuito profesional PDC"
+      ],
+      "cons": [
+        "Precio elevado propio de un dardo signature al 95%",
+        "El agarre es medio (3.5/5), quizá suave si estás acostumbrado a grip extremo"
+      ],
+      "analysis": "Los Mission Josh Rock (edición V1/Rocky) son la joya de la corona del catálogo de jugadores de la marca. Fabricados al 95% de tungsteno, consiguen un barril sorprendentemente estilizado incluso en 24 gramos, lo que facilita agrupar los tres dardos sin que choquen entre sí al entrar en el triple 20. El mecanizado combina anillos finos de precisión con fresados geométricos que dan una referencia clara a los dedos sin resultar abrasivos. Es un dardo pensado para jugadores con mecánica consolidada que buscan rendimiento puro de competición.",
+      "queryES": "Mission Josh Rock dardos",
+      "queryUS": "Mission Josh Rock 95 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-innovacion-mission-darts",
+      "heading": "Por qué Mission Darts ha revolucionado los accesorios de dardos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque marcas históricas como Winmau, Unicorn o Harrows llevan décadas dominando las estanterías, Mission Darts irrumpió apostando por resolver pequeños detalles de diseño que los jugadores llevaban años pidiendo. En lugar de copiar un aro LED cerrado más, crearon la Torus 270 abierta por abajo y la Torus 100 plegable por USB.",
+        "Esa misma mentalidad práctica se refleja en sus dianas Samurai y en sus barriles de tungsteno: acabados limpios, tolerancias estrictas en fábrica y una relación prestaciones-precio muy agresiva para competir en Amazon."
+      ],
+      "bullets": [
+        "Líder indiscutible en soluciones de iluminación práctica (fija y portátil).",
+        "Gama de dardos desde 85% hasta 95% de tungsteno con fichajes PDC como Josh Rock.",
+        "Dianas Samurai sin grapas con precios inferiores a las gamas altas tradicionales.",
+        "Amplio ecosistema de estuches, puntas y plumas Force 90 integradas."
+      ],
+      "callout": {
+        "label": "Sello de marca",
+        "text": "Mission destaca por pensar en la ergonomía real del jugador doméstico: menos estorbos visuales y montaje más sencillo."
+      }
+    },
+    {
+      "id": "torus-270-vs-torus-100-iluminacion",
+      "heading": "Torus 270 vs Torus 100: qué iluminación Mission elegir",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre la Torus 270 y la Torus 100 depende exclusivamente de si tu diana está fija en una pared de casa o si te mueves con frecuencia. La Torus 270 ofrece una cobertura lumínica completa de tres cuartos de círculo, eliminando cualquier sombra proyectada por los dardos clavados en la parte superior o lateral.",
+        "La Torus 100, en cambio, sacrifica parte de esa iluminación lateral para doblarse en tres secciones y caber en una mochila. Funciona conectada a una batería portátil USB, convirtiéndose en el salvavidas perfecto para entrenar en habitaciones de hotel o iluminar una diana oscura en un bar."
+      ],
+      "bullets": [
+        "Elige Torus 270 para habitación fija, sótano o club.",
+        "Elige Torus 100 para viajes, vacaciones o pisos donde guardas la diana tras jugar.",
+        "Ambas usan LED de bajo consumo que no desprenden calor frente a la cara.",
+        "Ambas se enganchan por presión al tablero sin necesidad de taladrar la pared."
+      ],
+      "callout": {
+        "label": "Combinación ganadora",
+        "text": "Montar una Mission Samurai 4 junto con la Torus 270 te da un conjunto profesional completo por unos 145-165 euros."
+      }
+    },
+    {
+      "id": "samurai-4-en-el-mercado-de-sisal",
+      "heading": "Cómo rinde la Mission Samurai 4 frente a Winmau y Target",
+      "level": 2,
+      "paragraphs": [
+        "En la categoría de dianas de sisal sin grapas, la Mission Samurai 4 compite cara a cara con modelos más caros como la Winmau Blade 6 estándar o la Target Aspar. Su densidad de sisal africano es equilibrada: ni excesivamente dura como una One80 nueva ni demasiado blanda, permitiendo que dardos de 21g a 26g entren con suavidad y queden bien sujetos.",
+        "El punto donde más sorprende es en la limpieza de su araña metálica. El alambre fino incrustado sin grapas deja los sectores amplios y reduce notablemente los rebotes en sesiones largas de entrenamiento."
+      ],
+      "bullets": [
+        "Sisal africano de buena autorreparación tras extraer las puntas.",
+        "Aro numérico rotatorio con acabado mate sin reflejos molestos.",
+        "Bullseye sin grapas con transición limpia al anillo del 25.",
+        "Tamaño oficial reglamentario de 17.75 pulgadas compatible con cualquier surround."
+      ],
+      "callout": {
+        "label": "Rotación recomendada",
+        "text": "Como en cualquier diana de pelo, gira el tablero un sector oscuro cada dos semanas para igualar el desgaste del 20."
+      }
+    },
+    {
+      "id": "gama-de-dardos-sabre-y-josh-rock",
+      "heading": "Dardos Mission Sabre vs Josh Rock: diferencias en mano",
+      "level": 2,
+      "paragraphs": [
+        "Si te planteas comprar unos dardos Mission, la comparativa entre los Sabre y los Josh Rock ilustra muy bien los dos escalones de su catálogo. Los Mission Sabre (90% tungsteno) ofrecen un agarre más marcado y táctil gracias a sus bloques fresados en negro y azul, ideales si quieres sentir claramente dónde apoyas los dedos.",
+        "Por su parte, los Josh Rock (95% tungsteno) apuestan por un diámetro más estrecho y un anillado más fino y continuo. Están pensados para jugadores que ya tienen un agarre automático y buscan meter tres dardos en el mínimo espacio posible dentro de los triples."
+      ],
+      "bullets": [
+        "Mission Sabre: 90% tungsteno, grip 4/5, precio contenido (~55€).",
+        "Mission Josh Rock: 95% tungsteno, grip 3.5/5, perfil ultrafino (~85€).",
+        "Ambos mantienen tolerancia estricta de peso entre los tres barriles.",
+        "Compatibles con plumas integradas Mission Force 90 o Target K-Flex."
+      ],
+      "callout": {
+        "label": "Consejo de compra",
+        "text": "Si vienes de dardos básicos y buscas más control táctil, empieza por los Sabre en 23g o 24g antes de saltar al 95% de tungsteno."
+      }
+    },
+    {
+      "id": "accesorios-complementarios-mission",
+      "heading": "Otros accesorios Mission que merece la pena conocer",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de sus dianas y luces estrella, Mission fabrica pequeños accesorios muy útiles para completar tu zona de tiro. Sus plumas moldeadas Force 90 siguen la tendencia actual de caña y pluma en una sola pieza a 90 grados, reduciendo los rebotes y evitando que las plumas se suelten en medio de una partida.",
+        "También destacan sus estuches rígidos Mission Luxor y Freedom, con espacio ordenado para varios juegos montados, y sus protectores de pared (surrounds) en acabado liso que combinan a la perfección con el negro mate de la Torus 270."
+      ],
+      "bullets": [
+        "Plumas integradas Mission Force 90 disponibles en formatos Nº2 y Nº6.",
+        "Surrounds de espuma de alta densidad compatibles con Samurai 4 y Blade 6.",
+        "Puntas de repuesto Glide y Sniper para minimizar el desgaste del sisal.",
+        "Básculas digitales y herramientas extractoras de cañas rotas."
+      ],
+      "callout": {
+        "label": "Todo en uno",
+        "text": "Añadir unas Force 90 o un surround Mission al pedido evita pagar envíos sueltos y deja tu rincón listo desde el primer día."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar el mejor conjunto Mission Darts según tu presupuesto",
+    "paragraphs": [
+      "Si buscas renovar tu zona de entrenamiento en casa con la mejor relación calidad-precio de Amazon, el combo formado por la diana Mission Samurai 4 y la luz Mission Torus 270 es uno de los más equilibrados del mercado actual. Obtienes una diana de sisal sin grapas de nivel de competición junto a una iluminación sin sombras que no estorba al retirar los dardos inferiores, todo ello por menos de lo que cuestan otros sistemas equivalentes de marcas más caras. Si además entrenas fuera de casa o viajas por trabajo, la Torus 100 con una batería portátil USB te garantiza buena visibilidad en cualquier tablero.",
+      "En el apartado de dardos, decide en función de tu nivel de agarre preferido y tu presupuesto. Los Mission Sabre al 90% de tungsteno ofrecen un agarre firme y seguro por unos 55 euros, siendo ideales para la mayoría de jugadores intermedios y de liga. Si ya agrupas con soltura y quieres un barril más delgado al 95% de tungsteno para rascar espacio en el triple 20, los Mission Josh Rock justifican su precio superior con un mecanizado de primer nivel mundial."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La luz Mission Torus 270 sirve para una Winmau Blade 6?",
+      "answer": "Sí, totalmente. Sus tres patillas con resorte se sujetan directamente al borde exterior de cualquier diana de sisal reglamentaria de 17.75 pulgadas, incluyendo Winmau Blade 6, Target Tor o One80 Gladiator."
+    },
+    {
+      "question": "¿La Mission Torus 100 incluye batería o necesita enchufe?",
+      "answer": "La Torus 100 incluye un cable USB integrado, pero no trae batería propia ni adaptador de pared. Puedes conectarla tanto a un cargador USB estándar de móvil como a cualquier power bank portátil."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Mission Samurai II y la Samurai 4?",
+      "answer": "La Samurai 4 es la generación más reciente, con mejoras en la uniformidad de compresión del sisal africano, un aro numérico más limpio y un alambre ultrafino optimizado para reducir aún más los rebotes."
+    },
+    {
+      "question": "¿Las plumas integradas Mission Force 90 sirven para cualquier dardo?",
+      "answer": "Sí, utilizan la rosca universal 2BA compatible con el 99% de los barriles modernos de punta de acero y punta de plástico de Mission, Harrows, Winmau, Red Dragon o Target."
+    }
+  ],
+  "relatedSlugs": [
+    "como-iluminar-diana-dardos-casa-sin-sombras",
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "winmau-blade-6-dual-core-analisis",
+    "winmau-blade-6-triple-core-analisis"
+  ]
+}

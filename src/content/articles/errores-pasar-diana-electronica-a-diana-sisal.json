@@ -1,0 +1,214 @@
+{
+  "id": 272,
+  "slug": "errores-pasar-diana-electronica-a-diana-sisal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-sisal-profesionales",
+  "title": "7 Errores al Pasar de Diana Electrónica a Diana de Sisal",
+  "metaDescription": "Ajustes de peso (de 18g a 22g-24g), distancia (2,44 m vs 2,37 m), ángulo de entrada y cálculo manual al dar el salto al acero.",
+  "primaryKeyword": "pasar de diana electronica a diana de sisal consejos",
+  "secondaryKeywords": [
+    "pasar de diana electronica a diana de sisal consejos guia",
+    "pasar de diana electronica a diana de sisal consejos dardos",
+    "como mejorar en dianas sisal profesionales"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver pasar de diana electronica a diana de sisal consejos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Javelin",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22 g - 24 g (transición recomendada)",
+    "tipOrBoardType": "Diana de sisal (punta de acero)",
+    "materialOrTungsten": "80% - 90% tungsteno",
+    "recommendedLevel": "Jugadores de soft tip pasando a acero",
+    "keyAlert": "En acero la línea de tiro está a 2,37 m (7 cm más cerca que en electrónica) y los segmentos de doble y triple son mucho más estrechos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1381,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dar el salto de la diana electrónica al sisal requiere reajustar cuatro variables clave: subir el peso del dardo de 18 g a un rango entre 21 g y 24 g, adelantar la línea de tiro de 2,44 m a 2,37 m, adaptar la puntería a unos triples y dobles mucho más estrechos y aprender a restar de cabeza sin ayuda de la máquina. El error más frecuente es intentar jugar en sisal con los mismos dardos ligeros de plástico y esperar la misma permisividad de impacto.",
+  "comparisonTable": {
+    "caption": "Cambios técnicos principales entre diana electrónica y diana de sisal",
+    "headers": [
+      "Variable",
+      "Diana Electrónica (Soft Tip)",
+      "Diana de Sisal (Steel Tip)",
+      "Impacto en tu juego"
+    ],
+    "rows": [
+      [
+        "Distancia del oche",
+        "2,44 m (8 pies)",
+        "2,37 m (7 pies 9,25 pulgadas)",
+        "Lanzamiento 7 cm más corto"
+      ],
+      [
+        "Peso habitual del dardo",
+        "16 g – 18 g (máx. 20 g según liga)",
+        "21 g – 26 g (estándar 22 g - 24 g)",
+        "Mayor inercia y menor desvío"
+      ],
+      [
+        "Ancho del Triple 20",
+        "~14-15 mm (diana 15,5\" americana)",
+        "~8 mm internos (reglamento WDF)",
+        "Exige mayor precisión lateral"
+      ],
+      [
+        "Cálculo de puntos",
+        "Automático en pantalla",
+        "Manual en pizarra o app",
+        "Necesitas memorizar cierres"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Javelin (22 g / 24 g)",
+      "badge": "Transición ideal a acero",
+      "bestFor": "Jugadores acostumbrados a barriles rectos de soft tip que quieren pasar a 22 g o 24 g en sisal.",
+      "weightGrams": "22 g / 24 g",
+      "tipOrBoardType": "Punta de acero (Steel Tip)",
+      "materialOrTech": "85% tungsteno con anillado profundo uniforme",
+      "priceRange": "28 € – 38 € / $30 – $40",
+      "keySpecs": [
+        "Barril recto largo de 54,6 mm con agarre constante de punta a cola",
+        "85% de tungsteno para mantener un diámetro fino pese al aumento de peso",
+        "Incluye cañas TRX y plumas Hardcore de grosor estándar",
+        "Equilibrio neutro fácil de controlar desde la primera sesión"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio para dar el salto al acero",
+        "El perfil recto facilita repetir el punto de agarre exacto",
+        "Mucha retención en el sisal gracias a su peso y puntas firmes"
+      ],
+      "cons": [
+        "El agarre es bastante marcado si prefieres barriles lisos",
+        "Las plumas de serie conviene cambiarlas tras las primeras semanas"
+      ],
+      "analysis": "Los Red Dragon Javelin son una puerta de entrada impecable al acero para quien viene de la máquina electrónica. Al estar fabricados en 85% de tungsteno con un perfil recto y fino, pasar de 18 g a 22 g o 24 g no se siente aparatoso en la mano. Su anillado profundo aporta seguridad cuando los dedos buscan referencia y evita que el dardo resbale en lanzamientos tensos mientras te acostumbras al sisal.",
+      "queryES": "Red Dragon Javelin 22g 24g dardos tungsteno",
+      "queryUS": "Red Dragon Javelin tungsten steel tip darts"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana de referencia",
+      "bestFor": "Entrenar en casa sin rebotes frustrantes durante la adaptación al acero.",
+      "weightGrams": "5,0 kg aprox.",
+      "tipOrBoardType": "Sisal profesional de doble densidad",
+      "materialOrTech": "Sisal de África Oriental + alambre ultrafino 60°",
+      "priceRange": "70 € – 85 € / $75 – $95",
+      "keySpecs": [
+        "Núcleo exterior de menor densidad que facilita la entrada de dardos más ligeros",
+        "Alambre Rota-Lock integrado para nivelar sin vibraciones",
+        "Sin grapas en el bullseye ni en los separadores",
+        "Dimensiones oficiales de competición WDF/PDC"
+      ],
+      "pros": [
+        "Muy tolerante si empiezas con 20 g o 21 g mientras subes de peso",
+        "Reduce al mínimo los bounce-outs por alambre",
+        "Cicatrización rápida de las fibras de sisal"
+      ],
+      "cons": [
+        "No incluye marcador electrónico ni surround protector",
+        "Requiere rotación semanal para durar años"
+      ],
+      "analysis": "Cambiar a una diana de sisal barata llena de grapas es la receta perfecta para odiar el acero por culpa de los rebotes. La Winmau Blade 6 Dual Core evita esa frustración gracias a su capa exterior más blanda, pensada precisamente para que la punta de acero penetre sin esfuerzo incluso si todavía lanzas suave como en la diana electrónica.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-1-seguir-con-18-gramos",
+      "heading": "Error 1 y 2: Mantener 18 gramos y usar puntas conversoras como solución definitiva",
+      "level": 2,
+      "paragraphs": [
+        "El primer tropiezo llega el mismo día del cambio. Muchos jugadores enroscan unas puntas conversoras de acero en sus dardos de 18 gramos de plástico y salen a jugar. Aunque sirven para probar una tarde, un dardo tan ligero suele clavarse flojo en sisal duro o salir rebotado si no lanzas con bastante velocidad.",
+        "Además, en la electrónica estás acostumbrado a que el dardo entre casi plano porque los segmentos de plástico atrapan la punta por fricción. En sisal, un peso de entre 21 g y 24 g estabiliza el vuelo, vence la resistencia de las fibras y reduce las caídas al suelo."
+      ],
+      "bullets": [
+        "Si vienes de 18 g en soft tip, prueba un set de 21 g o 22 g como puente natural.",
+        "Si usas puntas conversoras, elige modelos de titanio o acero con agarre estriado para no resbalar del sisal."
+      ]
+    },
+    {
+      "id": "error-3-no-ajustar-distancia-ni-angulo",
+      "heading": "Error 3 y 4: Lanzar desde 2,44 m y no cuidar el ángulo de entrada",
+      "level": 2,
+      "paragraphs": [
+        "Parece una diferencia mínima, pero esos 7 centímetros entre el oche de electrónica (2,44 m) y el de acero (2,37 m) cambian la parábola de tu brazo. Si colocas la diana de sisal en casa respetando los 2,37 m oficiales, al principio notarás que muchos dardos se quedan ligeramente altos en el 20 o el doble 20.",
+        "El cuarto error es ignorar cómo queda clavado el dardo. En la diana electrónica da igual si el dardo entra torcido mientras toque el sensor; en el sisal, un dardo que entra muy caído tapa el triple con su propia pluma y estorba al siguiente."
+      ],
+      "callout": {
+        "label": "Regla de comprobación",
+        "text": "Mide siempre la diagonal desde el centro del Bullseye hasta el borde trasero del oche: en acero debe dar exactamente 2,93 metros."
+      }
+    },
+    {
+      "id": "error-5-frustrarse-con-triples-estrechos",
+      "heading": "Error 5: Frustrarse porque tus medias bajan en el Triple 20",
+      "level": 2,
+      "paragraphs": [
+        "Si jugabas en diana americana de 15,5 pulgadas (como Gran Board 3s o máquinas de bar estándar en España), el cambio visual al sisal impacta bastante. Los dobles y triples reglamentarios de acero tienen unos 8 milímetros de ancho interior, casi la mitad que en una electrónica ancha.",
+        "Es completamente normal que tu promedio baje entre un 15 % y un 25 % durante las primeras tres semanas. No cambies tu técnica de brazo por pánico; simplemente estás recalibrando la puntería a una ventana física más exigente."
+      ],
+      "bullets": [
+        "Acepta los 60 y 85 puntos como buenos turnos mientras consolidas la agrupación.",
+        "Evita cambiar de plumas y cañas cada día buscando milagros."
+      ]
+    },
+    {
+      "id": "error-6-no-rotar-diana-y-descuidar-puntas",
+      "heading": "Error 6: No rotar la diana de sisal ni afilar las puntas",
+      "level": 2,
+      "paragraphs": [
+        "En una diana electrónica, cuando se desgasta el segmento del 20 compras un recambio de plástico y listo. Una diana de sisal es un material natural vivo que se deforma si castigas siempre el mismo sector sin descanso.",
+        "Olvidarte de girar el anillo numérico cada semana o dos hace que el 20 acabe abombado en cuatro meses mientras el 11 o el 14 están nuevos. Tampoco descuides las puntas: una punta con rebaba por golpear el suelo o el alambre arranca fibras de sisal en cada extracción."
+      ],
+      "bullets": [
+        "Gira la diana cada 7-10 días moviendo el sector del 20 hacia el antiguo 12 o 18.",
+        "Pasa una piedra de afilar suavemente para quitar rebabas, nunca para dejar la punta como una aguja fina."
+      ]
+    },
+    {
+      "id": "error-7-depender-de-la-maquina-para-restar",
+      "heading": "Error 7: Depender del marcador automático para los cierres",
+      "level": 2,
+      "paragraphs": [
+        "En la máquina electrónica rara vez calculas cuánto te queda o qué camino tomar con 82 o 121 puntos, porque la pantalla te lo dice al instante. En una partida de acero con pizarra —o incluso usando una app en la tablet—, si te quedas mirando la tabla en mitad del turno pierdes el ritmo de lanzamiento.",
+        "Dedica diez minutos al día a repasar rutas básicas desde 100 hacia abajo y obliga a tu cabeza a restar cada dardo antes de ir a recogerlos. Ganarás fluidez y seguridad en los dobles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar mis dardos de punta de plástico con puntas conversoras en sisal?",
+      "answer": "Sí, es una opción válida para probar sensaciones sin gastar dinero al principio. Sin embargo, la mayoría de dardos de soft tip pesan entre 16 y 18 gramos, lo que resulta algo ligero para penetrar con firmeza en sisal denso. A medio plazo conviene pasar a un set específico de acero de 21 g a 24 g."
+    },
+    {
+      "question": "¿Por qué en acero se juega obligatoriamente con Double Out?",
+      "answer": "En competición de punta de acero el cierre obligatorio en doble (Double Out) es la norma universal en 501 y 301. Aunque en casa puedes entrenar con cierre libre al principio, acostumbrarte cuanto antes a cerrar en dobles como D16, D20 o D8 es imprescindible si planeas jugar ligas."
+    },
+    {
+      "question": "¿Es más silenciosa una diana de sisal que una electrónica?",
+      "answer": "Mucho más silenciosa. Mientras una diana electrónica produce un golpe seco sobre plástico hueco que resuena en la pared, el sisal absorbe gran parte del impacto con un sonido sordo y discreto, ideal para entrenar en pisos sin molestar tanto a los vecinos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colgar-y-nivelar-diana-sisal-pared",
+    "mejores-dianas-sisal-profesionales",
+    "target-tor-diana-analisis",
+    "target-corona-vision-luz-led-analisis",
+    "target-k-flex-vs-condor-axe"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": 277,
+  "slug": "gran-board-3s-vs-gran-board-dash",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Gran Board 3s vs Gran Board Dash: Qué Cambia Realmente",
+  "metaDescription": "Diferencias en insonorización, LED, alimentación USB y durabilidad de segmentos para decidir si te basta la Dash o compensa la 3s.",
+  "primaryKeyword": "gran board 3s vs gran board dash",
+  "secondaryKeywords": [
+    "gran board 3s vs gran board dash amazon",
+    "gran board 3s vs gran board dash opiniones",
+    "Gran Board 3s precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir gran board 3s vs gran board dash en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gran Board 3s",
+    "Gran Board Dash"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Máximo 18 g - 20 g (soft tip)",
+    "tipOrBoardType": "Electrónicas Bluetooth 15.5\" (app GranBoard)",
+    "materialOrTungsten": "Polímero de ingeniería + matriz electrónica",
+    "recommendedLevel": "Ocio en casa a liga online intensiva",
+    "keyAlert": "Ambas usan exactamente la misma app GranBoard y el mismo tamaño de 15,5 pulgadas, pero la Dash suena mucho más fuerte y no tiene luces LED."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1716,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Gran Board 3s y la Gran Board Dash comparten exactamente la misma aplicación móvil, el juego online mundial y las medidas de 15,5 pulgadas, pero están pensadas para presupuestos muy distintos. La Gran Board 3s justifica su precio doble con una insonorización interna muy superior, iluminación LED perimetral reactiva, alimentación por USB-C sin depender de pilas, detección de dardos fuera del área de puntos y repuestos individuales para cada segmento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Gran Board 3s vs Gran Board Dash vs Gran Board 132",
+    "headers": [
+      "Característica",
+      "Gran Board 3s",
+      "Gran Board Dash",
+      "Gran Board 132"
+    ],
+    "rows": [
+      [
+        "Tamaño de tablero",
+        "15,5 pulgadas (5 agujeros en triple)",
+        "15,5 pulgadas (5 agujeros en triple)",
+        "13,2 pulgadas europeo (2 agujeros)"
+      ],
+      [
+        "Insonorización interna",
+        "Alta (material absorbente + goma)",
+        "Básica (plástico más sonoro)",
+        "Alta (arquitectura similar a la 3s)"
+      ],
+      [
+        "Iluminación LED",
+        "Sí, aro LED arcoíris reactivo",
+        "No incluye LEDs",
+        "Sí, aro LED integrado"
+      ],
+      [
+        "Alimentación",
+        "USB-C (o 2 pilas AA)",
+        "Solo 2 pilas AA",
+        "USB-C (o 2 pilas AA)"
+      ],
+      [
+        "Sensor de fallo exterior",
+        "Sí (detecta dardos fuera)",
+        "No (requiere pulsar botón)",
+        "Sí (detecta dardos fuera)"
+      ],
+      [
+        "Precio aproximado",
+        "270 € – 330 € / $270 – $320",
+        "115 € – 150 € / $120 – $150",
+        "280 € – 340 € / $290 – $340"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gran Board 3s",
+      "badge": "La referencia Smart",
+      "bestFor": "Jugadores que entrenan varias veces por semana en pisos y quieren la experiencia completa.",
+      "weightGrams": "2,8 kg aprox. (diana) / máx. 18-20 g por dardo",
+      "tipOrBoardType": "Electrónica Smart 15,5\" con Bluetooth 4.0",
+      "materialOrTech": "Segmentos silenciosos con espuma acústica + anillo LED",
+      "priceRange": "270 € – 330 € / $270 – $320",
+      "keySpecs": [
+        "Insonorización interna mejorada para reducir el golpe seco en pared",
+        "Anillo exterior LED con efectos sincronizados al cerrar o hacer Hat Trick",
+        "Sensores en el aro exterior que registran automáticamente los dardos fallados",
+        "Todas las piezas (segmentos, matriz, gomas) se venden como repuesto oficial"
+      ],
+      "pros": [
+        "Mucho más silenciosa que la Dash para jugar de noche",
+        "Alimentación por USB-C para encender el LED sin gastar pilas",
+        "Reparable pieza a pieza durante años"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Dash",
+        "No incluye soporte de pared U-bracket (suele comprarse aparte)"
+      ],
+      "analysis": "La Gran Board 3s es el estándar indiscutible del juego online en soft tip. Aunque a simple vista parece solo una Dash con luces de colores, al abrirla o lanzar el primer dardo notas dónde está el dinero: lleva capas internas de goma y material absorbente que amortiguan el impacto contra la carcasa, además de unos segmentos con mejor tolerancia al desgaste. El detalle del sensor en el aro exterior (out-sensor) también agiliza mucho las partidas, porque si un dardo cae fuera del doble, la app pasa turno sin que tengas que caminar hasta el tablero o tocar la tablet.",
+      "queryES": "Gran Board 3s diana electronica bluetooth",
+      "queryUS": "Gran Board 3s bluetooth dartboard"
+    },
+    {
+      "name": "Gran Board Dash",
+      "badge": "Acceso económico a GranBoard",
+      "bestFor": "Presupuestos ajustados o jugadores ocasionales que quieren probar el juego online GranBoard.",
+      "weightGrams": "1,8 kg aprox. (diana)",
+      "tipOrBoardType": "Electrónica Smart 15,5\" con Bluetooth",
+      "materialOrTech": "Carcasa ligera de ABS sin espuma acústica ni LED",
+      "priceRange": "115 € – 150 € / $120 – $150",
+      "keySpecs": [
+        "Acceso completo al ecosistema de la app GranBoard (iOS y Android)",
+        "Incluye 2 juegos básicos de dardos y puntas de repuesto",
+        "Funciona con 2 pilas AA (autonomía muy larga al no tener LEDs)",
+        "Compatible con ligas online y modos de entrenamiento contra la máquina"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la 3s con exactamente la misma app",
+        "Muy ligera y fácil de colgar incluso en puertas o soportes sencillos",
+        "Ideal para llevar de viaje o tener en una segunda residencia"
+      ],
+      "cons": [
+        "Mucho más ruidosa: el golpe sobre plástico hueco suena fuerte",
+        "Los segmentos son más duros y hay menos disponibilidad de repuestos individuales"
+      ],
+      "analysis": "La Gran Board Dash democratizó el acceso a las partidas online de GranBoard, y sigue siendo una compra muy inteligente si tienes claro dónde recortar. Te conectas a los mismos servidores, ves las mismas animaciones en tu televisor o tablet y juegas contra rivales de todo el mundo pagando menos de 150 euros. Eso sí, al carecer de aislamiento acústico y pesar un kilo menos, transmite un sonido bastante más agudo y seco; en una casa independiente o un garaje no molesta, pero en un piso con tabiques finos se nota enseguida.",
+      "queryES": "Gran Board Dash diana electronica",
+      "queryUS": "Gran Board Dash bluetooth dartboard"
+    },
+    {
+      "name": "Gran Board 132",
+      "badge": "Alternativa estándar europeo",
+      "bestFor": "Jugadores europeos acostumbrados a dianas de bar de 2 agujeros en dobles y triples.",
+      "weightGrams": "2,8 kg aprox.",
+      "tipOrBoardType": "Electrónica Smart 13,2\" (doble fila de agujeros)",
+      "materialOrTech": "Insonorización tipo 3s + anillo LED + USB-C",
+      "priceRange": "280 € – 340 € / $290 – $340",
+      "keySpecs": [
+        "Área de juego europea de 13,2 pulgadas con triples y dobles estrechos",
+        "Misma calidad de insonorización, LEDs y USB-C que la Gran Board 3s",
+        "Matriz optimizada para competición europea",
+        "Detección automática de fallos exteriores"
+      ],
+      "pros": [
+        "Entrena la puntería real para campeonatos europeos de electrónica",
+        "Mismos acabados premium y silencio que la 3s",
+        "Muy precisa en lectura de matriz"
+      ],
+      "cons": [
+        "Más difícil conseguir puntuaciones altas frente a rivales en 3s",
+        "Repuestos específicos de 13,2 pulgadas algo más escasos"
+      ],
+      "analysis": "Si estás mirando la Gran Board 3s porque buscas lo mejor de la marca, conviene saber que existe su hermana gemela en formato europeo: la Gran Board 132. Comparte la construcción silenciosa, el anillo LED y la alimentación USB-C de la 3s, pero reduce los segmentos de triple y doble a dos filas de agujeros (13,2 pulgadas) en lugar de cinco (15,5 pulgadas). Es la elección lógica si compites en ligas locales europeas de diana estrecha.",
+      "queryES": "Gran Board 132 diana electronica",
+      "queryUS": "Gran Board 132 bluetooth dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "misma-app-pero-hardware-distinto",
+      "heading": "Misma aplicación GranBoard, pero hardware muy diferente",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que debes saber es que ni la Gran Board 3s ni la Dash tienen pantalla propia en la diana. Ambas dependen al 100 % de conectar por Bluetooth tu móvil, tablet o televisor con la aplicación gratuita GranBoard, donde se muestran los marcadores, vídeos de oponentes y estadísticas.",
+        "Por tanto, a nivel de software no pierdes absolutamente nada comprando la Dash: tendrás los mismos modos (501, Cricket, Animal Battle, torneos online y rankings). Toda la diferencia de precio está en la calidad física del tablero."
+      ],
+      "bullets": [
+        "Conexión rápida por Bluetooth 4.0 sin cables de datos.",
+        "Compatible con cámaras externas o cámara del propio móvil para jugar con vídeo."
+      ]
+    },
+    {
+      "id": "ruido-e-insonorizacion-en-pisos",
+      "heading": "Ruido e insonorización: el factor decisivo si vives en un piso",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a colgar la diana en un apartamento donde hay vecinos al otro lado de la pared, la diferencia acústica entre ambos modelos es enorme. La Gran Board Dash tiene una carcasa trasera más fina y hueca que actúa como caja de resonancia, produciendo un chasquido agudo cada vez que entra un dardo.",
+        "La Gran Board 3s incorpora espuma interna de absorción y una estructura más maciza que rebaja los decibelios y vuelve el sonido más grave. Además, al admitir el soporte oficial U-Bracket con almohadilla trasera, reduce todavía más las vibraciones transmitidas por los tornillos."
+      ],
+      "callout": {
+        "label": "Tip para pisos",
+        "text": "Incluso con la Gran Board 3s, recuerda que sigue siendo plástico: si juegas pasada la medianoche, lo más seguro es colgarla en un soporte de trípode independiente o sobre un panel aislante."
+      }
+    },
+    {
+      "id": "durabilidad-segmentos-y-repuestos",
+      "heading": "Durabilidad de segmentos y facilidad de reparación",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de miles de lanzamientos, los segmentos del 20 y el Bullseye acaban sufriendo. En la Gran Board 3s los plásticos tienen un punto extra de elasticidad que evita que las puntas se partan con facilidad y prolonga la vida de la matriz sensora.",
+        "Más importante aún: Gran Darts comercializa fácilmente segmentos sueltos, arañas, gomas internas y láminas sensoras para la 3s. En la Dash, aunque se venden algunos repuestos en tiendas especializadas, la disponibilidad es menor y la construcción resulta menos cómoda para desmontar a menudo."
+      ]
+    },
+    {
+      "id": "alimentacion-usb-led-y-sensor-de-fallo",
+      "heading": "Alimentación USB-C, luces LED y sensor de dardos fuera",
+      "level": 2,
+      "paragraphs": [
+        "La Dash funciona únicamente con dos pilas AA. Eso te da libertad para ponerla en cualquier pared sin enchufes cerca, pero te obliga a vigilar el nivel de batería. La 3s añade puerto USB-C (que alimenta su espectacular aro LED multicolor que reacciona a triples, dobles y victorias).",
+        "Otro detalle diario que se echa de menos en la Dash es el sensor en el anillo exterior: cuando fallas un doble y clavas fuera en la 3s, la diana detecta el fallo y pasa el turno al instante; en la Dash tienes que pulsar manualmente el botón de siguiente jugador en la app o en la diana."
+      ],
+      "bullets": [
+        "Si juegas solo con pilas en la 3s, el LED exterior se desactiva para ahorrar energía.",
+        "El botón de cambio de jugador en la 3s también es más cómodo y grande."
+      ]
+    },
+    {
+      "id": "calidad-de-puntas-recomendadas",
+      "heading": "Qué dardos y puntas usar para no estropear ninguna de las dos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la 3s como la Dash están diseñadas para dardos de punta de plástico de hasta 18 gramos (o 20 g completos como máximo si lanzas suave). Usar barriles de 22 gramos con puntas conversoras o lanzar con fuerza excesiva acabará dañando la matriz electrónica.",
+        "También conviene usar puntas rígidas y finas de buena calidad como L-Style Lippoint o Fit Point Plus: se clavan limpiamente sin abrir los agujeros del segmento y rara vez se quedan rotas dentro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: cuándo elegir Gran Board Dash y cuándo Gran Board 3s",
+    "paragraphs": [
+      "Compra la Gran Board Dash si quieres gastar alrededor de 130 euros, juegas un par de ratos a la semana con amigos o familia, la vas a colgar en una habitación sin vecinos pegados o necesitas llevártela a una casa de vacaciones. Tendrás acceso exacto a toda la comunidad online de GranBoard pagando menos de la mitad.",
+      "Da el salto a la Gran Board 3s si planeas entrenar varios días a la semana, vives en un piso donde el ruido importa, valoras la comodidad del sensor de fallos automático y la iluminación LED por USB-C, o quieres una diana pensada para durar muchos años con repuestos oficiales fáciles de conseguir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo jugar contra usuarios de Gran Board 3s si me compro la Dash?",
+      "answer": "Sí, sin ninguna restricción. Todos los modelos de GranBoard comparten los mismos servidores y emparejamientos en la app. Tu rival ni siquiera tiene por qué notar si juegas con una Dash o una 3s, salvo por el ritmo al pasar turno tras un fallo."
+    },
+    {
+      "question": "¿La Gran Board 3s incluye el soporte de pared U-Bracket?",
+      "answer": "De serie suele incluir tornillería básica para colgar directamente por las ranuras traseras, aunque el soporte oficial U-Bracket (muy práctico para quitar y poner la diana rápido o acoplar un trípode) normalmente se vende por separado."
+    },
+    {
+      "question": "¿Qué tamaño de segmentos tienen ambas dianas: europeo o americano?",
+      "answer": "Tanto la Gran Board 3s como la Gran Board Dash tienen tamaño oficial americano/asiático de 15,5 pulgadas (triples y dobles anchos de 5 filas de agujeros). Si buscas el tamaño estrecho europeo de 2 agujeros, el modelo correspondiente es la Gran Board 132."
+    },
+    {
+      "question": "¿Funciona la app GranBoard con Smart TV o solo con móvil y tablet?",
+      "answer": "La app corre de forma nativa en iOS y Android (móviles y tablets). Para verla en un televisor grande, lo más fiable es conectar tu móvil o iPad a la tele mediante cable HDMI o duplicación de pantalla inalámbrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos"
+  ]
+}

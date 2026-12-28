@@ -1,0 +1,206 @@
+{
+  "id": 210,
+  "slug": "como-afilar-puntas-dardos-acero-correctamente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Cómo Afilar Puntas de Acero Correctamente (Nunca como Aguja)",
+  "metaDescription": "El error nº1 que provoca rebotes: por qué la punta debe quedar ligeramente redondeada y sin rebabas, y cómo usar la piedra de corindón.",
+  "primaryKeyword": "como afilar puntas de dardos de acero",
+  "secondaryKeywords": [
+    "como afilar puntas de dardos de acero guia",
+    "como afilar puntas de dardos de acero dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como afilar puntas de dardos de acero con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Sharpener",
+    "Winmau Dart Sharpener"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Mantenimiento de puntas Steel Tip)",
+    "tipOrBoardType": "Puntas de acero fijo o Swiss Point",
+    "materialOrTungsten": "Piedra abrasiva de corindón / óxido de aluminio",
+    "recommendedLevel": "Todos los niveles en diana de sisal",
+    "keyAlert": "Nunca afiles la punta como una aguja de coser: una punta fina golpea de frente el alambre y rebota más, además de partirse."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afilar correctamente las puntas de dardos de acero, NO busques una punta afilada como una aguja: el objetivo es eliminar rebabas y dejar la punta suavemente redondeada en forma de bala (parabólica). Introduce la punta en el surco de una piedra de corindón con un ángulo ligero de 20–30 grados y gira el dardo entre tus dedos cuatro o cinco vueltas suaves. También conviene raspar ligeramente el primer centímetro lateral para mejorar el agarre en el sisal.",
+  "comparisonTable": {
+    "caption": "Forma de la punta de acero y su comportamiento real en la diana de sisal",
+    "headers": [
+      "Estado de la punta",
+      "Comportamiento al tocar el alambre",
+      "Retención en el sisal",
+      "Daño a la diana",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Aguja muy afilada (error común)",
+        "Se clava en el metal o rebota fuerte",
+        "Media (se dobla la punta)",
+        "Pincha fibras en lugar de apartarlas",
+        "Redondear suavemente el extremo"
+      ],
+      [
+        "Bala redondeada lisa (ideal)",
+        "Resbala por el bisel del alambre hacia el segmento",
+        "Alta y estable",
+        "Mínimo: separa las fibras sin cortarlas",
+        "Mantener con 2–3 pasadas al mes"
+      ],
+      [
+        "Chata con rebaba / gancho",
+        "Rebota o se queda colgada fuera",
+        "Muy mala (escupe el dardo)",
+        "Desgarra mechones de sisal al sacar el dardo",
+        "Pasar por piedra de corindón de inmediato"
+      ],
+      [
+        "Ligeramente rayada en el lateral",
+        "Depende del extremo",
+        "Máxima (evita caídas en sisal viejo)",
+        "Bajo si solo es micro-textura",
+        "Hacer 2 giros suaves con lija fina en el lateral"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Sharpener",
+      "badge": "Básico imprescindible",
+      "bestFor": "Quitar rebabas en segundos y mantener la forma redondeada de tus puntas",
+      "weightGrams": "25 g aprox.",
+      "materialOrTech": "Piedra abrasiva cilíndrica de corindón con ranura en V",
+      "tipOrBoardType": "Accesorio de mantenimiento Steel Tip",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Piedra sintética de grano medio ideal para acero templado",
+        "Formato compacto cilíndrico o en llavero para el estuche",
+        "Ranura central que guía el giro de la punta sin desgaste irregular",
+        "Dura años con uso doméstico y de torneo"
+      ],
+      "pros": [
+        "Muy barata y cabe en cualquier bolsillo del estuche",
+        "Elimina rebabas tras golpes contra el suelo o el alambre al instante",
+        "Evita comerse demasiado metal de la punta si giras suave"
+      ],
+      "cons": [
+        "Si la dejas caer sobre baldosa puede partirse la piedra",
+        "No incluye funda rígida en todas las versiones"
+      ],
+      "analysis": "La Harrows Sharpener es probablemente el accesorio más rentable de todo tu estuche de dardos. Por apenas cinco euros te garantiza que, si un rebote golpea el alambre metálico o cae sobre el suelo creando un pequeño gancho en la punta, puedas dejarla lisa y redondeada en diez segundos sin dañar tu diana de sisal.",
+      "queryES": "Harrows Sharpener afilador dardos",
+      "queryUS": "Harrows Dart Sharpener stone"
+    },
+    {
+      "name": "Winmau Dart Sharpener",
+      "badge": "Formato llavero práctico",
+      "bestFor": "Llevar siempre colgado del estuche para revisar puntas antes de cada partido",
+      "weightGrams": "20 g aprox.",
+      "materialOrTech": "Piedra abrasiva de óxido de aluminio con soporte metálico",
+      "tipOrBoardType": "Accesorio de mantenimiento Steel Tip",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Carcasa o anilla metálica para enganchar en la cremallera del estuche",
+        "Grano equilibrado para pulir y redondear sin afilar en exceso",
+        "Compatible con puntas plateadas, negras y doradas",
+        "Tamaño reducido de 4–5 cm"
+      ],
+      "pros": [
+        "Imposible perderlo dentro del estuche gracias a su anilla",
+        "Muy cómodo para girar el dardo con dos dedos",
+        "Protege la vida útil del sisal de tu diana"
+      ],
+      "cons": [
+        "El recubrimiento negro o dorado de las puntas se borra en el extremo al afilar",
+        "Superficie abrasiva pequeña para trabajos muy profundos"
+      ],
+      "analysis": "El Winmau Dart Sharpener cumple con nota la función de mantenimiento preventivo. Tenerlo enganchado por fuera o en el bolsillo principal del estuche te recuerda pasar la yema del dedo por las tres puntas antes de jugar: si notas un pequeño enganche en la piel, dos giros suaves sobre la piedra y listo.",
+      "queryES": "Winmau Dart Sharpener afilador dardos",
+      "queryUS": "Winmau Dart Sharpener"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El gran mito: por qué una punta como aguja provoca más rebotes",
+      "paragraphs": [
+        "Es la confusión más extendida entre quienes empiezan en punta de acero: pensar que cuanto más afilada esté la punta, mejor se clavará en la diana. En realidad ocurre exactamente lo contrario. Una punta afilada como una aguja tiene un ángulo demasiado agudo y frágil; cuando choca contra el alambre separador de la diana, en lugar de resbalar hacia el sisal, muerde el metal y sale rebotada hacia atrás.",
+        "Además, en el sisal natural de una diana profesional, una punta fina tiende a pinchar y cortar fibras individuales, mientras que una punta redondeada en forma de ojiva o bala separa suavemente los haces de fibra al entrar y queda abrazada por ellos."
+      ],
+      "bullets": [
+        "Punta en aguja: se dobla o se rompe la puntita al primer rebote contra el suelo.",
+        "Punta redondeada en bala: desliza por el alambre de 60° hacia dentro del triple.",
+        "La fricción lateral del primer centímetro sujeta el dardo, no lo afilada que esté la punta."
+      ]
+    },
+    {
+      "heading": "Cómo detectar rebabas y daños invisibles con el dedo",
+      "paragraphs": [
+        "El verdadero enemigo de tu diana y de tu puntuación es la rebaba (un micro-gancho metálico que se forma en el extremo cuando el dardo golpea el alambre, el tornillo del bull o cae al suelo). Muchas veces ni se ve a simple vista, pero al pasar la yema del dedo pulgar suavemente desde atrás hacia la punta notas un rasguño o enganche.",
+        "Si juegas con una punta con rebaba, cada vez que saques el dardo de la diana arrancarás pequeños pelos de sisal hacia fuera, creando zonas fofas en el 20 antes de tiempo y provocando caídas del dardo tras el impacto."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 3 segundos",
+        "text": "Pasa la yema del pulgar por la punta de tus tres dardos antes de cada sesión. Si notas un pinchazo áspero o un pequeño borde doblado, es hora de pasar la piedra."
+      }
+    },
+    {
+      "heading": "Paso a paso para usar la piedra de corindón sin pasarte",
+      "paragraphs": [
+        "Sujeta la piedra afiladora firme en la mano izquierda (si eres diestro) y apoya el extremo de la punta dentro de la ranura o sobre la cara plana con una inclinación suave de unos 20 a 30 grados. Gira el barril entre los dedos de la mano derecha aplicando una presión muy ligera mientras das cuatro o cinco vueltas completas.",
+        "A continuación, redondea ligeramente la puntita extrema apoyándola casi en vertical (70–80 grados) durante un par de giros suaves para matar cualquier filo vivo. Vuelve a comprobar con el pulgar que ha quedado suave y simétrica."
+      ]
+    },
+    {
+      "heading": "El truco del lateral: cómo dar agarre si tus puntas plateadas resbalan",
+      "paragraphs": [
+        "Si usas puntas cromadas o plateadas nuevas y notas que en una diana de sisal algo usada los dardos se deslizan hacia fuera y caen al suelo, el problema no es que la punta esté roma: es que el metal está demasiado pulido como un espejo.",
+        "Para solucionarlo sin dañar la diana, envuelve el primer centímetro de la punta (detrás del extremo) con un trozo de papel de lija fino (grano 400 o 600) o pásalo muy suave por la piedra en sentido transversal dando solo dos o tres giros. Esas micro-rayas transversales multiplican la fricción contra el sisal."
+      ],
+      "bullets": [
+        "No hagas surcos profundos con lima gruesa: destrozarás las fibras de la diana.",
+        "Limpia el polvo metálico con un paño seco antes de tirar.",
+        "Las puntas negras recubiertas suelen agarrar mejor que las plateadas lisas sin tocarlas."
+      ]
+    },
+    {
+      "heading": "Puntas Swiss Point y puntas intercambiables: cuándo cambiarlas en vez de afilar",
+      "paragraphs": [
+        "Si utilizas barriles modernos con sistema de rosca rápida como Target Swiss Point, el mantenimiento es aún más cómodo: puedes afilar pequeñas rebabas con la piedra varias veces, pero si la punta sufre una caída fuerte y se dobla o se mella demasiado, simplemente la desenroscas con la llave en treinta segundos y montas una nueva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que afilar las puntas de acero?",
+      "answer": "No hay un plazo fijo: no se afilan por rutina semanal si están bien, sino únicamente cuando notas una rebaba al tacto tras un rebote fuerte o cuando el extremo ha quedado plano por un golpe contra el suelo."
+    },
+    {
+      "question": "¿Sirve una lima de uñas o papel de lija en lugar de piedra de corindón?",
+      "answer": "Un trozo de lija fina al agua (grano 400) sirve perfectamente para dar un poco de agarre lateral o quitar una rebaba leve, pero para redondear el acero templado de la punta sin deformarlo la piedra de corindón es mucho más duradera y precisa."
+    },
+    {
+      "question": "¿Puedo usar un taladro o Dremel para afilar rápido?",
+      "answer": "No es recomendable. Una herramienta eléctrica come demasiado metal en un segundo, calienta el acero y suele dejar la punta demasiado fina y descentrada."
+    }
+  ],
+  "relatedSlugs": [
+    "longitud-cana-dardos-short-intermediate-medium",
+    "mejores-plumas-integradas-dardos",
+    "target-k-flex-vs-condor-axe",
+    "roscas-dardos-2ba-4ba-m3-compatibilidad",
+    "tabla-cierres-checkouts-dardos-170-al-41"
+  ]
+}

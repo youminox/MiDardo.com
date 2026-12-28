@@ -1,0 +1,231 @@
+{
+  "id": 258,
+  "slug": "como-hacer-linea-lanzamiento-oche-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-soportes-accesorios",
+  "title": "Cómo Hacer o Marcar una Línea de Tiro (Oche) Reglamentaria",
+  "metaDescription": "Diferencias entre cinta adhesiva, alfombra, proyector láser y tope elevado de madera para clavar siempre la misma postura del pie.",
+  "primaryKeyword": "como hacer linea de tiro oche para dardos",
+  "secondaryKeywords": [
+    "como hacer linea de tiro oche para dardos guia",
+    "como hacer linea de tiro oche para dardos dardos",
+    "como mejorar en iluminacion soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como hacer linea de tiro oche para dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Laser Oche",
+    "Winmau Outshot Dart Mat"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Instalación en suelo)",
+    "tipOrBoardType": "Acero (2,37 m) y Soft Tip (2,44 m)",
+    "materialOrTungsten": "Cinta, alfombra, láser o listón elevado",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La línea se mide desde la cara frontal de la diana, nunca desde la pared. Ninguna parte de tu pie puede pisar por delante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para marcar una línea de lanzamiento (oche) reglamentaria en casa debes medir 2,37 metros en horizontal desde la cara frontal de una diana de sisal (o 2,44 m si es electrónica) hasta el borde trasero del oche, verificando la diagonal de 2,93 m desde el centro del Bullseye. Puedes resolverlo con cinta de pintor para probar, con una alfombra protectora de dardos, con un proyector láser que no deja obstáculos en el salón o con un tope elevado de madera de 38 mm de alto.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 métodos para marcar el oche en casa",
+    "headers": [
+      "Sistema",
+      "Sensación táctil",
+      "Protección del suelo",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Cinta adhesiva",
+        "Nula (visual)",
+        "Ninguna",
+        "Salones compartidos y pruebas rápidas"
+      ],
+      [
+        "Alfombra (Dart Mat)",
+        "Media (borde/marca)",
+        "Alta (evita daños en parquet)",
+        "Entrenamiento diario en piso"
+      ],
+      [
+        "Proyector Láser",
+        "Nula (solo luz)",
+        "Ninguna",
+        "Salones elegantes sin marcas en el suelo"
+      ],
+      [
+        "Tope elevado de madera",
+        "Máxima (freno físico)",
+        "Nula (se combina con alfombra)",
+        "Jugadores de torneo que no quieren mirar abajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Laser Oche",
+      "badge": "Sin obstáculos en el suelo",
+      "bestFor": "Proyectar la línea de tiro sobre cualquier suelo sin pegar cintas ni dejar alfombras",
+      "weightGrams": "250 g aprox.",
+      "materialOrTech": "Proyector láser regulable con fijación a pared o mueble",
+      "tipOrBoardType": "Compatible con 2,37 m y 2,44 m",
+      "priceRange": "30 € – 45 €",
+      "keySpecs": [
+        "Línea láser roja o verde visible en condiciones de luz interior",
+        "Cabezal basculante para ajustar la distancia exacta al milímetro",
+        "Montaje rápido en pared debajo de la diana",
+        "Funciona con pilas (sin cables colgando por la habitación)"
+      ],
+      "pros": [
+        "Deja el suelo totalmente despejado cuando terminas de jugar",
+        "Permite alternar entre línea de acero (2,37 m) y soft tip en segundos",
+        "No daña suelos de parquet, tarima ni alfombras existentes"
+      ],
+      "cons": [
+        "No ofrece tope físico para el pie, exige mirar abajo al colocarse",
+        "En habitaciones muy soleadas la línea pierde visibilidad"
+      ],
+      "analysis": "Si compartes el salón o tienes la diana en un pasillo de paso, dejar un listón de madera o una alfombra enrollada puede ser poco práctico. El Winmau Laser Oche resuelve el problema proyectando una línea nítida en el suelo desde la pared debajo de la diana. Ajustas el ángulo una sola vez usando tu cinta métrica a 2,37 m y cada vez que enciendes el interruptor tienes la referencia exacta. Eso sí, al no haber relieve físico bajo la zapatilla, tendrás que acostumbrarte a mirar el haz de luz antes de iniciar tu rutina de tiro.",
+      "queryES": "Winmau Laser Oche linea laser dardos",
+      "queryUS": "Winmau Laser Oche"
+    },
+    {
+      "name": "Winmau Outshot Dart Mat",
+      "badge": "Todo en uno para piso",
+      "bestFor": "Marcar el oche y proteger el parquet frente a rebotes de punta de acero",
+      "weightGrams": "2,8 kg aprox.",
+      "materialOrTech": "Goma antideslizante de alta densidad con tabla de cierres impresa",
+      "tipOrBoardType": "Medidas impresas oficiales (2,37 m y 2,44 m)",
+      "priceRange": "45 € – 65 €",
+      "keySpecs": [
+        "Longitud aproximada de 300 cm y ancho de 60 cm",
+        "Base de goma pesada que no se arruga ni patina",
+        "Marcas de línea de tiro y guía rápida de checkouts impresa",
+        "Fácil de enrollar y guardar en un armario"
+      ],
+      "pros": [
+        "Protege el suelo contra dardos que rebotan del alambre",
+        "Incluye las distancias exactas marcadas sin tener que medir cada vez",
+        "Amortigua el ruido seco de los impactos en pisos con vecinos"
+      ],
+      "cons": [
+        "Al desenrollarla nueva puede tardar un par de días en aplanarse del todo",
+        "Ocupa espacio visual si la dejas fija en un salón"
+      ],
+      "analysis": "La Winmau Outshot Dart Mat cumple una doble función esencial en casa: fija tu línea de tiro oficial y salva el suelo de madera o cerámica de los inevitables rebotes. Su goma gruesa frena la caída de puntas de acero y amortigua el golpe, algo muy agradecido si vives en un edificio. Además, lleva impresas las distancias reglamentarias de acero y electrónica para que no tengas que sacar el metro cada vez que la desenrollas. Si buscas la máxima precisión, puedes colocar encima del borde marcado un pequeño listón móvil.",
+      "queryES": "Winmau Outshot Dart Mat alfombra dardos",
+      "queryUS": "Winmau Outshot Dart Mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-exactas-antes-de-marcar",
+      "heading": "Medidas exactas antes de pegar o atornillar nada",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido al montar una zona de dardos doméstica es medir los 2,37 metros desde el rodapié de la pared. Una diana de sisal tiene unos 4 cm de grosor más otros 1 o 2 cm del soporte trasero, lo que significa que medir desde la pared te regala 6 centímetros de ventaja falsa que luego notarás en cualquier torneo.",
+        "Deja caer una plomada (o un peso atado a un cordel) desde la cara frontal de la diana hasta el suelo y marca ese punto cero. Desde ahí mide 2,37 m para punta de acero o 2,44 m para electrónica. Por último, confirma que la diagonal desde el centro del Bullseye hasta el borde trasero del oche mide exactamente 2,93 m (acero) o 2,98 m (electrónica)."
+      ],
+      "bullets": [
+        "Acero (WDF/PDC): 2,37 m horizontales y 2,93 m en diagonal.",
+        "Electrónica (Soft Tip): 2,44 m horizontales y 2,98 m en diagonal.",
+        "El jugador siempre se coloca por detrás del borde más cercano a la diana."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "La cara del listón o el borde de la cinta que mira hacia la diana es la línea límite. Tu pie no puede sobrepasar ese plano imaginario vertical, aunque el talón quede atrás."
+      }
+    },
+    {
+      "id": "cinta-adhesiva-y-alfombra-pros-contras",
+      "heading": "Cinta adhesiva vs alfombra protectora",
+      "level": 2,
+      "paragraphs": [
+        "La cinta de carrocero o cinta americana de colores es la solución más rápida y barata para empezar hoy mismo. No estropea la tarima si usas cinta de pintor de baja adherencia y te permite ajustar el tiro durante las primeras semanas. Su gran inconveniente es que el desgaste diario levanta las esquinas y no ofrece ninguna protección si un dardo rebota.",
+        "La alfombra específica de dardos (Dart Mat) sube el nivel al integrar goma pesada antideslizante que protege el suelo de arañazos y marcas. Algunos modelos llevan un pequeño escalón o relieve en la línea de tiro, aunque lo normal es que la línea sea simplemente impresa."
+      ],
+      "bullets": [
+        "Si usas cinta, pega un tramo de al menos 60 cm de ancho para cubrir cambios de postura.",
+        "Asegúrate de que la alfombra quede totalmente pegada a la pared para respetar su escala.",
+        "Limpia el polvo del suelo antes de colocar la alfombra para que no resbale."
+      ]
+    },
+    {
+      "id": "proyector-laser-para-salones",
+      "heading": "Cuándo conviene instalar un oche láser",
+      "level": 2,
+      "paragraphs": [
+        "Si tu diana está instalada en un salón de uso diario o en una oficina donde no quieres ver cintas pegadas ni alfombras enrolladas en una esquina, el proyector láser es la alternativa más limpia. Se atornilla o pega justo debajo de la diana o del armario protector y proyecta una línea roja o verde al suelo.",
+        "Su mayor ventaja es la versatilidad: en menos de cinco segundos puedes inclinar el cabezal si recibes visitas que juegan en modalidad electrónica o si quieres practicar desde una distancia ligeramente distinta. Eso sí, funciona mejor en habitaciones con iluminación controlada."
+      ],
+      "bullets": [
+        "Cero tropiezos para niños, mascotas o invitados cuando no estás jugando.",
+        "Permite calibrar la distancia exacta aunque la diana esté sobre un mueble o soporte.",
+        "Combínalo con una alfombra ligera enrollable si tiras con punta de acero sobre parquet."
+      ]
+    },
+    {
+      "id": "como-fabricar-oche-elevado-madera",
+      "heading": "Cómo hacer un oche elevado de madera paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas la sensación exacta de un escenario profesional, necesitas un tope elevado físico. El reglamento oficial permite un oche de entre 38 mm y 50 mm de altura y al menos 610 mm de ancho. Apoyar el lateral de la zapatilla contra ese listón te permite mirar directamente a la diana sin bajar la cabeza para comprobar dónde pisas.",
+        "Para fabricarlo en casa de forma sencilla y desmontable, corta un listón de madera maciza o contrachapado de 65 cm de largo por 4 cm de alto y 4 cm de ancho. Pégale tiras de goma antideslizante o velcro adhesivo en la base si lo vas a poner sobre una alfombra, o añade dos escuadras metálicas planas si tienes un suelo dedicado."
+      ],
+      "bullets": [
+        "Altura recomendada: 38 mm (1,5 pulgadas) es el estándar más cómodo.",
+        "Ancho mínimo: 61 cm, aunque 70-80 cm te da más libertad para moverte en el oche.",
+        "Lija los cantos superiores para no tropezar ni dañar la suela de las zapatillas."
+      ]
+    },
+    {
+      "id": "errores-de-postura-en-la-linea",
+      "heading": "Cómo colocarte en el oche sin perder consistencia",
+      "level": 2,
+      "paragraphs": [
+        "Tener una línea perfecta no sirve de nada si cada vez pisas con un ángulo distinto o dejas la puntera de la zapatilla sobresaliendo dos centímetros. Adopta un punto de referencia claro: apoya siempre la parte exterior del pie adelantado contra el oche elevado o haz coincidir la costura delantera de la zapatilla con el borde trasero de la cinta.",
+        "Evita inclinarte de forma exagerada hacia delante cargando todo el peso en los dedos hasta perder el equilibrio. Una postura estable con el 70% del peso en el pie delantero y el talón trasero firme te dará la misma distancia de lanzamiento desde el primer dardo hasta el último leg."
+      ],
+      "bullets": [
+        "Pisa siempre en el mismo punto lateral (por ejemplo, centrado con el 20).",
+        "No cambies el calzado constantemente cuando entrenes en casa (evita chanclas si juegas liga con zapatillas).",
+        "Revisa la distancia cada pocos meses si usas una alfombra móvil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura reglamentaria de un oche elevado de torneo?",
+      "answer": "Según las normas de la WDF y la PDC, un oche elevado debe medir al menos 38 mm de altura (1,5 pulgadas) y un mínimo de 610 mm de ancho. Esto permite apoyar el pie firmemente contra el borde sin necesidad de mirar al suelo antes de cada tirada."
+    },
+    {
+      "question": "¿Puedo pisar encima de la línea si uso cinta adhesiva en casa?",
+      "answer": "No. La distancia oficial de 2,37 metros (o 2,44 m en electrónica) se mide hasta el borde de la línea más cercano a la diana, y todo tu pie debe quedar detrás de ese borde. Pisar encima de la cinta acorta la distancia reglamentaria y falsea tus promedios."
+    },
+    {
+      "question": "¿Cómo marco el oche si mi suelo es de parquet delicado?",
+      "answer": "Evita cintas adhesivas fuertes tipo americana porque pueden levantar el barniz al despegarlas. La mejor opción es usar cinta de carrocero suave para pruebas temporales, o invertir en una alfombra de goma para dardos o un proyector láser fijado en la pared."
+    },
+    {
+      "question": "¿Qué pasa si la pared tiene rodapié y la alfombra no llega hasta el fondo?",
+      "answer": "Si el rodapié impide que la alfombra toque la pared y te desplaza las marcas hacia atrás, mide siempre la distancia real desde la cara frontal de la diana hasta la línea impresa y recorta o ajusta la posición del oche sobre la alfombra si hace falta."
+    }
+  ],
+  "relatedSlugs": [
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "mejores-luces-led-diana-sin-sombras",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": 243,
+  "slug": "karella-dartstander-soporte-diana-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-soportes-accesorios",
+  "title": "Karella Dartständer: Análisis del Trípode para Diana Electrónica",
+  "metaDescription": "Evaluamos el soporte alemán Karella compatible tanto con dianas de sisal como con dianas electrónicas y Gran Board sin taladrar la pared.",
+  "primaryKeyword": "karella dartstander soporte tripode analisis",
+  "secondaryKeywords": [
+    "karella dartstander soporte tripode analisis amazon",
+    "karella dartstander soporte tripode analisis opiniones",
+    "Karella Dartständer precio",
+    "comparativa iluminacion soportes accesorios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir karella dartstander soporte tripode analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Karella Dartständer",
+    "Winmau Xtreme Stand 2",
+    "Unicorn Pro Dartmate"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "4,5 kg – 5,2 kg (estructura completa)",
+    "tipOrBoardType": "Compatible con diana de sisal, electrónica y Gran Board",
+    "materialOrTungsten": "Acero lacado negro + placa adaptadora universal",
+    "recommendedLevel": "Todos los niveles (pisos de alquiler / exteriores)",
+    "keyAlert": "Para eliminar el ligero balanceo al sacar los dardos, conviene montar el brazo estabilizador trasero contra una pared o zócalo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 1896,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Karella Dartständer es uno de los trípodes portátiles más versátiles para montar una diana sin hacer un solo agujero en la pared. Su gran ventaja frente a soportes pensados solo para pelo es que incluye una placa de montaje amplia con múltiples ranuras, compatible directamente con dianas de sisal estándar, dianas electrónicas Karella y modelos smart como Gran Board 3s o Scolia. Es plegable, ligero y regulable a 1,73 m exactos, aunque como cualquier trípode ligero presenta una mínima oscilación al arrancar los dardos si no lo apoyas con su brazo estabilizador.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores soportes trípode sin taladro para diana",
+    "headers": [
+      "Modelo",
+      "Compatibilidad",
+      "Estabilidad lateral",
+      "Peso y transporte",
+      "Altura regulable",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Karella Dartständer",
+        "Sisal + Electrónica + Gran Board",
+        "Buena (mejor con apoyo trasero)",
+        "4,8 kg aprox., plegable",
+        "Sí, hasta más de 1,73 m",
+        "75 € – 95 €"
+      ],
+      [
+        "Winmau Xtreme Stand 2",
+        "Sisal (electrónica requiere bricolaje)",
+        "Muy alta (tubo grueso y brazo de pared)",
+        "5,5 kg aprox., robusto",
+        "Sí, con pasador de seguridad",
+        "95 € – 120 €"
+      ],
+      [
+        "Unicorn Pro Dartmate",
+        "Sisal (placa estrecha)",
+        "Media-Alta (4 puntos de apoyo)",
+        "6,0 kg aprox., más voluminoso",
+        "Sí, telescópico",
+        "100 € – 130 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Karella Dartständer",
+      "badge": "Mejor para dianas electrónicas",
+      "bestFor": "Pisos de alquiler, segundas residencias o jugadores de Gran Board y diana electrónica sin taladrar",
+      "weightGrams": "4,8 kg aprox.",
+      "materialOrTech": "Trípode de acero tubular con placa multiperforada universal",
+      "tipOrBoardType": "Sisal y electrónica (hasta 10 kg de carga)",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Placa trasera ancha compatible con patrones VESA/ranuras de dianas electrónicas",
+        "Mástil telescópico regulable para clavar el Bullseye a 1,73 m",
+        "Brazo estabilizador trasero regulable para apoyar contra la pared",
+        "Patas plegables con tacos de goma antideslizantes"
+      ],
+      "pros": [
+        "Admite dianas electrónicas y Gran Board sin necesidad de fabricar adaptadores",
+        "Aísla por completo el impacto del dardo respecto a la pared del vecino",
+        "Se pliega en dos minutos para guardarlo en un armario o llevarlo de viaje"
+      ],
+      "cons": [
+        "Vibración ligera si se coloca en mitad de una habitación sin apoyar el estabilizador",
+        "El diámetro de las patas exige unos 85 cm de espacio libre en el suelo"
+      ],
+      "analysis": "El Karella Dartständer resuelve el principal quebradero de cabeza de quienes tienen una diana electrónica pesada o una Gran Board 3s y viven de alquiler: casi todos los trípodes del mercado traen únicamente el pequeño soporte en U pensado para un tornillo central de diana de sisal. Karella soluciona esto con una placa metálica ancha llena de orificios y ranuras que permite atornillar tanto el disco central de una Winmau Blade 6 como los dos o cuatro puntos traseros de una diana electrónica. Además, al despegar la diana de la pared, el sonido seco del golpe deja de transmitirse por el tabique hacia el piso contiguo, algo decisivo en edificios con paredes finas. Si buscas rigidez de roca para competir en acero puro, conviene ajustar su barra trasera contra el rodapié o la pared; así la oscilación al retirar los dardos desaparece casi por completo.",
+      "queryES": "Karella Dartstander soporte tripode diana",
+      "queryUS": "Karella Dartboard Stand tripod"
+    },
+    {
+      "name": "Winmau Xtreme Stand 2",
+      "badge": "Más robusto en acero",
+      "bestFor": "Jugadores de diana de sisal que priorizan máxima rigidez y compatibilidad con aros LED",
+      "weightGrams": "5,5 kg aprox.",
+      "materialOrTech": "Acero reforzado con patas de ángulo abierto y soporte de bloqueo",
+      "tipOrBoardType": "Diana de pelo / sisal profesional",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Incluye brazo de apoyo a pared para anular el balanceo",
+        "Soporte central compatible con sistema Rota-Lock de Winmau",
+        "Tubo principal más grueso que los trípodes económicos",
+        "Plegado compacto con bolsa de transporte opcional"
+      ],
+      "pros": [
+        "Sensación muy cercana a una pared fija al clavar y sacar dardos",
+        "Soporta sin problemas diana de sisal + surround + aro LED Polaris o Corona",
+        "Acabado de pintura muy resistente al roce"
+      ],
+      "cons": [
+        "No trae placa ancha de serie para dianas electrónicas",
+        "Más caro que el modelo de Karella"
+      ],
+      "analysis": "Si tu única prioridad es jugar con una diana de pelo profesional y piensas añadirle un protector surround más un aro de luz LED, el Winmau Xtreme Stand 2 ofrece un extra de aplomo frente al Karella. Su tubo telescópico tiene menos juego lateral y las patas abren con mayor rigidez. Eso sí, si en algún momento quieres colgar una diana electrónica o una Gran Board, tendrás que acoplar una tabla de madera intermedia, mientras que el Karella ya viene preparado de fábrica.",
+      "queryES": "Winmau Xtreme Stand 2 soporte diana",
+      "queryUS": "Winmau Xtreme Stand 2"
+    },
+    {
+      "name": "Unicorn Pro Dartmate",
+      "badge": "Clásico portátil",
+      "bestFor": "Clubes, bares y eventos que montan y desmontan dianas de sisal con frecuencia",
+      "weightGrams": "6,0 kg aprox.",
+      "materialOrTech": "Estructura tubular de acero con base de cuatro apoyos",
+      "tipOrBoardType": "Diana de pelo / sisal",
+      "priceRange": "100 € – 130 €",
+      "keySpecs": [
+        "Diseño autónomo sin necesidad de apoyarlo en pared",
+        "Base estable con nivelación de patas",
+        "Incluye funda de transporte de lona",
+        "Altura calibrada para 1,73 m reglamentarios"
+      ],
+      "pros": [
+        "Muy estable incluso en exteriores o mitad de un salón",
+        "Viene con bolsa de transporte resistente",
+        "Montaje intuitivo sin herramientas complejas"
+      ],
+      "cons": [
+        "Ocupa más espacio plegado y pesa más que el Karella",
+        "Pensado casi en exclusiva para dianas de sisal tradicionales"
+      ],
+      "analysis": "El Unicorn Pro Dartmate es un veterano habitual en torneos itinerantes porque su base está pensada para sostenerse en medio de cualquier sala sin apoyarse en una pared. Resulta muy sólido para dianas de sisal, pero su precio superior y su menor polivalencia frente a dianas electrónicas hacen que para uso doméstico mixto el Karella Dartständer siga siendo una compra más práctica.",
+      "queryES": "Unicorn Pro Dartmate soporte diana",
+      "queryUS": "Unicorn Pro Dartmate stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-placa-karella",
+      "heading": "La placa universal: por qué Karella funciona con casi cualquier diana",
+      "level": 2,
+      "paragraphs": [
+        "El motivo por el que el Karella Dartständer destaca en Amazon frente a trípodes genéricos de altavoz adaptados es su cabezal superior. En lugar de un simple soporte de ranura única, incorpora una chapa de acero ancha con múltiples perforaciones roscadas y guías deslizantes.",
+        "Esto permite fijar una diana electrónica tradicional mediante sus dos o cuatro orificios traseros superiores, anclar una Gran Board 3s con su soporte original, o instalar una diana de sisal con el clásico disco central y dos tornillos laterales. Incluso si cambias de modalidad de punta de plástico a acero en el futuro, el soporte sigue sirviendo."
+      ],
+      "bullets": [
+        "Compatible con Gran Board 3s, Gran Board Dash, Karella CB-90 y VDarts.",
+        "Admite dianas de sisal de 5 kg junto con surround de espuma ligero.",
+        "Incluye tornillería básica para distintos grosores de carcasa trasera."
+      ]
+    },
+    {
+      "id": "estabilidad-vibracion-truco",
+      "heading": "Estabilidad real: cómo evitar el balanceo al sacar los dardos",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honesto con cualquier trípode portátil: nunca ofrece la inmovilidad absoluta de un taco químico en pared de ladrillo. Cuando lanzas un dardo de 24 gramos y golpea la diana, parte de la energía se disipa en una ligera vibración del mástil que dura menos de medio segundo, sin afectar al siguiente lanzamiento.",
+        "Donde más se nota la diferencia es al tirar de los dardos para sacarlos de un sisal nuevo y denso. Para que el trípode no cabecee hacia delante, Karella incluye un puntal trasero extensible que se apoya contra la pared o el rodapié, bloqueando el giro. También ayuda colocar una alfombrilla de goma fina bajo las patas si tienes suelo de tarima o gres pulido."
+      ],
+      "bullets": [
+        "Aprieta firmemente la palomilla del tubo telescópico después de medir los 1,73 m al Bullseye.",
+        "No extiendas las patas al máximo si necesitas acercar la diana a la pared; busca el punto medio estable.",
+        "Sujeta la diana con una mano por el borde exterior al extraer tres dardos muy agrupados."
+      ],
+      "callout": {
+        "label": "Ventaja acústica",
+        "text": "Colgar una diana electrónica en un trípode sobre alfombra reduce drásticamente el ruido grave que viaja por los muros hacia los pisos vecinos."
+      }
+    },
+    {
+      "id": "medicion-exacta-oche-tripode",
+      "heading": "Cómo medir los 2,37 m y 2,44 m cuando usas un trípode",
+      "level": 2,
+      "paragraphs": [
+        "Un error típico al montar un trípode es medir la distancia del oche desde las patas delanteras. Recuerda que el reglamento exige medir desde el plano vertical de la cara frontal de la diana, que queda varios centímetros por delante del eje del mástil.",
+        "Una vez colgada la diana, ajusta la altura del mástil hasta que el centro del Bullseye marque 1,73 metros desde el suelo. Después deja caer una plomada (o una cuerda con un dardo atado) desde la cara frontal de la diana hasta el suelo, marca ese punto con cinta de carrocero y mide 2,37 m para acero o 2,44 m para diana electrónica."
+      ],
+      "bullets": [
+        "Altura oficial del Bullseye: 1,73 m en ambas modalidades.",
+        "Diagonal de verificación desde el centro del Bullseye al oche: 2,93 m en acero y 2,98 m en electrónica.",
+        "Marca en el tubo telescópico con un rotulador blanco la altura exacta para no volver a medir cada vez que lo pliegues."
+      ]
+    },
+    {
+      "id": "montaje-dianas-luz-led",
+      "heading": "Peso máximo, surrounds y sistemas de iluminación LED",
+      "level": 2,
+      "paragraphs": [
+        "La estructura tubular de Karella soporta sin problemas una diana de sisal reglamentaria (~5 kg) más un anillo protector surround de espuma EVA (~1 kg) y un aro LED ligero como el Winmau Polaris o Target Corona Vision, que se sujetan por imanes o presión a la propia diana.",
+        "Sin embargo, si planeas instalar un armario de madera maciza con puertas o un sistema de cámaras pesado tipo Scolia Home 2 con marco completo, es preferible optar por un soporte fijo de pared o un trípode de gama superior reforzado con doble brazo."
+      ],
+      "bullets": [
+        "Carga recomendada óptima: hasta 8–10 kg combinados.",
+        "Los aros LED magnéticos de 360° se acoplan igual que en pared.",
+        "Revisa el apriete de los tornillos tras las primeras diez sesiones de juego."
+      ]
+    },
+    {
+      "id": "cuando-elegir-karella-dartstander",
+      "heading": "Cuándo compensa el Karella Dartständer frente a un soporte de pared",
+      "level": 2,
+      "paragraphs": [
+        "Si puedes taladrar tu pared y tienes un rincón fijo para jugar, un soporte de pared de 10 euros siempre será más barato y rígido que cualquier trípode. El Karella Dartständer brilla en tres escenarios muy concretos: pisos de alquiler donde no puedes perforar azulejos o paredes, viviendas con vecinos sensibles al ruido de impacto, y jugadores que quieren sacar la diana a la terraza o guardarla en el trastero tras jugar.",
+        "Frente al Winmau Xtreme Stand 2, Karella gana por precio y por su placa compatible con dianas electrónicas desde el primer minuto. Solo si juegas exclusivamente en acero con mucha intensidad y buscas la máxima solidez tubular compensa pagar la diferencia por el modelo de Winmau."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el Karella Dartständer",
+    "paragraphs": [
+      "Lo primero es medir el espacio disponible detrás de la línea de tiro. Un trípode abierto necesita entre 75 y 85 centímetros de diámetro en el suelo para apoyar sus tres patas con seguridad, lo que adelanta la cara de la diana unos 35–40 centímetros respecto a la pared si lo colocas centrado. Asegúrate de que en tu pasillo o salón sigues conservando los 2,37 m o 2,44 m libres más el espacio detrás de tu pie de apoyo.",
+      "En segundo lugar, verifica el patrón de anclaje trasero de tu diana si es electrónica. La placa del Karella incluye múltiples ranuras para colgar por tornillos superiores o atornillar directamente, pero en modelos muy antiguos o de carcasas curvadas puede convenir añadir dos arandelas anchas para repartir mejor la presión sobre el plástico de la diana."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Karella Dartständer para una Gran Board 3s?",
+      "answer": "Sí, es uno de los trípodes más utilizados por la comunidad de Gran Board. Su placa superior permite fijar directamente el soporte en U original de Gran Board o atornillar los puntos traseros de la diana sin necesidad de adaptadores caseros."
+    },
+    {
+      "question": "¿Se tambalea mucho al lanzar dardos pesados de 26 gramos?",
+      "answer": "Tiene una mínima vibración natural al ser un trípode portátil, pero no tira los dardos ni impide jugar con normalidad. Si apoyas su brazo estabilizador contra la pared o el zócalo, el movimiento queda reducido al mínimo incluso al arrancar dardos muy clavados."
+    },
+    {
+      "question": "¿Cuánto ocupa una vez plegado para guardarlo?",
+      "answer": "Plegado mide aproximadamente un metro de largo por unos 15 centímetros de ancho, por lo que cabe detrás de una puerta, bajo la cama o dentro de un armario estrecho."
+    },
+    {
+      "question": "¿Incluye protector de pared (surround) o tornillos para la diana?",
+      "answer": "Incluye la placa de montaje y tornillería básica para fijar la diana, pero no incluye la diana ni el anillo protector surround, que se compran por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-iluminar-diana-dardos-casa-sin-sombras",
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "cada-cuanto-rotar-diana-sisal-durar-mas",
+    "como-colgar-y-nivelar-diana-sisal-pared"
+  ]
+}

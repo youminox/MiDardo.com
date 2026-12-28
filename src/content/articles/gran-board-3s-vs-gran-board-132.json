@@ -1,0 +1,255 @@
+{
+  "id": 285,
+  "slug": "gran-board-3s-vs-gran-board-132",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Gran Board 3s vs Gran Board 132: 15.5 Pulgadas vs 2 Agujeros",
+  "metaDescription": "Comparativa clave para jugadores europeos: segmentos grandes estilo asiático/americano en la 3s frente a dobles y triples estrechos de la 132.",
+  "primaryKeyword": "gran board 3s vs gran board 132",
+  "secondaryKeywords": [
+    "gran board 3s vs gran board 132 amazon",
+    "gran board 3s vs gran board 132 opiniones",
+    "Gran Board 3s precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir gran board 3s vs gran board 132 en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gran Board 3s",
+    "Gran Board 132"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Máximo 18 g - 20 g (soft tip)",
+    "tipOrBoardType": "Electrónicas Bluetooth: 15,5\" (3s) vs 13,2\" (132)",
+    "materialOrTungsten": "Segmentos insonorizados + anillo LED + USB-C",
+    "recommendedLevel": "Aficionado serio a jugador de liga",
+    "keyAlert": "La única gran diferencia entre la 3s y la 132 es el tamaño de los segmentos: 5 agujeros en la 3s (estándar online/USA/Asia) frente a 2 agujeros en la 132 (estándar europeo)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1644,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Gran Board 3s y la Gran Board 132 comparten exactamente la misma tecnología Bluetooth, insonorización interna, anillo LED y alimentación USB-C, pero responden a dos reglamentos distintos. La Gran Board 3s usa el tablero americano/asiático de 15,5 pulgadas (dobles y triples anchos de 5 filas de agujeros), ideal para jugar online en igualdad de condiciones con todo el mundo; la Gran Board 132 usa el formato europeo de 13,2 pulgadas (2 agujeros), pensado para entrenar ligas locales de bar en España o Europa.",
+  "comparisonTable": {
+    "caption": "Gran Board 3s vs Gran Board 132 vs Gran Board Dash: diferencias de formato",
+    "headers": [
+      "Especificación",
+      "Gran Board 3s",
+      "Gran Board 132",
+      "Gran Board Dash"
+    ],
+    "rows": [
+      [
+        "Diámetro útil de juego",
+        "15,5 pulgadas (estándar mundial)",
+        "13,2 pulgadas (estándar europeo)",
+        "15,5 pulgadas"
+      ],
+      [
+        "Filas en dobles y triples",
+        "5 filas de agujeros (~15 mm)",
+        "2 filas de agujeros (~8-9 mm)",
+        "5 filas de agujeros"
+      ],
+      [
+        "Insonorización y LED",
+        "Alta + aro LED reactivo",
+        "Alta + aro LED reactivo",
+        "Básica + sin LED"
+      ],
+      [
+        "Alimentación",
+        "USB-C (o pilas AA)",
+        "USB-C (o pilas AA)",
+        "Solo pilas AA"
+      ],
+      [
+        "Precio aproximado",
+        "270 € – 330 € / $270 – $320",
+        "280 € – 340 € / $290 – $340",
+        "115 € – 150 € / $120 – $150"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gran Board 3s",
+      "badge": "Estándar mundial online",
+      "bestFor": "Jugadores de América, Asia y Europa que priorizan competir en igualdad de condiciones en la app GranBoard.",
+      "weightGrams": "2,8 kg aprox. (diana)",
+      "tipOrBoardType": "Electrónica Smart 15,5\" (5 agujeros en triple/doble)",
+      "materialOrTech": "Segmentos silenciosos + matriz con sensor de fallo + USB-C LED",
+      "priceRange": "270 € – 330 € / $270 – $320",
+      "keySpecs": [
+        "Área de puntuación de 15,5 pulgadas idéntica a las máquinas BullShooter y DartsLive",
+        "Anillo LED multicolor sincronizado con los eventos de la partida",
+        "Insonorización interna con espuma acústica para pisos",
+        "Amplia disponibilidad de segmentos y repuestos en todo el mundo"
+      ],
+      "pros": [
+        "Compites en igualdad real con el 90 % de jugadores del servidor GranBoard",
+        "Segmentos más tolerantes para jugar con amigos y familia",
+        "Repuestos muy fáciles de encontrar en Amazon y tiendas especializadas"
+      ],
+      "cons": [
+        "Si juegas ligas españolas de 2 agujeros, el triple aquí parece enorme",
+        "No incluye soporte U-Bracket en todos los packs"
+      ],
+      "analysis": "La Gran Board 3s es la reina indiscutible del catálogo de Gran Darts. Al contar con un área útil de 15,5 pulgadas —el estándar de las máquinas japonesas, coreanas y estadounidenses—, coincide con el tamaño exacto que utiliza la inmensa mayoría de rivales conectados en la app GranBoard. Además, su bullseye dividido (50/25 o 50/50 según modo) y sus triples de cinco filas permiten disfrutar de partidas dinámicas con puntuaciones altas y menos frustración para jugadores ocasionales en casa.",
+      "queryES": "Gran Board 3s diana electronica",
+      "queryUS": "Gran Board 3s bluetooth dartboard"
+    },
+    {
+      "name": "Gran Board 132",
+      "badge": "Formato europeo 2 agujeros",
+      "bestFor": "Jugadores de España y Europa que compiten en dianas de bar estrechas o vienen del sisal.",
+      "weightGrams": "2,8 kg aprox. (diana)",
+      "tipOrBoardType": "Electrónica Smart 13,2\" (2 agujeros en triple/doble)",
+      "materialOrTech": "Segmentos estrechos silenciosos + anillo LED + USB-C",
+      "priceRange": "280 € – 340 € / $290 – $340",
+      "keySpecs": [
+        "Área de juego europea de 13,2 pulgadas con dobles y triples de 2 agujeros",
+        "Misma arquitectura silenciosa, LED y sensor exterior que la 3s",
+        "Compatibilidad total con la aplicación GranBoard online",
+        "Ideal como entrenamiento cruzado para punta de acero"
+      ],
+      "pros": [
+        "Entrena la precisión real que exigen las ligas europeas de máquina estrecha",
+        "Transición muy natural si también juegas en diana de sisal",
+        "Acabado premium idéntico al de la Gran Board 3s"
+      ],
+      "cons": [
+        "En partidas online, muchos rivales en 3s tiran sobre segmentos casi el doble de anchos",
+        "Stock y repuestos de segmentos de 13,2\" algo más limitados fuera de Europa"
+      ],
+      "analysis": "La Gran Board 132 nació específicamente para el mercado europeo, donde marcas como Radikal o Phoenix de bar mantienen los segmentos estrechos de dos filas de agujeros. Por fuera mantiene exactamente el mismo tamaño de carcasa que la 3s —rellenando la diferencia con un anillo exterior negro más ancho—, pero al mirar los triples y dobles ves la exigencia real de las 13,2 pulgadas. Es una herramienta de entrenamiento fantástica para no perder puntería entre semana, aunque debes asumir que jugarás con cierto hándicap frente a rivales online que usan la 3s.",
+      "queryES": "Gran Board 132 diana electronica 2 agujeros",
+      "queryUS": "Gran Board 132 bluetooth dartboard"
+    },
+    {
+      "name": "Gran Board Dash (Alternativa económica 15,5\")",
+      "badge": "Opción básica sin LED",
+      "bestFor": "Quienes quieren probar la app GranBoard con tamaño 15,5\" gastando menos de la mitad.",
+      "weightGrams": "1,8 kg aprox.",
+      "tipOrBoardType": "Electrónica Smart 15,5\" básica",
+      "materialOrTech": "ABS ligero sin espuma acústica ni alimentación USB",
+      "priceRange": "115 € – 150 € / $120 – $150",
+      "keySpecs": [
+        "Mismo tamaño de 15,5 pulgadas que la Gran Board 3s",
+        "Acceso completo a partidas online y modos contra la máquina",
+        "Funciona con 2 pilas AA sin cables",
+        "Peso ligero fácil de transportar"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la 3s y la 132",
+        "Misma aplicación oficial sin cuotas",
+        "Suficiente para juego ocasional"
+      ],
+      "cons": [
+        "Bastante más ruidosa que la 3s y la 132",
+        "Sin aro LED ni sensor automático de dardos fuera"
+      ],
+      "analysis": "Si tras comparar la 3s y la 132 ves que tu presupuesto no llega a los 300 euros, la Gran Board Dash te permite entrar en el ecosistema online por menos de 150 euros manteniendo el formato estándar de 15,5 pulgadas, aunque renunciando al silencio interno y a las luces LED.",
+      "queryES": "Gran Board Dash diana electronica",
+      "queryUS": "Gran Board Dash bluetooth dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-visual-15-5-vs-13-2-pulgadas",
+      "heading": "15,5 pulgadas vs 13,2 pulgadas: la diferencia física real",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las carcasas exteriores de la Gran Board 3s y la Gran Board 132 miden prácticamente lo mismo por fuera, el corazón de juego cambia de escala. En la 3s (15,5 pulgadas), el anillo de los triples y los dobles tiene cinco filas de agujeros y unos 15 milímetros de ancho.",
+        "En la 132 (13,2 pulgadas), los triples y dobles se estrechan a solo dos filas de agujeros (unos 8-9 milímetros), replicando casi al milímetro las dimensiones de una diana de sisal de acero o de las máquinas de bar europeas."
+      ],
+      "bullets": [
+        "En la Gran Board 132 el anillo exterior negro (zona de fallo) es más ancho para compensar el menor diámetro del área puntuable.",
+        "La altura del Bullseye (1,73 m) y la distancia del oche (2,44 m) son idénticas en ambas."
+      ]
+    },
+    {
+      "id": "desventaja-en-partidas-online-granboard",
+      "heading": "Qué pasa al jugar online en la app con una 132 frente a usuarios de 3s",
+      "level": 2,
+      "paragraphs": [
+        "La aplicación GranBoard empareja a todos los usuarios por su media (rating), pero conviene tener presente un detalle importante: la gran mayoría de jugadores en Japón, Estados Unidos y Latinoamérica juegan sobre tableros de 15,5 pulgadas (3s o Dash).",
+        "En partidas globales abiertas, si tú lanzas sobre una 132 de dos agujeros contra alguien que tira sobre los triples anchos de la 3s, tu precisión exigida es mucho mayor. Para compensarlo, existen ligas y torneos específicos dentro de la comunidad europea donde todos juegan en 132, o puedes tomarte el online en la 132 como entrenamiento puro."
+      ],
+      "callout": {
+        "label": "Nota de competición",
+        "text": "Si tu objetivo es subir tu rating en los servidores globales de GranBoard o jugar torneos internacionales de soft tip, la Gran Board 3s es el estándar real."
+      }
+    },
+    {
+      "id": "lo-que-si-comparten-sonido-led-y-matriz",
+      "heading": "Lo que sí comparten al 100 %: silencio, LED, USB-C y app",
+      "level": 2,
+      "paragraphs": [
+        "Fuera del tamaño de los segmentos, ambas dianas son hermanas gemelas. Tanto la 3s como la 132 integran la misma tecnología de amortiguación acústica interna, el mismo aro LED reactivo alimentado por USB-C, el sensor en el anillo exterior para detectar dardos fallados y exactamente la misma conectividad Bluetooth.",
+        "Por tanto, no pagas más por tener mejor app ni mejor sonido en una que en otra: la decisión es puramente geométrica."
+      ]
+    },
+    {
+      "id": "disponibilidad-de-repuestos-y-segmentos",
+      "heading": "Disponibilidad de repuestos y segmentos a medio plazo",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto práctico que suele olvidarse al comprar es el coste y la facilidad de encontrar segmentos nuevos cuando el Triple 20 o el Bullseye acumulen miles de impactos.",
+        "Los recambios de la Gran Board 3s están en stock permanente en Amazon y tiendas de todo el mundo. En el caso de la Gran Board 132, aunque existen segmentos de repuesto oficiales, a veces hay que pedirlos a distribuidores europeos especializados y el stock puede tardar algo más."
+      ],
+      "bullets": [
+        "Usa puntas finas de calidad (como L-Style Lippoint) para evitar atascos en los segmentos estrechos de la 132.",
+        "El soporte de pared U-Bracket es compatible con ambos modelos."
+      ]
+    },
+    {
+      "id": "entrenamiento-cruzado-con-diana-de-sisal",
+      "heading": "Cuál elegir si también juegas punta de acero en diana de sisal",
+      "level": 2,
+      "paragraphs": [
+        "Si alternas la diana electrónica en casa con partidas de punta de acero en el club, la Gran Board 132 resulta mucho más coherente para tu vista. Al mantener triples y dobles de unos 8-9 mm, no malacostumbras el ojo a blancos gigantes y el paso de un tablero a otro se nota mucho menos.",
+        "Además, entrenar habitualmente en 13,2 pulgadas te obliga a cuidar mucho más la agrupación limpia y el ángulo de entrada de cada dardo. Cuando vuelves el fin de semana a una diana de sisal como una Winmau Blade 6, sientes que la ventana del triple 20 y de los dobles de cierre te resulta familiar desde el primer calentamiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir en 30 segundos entre Gran Board 3s y Gran Board 132",
+    "paragraphs": [
+      "Elige la Gran Board 3s si juegas habitualmente online contra rivales de todo el mundo, si en tu zona las máquinas de bar son americanas/asiáticas de 15,5 pulgadas, o si buscas una diana familiar y social donde sea más fácil meter triples y mantener repuestos abundantes en stock.",
+      "Elige la Gran Board 132 si vives en España o Europa y compites en ligas locales de diana estrecha (2 agujeros) o si alternas con punta de acero y quieres que tu diana Bluetooth te exija exactamente la misma puntería fina que el sisal. En calidad constructiva, silencio y luces LED, ambas están al mismo nivel sobresaliente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden poner segmentos de 15,5 pulgadas en una Gran Board 132 o viceversa?",
+      "answer": "No, las carcasas internas, la araña divisoria y la matriz sensora tienen diámetros distintos. Debes elegir el formato que mejor se adapte a tu juego antes de comprar."
+    },
+    {
+      "question": "¿La app GranBoard diferencia si estás jugando con una 3s o una 132?",
+      "answer": "A nivel de puntuación en 501 o Cricket no cambia las reglas, aunque en algunas comunidades europeas los jugadores acuerdan partidas privadas especificando formato 132 para competir en igualdad de condiciones."
+    },
+    {
+      "question": "¿Son igual de silenciosas la Gran Board 3s y la 132?",
+      "answer": "Sí, ambas incorporan el mismo sistema de aislamiento acústico interno y producen un sonido amortiguado muy similar, muy por debajo de la Gran Board Dash."
+    },
+    {
+      "question": "¿Qué peso máximo de dardos soportan sin dañar los segmentos?",
+      "answer": "Gran Darts recomienda utilizar dardos de punta de plástico de hasta 18 gramos (o un máximo absoluto de 20 gramos completos) con puntas suaves de calidad para prolongar la vida de la matriz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "mejores-puntas-repuesto-soft-tip-steel-tip",
+    "puntas-conversoras-2ba-soft-tip-a-acero"
+  ]
+}

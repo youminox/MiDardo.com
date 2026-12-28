@@ -1,0 +1,226 @@
+{
+  "id": 226,
+  "slug": "por-que-rebotan-dardos-bounce-outs-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-sisal-profesionales",
+  "title": "Por Qué Rebotan los Dardos (Bounce-Outs) y Cómo Evitarlo",
+  "metaDescription": "Causas reales de los rebotes en sisal y electrónica: puntas demasiado afiladas, alambres con grapas, desgaste del sector y ángulo de entrada.",
+  "primaryKeyword": "por que rebotan los dardos en la diana solucion",
+  "secondaryKeywords": [
+    "por que rebotan los dardos en la diana solucion guia",
+    "por que rebotan los dardos en la diana solucion dardos",
+    "como mejorar en dianas sisal profesionales"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver por que rebotan los dardos en la diana solucion con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Sharpener",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "20 g – 26 g (acero) / 18 g – 20 g (soft tip)",
+    "tipOrBoardType": "Dianas de sisal y dianas electrónicas",
+    "materialOrTungsten": "Puntas de acero y polímero 2BA",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Una punta afilada como una aguja rebota más contra el alambre y parte las fibras de sisal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1715,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los rebotes en dardos (bounce-outs) se producen por cuatro causas concretas: impacto directo contra alambres gruesos o grapas metálicas, puntas de acero afiladas en exceso o con rebabas, sectores de sisal endurecidos o sin rotar y un ángulo de entrada demasiado plano o inestable. En dianas electrónicas se suman la tensión baja de la matriz y puntas de plástico dobladas. Redondear ligeramente la punta con piedra abrasiva, rotar la diana semanalmente y usar araña de alambre ultrafino sin grapas elimina más del 85% de los rebotes.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de rebotes según el tipo de diana y síntoma",
+    "headers": [
+      "Síntoma en el tiro",
+      "Causa principal",
+      "Solución inmediata",
+      "Prevención a largo plazo"
+    ],
+    "rows": [
+      [
+        "Rebote seco con sonido metálico",
+        "Impacto en alambre redondo o grapa",
+        "Comprobar si la punta tiene muesca",
+        "Cambiar a diana con alambre triangular sin grapas"
+      ],
+      [
+        "El dardo toca el sisal y cae al suelo",
+        "Punta demasiado pulida o afilada en aguja",
+        "Pasar piedra de afilar con punta roma",
+        "Lijar 2 mm laterales de la punta para crear agarre"
+      ],
+      [
+        "Rebote constante en el T20",
+        "Sector saturado y fibras cortadas",
+        "Rotar el anillo numérico y la diana",
+        "Rotar 1 o 2 sectores negros cada semana"
+      ],
+      [
+        "Rebote en diana electrónica",
+        "Punta blanda doblada o matriz sucia",
+        "Sustituir la punta 2BA deformada",
+        "Usar puntas cortas rígidas y revisar tensión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Sharpener",
+      "badge": "Mantenimiento esencial",
+      "bestFor": "Eliminar rebabas y dar forma redondeada (bullet tip) a puntas de acero",
+      "weightGrams": "25 g aprox.",
+      "materialOrTech": "Piedra abrasiva cilíndrica de óxido de aluminio",
+      "tipOrBoardType": "Puntas de acero (Steel Tip)",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Cavidad cónica para redondear la punta sin dejarla tipo aguja",
+        "Grano medio ideal para quitar rebabas tras golpear alambres",
+        "Tamaño de bolsillo para llevar en cualquier funda de dardos",
+        "Compatible con puntas lisas, negras PVD y Swiss Point"
+      ],
+      "pros": [
+        "Precio mínimo y vida útil de varios años",
+        "Corrige al instante el rebote por punta dañada",
+        "Fácil de usar con un giro suave de muñeca"
+      ],
+      "cons": [
+        "Si aprietas demasiado desgastas el recubrimiento negro de la punta",
+        "No sirve para puntas de plástico"
+      ],
+      "analysis": "Muchos jugadores piensan que afilar un dardo consiste en sacarle una punta fina como un alfiler, y ese error dispara los rebotes. Con el Harrows Sharpener se busca exactamente lo contrario: devolver a la punta una forma ligeramente redondeada, similar a la cabeza de un bolígrafo, y eliminar cualquier rebaba microscópica provocada por un choque previo contra el alambre o el suelo. Un par de giros suaves cada dos semanas mantienen la penetración limpia en el sisal sin partir las fibras ni quedarse clavado en el borde del alambre.",
+      "queryES": "Harrows Sharpener afilador dardos piedra",
+      "queryUS": "Harrows Dart Sharpener stone"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana antirrebote",
+      "bestFor": "Reducir drásticamente los bounce-outs por alambre en casa o club",
+      "weightGrams": "5,0 kg aprox.",
+      "materialOrTech": "Sisal de doble densidad y araña ultrafina a 60 grados",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "Alambre de perfil triangular a 60° que desvía la punta hacia el sector",
+        "Construcción 100% libre de grapas en dobles, triples y bull",
+        "Capa exterior de menor compresión para entrada suave del dardo",
+        "Sistema Rota-Lock para nivelación firme sin vibraciones"
+      ],
+      "pros": [
+        "Diferencia abismal frente a dianas baratas de alambre redondo",
+        "Retiene dardos ligeros de 18-20 g sin que resbalen",
+        "Núcleo interno denso que alarga la vida del T20"
+      ],
+      "cons": [
+        "Inversión superior a una diana básica de iniciación",
+        "Requiere rotación periódica para conservar la uniformidad"
+      ],
+      "analysis": "Cuando ya has revisado tus puntas y tu técnica pero sigues sufriendo rebotes cada dos entradas, el problema suele estar colgado en la pared. Las dianas económicas usan alambre redondo sujeto con grapas gruesas; si el dardo toca ese metal, sale despedido hacia atrás. La Winmau Blade 6 Dual Core emplea cuchillas ultrafinas inclinadas a 60 grados sin una sola grapa, de modo que cualquier impacto lateral desliza la punta dentro del segmento válido y su capa externa menos comprimida abraza el acero con firmeza.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alambre-grapas-diana",
+      "heading": "1. El enemigo número uno: alambres redondos y grapas metálicas",
+      "paragraphs": [
+        "En una diana de sisal básica o de pub antiguo, la araña que separa los sectores está fabricada con alambre cilíndrico fijado mediante grapas en forma de U alrededor del Bullseye, los triples y los dobles. Ese conjunto ocupa superficie útil de juego y presenta un plano frontal ancho contra el que la punta choca de lleno.",
+        "Las dianas modernas de competición sustituyen ese sistema por láminas de acero ultrafinas embutidas directamente en el sisal con un ángulo de 60 grados. Al desaparecer las grapas y reducirse el grosor del metal, el dardo que roza el límite de un triple resbala hacia el interior del sector en lugar de salir rebotado al suelo."
+      ],
+      "bullets": [
+        "Comprueba si tu diana tiene grapas visibles en el anillo del 25 y en los triples.",
+        "Revisa que el aro del Bullseye no sobresalga por encima del nivel del sisal.",
+        "Si juegas con dardos pesados de 25 g o más sobre una araña floja, el impacto puede doblar el alambre y generar más rebotes."
+      ],
+      "callout": {
+        "label": "Dato técnico de torneo",
+        "text": "En el reglamento oficial, cualquier dardo que rebota y cae al suelo suma cero puntos, aunque haya tocado brevemente el triple 20 antes de caer."
+      }
+    },
+    {
+      "id": "forma-afilado-punta",
+      "heading": "2. Puntas demasiado afiladas o con rebabas invisibles",
+      "paragraphs": [
+        "Uno de los mitos más extendidos entre jugadores novatos es que cuanto más afilada esté la punta de acero, mejor se clavará. En realidad ocurre lo contrario: una punta fina como una aguja se engancha en el más mínimo poro del alambre y, al clavarse en el sisal, corta las fibras de cáñamo en lugar de separarlas.",
+        "Además, basta un solo golpe fuerte contra una loseta del suelo o contra una grapa para que aparezca una pequeña rebaba en forma de gancho. Esa rebaba arranca mechones de sisal al sacar el dardo y frena la penetración en los lanzamientos siguientes, provocando que el dardo quede colgando y acabe cayendo."
+      ],
+      "bullets": [
+        "Pasa la yema del dedo con suavidad por los últimos 3 mm de la punta para detectar enganches.",
+        "Busca una forma redondeada tipo bala (bullet tip) usando una piedra abrasiva en ángulo.",
+        "Si usas puntas cromadas muy brillantes y el dardo resbala hacia fuera, lija suavemente los primeros 8 mm con lija fina de grano 400."
+      ]
+    },
+    {
+      "id": "desgaste-sector-rotacion",
+      "heading": "3. Sectores saturados y falta de rotación del tablero",
+      "paragraphs": [
+        "El 90% de los tiros en 501 apuntan a la parte superior de la diana, especialmente al triple 20. Con el paso de las semanas, esa zona recibe miles de impactos que rompen la cohesión interna del sisal. Cuando el sector se ablanda demasiado o forma bultos duros de fibra compactada, la punta ya no encuentra presión uniforme que la sujete.",
+        "Rotar la diana es gratuito y multiplica su vida útil. Solo tienes que retirar el aro numérico metálico, girar el tablero dos sectores negros hacia la izquierda o la derecha y volver a colocar el número 20 en la parte superior sobre un sector negro intacto."
+      ],
+      "bullets": [
+        "Rota la diana una vez por semana si juegas más de cinco horas semanales.",
+        "No mojes nunca el sisal con agua o limpiadores; la humedad hincha las fibras y crea zonas duras irreversibles.",
+        "Si la pared vibra o la diana baila al impacto, ajusta los topes traseros o cuñas para absorber la energía del tiro."
+      ]
+    },
+    {
+      "id": "angulo-entrada-rebotes-entre-dardos",
+      "heading": "4. Ángulo de entrada, vuelos y choque entre dardos",
+      "paragraphs": [
+        "No todos los rebotes vienen de la diana. Un lanzamiento con poca velocidad final o una combinación inadecuada de caña y pluma pueden hacer que el dardo entre demasiado plano o cabeceando. Cuando la cola del dardo oscila en el aire, la punta llega sin energía axial suficiente y rebota con facilidad si roza otro dardo ya clavado.",
+        "Los choques en vuelo contra las plumas rígidas de los dardos anteriores también desvían la trayectoria. Si agrupas bien en el T20, el primer dardo clavado con ángulo caído puede tapar parte del segmento y provocar rebotes sobre el segundo o tercer dardo."
+      ],
+      "bullets": [
+        "Prueba plumas estándar No.2 si notas que el dardo entra muy plano o inestable.",
+        "Considera sistemas integrados flexibles o cañas con giro si sufres muchos rebotes por choque de pluma.",
+        "Mantén un seguimiento limpio del brazo tras soltar para que el dardo mantenga inercia hasta el tablero."
+      ]
+    },
+    {
+      "id": "rebotes-diana-electronica",
+      "heading": "5. Por qué rebotan en diana electrónica y cómo corregirlo",
+      "paragraphs": [
+        "En dianas de punta de plástico (soft tip) la física cambia por completo. Aquí el dardo debe entrar en un orificio plástico cónico y empujar la matriz trasera lo justo para registrar el contacto. Si lanzas demasiado fuerte con puntas largas y blandas, la punta se dobla al entrar en el borde del agujero y sale escupida.",
+        "También es frecuente que restos de puntas partidas se queden alojados detrás del segmento o que el tablero esté colgado sin apoyo firme contra la pared, amortiguando el golpe en falso."
+      ],
+      "bullets": [
+        "Elige puntas cortas y rígidas (como Lippoint Short o Fit Point Plus) si tiras con fuerza.",
+        "Endereza o cambia la punta en cuanto veas la más mínima curvatura.",
+        "Comprueba que el peso de tus dardos no supere el límite recomendado por el fabricante de la máquina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me rebotan los dardos nuevos recién comprados?",
+      "answer": "Los dardos nuevos suelen traer puntas cromadas o negras muy pulidas de fábrica con un acabado extremadamente liso. En dianas de sisal densas, esa superficie resbala hacia atrás tras clavarse. Pasar una lija fina de grano 400 o una piedra abrasiva suavemente por los primeros milímetros laterales crea micro-rugosidad y frena esos rebotes desde la primera partida."
+    },
+    {
+      "question": "¿Cómo saber si debo cambiar mi diana por exceso de rebotes?",
+      "answer": "Si ya has rotado todos los sectores negros al 20, tus puntas están redondeadas sin rebabas y aun así los dardos se caen de zonas limpias sin tocar el alambre, el sisal ha perdido su capacidad de compresión. También es momento de renovarla cuando los alambres se han hundido de forma desigual o las grapas sobresalen en los triples."
+    },
+    {
+      "question": "¿Cuentan los puntos si el dardo rebota en una diana electrónica?",
+      "answer": "Sí, en la mayoría de dianas electrónicas y máquinas de competición soft tip, si la punta activa el sensor de la matriz antes de caer al suelo, la máquina registra y valida la puntuación automáticamente. En cambio, en punta de acero sobre diana de sisal, un dardo que cae antes de que el jugador lo retire siempre vale cero puntos."
+    },
+    {
+      "question": "¿Los dardos más pesados rebotan menos?",
+      "answer": "Un dardo de 24 a 26 gramos genera mayor energía cinética que uno de 18 gramos, lo que ayuda a vencer la resistencia inicial del sisal. Sin embargo, si golpea de frente contra un alambre grueso o una grapa, un dardo pesado también saldrá despedido con más fuerza. El peso ayuda en la penetración, pero no compensa una araña mala o una punta dañada."
+    }
+  ],
+  "relatedSlugs": [
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis",
+    "winmau-blade-6-triple-core-analisis",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos"
+  ]
+}

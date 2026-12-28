@@ -1,0 +1,258 @@
+{
+  "id": 227,
+  "slug": "mission-sabre-90-dardos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dardos-punta-acero",
+  "title": "Mission Sabre 90% Tungsteno: Análisis y Relación Calidad-Precio",
+  "metaDescription": "Evaluamos los Mission Sabre: estética negra y plateada, fresado radial definido, cañas Sabre policarbonato-aluminio y comportamiento en vuelo.",
+  "primaryKeyword": "mission sabre 90 dardos analisis",
+  "secondaryKeywords": [
+    "mission sabre 90 dardos analisis amazon",
+    "mission sabre 90 dardos analisis opiniones",
+    "Mission Sabre 90% precio",
+    "comparativa dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir mission sabre 90 dardos analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Mission Sabre 90%",
+    "Target Bolide 01",
+    "Harrows Supergrip 90%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22 g / 24 g / 26 g (Steel Tip)",
+    "tipOrBoardType": "Punta de acero negra fija",
+    "materialOrTungsten": "90% Tungsteno con recubrimiento PVD negro",
+    "recommendedLevel": "Intermedio a avanzado",
+    "keyAlert": "Sus cañas híbridas Sabre suman algo de peso trasero; si vienes de cañas de nailon ligeras notarás el centro de gravedad distinto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "10 min de lectura",
+  "wordCount": 1942,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Mission Sabre 90% Tungsteno ofrecen una de las mejores relaciones calidad-precio de gama media-alta en dardos de punta de acero. Combinan un barril recto equilibrado con recubrimiento PVD negro, fresado radial nítido de agarre medio-alto y las exclusivas cañas híbridas Sabre de policarbonato con aletas de aluminio. Son ideales para jugadores que buscan precisión consistente sin pagar el sobrecoste de una firma de jugador profesional.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Mission Sabre 90% frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "% Tungsteno",
+      "Tipo de agarre",
+      "Sistema de caña / punta",
+      "Perfil de jugador"
+    ],
+    "rows": [
+      [
+        "Mission Sabre 90%",
+        "90%",
+        "Anillado radial + microcortes (Nivel 3.5/5)",
+        "Cañas Sabre híbridas + punta negra fija",
+        "Agarre medio o trasero que busca control firme"
+      ],
+      [
+        "Target Bolide 01",
+        "90%",
+        "Anillado arenado micro-grip (Nivel 3/5)",
+        "Pro Grip nailon + puntas Swiss Point",
+        "Quien prioriza cambiar puntas sin prensa"
+      ],
+      [
+        "Harrows Supergrip 90%",
+        "90%",
+        "Anillado profundo agresivo (Nivel 4.5/5)",
+        "Cañas Supergrip + punta negra clásica",
+        "Manos secas o agarre que exige máxima mordida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mission Sabre 90%",
+      "badge": "Análisis principal",
+      "bestFor": "Jugadores de nivel intermedio y avanzado que buscan barril recto de 90% tungsteno con gran agarre y estética premium",
+      "weightGrams": "22 g, 24 g y 26 g",
+      "materialOrTech": "90% tungsteno mecanizado CNC + PVD negro",
+      "tipOrBoardType": "Punta de acero negra estándar",
+      "priceRange": "48 € – 62 €",
+      "keySpecs": [
+        "Barril recto paralelo con punta ligeramente cónica",
+        "Surcos radiales profundos en dos zonas diferenciadas",
+        "Incluye cañas Mission Sabre híbridas (policarbonato + aluminio)",
+        "Plumas Mission Sabre de 100 micras con acabado mate"
+      ],
+      "pros": [
+        "Excelente equilibrio entre mordida y liberación limpia",
+        "Las cañas Sabre sujetan la pluma con mucha firmeza",
+        "Acabado visual en negro y plata muy cuidado por menos de 60 €"
+      ],
+      "cons": [
+        "Las puntas negras pierden el color con el uso intenso en sisal",
+        "No incorpora sistema de cambio rápido roscado de puntas"
+      ],
+      "analysis": "Al sacar los Mission Sabre 90% de la caja sorprende lo trabajado que está el mecanizado para su rango de precio. El barril presenta una silueta recta muy versátil con una transición suave hacia la punta negra, lo que favorece agrupaciones cerradas en el triple 20 sin que los dardos reboten fácilmente entre sí. Su patrón de fresado radial alterna anillos definidos con pequeñas hendiduras longitudinales en la zona principal, ofreciendo un agarre de nivel 3,5 sobre 5: suficiente para sentir exactamente dónde apoyas los dedos sin llegar a engancharse al soltar. Un punto diferencial son las cañas Sabre incluidas de serie, que combinan cuerpo de policarbonato negro con aletas de aluminio plateado para agarrar la pluma de 100 micras como un tornillo de banco, evitando que salten tras impactos cercanos.",
+      "queryES": "Mission Sabre 90 dardos tungsteno",
+      "queryUS": "Mission Sabre 90% tungsten steel tip darts"
+    },
+    {
+      "name": "Target Bolide 01",
+      "badge": "Alternativa modular",
+      "bestFor": "Jugadores que quieren un barril recto de 90% tungsteno con sistema Swiss Point intercambiable",
+      "weightGrams": "21 g, 23 g y 25 g",
+      "materialOrTech": "90% tungsteno con acabado arenado (sandblasted)",
+      "tipOrBoardType": "Punta de acero Swiss Point intercambiable",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Tecnología Swiss Point para cambiar puntas en segundos con llave",
+        "Agarre anillado radial con textura arenada mate",
+        "Perfil recto clásico de 52 mm aprox.",
+        "Cañas Target Pro Grip y plumas Bolide incluidas"
+      ],
+      "pros": [
+        "Cambias largo o estilo de punta sin prensa hidráulica",
+        "Textura arenada muy agradable si te sudan las manos",
+        "Amplia variedad de pesos impares"
+      ],
+      "cons": [
+        "Ligeramente más caro que el Mission Sabre",
+        "La textura arenada se suaviza tras varios meses de uso"
+      ],
+      "analysis": "Si dudas entre el Mission Sabre y un modelo con mayor modularidad, el Target Bolide 01 es su competidor natural. Comparte el 90% de tungsteno y la geometría recta equilibrada, pero sustituye el recubrimiento PVD negro y el fresado agresivo por un acabado arenado mate más sutil. Su gran ventaja práctica reside en la rosca Swiss Point: si rompes una punta contra un suelo duro o quieres probar puntas estriadas de 30 mm o 35 mm, las cambias en medio minuto. A cambio, el agarre es algo más suave que el del Sabre y su precio suele situarse unos euros por encima.",
+      "queryES": "Target Bolide 01 Swiss Point dardos",
+      "queryUS": "Target Bolide 01 Swiss Point darts"
+    },
+    {
+      "name": "Harrows Supergrip 90%",
+      "badge": "Máximo agarre",
+      "bestFor": "Jugadores con manos muy secas que necesitan anillos profundos de alta tracción",
+      "weightGrams": "21 g a 28 g (amplio rango)",
+      "materialOrTech": "90% tungsteno con anillado profundo y nitruro negro",
+      "tipOrBoardType": "Punta de acero negra fija",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Surcos anillados muy marcados a lo largo de todo el barril",
+        "Gran variedad de pesos desde 21 g hasta 28 g",
+        "Cañas Harrows Supergrip de policarbonato con anillo de bloqueo",
+        "Plumas Marathon de alta resistencia"
+      ],
+      "pros": [
+        "Agarre constante desde la parte delantera hasta la trasera",
+        "Precio muy competitivo para 90% tungsteno",
+        "Fácil de encontrar en casi cualquier peso"
+      ],
+      "cons": [
+        "Puede resultar demasiado áspero si sueltas tarde el dardo",
+        "Estética más clásica y menos refinada que el Mission Sabre"
+      ],
+      "analysis": "El Harrows Supergrip 90% lleva años siendo un referente para quienes sienten que los barriles convencionales se les resbalan entre los dedos. Frente al Mission Sabre, sus anillos son más profundos y cubren prácticamente toda la longitud útil del cilindro, ofreciendo una mordida superior pero también una liberación algo más exigente. Si tienes una suelta limpia y necesitas un anclaje agresivo por menos dinero, el Supergrip cumple con creces; si prefieres un tacto más equilibrado y unas cañas híbridas superiores de serie, el Mission Sabre resulta más completo.",
+      "queryES": "Harrows Supergrip 90 dardos tungsteno",
+      "queryUS": "Harrows Supergrip 90% tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-barril-mecanizado",
+      "heading": "1. Diseño del barril, fresado radial y acabado PVD negro",
+      "paragraphs": [
+        "El corazón de los Mission Sabre 90% es un barril recto de perfil paralelo fabricado con aleación de tungsteno al 90%. Esta densidad permite mantener un diámetro contenido (alrededor de 6,5 mm en 24 g) para meter tres dardos con comodidad dentro de la franja del triple 20 o el triple 19.",
+        "Visualmente combina zonas en negro PVD con anillos plateados mecanizados tras el recubrimiento. Más allá de lo estético, ese contraste actúa como referencia táctil natural: sabes al instante en qué punto exacto del barril estás apoyando el pulgar y el índice sin tener que mirar el dardo antes de cada visita."
+      ],
+      "bullets": [
+        "Diámetro fino ideal para agrupaciones cerradas en 501.",
+        "Nariz cónica progresiva que reduce el impacto frontal contra otros barriles ya clavados.",
+        "Microcortes radiales que aportan tracción sin desgarrar la yema del dedo."
+      ],
+      "callout": {
+        "label": "Consejo de agarre",
+        "text": "La pequeña zona lisa trasera junto al logotipo de Mission sirve como punto de referencia perfecto para quienes sujetan el dardo cerca de la caña."
+      }
+    },
+    {
+      "id": "canas-sabre-comportamiento-vuelo",
+      "heading": "2. Las cañas Sabre híbridas y su efecto en el vuelo",
+      "paragraphs": [
+        "Uno de los elementos más comentados de este modelo son sus cañas Mission Sabre. En lugar del clásico plástico completo o el aluminio rígido que se dobla al primer rebote, utilizan un cuerpo de policarbonato transparente o negro rematado con unas mordazas superiores de aluminio anodizado.",
+        "En la práctica, esta construcción mixta evita que las plumas se suelten tras un impacto trasero, pero también añade aproximadamente medio gramo extra en la parte posterior respecto a una caña de nailon corta convencional. Esto hace que el dardo vuele con una trayectoria muy estable y ligeramente inclinada hacia arriba."
+      ],
+      "bullets": [
+        "Sujeción mecánica de la pluma superior a la de la mayoría de cañas de nailon.",
+        "Si prefieres que el dardo caiga con la cola más baja, puedes probar plumas algo más pequeñas (No.6).",
+        "Las mordazas de aluminio resisten bien los roces, aunque conviene llevar repuestos si juegas en suelo duro."
+      ]
+    },
+    {
+      "id": "peso-recomendado-22-24-26",
+      "heading": "3. Qué peso elegir: 22 g, 24 g o 26 g según tu lanzamiento",
+      "paragraphs": [
+        "Mission comercializa los Sabre 90% en los tres pesos más populares de punta de acero. La versión de 22 gramos resulta ágil y rápida para jugadores con brazo veloz o que vienen de jugar bastante en diana electrónica de 18-20 gramos.",
+        "El modelo de 24 gramos es el punto dulce universal: perdona pequeñas imprecisiones al soltar y mantiene un diámetro muy fino. Por su parte, los 26 gramos están pensados para lanzamientos más pausados o parabólicos donde el propio peso del barril ayuda a clavar el dardo con firmeza en el sisal."
+      ],
+      "bullets": [
+        "22 g: ideal para transiciones desde soft tip y sueltas rápidas.",
+        "24 g: el equilibrio estándar recomendado para la mayoría de jugadores.",
+        "26 g: recomendado si notas que tus dardos actuales cabecear o caen demasiado planos."
+      ]
+    },
+    {
+      "id": "durabilidad-mantenimiento-pvd",
+      "heading": "4. Durabilidad del recubrimiento negro y puntas de serie",
+      "paragraphs": [
+        "Como ocurre con cualquier barril recubierto en PVD negro, el uso continuado provoca pequeñas marcas de desgaste en los bordes de los anillos donde chocan los dardos al agrupar. En el Mission Sabre, los surcos profundos protegen bastante el color interior, de modo que el barril envejece con dignidad y mantiene su agarre intacto.",
+        "Las puntas de acero negras de serie tienen buena retención inicial en dianas de sisal nuevas, aunque tras unas semanas de juego perderán el tinte negro en la zona de entrada. Pasar una piedra abrasiva para quitar rebabas y mantener la punta ligeramente roma evitará rebotes innecesarios."
+      ],
+      "bullets": [
+        "Limpia el polvo de sisal o cera acumulada en los surcos con un cepillo de dientes seco.",
+        "Usa una funda rígida para que las aletas de aluminio de las cañas no se golpeen en la mochila."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "5. Veredicto: para quién merece la pena comprar los Mission Sabre",
+      "paragraphs": [
+        "En un mercado lleno de dardos firmados por jugadores profesionales que superan los 80 o 100 euros, los Mission Sabre 90% demuestran que no hace falta pagar royalties para tener un barril de competición. Por alrededor de 50-55 euros obtienes tungsteno de alta pureza, un mecanizado preciso y accesorios utilizables desde el minuto uno.",
+        "Solo deberías descartarlos si buscas específicamente un barril en forma de torpedo o bomba (con el centro de gravedad muy adelantado) o si dependes del sistema Swiss Point para cambiar puntas en mitad de un partido."
+      ],
+      "bullets": [
+        "Compra obligada si buscas tu primer juego serio de 90% tungsteno.",
+        "Excelente opción para jugadores de agarre medio o trasero que quieren referencias táctiles claras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tus Mission Sabre 90% en Amazon",
+    "paragraphs": [
+      "Antes de añadir los Mission Sabre 90% al carrito, verifica dos detalles clave en la ficha del producto: primero, que estás seleccionando la versión de punta de acero (Steel Tip) y no la variante Soft Tip si juegas en diana de sisal; segundo, comprueba el gramaje exacto (22 g, 24 g o 26 g) en el selector de talla. Si es tu primer salto desde dardos de latón o de 80% tungsteno, la versión de 24 gramos suele ofrecer la adaptación más rápida sin sacrificar grosor del barril.",
+      "Es recomendable incluir en el mismo pedido un juego extra de cañas Mission Sabre de repuesto (en longitud Short o Medium según tu estilo) y un paquete de plumas de 100 micras, además de una piedra de afilar básica. De este modo, si rompes una pluma o golpeas el suelo en tus primeras sesiones de prueba, tendrás recambios idénticos para no alterar el equilibrio del dardo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El peso anunciado de 22g, 24g o 26g incluye la caña y la pluma?",
+      "answer": "No. En dardos de punta de acero profesionales, el gramaje oficial indicado por Mission corresponde exclusivamente al peso del barril con su punta de acero prensada. Al montar la caña Sabre híbrida y la pluma de 100 micras, el peso total en orden de vuelo aumenta entre 1,8 y 2,2 gramos adicionales."
+    },
+    {
+      "question": "¿Son compatibles las cañas Sabre con otras marcas de plumas?",
+      "answer": "Sí, completamente. Aunque vienen con plumas Mission de serie, la ranura superior de aluminio de la caña Sabre admite cualquier pluma estándar de 75, 100 o 150 micras de marcas como Target, Winmau o Harrows, ya sea en forma No.2, No.6 o Kite. No son compatibles con sistemas integrados moldeados como K-Flex o Condor."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Mission Sabre y el Mission Kuro o Nightfall?",
+      "answer": "Todos comparten la calidad de mecanizado de Mission al 90% o 95% de tungsteno, pero el Sabre destaca por su combinación de anillos radiales negros y plateados con agarre equilibrado de nivel medio-alto y las cañas híbridas Sabre incluidas, mientras que otros modelos de la marca apuestan por agarres más agresivos tipo shark o acabados completamente oscuros."
+    },
+    {
+      "question": "¿Se puede cambiar la punta de acero de los Mission Sabre?",
+      "answer": "Sí, pero al tratarse de puntas prensadas tradicionales y no de sistema roscado, necesitarás una prensa extractora (repointing tool) para sacar la punta original e insertar una nueva de mayor longitud o con estrías. Si no tienes prensa, cualquier tienda especializada suele realizar el cambio por un coste muy bajo."
+    }
+  ],
+  "relatedSlugs": [
+    "target-luke-littler-gen-1-dardos-analisis",
+    "winmau-mvg-exact-dardos-analisis",
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche"
+  ]
+}

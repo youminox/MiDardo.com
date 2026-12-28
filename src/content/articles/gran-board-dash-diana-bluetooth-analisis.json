@@ -1,0 +1,262 @@
+{
+  "id": 149,
+  "slug": "gran-board-dash-diana-bluetooth-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Gran Board Dash: Análisis de la Smartboard Económica",
+  "metaDescription": "¿Merece la pena la Gran Board Dash frente a la 3s? Evaluamos ruido, durabilidad de segmentos, alimentación a pilas y juego online.",
+  "primaryKeyword": "gran board dash analisis opiniones",
+  "secondaryKeywords": [
+    "gran board dash analisis opiniones amazon",
+    "gran board dash analisis opiniones opiniones",
+    "Gran Board Dash precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir gran board dash analisis opiniones en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gran Board Dash",
+    "Gran Board 3s",
+    "Viper 777"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "2,2 kg aprox. (muy ligera)",
+    "tipOrBoardType": "Diana electrónica Bluetooth (15,5\" oficial soft tip)",
+    "materialOrTungsten": "Plástico ABS con conectividad Bluetooth 4.0",
+    "recommendedLevel": "Principiante y jugador online casual",
+    "keyAlert": "Funciona únicamente con 2 pilas AA (sin toma USB de corriente) y no incluye anillo LED iluminado como la Gran Board 3s."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1817,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Gran Board Dash es la puerta de entrada más económica al ecosistema online de Gran Board, permitiéndote jugar partidas 501 y Cricket por Bluetooth contra rivales de todo el mundo desde la app móvil sin cables ni pantallas integradas. Frente a su hermana mayor, la Gran Board 3s, recorta en insonorización interna, iluminación LED y alimentación USB (funciona solo con 2 pilas AA), además de tener segmentos algo menos robustos para uso diario intensivo. Es ideal para jugadores ocasionales o primer contacto con el juego online por menos de la mitad de precio.",
+  "comparisonTable": {
+    "caption": "Gran Board Dash vs Gran Board 3s y Viper 777: diferencias clave",
+    "headers": [
+      "Modelo",
+      "Conectividad App Online",
+      "Iluminación LED",
+      "Alimentación",
+      "Nivel de ruido",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Gran Board Dash",
+        "Sí (Bluetooth Gran Board App)",
+        "No incluye LEDs",
+        "2 pilas AA (sin USB)",
+        "Medio-alto (plástico hueco)",
+        "115 € – 145 €"
+      ],
+      [
+        "Gran Board 3s",
+        "Sí (Bluetooth Gran Board App)",
+        "Aro LED RGB interactivo",
+        "USB-C / Micro-USB o pilas",
+        "Bajo (espuma insonorizante interna)",
+        "260 € – 310 €"
+      ],
+      [
+        "Viper 777",
+        "No (marcador LCD integrado)",
+        "No incluye LEDs",
+        "Adaptador AC o 4 pilas AA",
+        "Medio-alto",
+        "90 € – 120 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gran Board Dash",
+      "badge": "Acceso económico online",
+      "bestFor": "Probar el ecosistema online Gran Board en casa sin invertir casi 300 euros",
+      "weightGrams": "2,2 kg aprox.",
+      "materialOrTech": "Segmentos soft tip de 15,5 pulgadas + módulo Bluetooth 4.0",
+      "tipOrBoardType": "Smartboard electrónica sin pantalla",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Tamaño reglamentario de 15,5 pulgadas (estándar japonés/americano)",
+        "Conexión directa por Bluetooth a iOS, Android y tablets",
+        "Acceso completo a la comunidad online Gran Board (501, Cricket, Animal Battle)",
+        "Incluye juego básico de 6 dardos de punta blanda y plantilla de montaje"
+      ],
+      "pros": [
+        "Da acceso a la mejor app online de soft tip por menos de la mitad que la 3s",
+        "Muy ligera y fácil de colgar con tres tornillos en cualquier pared",
+        "Sin cables colgando gracias a su funcionamiento con 2 pilas AA",
+        "Detección fiable del fallo exterior gracias al anillo sensor perimetral"
+      ],
+      "cons": [
+        "Más ruidosa al impacto que la Gran Board 3s por carecer de espuma interna",
+        "Sin LEDs en el aro exterior ni conexión por cable USB",
+        "Segmentos más finos que se marcan o rompen antes con dardos pesados (>19 g)"
+      ],
+      "analysis": "La Gran Board Dash cumple una misión muy concreta: democratizar el juego online en diana electrónica. Al eliminar la pantalla LCD de las dianas tradicionales y aprovechar la pantalla de tu móvil o tablet (que incluso puedes duplicar en el televisor del salón), ofrece gráficos modernos, estadísticas detalladas, ranking mundial y videollamada integrada durante las partidas. Eso sí, su carcasa ligera de plástico hueco resuena más que la 3s y está pensada para dardos ligeros de 16 a 18 gramos, no para lanzamientos bruscos con barriles de 20 gramos.",
+      "queryES": "Gran Board Dash diana bluetooth",
+      "queryUS": "Gran Board Dash Bluetooth Dartboard"
+    },
+    {
+      "name": "Gran Board 3s",
+      "badge": "Salto de calidad recomendado",
+      "bestFor": "Jugadores diarios, pisos con vecinos y quienes quieren silencio, LEDs y durabilidad",
+      "weightGrams": "4,5 kg aprox.",
+      "materialOrTech": "Carcasa reforzada con espuma acústica interna y aro LED RGB",
+      "tipOrBoardType": "Smartboard electrónica profesional",
+      "priceRange": "260 € – 310 €",
+      "keySpecs": [
+        "Espuma fonoabsorbente interna que reduce drásticamente el golpe seco",
+        "Aro LED multicolor que reacciona a triples, cierres y turnos",
+        "Alimentación por cable USB para olvidarse de pilas",
+        "Segmentos de alta durabilidad fáciles de sustituir"
+      ],
+      "pros": [
+        "Mucho más silenciosa para jugar por la noche en pisos",
+        "Experiencia visual espectacular con efectos LED sincronizados con la app",
+        "Mayor peso y rigidez que evita vibraciones en la pared"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Gran Board Dash",
+        "Requiere toma de corriente cercana si quieres usar los LEDs al máximo"
+      ],
+      "analysis": "Siempre que analizamos la Gran Board Dash surge la misma pregunta: merece la pena ahorrar para la Gran Board 3s. Si vas a jugar más de tres días por semana o vives en un piso con vecinos pegados a la pared, la respuesta es sí: la 3s pesa el doble, amortigua mucho mejor el sonido de cada impacto y ofrece repuestos de segmentos mucho más robustos.",
+      "queryES": "Gran Board 3s diana electronica bluetooth",
+      "queryUS": "Gran Board 3s Bluetooth Dartboard"
+    },
+    {
+      "name": "Viper 777",
+      "badge": "Alternativa sin móvil",
+      "bestFor": "Quienes prefieren marcador LCD integrado en la propia diana sin depender de app",
+      "weightGrams": "3,0 kg aprox.",
+      "materialOrTech": "Diana electrónica clásica con 43 juegos y pantalla retroiluminada",
+      "tipOrBoardType": "Diana electrónica tradicional (15,5\")",
+      "priceRange": "90 € – 120 €",
+      "keySpecs": [
+        "43 juegos y más de 300 opciones con soporte hasta 8 jugadores",
+        "Pantalla LCD amplia legible desde el oche",
+        "Anillo exterior amplio para recoger dardos desviados",
+        "Funciona con adaptador de corriente o pilas"
+      ],
+      "pros": [
+        "No necesitas móvil ni tablet ni conexión Bluetooth para echar una partida",
+        "Muy práctica para reuniones familiares rápidas",
+        "Precio contenido por debajo de la Dash"
+      ],
+      "cons": [
+        "Sin juego online ni estadísticas avanzadas en la nube",
+        "Sonidos electrónicos clásicos más básicos"
+      ],
+      "analysis": "Si no te interesa competir online contra otros usuarios y solo buscas una diana electrónica fiable de 15,5 pulgadas para encender y tirar en treinta segundos sin emparejar el teléfono, la Viper 777 es una alternativa directa más barata que la Gran Board Dash.",
+      "queryES": "Viper 777 diana electronica",
+      "queryUS": "Viper 777 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-app-gran-board",
+      "heading": "Cómo funciona la app de Gran Board sin pantalla en la diana",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar la Gran Board Dash de la caja sorprende lo limpia que es: no tiene botones, ni altavoces ni display numérico. Todo el cerebro gráfico vive en la aplicación oficial GranBoard (gratuita en App Store y Google Play), que se enlaza en dos segundos por Bluetooth de bajo consumo.",
+        "Cada vez que lanzas un dardo, la diana envía la señal del segmento golpeado al teléfono o tablet. La app reproduce los efectos de sonido, calcula tus medias de 3 dardos (PPD y MPR en Cricket), registra tus victorias y activa la cámara frontal de tu dispositivo si juegas partidas online con vídeo frente a rivales reales."
+      ],
+      "bullets": [
+        "Puedes duplicar la pantalla del móvil o tablet en tu televisor mediante Chromecast, Apple TV o cable HDMI.",
+        "Incluye modos individuales contra máquina (Animal Battle) con dificultad progresiva."
+      ]
+    },
+    {
+      "id": "ruido-y-durabilidad-segmentos",
+      "heading": "Ruido al impacto y durabilidad de los segmentos en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde se nota el recorte de precio frente a la Gran Board 3s. La Dash tiene una carcasa ligera de plástico ABS sin capa interna de espuma fonoabsorbente, por lo que cada dardo produce un chasquido seco y hueco bastante sonoro, similar al de otras dianas electrónicas de 100 euros.",
+        "En cuanto a los segmentos, aguantan bien partidas ocasionales con dardos estándar de 16 a 18 gramos, pero no están pensados para castigo diario intenso con dardos de 20 gramos ni para lanzamientos muy agresivos. Si partes una punta dentro de un agujero, usa siempre un extractor calibrado para no deformar el plástico."
+      ],
+      "callout": {
+        "label": "Consejo acústico",
+        "text": "Si vives en un piso, coloca una plancha de goma EVA o corcho de 1 cm detrás de la Gran Board Dash antes de colgarla para reducir la transmisión de vibraciones a la pared."
+      }
+    },
+    {
+      "id": "alimentacion-pilas-aa-autonomia",
+      "heading": "Alimentación a pilas AA: ventajas y limitaciones frente al USB",
+      "level": 2,
+      "paragraphs": [
+        "La Gran Board Dash funciona exclusivamente con 2 pilas AA situadas en la parte trasera. La parte positiva es que puedes colgarla en cualquier pared de casa sin tener un enchufe cerca ni ver cables colgando por debajo del tablero.",
+        "Como no tiene luces LED alrededor del aro, el consumo del módulo Bluetooth es muy bajo y un par de pilas alcalinas o recargables de buena calidad duran decenas de horas de juego. Aun así, conviene tener pilas de repuesto en casa para no quedarte desconectado a mitad de una partida online."
+      ],
+      "bullets": [
+        "Usa pilas recargables NiMH de calidad (como Eneloop) para olvidarte de comprar pilas.",
+        "Recuerda apagar el interruptor lateral al terminar cada sesión."
+      ]
+    },
+    {
+      "id": "diferencia-tamaño-15-5-vs-13-5",
+      "heading": "Tamaño de diana (15,5 pulgadas): compatible con ligas americanas y japonesas",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que Gran Board utiliza el formato estándar de 15,5 pulgadas (el tamaño grande de doble y triple de dos filas de agujeros habitual en América y Asia, como en la liga Dartslive o Phoenix), y no el formato europeo estrecho de 13,5 pulgadas que se ve en algunas máquinas de bar en España.",
+        "Para entrenar en casa o jugar online en la app esto es una ventaja enorme, porque te da segmentos cómodos y sigue las medidas oficiales internacionales de soft tip (centro a 1,73 m y oche a 2,44 m)."
+      ],
+      "bullets": [
+        "Los dardos incluidos en la caja son muy ligeros de latón; conviene cambiarlos pronto por un juego de 18 g de tungsteno soft tip.",
+        "El sensor de botón exterior permite cambiar de jugador sin acercarse a la tablet, o bien activar el cambio automático tras tres dardos."
+      ]
+    },
+    {
+      "id": "cuando-elegir-dash-y-cuando-3s",
+      "heading": "Veredicto honesto: cuándo comprar la Dash y cuándo esperar por la 3s",
+      "level": 2,
+      "paragraphs": [
+        "La Gran Board Dash es una compra fantástica si juegas un par de tardes a la semana, quieres probar la experiencia de competir online desde casa con amigos o familiares y tu presupuesto tope ronda los 130 euros.",
+        "En cambio, si ya sabes que vas a jugar todos los días, quieres un nivel de ruido contenido para tirar de noche sin molestar a vecinos y te atrae la iluminación LED interactiva, merece la pena estirar el presupuesto hasta la Gran Board 3s para no tener que actualizar de diana al cabo de un año."
+      ],
+      "bullets": [
+        "Compra la Dash si buscas el mejor acceso barato al juego online con pilas.",
+        "Compra la 3s si buscas silencio, iluminación LED y uso intensivo diario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar la Gran Board Dash en Amazon",
+    "paragraphs": [
+      "Antes de cerrar la compra, comprueba que estás eligiendo la versión oficial más reciente (Gran Board Dash Green o Blue Edition) y ten presente que necesitarás una tablet o teléfono móvil con Bluetooth 4.0 o superior para poder jugar, ya que la diana no funciona de forma autónoma sin la aplicación. También es recomendable pedir al mismo tiempo un paquete de 100 puntas blandas de calidad (como L-Style Lippoint) y un extractor de puntas rotas, ya que los segmentos nuevos vienen ajustados y las puntas baratas incluidas en el pack se doblan enseguida.",
+      "Por último, revisa el peso de tus dardos de soft tip: para alargar la vida útil de los sensores y del plástico de la Gran Board Dash, mantente en un máximo de 18 gramos de peso de barril (unos 19,5-20 gramos montado completo). Si ya tienes dardos de 20 gramos de acero convertidos o soft tip muy pesados, mejor da el salto directo a la Gran Board 3s o a una diana de sisal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito suscripción mensual de pago para jugar online con la Gran Board Dash?",
+      "answer": "No. El acceso al juego local, los modos contra la máquina y las partidas online estándar contra otros jugadores de la comunidad Gran Board son gratuitos dentro de la aplicación oficial. Solo existen elementos cosméticos opcionales de pago."
+    },
+    {
+      "question": "¿Se puede jugar en una Smart TV directamente sin móvil?",
+      "answer": "La app GranBoard está diseñada para iOS y Android (móviles y tablets). Para verlo en grande en el televisor, conectas la diana al móvil o tablet por Bluetooth y duplicas la pantalla hacia la tele por Chromecast, AirPlay o cable."
+    },
+    {
+      "question": "¿Cuánto duran los segmentos de la Gran Board Dash y hay repuestos?",
+      "answer": "Con un uso moderado de 2 o 3 sesiones semanales y dardos de hasta 18 gramos, los segmentos duran entre uno y dos años sin problemas. Existen kits de segmentos y matrices de repuesto en tiendas especializadas, aunque son algo más escasos que los de la 3s."
+    },
+    {
+      "question": "¿Puedo usar dardos de punta de acero en la Gran Board Dash?",
+      "answer": "Nunca. Los dardos de punta de acero destrozan al instante los segmentos de plástico y perforan la membrana electrónica interior. Solo debes usar dardos con puntas blandas de plástico 2BA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que"
+  ]
+}

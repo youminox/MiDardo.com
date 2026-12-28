@@ -1,0 +1,227 @@
+{
+  "id": 70,
+  "slug": "como-cerrar-101-a-130-puntos-rutas-t19-t18",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Cerrar entre 101 y 130 Puntos: Cuándo Ir al T19 o T18",
+  "metaDescription": "Por qué los profesionales atacan el 19 en 121 o el 18 en 104 para garantizar un tiro al doble incluso si clavan el número simple.",
+  "primaryKeyword": "como cerrar de 101 a 130 en dardos",
+  "secondaryKeywords": [
+    "como cerrar de 101 a 130 en dardos guia",
+    "como cerrar de 101 a 130 en dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como cerrar de 101 a 130 en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau MvG Exact",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 24g",
+    "tipOrBoardType": "Punta de acero o electrónica (501)",
+    "materialOrTungsten": "85% - 90% tungsteno",
+    "recommendedLevel": "Principiante avanzado a competición",
+    "keyAlert": "En la franja 101–110, tirar al 20 por costumbre te quita opciones de doble cuando metes simple; el 19 y el 18 son tus mejores aliados."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1427,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cerrar entre 101 y 130 puntos con eficacia consiste en elegir el primer sector de triple que, incluso si fallas hacia el número simple, te deje una puntuación de dos dardos o al menos un tiro directo al Bullseye. Por eso en 104 los profesionales atacan el T18 (si das 18 simple quedan 86, cerrable en dos dardos con T18 + D16), y en 121 o 107 eligen el T19 en lugar del T20 por pura probabilidad de supervivencia.",
+  "comparisonTable": {
+    "caption": "Rutas inteligentes de 101 a 130 atacando T19, T18 o T17",
+    "headers": [
+      "Resto",
+      "Primer objetivo óptimo",
+      "Si aciertas el triple",
+      "Si metes simple (Plan B)",
+      "Por qué funciona"
+    ],
+    "rows": [
+      [
+        "121",
+        "T17 (51) o T20",
+        "Quedan 70 (T18-D8) o 61",
+        "Con 17 quedan 104 (T18-Bull)",
+        "Sigues con opción de cierre en el turno"
+      ],
+      [
+        "110",
+        "T20 (60)",
+        "Quedan 50 (Bull)",
+        "Con 20 quedan 90 (T18-D18)",
+        "Dos caminos hacia cierre directo"
+      ],
+      [
+        "107",
+        "T19 (57)",
+        "Quedan 50 (Bull)",
+        "Con 19 quedan 88 (T20-D14)",
+        "Con 20 simple en 107 quedarías en 87"
+      ],
+      [
+        "104",
+        "T18 (54)",
+        "Quedan 50 (Bull)",
+        "Con 18 quedan 86 (T18-D16)",
+        "Si vas a 20 y metes simple quedas en 84"
+      ],
+      [
+        "101",
+        "T17 (51) o T20",
+        "Quedan 50 (Bull) o 41",
+        "Con 17 quedan 84 (T20-D12)",
+        "Con 20 simple quedas en 81 (T19-D12)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau MvG Exact",
+      "badge": "Precisión en cambios",
+      "bestFor": "Cambiar rápido entre T20, T19 y T18 con un barril de suelta limpia.",
+      "weightGrams": "21.5g, 23g, 24g",
+      "tipOrBoardType": "Punta de acero negra",
+      "materialOrTech": "90% tungsteno con acabado fino",
+      "priceRange": "75 € - 90 € / $80 - $95",
+      "keySpecs": [
+        "Perfil recto muy fino de 6,25 mm (21,5 g)",
+        "Agarre suave de salida instantánea",
+        "Tolerancia de peso ±0,05 g",
+        "Acabado mate de alta durabilidad"
+      ],
+      "pros": [
+        "Cero enganches al cambiar de altura entre el 20 superior y el 19 inferior",
+        "Agrupación muy cerrada en triples bajos",
+        "Equilibrio neutro muy rápido de corregir"
+      ],
+      "cons": [
+        "Demasiado liso para jugadores que necesitan ranuras profundas",
+        "Precio de gama signature"
+      ],
+      "analysis": "En cierres entre 101 y 130 tienes que moverte constantemente entre el cuadrante superior (T20/T18) y el inferior (T19/T17). Los Winmau MvG Exact destacan justo en esas transiciones porque su agarre sutil permite soltar el dardo con limpieza absoluta sin arrastrar la trayectoria al cambiar de ángulo de muñeca.",
+      "queryES": "Winmau MvG Exact 90 tungsteno dardos",
+      "queryUS": "Winmau MvG Exact 90 tungsten darts"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Doble densidad",
+      "bestFor": "Retener tiros hacia los triples inferiores T19 y T17 sin rebotes.",
+      "weightGrams": "4.9 kg aprox.",
+      "tipOrBoardType": "Diana profesional de sisal",
+      "materialOrTech": "Sisal doble núcleo y alambre Density Control",
+      "priceRange": "75 € - 92 € / $85 - $105",
+      "keySpecs": [
+        "Primera capa blanda que atrapa dardos ligeros",
+        "Alambre ultrafino angulado anti-rebotes",
+        "Anillo numérico limpio y fácil de girar",
+        "Montaje estable Rota-Lock"
+      ],
+      "pros": [
+        "Muy tolerante en los sectores inferiores cuando tiras rápido",
+        "Sisal de alta recuperación tras miles de lanzamientos",
+        "Calidad de torneo a precio contenido"
+      ],
+      "cons": [
+        "Números blancos mate más propensos a ensuciarse",
+        "No incluye protector surround"
+      ],
+      "analysis": "Muchos jugadores amateur notan más rebotes en el T19 que en el T20 porque suelen entrar con un ángulo más plano abajo. La capa exterior menos comprimida de la Winmau Blade 6 Dual Core facilita que la punta muerda el sisal al instante y evita caídas dolorosas cuando estás preparando un cierre clave.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-de-empezar-siempre-por-el-20",
+      "level": 2,
+      "heading": "El error de empezar siempre por el 20 entre 101 y 110",
+      "paragraphs": [
+        "Cuando un jugador principiante ve 104, 107 o 108 en el marcador, su instinto automático le lleva a apuntar al Triple 20 porque es el número que más entrena. Si clava el T20, genial: queda en 44, 47 o 48. Pero la estadística real dice que incluso los profesionales fallan el primer triple la mayoría de las veces y meten un simple.",
+        "Ahí es donde se nota la diferencia táctica. En 107, por ejemplo, si tiras al 20 y metes 20 simple, quedas en 87, un número incómodo que te obliga a meter T17 + D18. En cambio, si empiezas en el 19 y metes 19 simple, quedas en 88 (T20 + D14 o T16 + D20), ¡y además si metes el T19 quedas directamente en 50 (Bullseye)!"
+      ],
+      "callout": {
+        "label": "Regla de supervivencia",
+        "text": "Entre 101 y 110, pregúntate siempre qué pasa si metes el número simple con el primer dardo. Si el simple te deja por encima de 85 con opciones de doble limpio, estás en el sector correcto."
+      }
+    },
+    {
+      "id": "por-que-el-t18-manda-en-104-y-108",
+      "level": 2,
+      "heading": "Por qué el Triple 18 manda en 104 y el T19 en 109",
+      "paragraphs": [
+        "El número 104 es el ejemplo de libro del ajedrez en los dardos. Al tirar a T18 tienes dos premios inmediatos: si clavas el triple (54) bajas directo a 50 (Bullseye) para ganar la partida con dos dardos; si solo metes el 18 simple, bajas a 86 y te quedas en el mismo sector para tirar T18 + D16.",
+        "Fíjate en la comodidad física de esa jugada: no tienes que mover la vista ni cambiar la altura del brazo si fallaste el primer triple. Sigues apuntando exactamente al mismo 18 con el segundo dardo."
+      ],
+      "bullets": [
+        "104: T18 (54) -> Bull (50) | Si 18 simple -> quedan 86 (T18 - D16).",
+        "108: T20 (60) -> 48 (16-D16) | Si 20 simple -> quedan 88 (T20 - D14) o T19 (57) -> 51 (19-D16).",
+        "109: T20 (60) -> 49 (17-D16) o T19 (57) -> 52 (20-D16); con 19 simple quedan 90 (T18-D18)."
+      ]
+    },
+    {
+      "id": "franja-111-a-120-dos-dardos-o-tres",
+      "level": 2,
+      "heading": "Franja de 111 a 120: cómo evitar los restos imposibles",
+      "paragraphs": [
+        "A partir de 111 puntos, si metes un número simple con el primer dardo sigues teniendo que hacer un triple en el segundo dardo para llegar al doble, o directamente preparar el turno siguiente. En 111, 114, 117 y 120, la ruta clásica empieza por T20 o T19 porque un triple te deja automáticamente un doble o una combinación sencilla de un simple y un doble (51, 54, 57, 60).",
+        "Un caso especial es el 115: muchos jugadores tiran a T19 (57) para dejar 58 (18 + D20), o bien a T20 (60) para dejar 55 (15 + D20). Ambas son excelentes; elige el triple donde tengas mejor porcentaje ese día."
+      ]
+    },
+    {
+      "id": "franja-121-a-130-el-salto-mental",
+      "level": 2,
+      "heading": "Franja de 121 a 130: por qué 121 y 125 cambian la lógica",
+      "paragraphs": [
+        "Entre 121 y 130 entramos en cierres puros de tres dardos, pero con matices importantes. En 121, empezar por T17 te deja 70 (T18-D8 o 18-Bull) si aciertas el triple, y te deja 104 (T18-Bull) si das 17 simple, manteniendo vivo el cierre incluso tras fallar el primer dardo. Lo mismo ocurre en 125 si empiezas por el 25 (Bull verde): si das 25 quedan 100 (T20-D20); si das 50 quedan 75 (T17-D12).",
+        "En cambio, de 126 a 130 el primer dardo suele volver al T19 o T20 (por ejemplo, 129 es T19 - T16 - D12, y 127 es T20 - T17 - D8)."
+      ],
+      "callout": {
+        "label": "Truco para 125",
+        "text": "Tirar el primer dardo al Bullseye en 125 es jugada maestra: tanto el 25 como el 50 te dejan cierre directo de dos dardos."
+      }
+    },
+    {
+      "id": "como-memorizar-sin-bloquearte",
+      "level": 2,
+      "heading": "Método de tres pasos para recordar estas rutas en partido",
+      "paragraphs": [
+        "No intentes estudiar de memoria los 30 números del 101 al 130 en una tarde. Agrupa los patrones por lógica matemática: primero aprende los que terminan en Bull tras un triple (101 = T17, 104 = T18, 107 = T19, 110 = T20). Fíjate qué fácil es recordar la serie: 101-17, 104-18, 107-19, 110-20; sube de tres en tres puntos y de uno en uno el sector.",
+        "Después añade los dos cierres especiales con seguro en el primer dardo: 121 (empezando en T17) y 125 (empezando en Bull). Con esas seis referencias ya juegas con ventaja táctica sobre el 90% de los jugadores de tu club."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en 104 se tira al T18 y no al T20?",
+      "answer": "Si tiras al T18 y aciertas, te quedan 50 (Bullseye) para cerrar en dos dardos. Si fallas el triple y metes 18 simple, te quedan 86, que todavía se cierra en esa visita con otro T18 y D16. Si hubieras tirado al 20 y metido 20 simple, quedarías en 84 (más incómodo sin opción en el mismo sector)."
+    },
+    {
+      "question": "¿Cuál es la regla rápida para recordar 101, 104, 107 y 110?",
+      "answer": "Todos restan 50 (Bullseye) si aciertas el triple adecuado: 101 empieza en T17 (51+50), 104 empieza en T18 (54+50), 107 empieza en T19 (57+50) y 110 empieza en T20 (60+50). Cada tres puntos adicionales subes un número de triple."
+    },
+    {
+      "question": "¿Es obligatorio tirar al Bullseye en 125?",
+      "answer": "No es obligatorio, puedes empezar en T20 (deja 65) o T18 (deja 71), pero si fallas el triple al 20 simple quedarás en 105 y perderás muchas opciones. Empezar en el centro te garantiza seguir vivo tanto si das 25 (quedan 100) como si das 50 (quedan 75)."
+    },
+    {
+      "question": "¿Qué hago si en 103 empiezo por T19 y meto 19 simple?",
+      "answer": "Al meter 19 simple te quedan 84 puntos con dos dardos en la mano. En ese caso, sube directo al Triple 20 para intentar dejar Doble 12 (24); si fallas al 20 simple, te quedarás en 64 puntos bien preparados para el siguiente turno."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis"
+  ]
+}

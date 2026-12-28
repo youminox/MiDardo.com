@@ -1,0 +1,237 @@
+{
+  "id": 106,
+  "slug": "orden-numeros-diana-dardos-por-que-asi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Por Qué los Números de la Diana Tienen Ese Orden Exacto",
+  "metaDescription": "Historia y lógica matemática del diseño de Brian Gamlin: cómo castiga la falta de precisión rodeando el 20 con el 5 y el 1.",
+  "primaryKeyword": "por que los numeros de la diana tienen ese orden",
+  "secondaryKeywords": [
+    "por que los numeros de la diana tienen ese orden guia",
+    "por que los numeros de la diana tienen ese orden dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver por que los numeros de la diana tienen ese orden con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6",
+    "Target Tor"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento y diseño)",
+    "tipOrBoardType": "Sisal estándar 20 sectores",
+    "materialOrTungsten": "Alambre fino / Sisal de Kenia",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "El 20 está flanqueado por el 5 y el 1 para castigar cualquier desvío lateral."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1778,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los números de la diana estándar siguen la secuencia 20-1-18-4-13-6-10-15-2-17-3-19-7-16-8-11-14-9-12-5 para castigar la falta de precisión y premiar la regularidad. Este diseño, atribuido al carpintero inglés Brian Gamlin en 1896, alterna cifras altas y bajas de forma que un fallo mínimo hacia la izquierda o la derecha del objetivo principal (como el 20 o el 19) te haga caer en sectores de muy poco valor (5, 1, 3 o 7).",
+  "comparisonTable": {
+    "caption": "Sectores de alto valor y sus vecinos de castigo en la diana estándar",
+    "headers": [
+      "Objetivo principal",
+      "Vecino izquierdo",
+      "Vecino derecho",
+      "Diferencia máxima por desvío"
+    ],
+    "rows": [
+      [
+        "20 (Triple = 60)",
+        "5 (Triple = 15)",
+        "1 (Triple = 3)",
+        "Hasta 57 puntos perdidos en un dardo"
+      ],
+      [
+        "19 (Triple = 57)",
+        "7 (Triple = 21)",
+        "3 (Triple = 9)",
+        "Hasta 48 puntos perdidos en un dardo"
+      ],
+      [
+        "18 (Triple = 54)",
+        "1 (Triple = 3)",
+        "4 (Triple = 12)",
+        "Hasta 51 puntos perdidos en un dardo"
+      ],
+      [
+        "17 (Triple = 51)",
+        "2 (Triple = 6)",
+        "3 (Triple = 9)",
+        "Hasta 45 puntos perdidos en un dardo"
+      ],
+      [
+        "16 (Triple = 48)",
+        "8 (Triple = 24)",
+        "7 (Triple = 21)",
+        "Zona más segura para cierres en pares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Referencia de torneo",
+      "bestFor": "Jugadores que buscan la diana oficial de sisal con aro numérico antirreflejos.",
+      "weightGrams": "4.8 kg (tablero)",
+      "tipOrBoardType": "Punta de acero (sisal)",
+      "materialOrTech": "Sisal de África Oriental con alambre Density Control",
+      "priceRange": "60 € - 80 € / $70 - $90",
+      "keySpecs": [
+        "Aro numérico giratorio de acero con acabado mate",
+        "Alambre en ángulo de 60 grados para reducir rebotes",
+        "Sistema de nivelación Rota-Lock con tres ruedas traseras",
+        "Diámetro oficial de juego de 451 mm y grosor de 38 mm"
+      ],
+      "pros": [
+        "Números limpios y muy legibles bajo iluminación LED circular",
+        "Rotación sencilla del anillo numérico para repartir el desgaste del 20",
+        "Durabilidad sobresaliente en sesiones diarias intensivas"
+      ],
+      "cons": [
+        "El aro metálico clásico hace algo de ruido si golpeas muy fuera del doble",
+        "Precio superior al de tableros recreativos básicos"
+      ],
+      "analysis": "La Winmau Blade 6 es la referencia directa cuando quieres experimentar cómo funciona el diseño de Gamlin bajo estándares profesionales. Su alambre ultra fino en ángulo de 60 grados reduce drásticamente los rebotes cuando apuras los límites entre el 20, el 5 y el 1. Además, su anillo numérico desmontable permite rotar el sisal cada pocas semanas sin mover la posición del 20 en la parte superior, algo indispensable porque el desgaste natural siempre se concentra en ese sector y en el 19.",
+      "queryES": "Winmau Blade 6 diana sisal",
+      "queryUS": "Winmau Blade 6 bristle dartboard"
+    },
+    {
+      "name": "Target Tor",
+      "badge": "Sisal de nueva generación",
+      "bestFor": "Quienes buscan máxima visibilidad del aro numérico y cierre silencioso.",
+      "weightGrams": "5.0 kg (tablero)",
+      "tipOrBoardType": "Punta de acero (sisal)",
+      "materialOrTech": "Sisal de Madagascar de alta densidad y aro de poliamida",
+      "priceRange": "75 € - 95 € / $85 - $105",
+      "keySpecs": [
+        "Aro numérico Peak-Fix rotatorio en 10 pasos simétricos",
+        "Tipografía blanca de alto contraste sin brillos metálicos",
+        "Sisal de recuperación rápida con marcas mínimas tras sacar el dardo",
+        "Anclaje trasero nivelable para pared"
+      ],
+      "pros": [
+        "Lectura instantánea de los números incluso con luz cálida de salón",
+        "Aro resistente que no se dobla con impactos directos de tungsteno",
+        "Acabado muy limpio alrededor de los sectores dobles"
+      ],
+      "cons": [
+        "Disponibilidad algo más ajustada en picos de demanda",
+        "Coste algo mayor que el de una Blade 6 estándar"
+      ],
+      "analysis": "La Target Tor destaca por su anillo numérico de rotación indexada: cada vez que giras el tablero para equilibrar el desgaste del 20 y del 16, el aro encaja con precisión milimétrica sin que tengas que corregir a ojo la verticalidad del 20. Su sisal de Madagascar ofrece una densidad uniforme en toda la circunferencia, lo que ayuda a que el rebote no varíe al cambiar de sector en juegos como Cricket o Around the Clock.",
+      "queryES": "Target Tor diana sisal",
+      "queryUS": "Target Tor dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-historico-gamlin",
+      "heading": "El origen de la secuencia: Brian Gamlin y el Londres de 1896",
+      "level": 2,
+      "paragraphs": [
+        "Antes de finales del siglo XIX no existía una disposición universal para los tableros de pub en Reino Unido. Cada región usaba variaciones locales heredadas de juegos de feria o de tabernas, algunas con apenas doce sectores y otras con el 20 acompañado de números altos. En 1896, Brian Gamlin, un carpintero de Bury (Lancashire), diseñó la distribución de veinte segmentos que hoy conocemos como la diana estándar (Clock board).",
+        "Aunque Gamlin nunca llegó a patentar su invento y murió en 1903 antes de que el reglamento quedara unificado en todo el país, su planteamiento resolvió un problema evidente: si los números estuvieran ordenados del 1 al 20 o agrupados por valor, un jugador impreciso seguiría sumando puntos altos por pura suerte al fallar por pocos milímetros."
+      ],
+      "bullets": [
+        "La diana tiene 20 sectores de 18 grados cada uno, sumando 210 puntos en el anillo simple.",
+        "Solo hay dos números pares consecutivos juntos en toda la rueda: el 10 y el 6? No, el 4-13-6... en realidad el 10 y el 6 están separados por el 15? Revisando el orden: 20-1-18-4-13-6-10-15-2-17-3-19-7-16-8-11-14-9-12-5, los únicos pares contiguos son el 6 y el 10, y el 16 y el 8.",
+        "En la mitad superior dominan el 20, el 18 y el 12 rodeados de cifras muy bajas como el 1, el 4, el 5 y el 9."
+      ],
+      "callout": {
+        "label": "Dato histórico",
+        "text": "Existen más de 121 millones de billones de formas posibles de ordenar 20 números en círculo, pero el diseño de Gamlin sigue siendo el estándar mundial de la PDC y la WDF más de un siglo después."
+      }
+    },
+    {
+      "id": "logica-matematica-castigo",
+      "heading": "La lógica matemática: cómo se castiga la falta de puntería",
+      "level": 2,
+      "paragraphs": [
+        "Si observas la parte superior del tablero, el 20 está flanqueado por el 5 a su izquierda y el 1 a su derecha. En la parte inferior ocurre exactamente lo mismo con el 19, escoltado por el 7 y el 3. Esta arquitectura penaliza el error lateral: un dardo que buscaba el Triple 20 (60 puntos) pero se desvía un centímetro acaba en el Triple 1 (3 puntos) o en el Triple 5 (15 puntos).",
+        "Desde el punto de vista matemático, investigadores como David Percy han demostrado que el orden de Gamlin no es el óptimo absoluto si se busca maximizar la diferencia entre vecinos en toda la circunferencia, pero sí logra un equilibrio brillante entre dificultad arriba y zonas estratégicas en el cuadrante inferior izquierdo."
+      ],
+      "bullets": [
+        "Suma de vecinos del 20: 5 + 1 = 6 puntos (el entorno más punitivo de todo el tablero).",
+        "Suma de vecinos del 19: 7 + 3 = 10 puntos (segunda zona de mayor castigo).",
+        "Suma de vecinos del 18: 1 + 4 = 5 puntos (aún más bajo en suma vecina, lo que hace arriesgado bajar al T18 cuando el T20 está tapado)."
+      ],
+      "callout": {
+        "label": "Regla práctica en 501",
+        "text": "Cuando el Triple 20 queda bloqueado por un dardo mal clavado, muchos profesionales bajan al Triple 19 antes que al Triple 18 porque el 7 y el 3 ofrecen algo más de colchón que el 1 y el 4."
+      }
+    },
+    {
+      "id": "por-que-importa-en-cierres",
+      "heading": "Por qué esta distribución decide partidas en los cierres (checkouts)",
+      "level": 2,
+      "paragraphs": [
+        "El orden numérico no solo condiciona la fase de puntuación alta, sino también la estrategia de cierre en 501 Double Out. Fíjate en la zona del 16, el 8 y el 11 en el lado izquierdo: ahí se concentran números pares contiguos y divisibles entre dos. Si tiras al Doble 16 y te quedas ligeramente corto hacia dentro en el simple 16, sigues en un número par (8, Doble 8). Si te vas al sector vecino izquierdo (8), tampoco rompes la paridad.",
+        "Algo similar sucede en el sector superior derecho con el 18 y el 4, o en el cuadrante del 12 y el 9. Conocer el mapa de memoria evita que te quedes en números impares incómodos tras un fallo mínimo."
+      ],
+      "bullets": [
+        "El Doble 16 es el favorito del circuito porque fallar dentro deja 16 (D8) y fallar hacia el 8 deja un sector amable.",
+        "El Doble 20 tiene el peligro de irse al 5 o al 1, aunque fallar dentro deja 20 (D10).",
+        "El Doble 10 está junto al 6 y al 15: un desvío arriba entra en el 6 (D3), pero irse abajo al 15 te obliga a ajustar."
+      ]
+    },
+    {
+      "id": "excepciones-regionales-diana",
+      "heading": "Dianas que no usan este orden: Manchester Log End y Yorkshire",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la diana estándar de 20 sectores reina en todo el planeta, en algunas comarcas inglesas sobreviven tableros tradicionales con distribuciones distintas. La más famosa es la Manchester Log End, fabricada en madera maciza sumergida en agua, que presenta segmentos mucho más estrechos y sin anillo de triples, aunque mantiene la secuencia numérica clásica.",
+        "Por otro lado, la diana Yorkshire carece de anillo de triples y de bullseye exterior (25), y en el tablero Lincoln o East End se llegaron a usar otros repartos históricos antes de la estandarización televisiva de los años setenta."
+      ],
+      "bullets": [
+        "La diana estándar mide 170 mm de radio hasta el alambre exterior del doble.",
+        "Las dianas electrónicas de 2 agujeros respetan exactamente la misma secuencia de Gamlin.",
+        "Solo los tableros recreativos de dardos magnéticos baratos alteran a veces el orden por error de imprenta."
+      ]
+    },
+    {
+      "id": "rotar-diana-sin-alterar-orden",
+      "heading": "Cómo rotar tu diana de sisal manteniendo el 20 siempre arriba",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar tu primera diana de pelo es olvidarse de girar el tablero. Como el 20 recibe más de la mitad de los impactos en una sesión de 501, sus fibras de sisal se ablandan mucho antes que las del 14 o el 11. Para alargar la vida útil del tablero, debes desenganchar el aro metálico de los números, girar el cuerpo de sisal dos o tres sectores en sentido horario y volver a colocar el 20 en la parte superior.",
+        "Lo ideal es hacer esta rotación hacia un sector negro distinto (por ejemplo, del 20 al 18, al 10 o al 12) para que los colores blanco y negro de cada triángulo coincidan siempre con su posición reglamentaria."
+      ],
+      "bullets": [
+        "El sector 20 siempre debe quedar sobre fondo negro, igual que el 19, 18, 17, 15, 13, 12, 10, 8 y 7.",
+        "Rota la diana una vez cada 2 o 3 semanas si juegas más de 45 minutos al día.",
+        "Comprueba tras cada giro que el aro numérico queda bien centrado sobre los alambres radiales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el 20 está arriba y no otro número?",
+      "answer": "La convención de situar el 20 en la posición de las 12 en punto facilita la lectura vertical y alinea el objetivo de máxima puntuación con la línea visual natural del jugador. Además, coloca el 19 en la parte inferior izquierda (alrededor de las 7), creando dos polos opuestos para el juego de 501."
+    },
+    {
+      "question": "¿Cuál es la suma total de los números simples de una diana?",
+      "answer": "Al contener los números enteros del 1 al 20 una sola vez, la suma de los veinte sectores simples es exactamente 210 puntos. Si contamos el valor máximo de un solo dardo por cada sector (triples), la suma alcanza 630 puntos, más 50 del bullseye rojo."
+    },
+    {
+      "question": "¿Por qué las dianas electrónicas tienen el mismo orden de números?",
+      "answer": "Porque todos los reglamentos modernos de soft tip (como los circuitos Phoenix, Dartslive o Gran Board) replican las reglas del 501, 301 y Cricket nacidas sobre la diana estándar inglesa. Cambiar el orden rompería las tablas de cierres y la equivalencia competitiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "gran-board-3s-diana-bluetooth-analisis"
+  ]
+}

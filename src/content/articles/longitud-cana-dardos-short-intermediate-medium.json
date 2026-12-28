@@ -1,0 +1,231 @@
+{
+  "id": 52,
+  "slug": "longitud-cana-dardos-short-intermediate-medium",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Longitud de Caña (Extra Short, Short, Intermediate, Medium)",
+  "metaDescription": "Guía milimétrica de cómo acortar o alargar la caña cambia el centro de gravedad, estabiliza el vuelo y corrige dardos que entran caídos.",
+  "primaryKeyword": "longitud de cana de dardos short intermediate medium",
+  "secondaryKeywords": [
+    "longitud de cana de dardos short intermediate medium guia",
+    "longitud de cana de dardos short intermediate medium dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver longitud de cana de dardos short intermediate medium con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Supergrip Carbon",
+    "Target Pro Grip"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "0,8 g – 1,5 g por caña",
+    "tipOrBoardType": "Rosca 2BA universal (acero y plástico)",
+    "materialOrTungsten": "Nailon, policarbonato, carbono o aluminio",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La medida oficial de una caña se toma sin contar la rosca 2BA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La longitud de la caña (medida sin la rosca) regula la palanca de la pluma y el centro de gravedad del dardo. Las cañas Extra Short (~28-30 mm) y Short (~34-36 mm) aceleran el vuelo y adelantan el equilibrio; las Intermediate (~40-42 mm) ofrecen el punto medio más equilibrado; y las Medium (~46-48 mm) alargan la palanca trasera para estabilizar barriles cortos y evitar que el dardo entre caído.",
+  "comparisonTable": {
+    "caption": "Medidas estándar de cañas en milímetros y su efecto en el vuelo",
+    "headers": [
+      "Talla estándar",
+      "Longitud sin rosca",
+      "Efecto en el equilibrio",
+      "Combinación recomendada"
+    ],
+    "rows": [
+      [
+        "Extra Short",
+        "26 mm – 30 mm",
+        "Peso muy adelantado y vuelo rápido",
+        "Barriles largos (>52 mm) o agarre trasero"
+      ],
+      [
+        "Short",
+        "34 mm – 37 mm",
+        "Agilidad y trayectoria tensa",
+        "Barriles rectos de 48-52 mm y tiro firme"
+      ],
+      [
+        "Intermediate (In-Between)",
+        "40 mm – 42 mm",
+        "Balance neutro entre control y rapidez",
+        "El comodín más usado en steel tip moderno"
+      ],
+      [
+        "Medium",
+        "46 mm – 48 mm",
+        "Mayor palanca trasera y estabilidad",
+        "Barriles cortos/bomba o dardos que entran caídos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Pro Grip (Pack Variado Short / Intermediate / Medium)",
+      "badge": "Estándar Competición",
+      "bestFor": "Probar distintas longitudes con el mismo agarre de pluma sin gastar mucho dinero",
+      "weightGrams": "0,9 g – 1,2 g según talla",
+      "tipOrBoardType": "Rosca 2BA con anilla metálica Pro Grip",
+      "materialOrTech": "Polímero de nailon moldeado de alta resistencia",
+      "priceRange": "6 € – 10 € (pack multi-juego)",
+      "keySpecs": [
+        "Disponible en Short (34 mm), Intermediate (41 mm) y Medium (48 mm)",
+        "Ranura cónica que facilita deslizar la pluma sin dañar las aletas",
+        "Incluye anilla metálica de presión para evitar que la pluma salte",
+        "Rosca 2BA precisa que no se afloja con facilidad"
+      ],
+      "pros": [
+        "Excelente sujeción de plumas tradicionales de 100 y 150 micras",
+        "Permite comparar tallas milimétricas manteniendo idéntico material y peso",
+        "Muy económicas para llevar repuestos de sobra en el estuche"
+      ],
+      "cons": [
+        "Pueden partirse por la base de la ranura tras un robin hood directo",
+        "La anilla metálica puede deformarse si recibe un impacto fuerte"
+      ],
+      "analysis": "Las Target Pro Grip son el estándar de facto para calibrar la longitud de caña ideal. Su polímero de nailon tiene la flexibilidad justa para absorber vibraciones sin añadir el peso extra del aluminio, y la disponibilidad exacta en 34 mm, 41 mm y 48 mm permite hacer pruebas limpias cambiando solo 7 milímetros cada vez. Si notas que tus dardos golpean la diana planos o con la cola caída, pasar de Short a Intermediate con unas Pro Grip suele corregir el ángulo de entrada en apenas un par de sesiones.",
+      "queryES": "Target Pro Grip canas dardos",
+      "queryUS": "Target Pro Grip dart shafts"
+    },
+    {
+      "name": "Harrows Supergrip Carbon",
+      "badge": "Máxima Rigidez",
+      "bestFor": "Jugadores que buscan cañas duraderas de carbono que no se doblan ni se aflojan",
+      "weightGrams": "0,85 g – 1,15 g según talla",
+      "tipOrBoardType": "Rosca 2BA compatible con acero y soft tip",
+      "materialOrTech": "Compuesto de carbono reforzado con anillos de agarre",
+      "priceRange": "7 € – 11 € (juego de 3)",
+      "keySpecs": [
+        "Fabricadas en compuesto de carbono de alta rigidez",
+        "Disponibles en Short (33 mm), Midi (40 mm) y Medium (47 mm)",
+        "Anillos mecanizados que sujetan la pluma con fuerza",
+        "Peso ligero que no lastra la parte trasera del barril"
+      ],
+      "pros": [
+        "Resisten caídas sobre suelo duro mucho mejor que el policarbonato transparente",
+        "No se doblan ni se tuercen al sacar los dardos de la diana",
+        "Mantienen una alineación recta perfecta con el barril"
+      ],
+      "cons": [
+        "Precio más alto que una caña de nailon básica",
+        "Los anillos de presión pueden resultar muy firmes al cambiar plumas"
+      ],
+      "analysis": "Cuando ya conoces tu longitud exacta (por ejemplo Midi/Intermediate de 40 mm), las Harrows Supergrip Carbon ofrecen un salto claro en durabilidad. El policarbonato transparente suele partirse rápido en la rosca cuando un dardo rebota en el suelo, mientras que el compuesto de carbono soporta golpes secos sin perder rigidez. Al no doblarse jamás como ocurre con el aluminio, garantizan que la pluma esté siempre alineada con el eje del barril.",
+      "queryES": "Harrows Supergrip Carbon canas",
+      "queryUS": "Harrows Supergrip Carbon shafts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-mide-una-cana",
+      "heading": "Cómo se mide realmente una caña (y por qué varían entre marcas)",
+      "level": 2,
+      "paragraphs": [
+        "La medida oficial de una caña se toma desde la base donde apoya contra el barril hasta el extremo superior donde termina la ranura, excluyendo siempre la rosca 2BA. Algunas marcas también descuentan los milímetros donde entra la pluma, lo que genera ligeras diferencias.",
+        "Por eso, una talla Short de una marca puede medir 34 mm y la de otra 36 mm, mientras que Intermediate suele llamarse Midi o In-Between según el fabricante. Fíjate siempre en los milímetros exactos y no solo en el nombre comercial."
+      ],
+      "bullets": [
+        "No midas la rosca: es estándar y queda oculta dentro del barril.",
+        "Revisa el catálogo en milímetros antes de cambiar de marca.",
+        "Ten en cuenta que una caña de aluminio pesa casi el doble que una de nailon de igual longitud."
+      ],
+      "callout": {
+        "label": "Dato útil",
+        "text": "Cambiar de Short (34 mm) a Medium (47 mm) alarga el dardo 13 milímetros y transforma por completo su comportamiento en el aire."
+      }
+    },
+    {
+      "id": "efecto-en-el-centro-gravedad",
+      "heading": "Cómo modifica el centro de gravedad y la parábola",
+      "level": 2,
+      "paragraphs": [
+        "Alargar la caña aleja la pluma del barril. Aunque la caña apenas pese un gramo, la resistencia aerodinámica de la pluma actúa sobre un brazo de palanca más largo, igual que las plumas en el extremo de una flecha.",
+        "Una caña Medium hace que el dardo gire más rápido hacia la línea de vuelo y se estabilice con un lanzamiento más lento. Una caña Short o Extra Short concentra toda la longitud en el barril, haciendo que el dardo viaje más tenso y rápido."
+      ],
+      "bullets": [
+        "Caña más corta: dardo más nervioso, rápido y con centro de gravedad adelantado.",
+        "Caña más larga: vuelo más calmado, parabólico y con mayor corrección de errores de suelta.",
+        "En barriles largos de 54 mm, usar una caña Medium puede hacer que el conjunto resulte demasiado largo e inestable."
+      ]
+    },
+    {
+      "id": "corregir-angulo-clavado",
+      "heading": "Cómo usar la longitud de caña para corregir dardos caídos o levantados",
+      "level": 2,
+      "paragraphs": [
+        "En steel tip, el ángulo con el que el dardo queda clavado en el sisal te da una pista inmediata. Si tus dardos entran con la cola caída hacia abajo, normalmente falta palanca atrás para sostener la trayectoria o el barril es demasiado corto para tu lanzamiento.",
+        "Alargar la caña un paso (por ejemplo de Short a Intermediate, o de Intermediate a Medium) suele levantar la cola del dardo hasta dejarlo plano o ligeramente inclinado hacia arriba, facilitando apoyar el siguiente dardo encima."
+      ],
+      "bullets": [
+        "Cola caída (punta mirando hacia arriba): alarga la caña o usa una pluma más grande.",
+        "Cola excesivamente levantada (tapa el triple 20): acorta la caña un paso.",
+        "Dardo cabeceando lateralmente en vuelo: prueba Intermediate con pluma No.2 o No.6."
+      ]
+    },
+    {
+      "id": "longitud-segun-barril-y-agarre",
+      "heading": "Qué longitud combina mejor con tu barril y agarre",
+      "level": 2,
+      "paragraphs": [
+        "Existe una relación directa entre el largo del barril y el de la caña. Los barriles cortos tipo bomba (38-42 mm) suelen funcionar de maravilla con cañas Intermediate o Medium para compensar la falta de longitud total y evitar que el dardo dé vueltas en el aire.",
+        "En cambio, un barril recto muy largo (52-55 mm) o un jugador que agarra muy atrás y apoya el pulgar cerca de la unión suele sentirse mucho más cómodo con cañas Short o Extra Short."
+      ],
+      "bullets": [
+        "Barril corto (<44 mm): empieza probando Intermediate o Medium.",
+        "Barril estándar (48-51 mm): Short o Intermediate según prefieras más rapidez o más estabilidad.",
+        "Agarre trasero extremo: Short o Extra Short para no alargar en exceso el dardo."
+      ]
+    },
+    {
+      "id": "como-hacer-el-test-sin-gastar",
+      "heading": "El test práctico de 3 sesiones para encontrar tu medida",
+      "level": 2,
+      "paragraphs": [
+        "No compres cañas caras de titanio o sistemas integrados de golpe sin saber cuál es tu longitud ideal. Compra un pack económico de nailon en las tres tallas básicas (Short, Intermediate y Medium) manteniendo exactamente la misma forma de pluma.",
+        "Dedica al menos dos o tres sesiones a cada medida apuntando tu sensación de comodidad y el ángulo de entrada en el triple 20. Cuando encuentres la talla que entra más limpia sin forzar el brazo, ya puedes invertir en carbono o en un sistema integrado de esa medida exacta."
+      ],
+      "bullets": [
+        "Mantén siempre fija la forma y grosor de la pluma durante la prueba.",
+        "Fíjate en la agrupación y en si el dardo llega limpio, no solo en un 180 aislado.",
+        "Anota los milímetros exactos de la caña ganadora para futuras compras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la longitud de caña más utilizada por los jugadores profesionales?",
+      "answer": "La inmensa mayoría de jugadores profesionales utiliza tallas Short (34-36 mm) o Intermediate/Midi (40-42 mm). La talla Intermediate ha ganado mucha popularidad en los últimos años porque ofrece un equilibrio excelente en barriles rectos de 50 mm con plumas No.6."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Intermediate, Midi e In-Between?",
+      "answer": "Son distintos nombres comerciales para referirse a la talla intermedia entre Short y Medium, que suele medir entre 39 y 42 milímetros sin contar la rosca. Target la llama Intermediate, Harrows suele llamarla Midi y otras marcas In-Between."
+    },
+    {
+      "question": "¿Una caña más larga hace que el dardo pese mucho más?",
+      "answer": "En cañas de nailon o carbono la diferencia de peso entre Short y Medium es mínima, de apenas 0,2 a 0,3 gramos. Lo que realmente cambia la sensación en mano y el vuelo no es ese peso extra, sino el efecto palanca al alejar la pluma del barril."
+    },
+    {
+      "question": "¿Qué caña elijo si compro un sistema integrado como Target K-Flex?",
+      "answer": "Los sistemas integrados usan exactamente la misma nomenclatura (Short, Intermediate y Medium). Si ya sabes qué medida de caña tradicional te funciona mejor, elige la misma talla en el sistema integrado, teniendo en cuenta que la base de la pluma empieza justo donde acaba la caña."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntas-repuesto-soft-tip-steel-tip",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "grosor-plumas-dardos-75-100-150-micras",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "tungsteno-vs-laton-vs-niquel-plata-dardos"
+  ]
+}

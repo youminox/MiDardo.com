@@ -1,0 +1,237 @@
+{
+  "id": 224,
+  "slug": "tipos-grip-moleteado-barril-dardos-nivel-1-5",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Tipos de Grip en Dardos: Anillado, Micro-Grip, Pixel y Razor",
+  "metaDescription": "Escala real de agarre del 1 al 5 para elegir la textura adecuada sin que el dardo se te quede pegado al soltar ni resbale.",
+  "primaryKeyword": "tipos de agarre grip moleteado dardos",
+  "secondaryKeywords": [
+    "tipos de agarre grip moleteado dardos guia",
+    "tipos de agarre grip moleteado dardos dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver tipos de agarre grip moleteado dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Razor Edge Original",
+    "Target Luke Littler Gen 1"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18 g - 26 g según modalidad",
+    "tipOrBoardType": "Punta de acero y punta blanda",
+    "materialOrTungsten": "85% - 95% tungsteno mecanizado CNC",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Un grip nivel 5 (muy agresivo) no es mejor: si te cuesta soltar el dardo a tiempo desviará tus tiros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir el grip (moleteado) adecuado en un barril de dardos consiste en encontrar el equilibrio entre seguridad al sujetar y limpieza al soltar. En una escala real del 1 al 5, el nivel 1 es un barril completamente liso, el nivel 2-3 corresponde al anillado clásico y micro-grip (el estándar más polivalente), el nivel 3,5-4 incluye fresados tipo Pixel o Shark suaves, y el nivel 5 son dientes afilados tipo Razor o Shark profundo que muerden la piel. Un grip excesivo para tu suelta hace que el dardo salga tarde y hacia abajo.",
+  "comparisonTable": {
+    "caption": "Escala de agarre del 1 al 5 según el tipo de mecanizado del barril",
+    "headers": [
+      "Tipo de grip",
+      "Nivel (1-5)",
+      "Sensación al tacto",
+      "Para quién funciona mejor"
+    ],
+    "rows": [
+      [
+        "Liso / Pulido",
+        "1 / 5",
+        "Sin ranuras ni aristas",
+        "Sueltas ultrarrápidas y manos húmedas"
+      ],
+      [
+        "Anillado clásico (Ringed)",
+        "2 - 3 / 5",
+        "Surcos circulares limpios",
+        "El 75% de jugadores (principiantes y pros)"
+      ],
+      [
+        "Micro-grip / Arenado",
+        "2,5 - 3,5 / 5",
+        "Textura fina continua tipo lija suave",
+        "Dedos secos que buscan tracción sin dientes"
+      ],
+      [
+        "Pixel / Dual-cut",
+        "3,5 - 4 / 5",
+        "Punteado multidireccional marcado",
+        "Agarre medio-firme con referencia táctil"
+      ],
+      [
+        "Razor / Shark profundo",
+        "4,5 - 5 / 5",
+        "Aristas afiladas en ángulo (tiburón)",
+        "Tiradores de presión suave o dedos muy secos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Razor Edge Original",
+      "badge": "Grip Nivel 4,5/5",
+      "bestFor": "Jugadores con manos muy secas o agarre suave que necesitan sentir tracción total sin apretar",
+      "weightGrams": "21 g - 26 g (steel tip)",
+      "tipOrBoardType": "Punta de acero (steel tip)",
+      "materialOrTech": "85% tungsteno con perfil Razor / Shark continuo",
+      "priceRange": "34 € - 45 €",
+      "keySpecs": [
+        "Mecanizado agresivo en diente de sierra de extremo a extremo",
+        "Barril recto clásico con altísima tracción en cualquier zona de agarre",
+        "Precio muy accesible para probar un grip nivel alto",
+        "Disponible en múltiples pesos (20 g a 30 g)"
+      ],
+      "pros": [
+        "Imposible que se resbale aunque tengas las manos heladas o muy secas",
+        "Excelente relación calidad-precio en catálogo Red Dragon",
+        "Ayuda a no apretar demasiado los dedos por miedo a que caiga"
+      ],
+      "cons": [
+        "Si aprietas fuerte el barril puede quedarse ligeramente enganchado al soltar",
+        "Con el tiempo las aristas se suavizan algo y atrapan algo de piel muerta/polvo"
+      ],
+      "analysis": "Los Red Dragon Razor Edge Original son la referencia más conocida para experimentar qué se siente con un grip alto (nivel 4,5 sobre 5) sin gastar ochenta euros. Sus anillos inclinados hacia atrás actúan como pequeñas crestas que frenan el deslizamiento del pulgar. Si sufres de manos secas en invierno y sientes que los barriles normales se te escapan, aquí tendrás control instantáneo.",
+      "queryES": "Red Dragon Razor Edge Original dardos",
+      "queryUS": "Red Dragon Razor Edge Original darts"
+    },
+    {
+      "name": "Target Luke Littler Gen 1",
+      "badge": "Pixel Grip 3,5/5",
+      "bestFor": "Quienes buscan un agarre multidireccional moderno que sujeta bien sin llegar a ser cortante",
+      "weightGrams": "22 g / 23 g / 24 g",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "materialOrTech": "90% tungsteno con tecnología Pixel Grip + anillado",
+      "priceRange": "85 € - 105 €",
+      "keySpecs": [
+        "Combinación de micro-celdas Pixel en zona central y anillos finos atrás",
+        "Agarre medio-alto (3,5/5) con suelta sorprendentemente limpia",
+        "Recubrimiento PVD negro que aporta un toque seco agradable",
+        "Puntas intercambiables Swiss Point"
+      ],
+      "pros": [
+        "Tracción tanto longitudinal como rotacional (evita que gire el dardo)",
+        "No resulta agresivo para la yema de los dedos",
+        "Muy versátil para agarres delanteros o centrales"
+      ],
+      "cons": [
+        "Precio elevado de modelo estrella",
+        "Los huecos del Pixel requieren limpieza ocasional con cepillo suave"
+      ],
+      "analysis": "El Pixel Grip patentado por Target en modelos como los Luke Littler Gen 1 demuestra cómo se puede lograr un agarre seguro (nivel 3,5/5) sin recurrir a dientes afilados. En lugar de surcos profundos, la superficie presenta cientos de pequeños puntos fresados que dan fricción uniforme en todas direcciones y liberan el dardo sin tirones.",
+      "queryES": "Target Luke Littler Gen 1 dardos",
+      "queryUS": "Target Luke Littler Gen 1 darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-mas-grip-es-mejor",
+      "heading": "El error más caro: creer que cuanto más agarra el dardo, mejor tiras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un principiante entra en una tienda o busca en Amazon, suele quedarse hipnotizado por los barriles con fresados profundos y aristas agresivas porque en la mano dan sensación de control total. Sin embargo, el momento crítico de un lanzamiento no es cuando sujetas el dardo, sino el milisegundo en que lo sueltas.",
+        "Si tienes un agarre firme (aprietas el barril) y compras un grip nivel 5 tipo Razor, la piel de tus dedos se engancha ligeramente en los dientes al abrir la mano. El resultado típico son dardos que se clavan por debajo del objetivo o que se desvían a izquierda y derecha sin explicación aparente."
+      ],
+      "bullets": [
+        "Aprietas fuerte al sujetar: te conviene un grip nivel 2 o 3 (anillado suave o micro-grip).",
+        "Sujetas muy suave casi sin presión: puedes aprovechar un grip nivel 3,5 a 4,5.",
+        "Sueltas rápido y fluido: huye de los dientes profundos."
+      ]
+    },
+    {
+      "id": "anillado-clasico-y-micro-grip",
+      "heading": "Anillado clásico y Micro-Grip (Nivel 2 a 3): los reyes de la regularidad",
+      "level": 2,
+      "paragraphs": [
+        "No es casualidad que leyendas como Gary Anderson, Michael van Gerwen o Peter Wright hayan ganado mundiales con variantes de anillado sencillo o micro-anillado entre nivel 2 y 3 sobre 5. Los anillos circulares ofrecen fricción hacia delante y hacia atrás para que el dardo no resbale al acelerar el brazo, pero al no tener picos afilados dejan escapar los dedos limpiamente.",
+        "El micro-grip (anillos muy juntitos de menos de medio milímetro) y los acabados arenados mate añaden una sensación aterciopelada continua ideal si no te gusta notar escalones grandes bajo el pulgar."
+      ],
+      "bullets": [
+        "Anillado estándar: fácil de limpiar, tacto constante durante años.",
+        "Micro-grip: sensación uniforme sin puntos duros.",
+        "La opción más segura si compras tu primer juego de 90% tungsteno online."
+      ]
+    },
+    {
+      "id": "pixel-y-fresados-multidireccionales",
+      "heading": "Pixel Grip y fresados CNC (Nivel 3,5 a 4): control en todas direcciones",
+      "level": 2,
+      "paragraphs": [
+        "Los fresados modernos en 3D —como el Pixel de Target o los cortes axiales combinados con anillos— añaden ranuras transversales que también frenan el giro lateral del barril entre el pulgar y el índice.",
+        "Funcionan especialmente bien para jugadores a los que se les rueda el dardo al hacer la carga hacia atrás antes de lanzar, y ofrecen un equilibrio muy logrado entre mordida y suavidad en la suelta."
+      ],
+      "bullets": [
+        "Evita que el barril gire sobre su propio eje en tus dedos.",
+        "Aporta referencias táctiles claras si combinas zonas lisas y fresadas.",
+        "Se siente algo menos agresivo que el Shark pero mucho más adherente que un anillo simple."
+      ]
+    },
+    {
+      "id": "razor-y-shark-nivel-5",
+      "heading": "Razor y Shark (Nivel 4,5 a 5): cuándo sí tienen sentido",
+      "level": 2,
+      "paragraphs": [
+        "Los perfiles Shark (aleta de tiburón) y Razor tienen las paredes de cada anillo cortadas en ángulo recto o inclinado hacia atrás, creando un filo muy marcado. Si los pasas hacia delante apenas notas resistencia, pero si tiras hacia atrás te frenan el dedo en seco.",
+        "Son una bendición para jugadores con manos extremadamente secas que sienten que cualquier barril normal se les escurre como jabón, o para quienes sujetan el dardo con una presión mínima de pluma."
+      ],
+      "bullets": [
+        "Máxima tracción en climas fríos o locales con aire acondicionado seco.",
+        "Desgastan un poco antes si chocan mucho entre sí al agrupar.",
+        "Requieren limpieza periódica con cepillo suave para quitar restos de piel."
+      ],
+      "callout": {
+        "label": "Cómo limpiarlo",
+        "text": "Un cepillo de dientes viejo en seco o con una gota de alcohol isopropílico deja los surcos profundos de un Razor o Pixel como recién salidos de fábrica en treinta segundos."
+      }
+    },
+    {
+      "id": "influencia-humedad-manos-y-recubrimiento",
+      "heading": "Cómo cambia el grip según el sudor de tus manos y el recubrimiento PVD",
+      "level": 2,
+      "paragraphs": [
+        "Un mismo barril puede sentirse nivel 2 para una persona y nivel 4 para otra dependiendo de la humedad de la piel. Las manos ligeramente húmedas generan más fricción sobre tungsteno natural pulido que sobre un barril muy moleteado.",
+        "Además, los recubrimientos PVD negros, dorados o de nitruro de titanio suelen dar una sensación ligeramente más seca y adherente al principio que el tungsteno natural plateado, aunque con los meses de roce acaban suavizándose un poco."
+      ],
+      "bullets": [
+        "Manos sudorosas: evita grips muy profundos que acumulen humedad y resbalen.",
+        "Manos secas: busca micro-grip, acabado arenado, PVD o cera de agarre.",
+        "Prueba siempre tu sensación tras 15 minutos de juego, cuando los dedos ya entraron en calor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué nivel de grip es mejor para alguien que empieza a jugar?",
+      "answer": "Un nivel 2,5 o 3 sobre 5 (anillado clásico uniforme o micro-grip suave). Te da la seguridad necesaria para sujetar el dardo sin miedo y te permite aprender una suelta limpia sin enganchones."
+    },
+    {
+      "question": "¿Se desgasta el grip de los dardos de tungsteno con el uso?",
+      "answer": "El tungsteno es un metal muy duro, así que los anillos clásicos duran años casi intactos. Lo que sí se suaviza con los meses de choques en la diana son las crestas afiladas de los grips tipo Razor o los recubrimientos de pintura."
+    },
+    {
+      "question": "¿Puedo aumentar el agarre de unos dardos que ya tengo y me resbalan?",
+      "answer": "Sí, sin cambiar de barriles. Usar una pizca de cera de agarre (grip wax) o polvo de magnesio ligero en los dedos, o colocar un anillo de goma fino en la zona de apoyo, mejora mucho la tracción al instante."
+    },
+    {
+      "question": "¿Es mejor que el grip cubra todo el barril o solo la zona donde pongo los dedos?",
+      "answer": "Si todavía estás definiendo tu agarre, un grip continuo de extremo a extremo te da total libertad para mover los dedos delante o atrás. Si ya tienes un punto fijo muy claro, los barriles con zona lisa de referencia ayudan a colocar la mano igual siempre."
+    }
+  ],
+  "relatedSlugs": [
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "mejores-dardos-tungsteno-punta-acero",
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "winmau-blade-6-triple-core-analisis",
+    "anillos-practica-entrenamiento-punteria-dardos"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 248,
+  "slug": "montar-diana-exterior-terraza-humedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-sisal-profesionales",
+  "title": "Cómo Montar una Diana en Exterior o Terraza sin Arruinarla",
+  "metaDescription": "Efectos de la humedad y el sol directo sobre el sisal y las placas electrónicas, fundas impermeables y solución portátil con trípode.",
+  "primaryKeyword": "se puede poner una diana en exterior terraza",
+  "secondaryKeywords": [
+    "se puede poner una diana en exterior terraza guia",
+    "se puede poner una diana en exterior terraza dardos",
+    "como mejorar en dianas sisal profesionales"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver se puede poner una diana en exterior terraza con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Xtreme Stand 2",
+    "Winmau Deluxe Dartboard Cabinet"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Instalación en exteriores)",
+    "tipOrBoardType": "Sisal o Electrónica (protegida)",
+    "materialOrTungsten": "Fibras naturales de sisal / PCB electrónico",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Dejar una diana de sisal bajo la lluvia o el rocío nocturno hincha el tablero de forma irreversible en menos de una semana."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes jugar a los dardos en una terraza, patio o porche, pero nunca debes dejar una diana de sisal ni una electrónica expuestas de forma permanente a la intemperie. La humedad ambiental hincha las fibras naturales del sisal creando bultos duros e inservibles, el sol directo decolora los sectores y el rocío oxida las placas electrónicas. La mejor solución es montar la diana en un trípode portátil para guardarla dentro tras jugar, o instalar un armario estanco bajo techo cubierto con funda impermeable.",
+  "comparisonTable": {
+    "caption": "Riesgos ambientales y soluciones recomendadas para terrazas y porches",
+    "headers": [
+      "Escenario exterior",
+      "Riesgo principal",
+      "Solución recomendada",
+      "Viabilidad a largo plazo"
+    ],
+    "rows": [
+      [
+        "Terraza abierta sin techo",
+        "Lluvia, rocío nocturno y sol directo",
+        "Trípode portátil + guardar dentro al terminar",
+        "Alta (si se recoge siempre)"
+      ],
+      [
+        "Porche techado o pérgola",
+        "Humedad ambiental y cambios térmicos",
+        "Armario con puertas + funda impermeable + gel de sílice",
+        "Media-Alta (evitar zonas costeras húmedas)"
+      ],
+      [
+        "Jardín con pared exterior fija",
+        "Moho en trasera de madera y alambre oxidado",
+        "No dejar la diana colgada; usar soporte de quita y pon",
+        "Baja si queda fija"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Xtreme Stand 2",
+      "badge": "Solución portátil ideal",
+      "bestFor": "Sacar la diana de sisal a la terraza cuando hace buen tiempo y guardarla dentro en dos minutos",
+      "weightGrams": "5,5 kg aprox.",
+      "materialOrTech": "Acero lacado resistente con patas anchas y altura regulable",
+      "tipOrBoardType": "Diana de pelo / sisal",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Montaje y desmontaje rápido sin taladrar paredes exteriores",
+        "Altura regulable para respetar siempre los 1,73 m al Bullseye",
+        "Estructura estable incluso sobre baldosas de terraza o césped firme",
+        "Compatible con surrounds de espuma y aros de luz"
+      ],
+      "pros": [
+        "Protege la diana al 100 % porque duerme siempre dentro de casa",
+        "Permite buscar la sombra según la hora del día",
+        "Evita taladrar fachadas impermeabilizadas"
+      ],
+      "cons": [
+        "El viento fuerte en terrazas abiertas desvía el vuelo del dardo",
+        "Requiere un rincón dentro de casa para guardar el trípode plegado"
+      ],
+      "analysis": "Si quieres disfrutar de los dardos al aire libre sin condenar tu diana a la humedad nocturna, un trípode portátil como el Winmau Xtreme Stand 2 es infinitamente más inteligente que atornillar un soporte fijo en la fachada. Te permite sacar la diana de sisal al jardín o a la terraza en dos minutos, nivelarla a 1,73 metros y volver a meterla bajo techo cuando cae la tarde.",
+      "queryES": "Winmau Xtreme Stand 2 soporte tripode dardos",
+      "queryUS": "Winmau Xtreme Stand 2 dartboard stand"
+    },
+    {
+      "name": "Winmau Deluxe Dartboard Cabinet",
+      "badge": "Protección bajo porche",
+      "bestFor": "Porches techados y garajes abiertos donde la diana queda fija pero resguardada de lluvia directa",
+      "weightGrams": "6,5 kg aprox.",
+      "materialOrTech": "Armario de madera laminada con puertas abatibles y pizarras",
+      "tipOrBoardType": "Para dianas de sisal estándar",
+      "priceRange": "65 € – 90 €",
+      "keySpecs": [
+        "Puertas frontales que aíslan la cara de sisal del polvo y el sol",
+        "Pizarras de puntuación integradas en el interior de las puertas",
+        "Bisagras metálicas resistentes y cierre frontal",
+        "Acabado negro sobrio fácil de limpiar"
+      ],
+      "pros": [
+        "Evita que la radiación solar directa decolore el rojo y el verde",
+        "Protege la diana de salpicaduras ocasionales en porches cubiertos",
+        "Mantiene la estética ordenada cuando no estás jugando"
+      ],
+      "cons": [
+        "No es un armario hermético contra lluvia lateral o alta humedad marina",
+        "Añade peso extra al conjunto en pared"
+      ],
+      "analysis": "En un porche cubierto donde nunca llega la lluvia directa pero sí entra claridad y polvo, el Winmau Deluxe Dartboard Cabinet ofrece una primera barrera física muy útil. Al cerrar las puertas cuando terminas la partida, evitas que el sol de la tarde queme los tintes del sisal y frenas la entrada de polvo y humedad superficial, aunque en climas muy húmedos conviene añadir una funda exterior impermeable.",
+      "queryES": "Winmau Deluxe armario diana dardos",
+      "queryUS": "Winmau Deluxe dartboard cabinet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-humedad-y-sol-al-sisal",
+      "heading": "Qué le pasa exactamente a una diana de sisal con la humedad y el sol",
+      "level": 2,
+      "paragraphs": [
+        "Una diana de pelo profesional está formada por millones de fibras vegetales de sisal prensadas a alta presión sobre un tablero base de aglomerado o madera MDF. Cuando la humedad relativa supera el 75 % o recibe lluvia fina, esas fibras absorben agua como una esponja y se expanden.",
+        "El resultado es un tablero deformado con bultos duros irregulares que expulsan los dardos hacia fuera, oxidación en la araña metálica y moho verde en la parte trasera. Por su parte, la radiación ultravioleta del sol directo reseca y vuelve quebradizo el sisal en pocas semanas, haciendo que se deshilache cada vez que arrancas un dardo."
+      ],
+      "bullets": [
+        "Nunca mojes ni laves una diana de sisal: el daño por hinchamiento es irreversible.",
+        "Los cambios bruscos de temperatura entre el sol de tarde y el frío nocturno aflojan los alambres.",
+        "En zonas de costa, el salitre corroe el acero del aro numérico en cuestión de meses."
+      ]
+    },
+    {
+      "id": "dianas-electronicas-en-exterior",
+      "heading": "Dianas electrónicas en terraza: el peligro invisible de la condensación",
+      "level": 2,
+      "paragraphs": [
+        "Las dianas electrónicas no sufren hinchamiento de fibras porque son de plástico ABS o nailon, pero tienen un enemigo peor: la condensación nocturna sobre la membrana de matriz y la placa electrónica. Si dejas una Gran Board o una Karella colgada fuera toda la noche, el rocío penetra por las rendijas de los segmentos y provoca cortocircuitos o fallos fantasma en los sensores.",
+        "Además, el plástico expuesto al sol de verano se vuelve rígido y quebradizo, multiplicando las roturas de segmentos y las puntas partidas dentro de los agujeros."
+      ],
+      "bullets": [
+        "Guarda siempre las dianas electrónicas dentro de casa al terminar la sesión.",
+        "En exteriores con luz solar intensa, los LEDs del marcador apenas se leen; busca siempre sombra.",
+        "Evita conectar el transformador de corriente en terrazas húmedas sin protección IP."
+      ]
+    },
+    {
+      "id": "solucion-portatil-y-soporte-quita-pon",
+      "heading": "Las dos mejores soluciones: trípode portátil o soporte rápido de pared",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres cero complicaciones y máxima vida útil para tu equipo, utiliza un trípode portátil que guardes en el salón o en el trastero al acabar. Tardas dos minutos en abrirlo y te aseguras de que la diana solo pisa el exterior mientras estás jugando.",
+        "Si prefieres jugar siempre en la misma pared de la terraza sin montar patas en el suelo, instala un soporte de pared en U (de acero inoxidable o galvanizado) fijo en el muro y deja la diana dentro de casa. Cuando vayas a echar unas partidas, solo tienes que salir con la diana en la mano y encajarla en la guía de la pared en tres segundos."
+      ],
+      "bullets": [
+        "Un soporte fijo en U + diana guardada en casa cuesta menos de 10 euros.",
+        "Coloca cuatro tacos de goma traseros en la diana para que apoye firme al colgarla fuera.",
+        "Pinta o marca de forma discreta la línea de 2,37 m en las baldosas con cinta exterior."
+      ],
+      "callout": {
+        "label": "Factor viento",
+        "text": "Un dardo pesa apenas 20–24 gramos y lleva plumas anchas que actúan como velas. Con rachas de viento lateral en terraza abierta, usar plumas Slim o Small reduce ligeramente el desvío en el aire."
+      }
+    },
+    {
+      "id": "fundas-impermeables-y-armarios",
+      "heading": "Cómo proteger un armario fijo bajo porche techado",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un porche cubierto amplio donde no llueve nunca directamente y quieres dejar instalada la diana dentro de un armario con puertas, añade una segunda capa de seguridad: una funda impermeable transpirable (similar a las de barbacoas pequeñas o aire acondicionado) que cubra todo el mueble cuando no juegues.",
+        "Introduce dentro del armario un par de bolsitas grandes de gel de sílice para absorber la humedad ambiental y revisa una vez al mes la parte trasera del tablero por si aparece condensación contra la pared fría."
+      ],
+      "bullets": [
+        "Deja un pequeño espacio de 1 cm entre la pared fría y el armario para que ventile.",
+        "Aplica una capa ligera de aceite protector solo en las bisagras metálicas, jamás en el sisal.",
+        "En invierno, si la temperatura baja cerca de cero grados, mete la diana dentro de casa."
+      ]
+    },
+    {
+      "id": "suelo-exterior-y-rebotes",
+      "heading": "Cuidado con el suelo de la terraza: protege tus puntas y cañas",
+      "level": 2,
+      "paragraphs": [
+        "Las terrazas suelen tener suelo de gres porcelánico, piedra natural o cemento rugoso. Cualquier rebote en el alambre hará caer un dardo de 24 gramos directamente sobre esa superficie durísima, mellando la punta de acero al instante o partiendo cañas de plástico rígido.",
+        "Extiende siempre una alfombrilla de goma gruesa, un retal de césped artificial denso o un protector de suelo de 1 metro de ancho justo debajo de la diana. Tus puntas de acero y tus plumas te lo agradecerán desde el primer día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede reparar una diana de sisal que se ha mojado por la lluvia?",
+      "answer": "Si solo recibió unas gotas superficiales y la secas enseguida con un paño y aire ambiente (nunca con secador caliente ni al sol fuerte), puede salvarse. Pero si se empapó y le salieron bultos, las fibras expandidas no vuelven a comprimirse y el daño es permanente."
+    },
+    {
+      "question": "¿Qué dardos funcionan mejor si hay algo de brisa en la terraza?",
+      "answer": "En exteriores con aire suave funcionan mejor los dardos ligeramente más pesados (24 a 26 gramos en acero) combinados con plumas de perfil más estrecho como Small (No.6) o Slim, que ofrecen menos superficie al viento lateral."
+    },
+    {
+      "question": "¿Sirven las dianas de plástico o corcho para dejarlas siempre en el jardín?",
+      "answer": "Resisten mejor que el sisal la humedad puntual, pero el sol sigue quebrando el plástico en pocos meses y la calidad de juego en corcho es muy baja. Siempre es mejor guardar la diana bajo techo al terminar."
+    }
+  ],
+  "relatedSlugs": [
+    "como-colgar-y-nivelar-diana-sisal-pared",
+    "mejores-dianas-sisal-profesionales",
+    "target-tor-diana-analisis",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear"
+  ]
+}

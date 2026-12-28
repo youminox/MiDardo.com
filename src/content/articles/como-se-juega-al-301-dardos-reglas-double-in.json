@@ -1,0 +1,222 @@
+{
+  "id": 42,
+  "slug": "como-se-juega-al-301-dardos-reglas-double-in",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo se Juega al 301 en Dardos: Double In vs Straight In",
+  "metaDescription": "Guía rápida del 301: diferencias frente al 501, cómo abrir partida con doble en formato clásico y mejores estrategias para ganar rápido.",
+  "primaryKeyword": "como se juega al 301 en dardos reglas",
+  "secondaryKeywords": [
+    "como se juega al 301 en dardos reglas guia",
+    "como se juega al 301 en dardos reglas dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como se juega al 301 en dardos reglas con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Dry Wipe Magnetic Scoreboard",
+    "Red Dragon Amberjack 18"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento)",
+    "tipOrBoardType": "Válido en sisal (acero) y electrónica (soft tip)",
+    "materialOrTungsten": "Inicio en 301 puntos → Cierre exacto a 0",
+    "recommendedLevel": "Principiantes a ligas clásicas",
+    "keyAlert": "En la modalidad clásica Double In / Double Out no empiezas a restar puntos hasta clavar un doble o el Bullseye rojo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1459,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 301 consiste en empezar con 301 puntos e ir restando la puntuación de cada turno de tres dardos hasta llegar exactamente a cero. En su formato clásico de competición (Double In / Double Out), el marcador no empieza a bajar hasta que aciertas un anillo doble (o el Bullseye rojo de 50), y también debes cerrar la partida en cero con un doble. En partidas informales o dianas electrónicas para principiantes se suele jugar en Straight In (abriendo con cualquier número) para agilizar el juego.",
+  "comparisonTable": {
+    "caption": "Variantes habituales del 301 y sus reglas de apertura y cierre",
+    "headers": [
+      "Modalidad 301",
+      "Cómo se abre (Inicio)",
+      "Cómo se cierra (Final)",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Double In / Double Out",
+        "Obligatorio un Doble o Bull rojo",
+        "Obligatorio un Doble o Bull rojo",
+        "Torneos clásicos y jugadores medios/avanzados"
+      ],
+      [
+        "Straight In / Double Out",
+        "Cualquier sector válido",
+        "Obligatorio un Doble o Bull rojo",
+        "Partidas rápidas con cierre serio"
+      ],
+      [
+        "Straight In / Straight Out",
+        "Cualquier sector válido",
+        "Cualquier sector que sume exacto",
+        "Principiantes absolutos y juego familiar"
+      ],
+      [
+        "Master Out (Electrónica)",
+        "Cualquier sector",
+        "Doble, Triple o Bull",
+        "Ligas de bar en diana electrónica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Dry Wipe Magnetic Scoreboard",
+      "badge": "Marcador clásico",
+      "bestFor": "Llevar la cuenta exacta del 301 sin depender de apps ni baterías",
+      "weightGrams": "1,2 kg aprox.",
+      "materialOrTech": "Pizarra blanca magnética de borrado en seco",
+      "tipOrBoardType": "Accesorio de puntuación para casa",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Columnas limpias para anotar partidas de 301 y 501",
+        "Superficie magnética compatible con rotuladores borrables",
+        "Incluye orificios para colgar junto a la diana",
+        "Lectura clara desde la línea de tiro de 2,37 m"
+      ],
+      "pros": [
+        "Entrena el cálculo mental rápido durante las restas",
+        "No requiere enchufes ni conectar el móvil en cada partida",
+        "Muy duradera y fácil de limpiar"
+      ],
+      "cons": [
+        "No calcula estadísticas automáticas como una app",
+        "Necesitas reponer rotuladores cuando se gastan"
+      ],
+      "analysis": "Jugar al 301 sobre una diana de sisal gana muchísimo ritmo cuando tienes una pizarra dedicada justo al lado del tablero, como la Winmau Dry Wipe Magnetic Scoreboard. En partidas rápidas de 301 donde los turnos pasan volando, apuntar directamente la resta con rotulador agiliza el juego y te obliga a practicar el cálculo mental de tus cierres antes de sacar los dardos.",
+      "queryES": "Winmau marcador pizarra dardos",
+      "queryUS": "Winmau dry wipe dart scoreboard"
+    },
+    {
+      "name": "Red Dragon Amberjack 18",
+      "badge": "Dardos versátiles 301",
+      "bestFor": "Alternar entre triples centrales y dobles exteriores en partidas cortas",
+      "weightGrams": "22 g / 24 g / 26 g",
+      "materialOrTech": "90% Tungsteno con franjas de agarre negras y naranjas",
+      "tipOrBoardType": "Punta de acero estándar",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "90% tungsteno de alta visibilidad y diseño icónico",
+        "Agarre anillado equilibrado en todo el barril",
+        "Múltiples pesos disponibles para adaptarse a tu tiro",
+        "Barril estrecho ideal para atacar dobles"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en 90% tungsteno",
+        "Fácil de controlar al buscar el doble de apertura",
+        "Muy duraderos frente a choques en el tablero"
+      ],
+      "cons": [
+        "Las plumas y cañas de serie son básicas",
+        "Diseño estético llamativo que no gusta a los más clásicos"
+      ],
+      "analysis": "En el 301 Double In pasas directamente de buscar los dobles exteriores (como D20 o D16) a atacar el centro en el mismo turno. Un barril recto equilibrado de 90% tungsteno como los Red Dragon Amberjack te da la finura necesaria para meter el segundo y tercer dardo en el triple 20 justo después de abrir la partida en el doble.",
+      "queryES": "Red Dragon Amberjack 18 dardos tungsteno",
+      "queryUS": "Red Dragon Amberjack 18 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-basicas-301",
+      "heading": "Mecánica básica del 301 y diferencia real frente al 501",
+      "paragraphs": [
+        "Al igual que el 501, el 301 es una carrera de resta: cada jugador comienza con 301 puntos y, por turnos de tres dardos, descuenta lo obtenido en la diana. Gana el primero que alcance exactamente cero puntos (con el cierre válido según las reglas acordadas).",
+        "La gran diferencia no está solo en que la partida sea más corta (200 puntos menos), sino en la tensión inicial. Mientras que el 501 profesional empieza siempre en formato Straight In (cualquier dardo suma desde el primero), el 301 tradicional nació con la regla Double In, lo que convierte el inicio de la partida en un examen inmediato de puntería sobre el anillo exterior."
+      ],
+      "bullets": [
+        "301 es más rápido e ideal cuando juegan 3 o 4 personas.",
+        "Si un turno supera los puntos que te quedan (o te deja en 1 en Double Out), haces 'Bust' y vuelves al marcador previo.",
+        "Cada dardo que rebota o cae antes de ser retirado vale 0 puntos."
+      ]
+    },
+    {
+      "id": "como-funciona-double-in",
+      "heading": "Cómo funciona exactamente la regla Double In",
+      "paragraphs": [
+        "Si juegas 301 con Double In, tus dardos no restan absolutamente nada hasta que uno de ellos se clave dentro del anillo exterior estrecho de dobles o en el Bullseye rojo central (que cuenta como doble 25). Si tus dos primeros dardos del turno caen en el 20 simple o el triple 20, valen cero puntos.",
+        "En el instante en que aciertas el doble —por ejemplo, doble 20 (40 puntos)— ese dardo ya resta sus 40 puntos y habilita automáticamente los dardos restantes de ese mismo turno para sumar de forma normal (por ejemplo, si el tercero entra en T20, restas 40 + 60 = 100 en tu primer turno)."
+      ],
+      "bullets": [
+        "Solo cuentan el anillo exterior de dobles y el Bull rojo (50) para abrir.",
+        "El Outer Bull verde (25) NO sirve para abrir en Double In.",
+        "Si no abres en tu primer turno, sigues con 301 en el siguiente."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Un cierre perfecto en 301 Double In / Double Out requiere un mínimo de 6 dardos (por ejemplo: D20-T20-T20 = 160, seguido de T20-T17-D15 = 141)."
+      }
+    },
+    {
+      "id": "mejor-estrategia-para-abrir",
+      "heading": "A qué doble conviene tirar para abrir en 301 Double In",
+      "paragraphs": [
+        "Muchos principiantes cometen el error de intentar abrir en el doble 16 o el doble 8 por costumbre de cierre. En 301 Double In te interesa abrir con un número alto para aprovechar esos puntos en tu bajada hacia cero. Los objetivos más inteligentes son el Doble 20 (40 puntos) o el Doble 16 (32 puntos).",
+        "Si tiras al D20 y fallas por debajo, caerás en el 20 simple (no resta, pero calibras la altura); si tiras al D16 y fallas por fuera o dentro, estás en un doble cómodo que además te deja cerca de la zona inferior si quieres cambiar rápido al 19. Algunos jugadores agresivos incluso tiran al D19 o D18 porque si abren rápido pueden deslizar la mano directo al T19."
+      ],
+      "bullets": [
+        "Doble 20 (40 pts): el mejor equilibrio entre puntuación inicial y facilidad de transición al T20.",
+        "Doble 16 (32 pts): excelente alternativa si es tu doble de confianza.",
+        "Evita abrir en D1, D2 o D3: si aciertas apenas restas puntos y pierdes ventaja."
+      ]
+    },
+    {
+      "id": "cuando-usar-straight-in",
+      "heading": "Cuándo jugar Straight In (apertura libre) en 301",
+      "paragraphs": [
+        "Si estás enseñando a jugar a amigos que nunca han cogido un dardo o si jugáis una partida rápida en casa con niños, la regla Double In puede volverse frustrante: es fácil pasarse cinco rondas seguidas en 301 sin poder estrenar el marcador.",
+        "En esos casos, pactad Straight In (cualquier número suma desde el primer dardo) manteniendo el Double Out al final, o incluso Straight Out para novatos totales. De este modo la partida fluye, todos disfrutan y podéis terminar en 10 minutos."
+      ],
+      "bullets": [
+        "Grupo mixto con principiantes → Straight In / Straight Out.",
+        "Jugadores intermedios buscando agilidad → Straight In / Double Out.",
+        "Reto clásico de club o entrenamiento de dobles → Double In / Double Out."
+      ]
+    },
+    {
+      "id": "cierres-y-regla-del-bust",
+      "heading": "Cierre en cero y errores de puntuación (Bust)",
+      "paragraphs": [
+        "La parte final del 301 sigue las mismas normas que el 501. Si juegas con Double Out, debes llegar a cero clavando un doble exacto (o el Bullseye rojo). Si te quedan 32 puntos y metes un 16 simple, te quedas en 16 para buscar el D8. Pero si metes un 20 simple (te pasas de 0) o te dejas 1 punto restante (no existe doble de 0,5), haces Bust.",
+        "Al hacer Bust, tu turno termina inmediatamente aunque te queden dardos en la mano y tu puntuación regresa exactamente a la que tenías al empezar esa ronda."
+      ],
+      "bullets": [
+        "Nunca te dejes 1 punto en Double Out: es Bust automático.",
+        "Aprende cierres básicos como 40 (D20), 32 (D16) y 24 (D12).",
+        "En 301 llegas a zona de cierre en apenas 3 o 4 rondas buenas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mínimo de dardos para ganar una partida de 301?",
+      "answer": "En formato 301 Double In / Double Out, la partida perfecta mínima es de 6 dardos. Por ejemplo, abrir con D20 + T20 + T20 (160 puntos, dejando 141) y cerrar en el siguiente turno con T20 + T17 + D15 (o T20 + T19 + D12)."
+    },
+    {
+      "question": "¿El Bullseye verde (25) sirve para abrir en 301 Double In?",
+      "answer": "No. En el reglamento oficial, el anillo verde exterior (25 puntos) cuenta como simple, no como doble. Únicamente el Bullseye rojo central (50 puntos) se considera un doble válido tanto para abrir en Double In como para cerrar en Double Out."
+    },
+    {
+      "question": "¿Es mejor jugar al 301 o al 501 en casa?",
+      "answer": "Si estás empezando o jugáis tres o cuatro personas a la vez, el 301 (en Straight In) es más dinámico porque no se alarga tanto. Si quieres entrenar para torneos o jugar mano a mano con un amigo de nivel similar, el 501 Double Out es el estándar oficial."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado"
+  ]
+}

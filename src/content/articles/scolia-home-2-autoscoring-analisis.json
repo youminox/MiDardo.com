@@ -1,0 +1,240 @@
+{
+  "id": 247,
+  "slug": "scolia-home-2-autoscoring-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Scolia Home 2: Análisis del Estándar de Puntuación Automática",
+  "metaDescription": "Review técnica de Scolia Home 2 con luz Spark: velocidad de lectura en milisegundos, estadísticas avanzadas, precio y alternativas reales.",
+  "primaryKeyword": "scolia home 2 analisis opiniones",
+  "secondaryKeywords": [
+    "scolia home 2 analisis opiniones amazon",
+    "scolia home 2 analisis opiniones opiniones",
+    "Scolia Home 2 precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir scolia home 2 analisis opiniones en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Scolia Home 2",
+    "Target Omni"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Sistema de montaje fijo en pared",
+    "tipOrBoardType": "Compatible con dianas de sisal tradicionales (Winmau, Target, Unicorn)",
+    "materialOrTungsten": "3 cámaras ópticas fijas + unidad de proceso + aro LED opcional",
+    "recommendedLevel": "Jugador habitual y competición",
+    "keyAlert": "Exige una pared firme sin vibraciones y una diana de sisal con anillo numérico estándar simétrico; no incluye la diana de sisal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1755,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Scolia Home 2 es el sistema de puntuación automática por cámaras más rápido y maduro del mercado para dianas de sisal en punta de acero. Sus tres cámaras fijas calculan la coordenada exacta de cada dardo en milisegundos con una precisión superior al 99 %, enviando los datos al instante a su plataforma web de estadísticas y partidas online. Frente al Target Omni es más caro en su versión con aro de luz Spark y exige conexión por cable de red o Wi-Fi estable, pero ofrece un ecosistema competitivo más consolidado y métricas de dispersión milimétricas.",
+  "comparisonTable": {
+    "caption": "Scolia Home 2 frente a Target Omni: comparativa técnica de autoscoring",
+    "headers": [
+      "Característica",
+      "Scolia Home 2 (con/sin Spark)",
+      "Target Omni",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Cámaras y procesamiento",
+        "3 cámaras fijas en brazos + CPU local",
+        "4 cámaras integradas en aro LED",
+        "Scolia calcula al instante en local"
+      ],
+      [
+        "Iluminación incluida",
+        "Opcional (versión con luz Spark o uso con aro propio)",
+        "Aro LED integrado de serie",
+        "Target Omni es todo en uno"
+      ],
+      [
+        "Velocidad de detección",
+        "Instantánea (milisegundos)",
+        "Muy rápida (~0,5–1 s)",
+        "Scolia se siente sin retardo"
+      ],
+      [
+        "Suscripción mensual",
+        "Gratis hasta 1.000 dardos/mes (o plan ilimitado)",
+        "Incluida en app DartCounter (con límites según plan)",
+        "Revisar volumen de juego mensual"
+      ],
+      [
+        "Precio orientativo",
+        "690 € – 890 € (según pack con luz)",
+        "500 € – 580 €",
+        "Target Omni es más económico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scolia Home 2",
+      "badge": "Estándar de precisión",
+      "bestFor": "Jugadores intensivos de punta de acero que buscan precisión de torneo, mapas de calor y juego online diario",
+      "weightGrams": "4,2 kg aprox. (pack completo con luz)",
+      "materialOrTech": "Visión artificial tricámara con calibración automática y luz Spark opcional",
+      "tipOrBoardType": "Para cualquier diana de sisal reglamentaria",
+      "priceRange": "690 € – 890 €",
+      "keySpecs": [
+        "Tres cámaras de alta velocidad montadas en soportes rígidos de pared",
+        "Detección instantánea en menos de 100 ms sin necesidad de pulsar botones",
+        "Mapas de calor, porcentaje de dobles, dispersión en mm y media de 3 dardos",
+        "Compatible con ligas online, entrenamiento contra bots y torneos de la comunidad Scolia"
+      ],
+      "pros": [
+        "Lectura prácticamente instantánea y altísima fiabilidad incluso en agrupaciones cerradas",
+        "Plataforma web muy completa con estadísticas históricas detalladas",
+        "Compatible con dianas estándar como Winmau Blade 6, Target Tor o Unicorn Eclipse"
+      ],
+      "cons": [
+        "Inversión muy alta (más la diana de sisal y el surround aparte)",
+        "El límite gratuito de 1.000 dardos al mes obliga a pagar suscripción si entrenas a diario"
+      ],
+      "analysis": "Probar un Scolia Home 2 cambia por completo la dinámica de entrenar en casa: te olvidas de caminar hasta la tablet para teclear tu puntuación tras cada tres dardos. En cuanto el dardo toca el sisal, el marcador en pantalla ya ha restado los puntos antes de que bajes el brazo. La segunda generación simplifica enormemente el montaje respecto al Scolia Home 1 original, reduce el cableado visible y mejora la integración con el aro de luz Spark. Su precisión en triples apretados es asombrosa, y solo falla de forma muy puntual si un dardo queda tapando exactamente el ángulo de dos cámaras a la vez, algo que se corrige con un toque en pantalla. El único punto que genera debate es su modelo de suscripción: los jugadores casuales caben en los 1.000 lanzamientos gratuitos mensuales, pero quien entrena cada tarde necesitará el pase ilimitado.",
+      "queryES": "Scolia Home 2 sistema puntuacion dardos",
+      "queryUS": "Scolia Home 2 auto scoring darts"
+    },
+    {
+      "name": "Target Omni",
+      "badge": "Alternativa todo en uno",
+      "bestFor": "Usuarios de la app DartCounter que prefieren un montaje magnético más limpio y menor precio",
+      "weightGrams": "3,5 kg aprox.",
+      "materialOrTech": "Aro LED con 4 cámaras integradas y procesamiento conectado a DartCounter",
+      "tipOrBoardType": "Para dianas de sisal estándar",
+      "priceRange": "500 € – 580 €",
+      "keySpecs": [
+        "Cuatro cámaras integradas directamente en el anillo de iluminación",
+        "Instalación magnética sin taladrar brazos adicionales alrededor del surround",
+        "Integración nativa con la aplicación DartCounter en móvil o tablet",
+        "Conectividad Wi-Fi sin necesidad de cable Ethernet"
+      ],
+      "pros": [
+        "Montaje mucho más rápido y estético que las barras atornilladas",
+        "Incluye iluminación LED de serie en un precio inferior al pack Scolia",
+        "Comunidad enorme de jugadores dentro de DartCounter"
+      ],
+      "cons": [
+        "Ligeramente menos instantáneo que Scolia al procesar la imagen",
+        "El software de análisis de dispersión es menos profundo que el de Scolia"
+      ],
+      "analysis": "El Target Omni es la respuesta directa de Target al dominio de Scolia. Al integrar cuatro cámaras dentro de un aro de luz LED magnético, evita tener que atornillar tres soportes extra a la pared y deja una instalación muy limpia. En precisión cumple sobradamente para partidas online y seguimiento de medias en DartCounter, costando entre 150 y 250 euros menos que un Scolia Home 2 equipado con luz. Si ya eres usuario de DartCounter y no necesitas métricas milimétricas de dispersión radial, es una alternativa muy tentadora.",
+      "queryES": "Target Omni sistema puntuacion dardos",
+      "queryUS": "Target Omni auto scoring dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-vision-scolia",
+      "heading": "Cómo funciona la visión tricámara de Scolia Home 2",
+      "level": 2,
+      "paragraphs": [
+        "Scolia no utiliza sensores de presión dentro de la diana; por eso puedes seguir usando tu tablero de sisal profesional favorito como una Winmau Blade 6 Triple Core sin perder el tacto real de la punta de acero. En su lugar, coloca tres cámaras ópticas en ángulos equidistantes alrededor del perímetro exterior.",
+        "Cada cámara observa el plano de la diana en tiempo real. Cuando lanzas, el procesador local triangulariza la posición exacta donde entra la punta metálica y verifica el impacto en menos de una décima de segundo. Al detectar que sacas los tres dardos con la mano, avanza automáticamente al siguiente turno sin que tengas que tocar ninguna pantalla."
+      ],
+      "bullets": [
+        "Detecta también dardos que rebotan o caen al suelo si no quedan clavados al final del turno.",
+        "La calibración inicial identifica automáticamente la posición de cada alambre tras el montaje.",
+        "Permite corregir manualmente un dardo dudoso desde el navegador antes de retirar las flechas."
+      ]
+    },
+    {
+      "id": "luz-spark-y-versiones-disponibles",
+      "heading": "Versión con luz Spark vs versión compatible con tu propio aro LED",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar Scolia Home 2 verás dos configuraciones principales: el paquete completo con el sistema de iluminación Spark integrado, o la unidad base pensada para funcionar con un aro LED estándar compatible (como Winmau Plasma o Target Corona) siempre que no tape el campo de visión de las cámaras.",
+        "La ventaja de elegir el pack con luz Spark es que elimina por completo las sombras duras alrededor del alambre del bull y evita reflejos molestos en las lentes. Además, estéticamente deja los cables ocultos por dentro de los brazos de soporte."
+      ],
+      "bullets": [
+        "Iluminación uniforme de 360° calibrada específicamente para las cámaras Scolia.",
+        "Si ya tienes un Winmau Plasma montado, puedes ahorrar dinero comprando el kit sin luz.",
+        "Evita focos halógenos exteriores o luz solar directa sobre la diana que puedan cegar una cámara."
+      ],
+      "callout": {
+        "label": "Requisito clave",
+        "text": "Scolia exige que el anillo numérico de tu diana tenga los números estándar de alambre o impresión clara y que la diana esté nivelada sin vibrar tras cada impacto."
+      }
+    },
+    {
+      "id": "plataforma-estadisticas-suscripcion",
+      "heading": "Estadísticas avanzadas y el coste real de la suscripción",
+      "level": 2,
+      "paragraphs": [
+        "El gran valor oculto de Scolia está en su portal web. No se limita a darte la media de tres dardos y el porcentaje de dobles: registra en qué milímetro exacto cayó cada lanzamiento, cuál es tu radio de dispersión horizontal frente al vertical, y si fallas más por arriba o hacia el 5 cuando tiras al triple 20.",
+        "Sin embargo, conviene tener muy en cuenta la política de uso de la plataforma. El plan gratuito incluye 1.000 lanzamientos al mes (unas 30 a 40 partidas cortas de 501). Si entrenas cinco días a la semana, superarás esa cifra en diez días y tendrás que contratar la suscripción mensual o anual para desbloquear lanzamientos ilimitados y torneos oficiales."
+      ],
+      "bullets": [
+        "Mapas de calor por cada sesión, semana o mes de entrenamiento.",
+        "Juegos incluidos: 501, 301, Cricket, Bob's 27, Around the Clock y partidos contra bots adaptativos.",
+        "Funciona desde cualquier navegador en tablet, portátil, televisor Smart TV o teléfono."
+      ]
+    },
+    {
+      "id": "instalacion-requisitos-pared",
+      "heading": "Requisitos de pared, conexión y montaje en casa",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una diana portátil en trípode, Scolia Home 2 requiere una pared sólida y firme. Los soportes de las cámaras se fijan alrededor del surround (necesitas un diámetro libre de unos 85–90 cm en el muro) y no deben moverse ni un milímetro tras calibrar, o perderán la referencia de los sectores.",
+        "Para la red, Scolia Home 2 incluye conectividad Ethernet por cable y soporte Wi-Fi según la versión del adaptador, siendo siempre recomendable la conexión estable cerca del router para que las partidas online con cámara en directo no sufran cortes."
+      ],
+      "bullets": [
+        "Necesitas toma de corriente cercana (enchufe) para alimentar la unidad y la luz.",
+        "No compatible con muebles de madera con puertas cerradas ni armarios estrechos.",
+        "Si rotas la diana cada dos semanas, debes ejecutar la recalibración rápida de 30 segundos en la app."
+      ]
+    },
+    {
+      "id": "scolia-vs-target-omni-veredicto",
+      "heading": "Scolia Home 2 vs Target Omni: cuál merece más la pena",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas el sistema de autoscoring más rápido, preciso y completo a nivel estadístico para entrenar en serio y competir en ligas online europeas, Scolia Home 2 sigue siendo el rey indiscutible. Su velocidad de respuesta instantánea y la profundidad de sus mapas de dispersión no tienen rival.",
+        "Por el contrario, si tu presupuesto es más ajustado, no puedes taladrar soportes adicionales en la pared o ya juegas habitualmente con amigos en DartCounter, Target Omni te ofrece una experiencia muy cómoda y todo incluido por bastante menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Antes de comprar Scolia Home 2: lo que debes revisar",
+    "paragraphs": [
+      "Comprueba primero qué viene exactamente en la caja del vendedor que elijas en Amazon o tienda especializada. Scolia Home 2 NO incluye la diana de sisal ni el anillo protector surround en sus paquetes estándar; tendrás que sumarlos si partes de cero. Asimismo, verifica si el pack incluye la luz Spark o si es la versión sin iluminación para usar con tu aro LED actual.",
+      "Mide también tu pared antes de hacer el pedido: necesitas un cuadrado libre de al menos 90 x 90 cm de pared lisa y resistente, además de un enchufe accesible. Si vives de alquiler y no puedes hacer agujeros en el muro, ten en cuenta que montar Scolia sobre un trípode portátil no es recomendable porque las vibraciones descalibran las cámaras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona Scolia Home 2 sin pagar suscripción mensual?",
+      "answer": "Sí, pero con un límite de 1.000 dardos lanzados al mes en el plan gratuito. Para jugadores esporádicos de fin de semana suele ser suficiente, pero si entrenas varios días a la semana necesitarás pasar al plan de pago."
+    },
+    {
+      "question": "¿Puedo usar cualquier diana de sisal con Scolia Home 2?",
+      "answer": "Es compatible con la gran mayoría de dianas de pelo reglamentarias de medidas estándar (como Winmau Blade 6, Target Tor o Red Dragon), siempre que usen un anillo numérico estándar legible y no tengan marcos no convencionales."
+    },
+    {
+      "question": "¿Detecta los rebotes o bounce-outs automáticamente?",
+      "answer": "Sí. Si un dardo golpea el sisal pero rebota y cae al suelo, el sistema detecta que no hay dardo clavado al finalizar el turno y registra cero puntos, aunque conviene confirmarlo si ha rozado otro dardo."
+    },
+    {
+      "question": "¿Necesito tener un ordenador conectado por cable al Scolia?",
+      "answer": "No. La unidad Scolia se conecta a tu router y procesa todo en la nube/local; puedes ver el marcador desde cualquier tablet, móvil o Smart TV simplemente abriendo el navegador web."
+    }
+  ],
+  "relatedSlugs": [
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "gran-board-3s-diana-bluetooth-analisis",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado"
+  ]
+}

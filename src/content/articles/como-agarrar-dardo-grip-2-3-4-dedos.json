@@ -1,0 +1,217 @@
+{
+  "id": 94,
+  "slug": "como-agarrar-dardo-grip-2-3-4-dedos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Agarrar el Dardo (Grip): 2, 3 y 4 Dedos y Cuál Elegir",
+  "metaDescription": "Analizamos los agarres frontal, central y trasero, la presión ideal de los dedos y cómo elegir el moleteado de barril compatible con tu mano.",
+  "primaryKeyword": "como agarrar un dardo tipos de grip dedos",
+  "secondaryKeywords": [
+    "como agarrar un dardo tipos de grip dedos guia",
+    "como agarrar un dardo tipos de grip dedos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como agarrar un dardo tipos de grip dedos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Sniper 90%",
+    "Red Dragon Razor Edge Original"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 25g",
+    "tipOrBoardType": "Punta de acero o electrónica",
+    "materialOrTungsten": "85% - 90% Tungsteno",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Evita forzar un agarre de otro jugador; busca el punto natural donde el dardo no cabecea"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma correcta de agarrar el dardo es aquella que te permite soltarlo con todos los dedos a la vez sin desviar la punta. El grip de 3 dedos (pulgar, índice y corazón) es el estándar más equilibrado y repetible; el de 2 dedos ofrece la suelta más limpia si tienes buen pulso, mientras que el de 4 dedos aporta máxima estabilidad a quienes apoyan el anular cerca de la punta. Además, la zona de sujeción —delantera, central o trasera— determina directamente qué forma de barril necesitas.",
+  "comparisonTable": {
+    "caption": "Comparativa de agarres según número de dedos y zona del barril",
+    "headers": [
+      "Tipo de Grip",
+      "Ventaja Principal",
+      "Riesgo Habitual",
+      "Barril Recomendado"
+    ],
+    "rows": [
+      [
+        "2 Dedos (Pulgar + Índice)",
+        "Suelta ultrarrápida y limpia",
+        "Poca estabilidad lateral al acelerar",
+        "Corto o recto con buen agarre"
+      ],
+      [
+        "3 Dedos (Estándar)",
+        "Equilibrio ideal control / liberación",
+        "Desincronizar el dedo corazón",
+        "Recto o ligeramente cónico"
+      ],
+      [
+        "4 Dedos (Estabilidad máxima)",
+        "Control total del ángulo de punta",
+        "Un dedo extra puede empujar el dardo",
+        "Barril largo (50-54 mm) o festoneado"
+      ],
+      [
+        "Agarre Trasero (Rear Grip)",
+        "Sensación de lanzamiento tipo lápiz",
+        "El barril tiende a caer de cola",
+        "Recto largo con grip hasta la caña"
+      ],
+      [
+        "Agarre Delantero (Front Grip)",
+        "Tiro directo y tenso a la diana",
+        "Difícil control si el peso está atrás",
+        "Torpedo o peso adelantado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Sniper 90%",
+      "badge": "Grip Festoneado Guía",
+      "bestFor": "Jugadores que quieren una referencia táctil exacta para colocar los dedos siempre igual",
+      "weightGrams": "21g - 25g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "90% Tungsteno con rebaje ergonómico (scalloped)",
+      "priceRange": "50 € - 60 € / $55 - $65",
+      "keySpecs": [
+        "90% tungsteno de perfil festoneado ergonómico",
+        "Hendidura central que guía la yema del pulgar",
+        "Anillado de agarre medio-alto en zonas clave",
+        "Cañas Prism Force y plumas Prism Alpha"
+      ],
+      "pros": [
+        "Elimina la duda de dónde colocar el dedo en cada visita a la diana",
+        "Muy cómodo para agarres de 3 dedos centrados",
+        "Vuelo estable y agrupación compacta"
+      ],
+      "cons": [
+        "No recomendable si agarras el dardo muy atrás junto a la caña",
+        "Forma menos polivalente si cambias mucho de grip"
+      ],
+      "analysis": "El Winmau Sniper 90% incorpora una concavidad fresada en el centro del barril que actúa como referencia física automática. Si sufres inconsistencia porque cada vez colocas los dedos en un punto diferente del dardo, este diseño resuelve el problema desde el primer día.",
+      "queryES": "Winmau Sniper 90 dardos punta acero",
+      "queryUS": "Winmau Sniper 90 tungsten darts"
+    },
+    {
+      "name": "Red Dragon Razor Edge Original",
+      "badge": "Agarre Continuo",
+      "bestFor": "Agarre trasero, central o delantero gracias a su fresado completo",
+      "weightGrams": "20g - 26g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "85% Tungsteno con fresado Razor continuo",
+      "priceRange": "35 € - 45 € / $38 - $48",
+      "keySpecs": [
+        "Mecanizado uniforme de punta a cola",
+        "85% tungsteno en barril recto clásico",
+        "Agarre 5/5 para evitar deslizamientos",
+        "Amplia variedad de pesos disponibles"
+      ],
+      "pros": [
+        "Sirve para cualquier zona de agarre sin perder textura",
+        "Impide que los dedos se deslicen al acelerar",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Puede resultar demasiado agresivo si aprietas en exceso",
+        "Requiere dedos limpios de humedad para rendir al máximo"
+      ],
+      "analysis": "Cuando aún estás definiendo si prefieres sujetar el dardo en el centro o cerca de la caña, necesitas un barril con agarre uniforme en toda su longitud. El Razor Edge Original garantiza exactamente la misma fricción toques donde toques.",
+      "queryES": "Red Dragon Razor Edge Original dardos",
+      "queryUS": "Red Dragon Razor Edge Original darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "numero-dedos-2-3-4",
+      "heading": "Agarre de 2, 3 o 4 dedos: cómo elegir según tu mano",
+      "level": 2,
+      "paragraphs": [
+        "El agarre de 2 dedos utiliza únicamente la pinza entre el pulgar y el índice (como el de Michael van Gerwen o Luke Humphries en parte de su suelta). Al haber menos puntos de contacto, la probabilidad de que un dedo roce el barril al soltar es mínima, pero exige una coordinación fina para que la punta no apunte hacia los lados.",
+        "El de 3 dedos suma el dedo corazón apoyado bajo la parte delantera del barril o sobre la propia punta, creando un trípode muy sólido. El de 4 dedos añade el anular en la punta o el extremo frontal, ideal para manos grandes o para quienes buscan sentir un control absoluto antes de iniciar el retroceso."
+      ],
+      "bullets": [
+        "2 dedos: máxima limpieza en el release, menor tolerancia a nervios.",
+        "3 dedos: estándar universal por su equilibrio entre control y sencillez.",
+        "4 dedos: gran estabilidad inicial, cuidado con el dedo meñique levantado."
+      ]
+    },
+    {
+      "id": "zona-sujecion-barril",
+      "heading": "Agarre delantero, central o trasero: qué cambia en el vuelo",
+      "level": 2,
+      "paragraphs": [
+        "Sujetar el dardo por delante (Front Grip) coloca el centro de masa por detrás de tu pinza, lo que suele generar un vuelo plano o ligeramente descendente si no elevas la punta. Para este estilo funcionan mejor los barriles tipo torpedo que concentran el tungsteno cerca de los dedos.",
+        "El agarre central coincide con el centro de gravedad natural de la mayoría de barriles rectos, ofreciendo la trayectoria parabólica más predecible. Por su parte, el agarre trasero (Rear Grip) empuja el dardo desde la cola junto a la caña, favoreciendo tiros muy tensos pero exigiendo que el moleteado llegue hasta el final del barril."
+      ]
+    },
+    {
+      "id": "presion-ideal-dedos",
+      "heading": "La presión exacta: por qué apretar arruina la puntería",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de jugadores aficionados aprietan el dardo demasiado fuerte porque temen que resbale durante el retroceso. Sin embargo, la tensión en la pinza bloquea la apertura natural de los dedos: en lugar de soltar el dardo al unísono, el pulgar se queda pegado una fracción de segundo más que el índice.",
+        "El resultado en la diana es un desvío sistemático hacia un lado o tiros bajos en el 19 y el 3. Practica sujetar el dardo con una escala de fuerza de 3 sobre 10: lo justo para que no se mueva si agitas suavemente la muñeca."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si te quedan marcas profundas del moleteado en las yemas tras una tanda de tres dardos, estás apretando el doble de lo necesario."
+      }
+    },
+    {
+      "id": "dedo-sobre-punta-si-o-no",
+      "heading": "Apoyar un dedo en la punta: ventajas y precauciones",
+      "level": 2,
+      "paragraphs": [
+        "Apoyar la yema del corazón o del anular directamente sobre la punta de acero es muy común en agarres de 3 y 4 dedos. Esto actúa como un estabilizador delantero que impide que la punta cabecee hacia abajo cuando llevas el brazo hacia atrás.",
+        "Si utilizas este recurso, evita las puntas completamente lisas y cromadas si te sudan los dedos; unas puntas negras o con microfresado cercano al barril te darán una referencia táctil idéntica en cada visita."
+      ]
+    },
+    {
+      "id": "como-encontrar-tu-grip-natural",
+      "heading": "Test práctico para descubrir tu agarre natural en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Coloca tus tres dardos sobre la mesa. Coge uno con la mano no dominante y pásalo rápidamente a tu mano de tiro con los ojos cerrados, adoptando al instante la posición de apunte. Abre los ojos y observa cuántos dedos están tocando el barril y en qué zona exacta se han posado.",
+        "Repite este gesto diez veces sin pensar en la técnica. Esa colocación espontánea es tu punto de partida anatómico natural; sobre ella debes ajustar únicamente el exceso de presión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cambiar de un agarre de 4 dedos a uno de 3 dedos para mejorar?",
+      "answer": "Solo si notas que tu cuarto dedo está empujando el dardo hacia un lado al soltarlo. Si tu agarre de 4 dedos es cómodo y no provoca desvíos laterales, no hace falta cambiarlo: muchos jugadores profesionales usan cuatro dedos con total precisión."
+    },
+    {
+      "question": "¿Qué hago con los dedos que no sujetan el dardo?",
+      "answer": "Déjalos relajados en una posición natural, ligeramente flexionados hacia la palma sin apretarlos. Estirar el meñique con rigidez añade tensión innecesaria al tendón del antebrazo."
+    },
+    {
+      "question": "¿Influye el tipo de moleteado en el número de dedos?",
+      "answer": "Más que en el número de dedos, influye en dónde los colocas. Si agarras por la parte trasera junto a la caña, asegúrate de comprar un barril cuyo fresado llegue hasta el extremo posterior y no termine en una zona lisa."
+    },
+    {
+      "question": "¿Es malo que la punta del dardo apunte ligeramente hacia arriba en el agarre?",
+      "answer": "Al contrario, es lo más habitual y recomendable. Mantener la punta inclinada unos grados hacia arriba facilita que el dardo siga una parábola limpia y entre clavado con la cola ligeramente elevada."
+    }
+  ],
+  "relatedSlugs": [
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "convertir-dardos-soft-tip-a-acero-sin-perder-balance",
+    "diferencia-distancia-diana-acero-vs-electronica"
+  ]
+}

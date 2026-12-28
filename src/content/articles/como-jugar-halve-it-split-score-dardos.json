@@ -1,0 +1,248 @@
+{
+  "id": 126,
+  "slug": "como-jugar-halve-it-split-score-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo Jugar a Halve-It (Split Score): Reglas y Tabla",
+  "metaDescription": "Pon a prueba tu temple bajo presión: si fallas el objetivo de la ronda tu marcador se divide a la mitad; tabla de objetivos completa.",
+  "primaryKeyword": "reglas juego halve it split score dardos",
+  "secondaryKeywords": [
+    "reglas juego halve it split score dardos guia",
+    "reglas juego halve it split score dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas juego halve it split score dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Dry Wipe Magnetic Scoreboard",
+    "Harrows Supergrip 90%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18g – 25g (acero o electrónica)",
+    "tipOrBoardType": "Diana de sisal o electrónica",
+    "materialOrTungsten": "Cualquier material",
+    "recommendedLevel": "Principiante avanzado a profesional",
+    "keyAlert": "Si cierras una ronda sin acertar ni un solo dardo en el objetivo asignado, tu puntuación acumulada se divide inmediatamente entre dos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Halve-It (también llamado Split Score) es un juego de dardos para 1 o más jugadores que se disputa a lo largo de 7 a 9 rondas con un objetivo fijo en cada turno (por ejemplo: 20, 16, cualquier doble, 14, cualquier triple, 12 y Bullseye). En cada ronda sumas todos los puntos que aciertes dentro del objetivo marcado. Sin embargo, si lanzas tus tres dardos y no logras acertar ni una sola vez el objetivo de esa ronda, tu marcador total acumulado se divide exactamente a la mitad.",
+  "comparisonTable": {
+    "caption": "Tabla clásica de objetivos de Halve-It (7 rondas estándar) y puntuación",
+    "headers": [
+      "Ronda",
+      "Objetivo de la ronda",
+      "Qué cuenta para sumar",
+      "Penalización si fallas los 3 dardos"
+    ],
+    "rows": [
+      [
+        "Ronda 1",
+        "Número 20",
+        "S20 (20), D20 (40), T20 (60)",
+        "Marcador se divide a la mitad (0 sigue en 0)"
+      ],
+      [
+        "Ronda 2",
+        "Número 16",
+        "S16 (16), D16 (32), T16 (48)",
+        "Marcador total ÷ 2 (redondeando arriba o abajo)"
+      ],
+      [
+        "Ronda 3",
+        "Cualquier Doble (D)",
+        "El valor real del doble acertado (ej. D18 = 36)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "Ronda 4",
+        "Número 14",
+        "S14 (14), D14 (28), T14 (42)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "Ronda 5",
+        "Cualquier Triple (T)",
+        "El valor real del triple (ej. T20 = 60)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "Ronda 6",
+        "Número 12",
+        "S12 (12), D12 (24), T12 (36)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "Ronda 7",
+        "Bullseye (25 / 50)",
+        "Outer Bull (25) o Inner Bull (50)",
+        "Marcador total ÷ 2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Dry Wipe Magnetic Scoreboard",
+      "badge": "Pizarra ideal",
+      "bestFor": "Anotar las rondas de Halve-It y divisiones rápidas sin líos",
+      "weightGrams": "1,2 kg aprox.",
+      "materialOrTech": "Superficie borrable magnética con rotulador incluido",
+      "tipOrBoardType": "Accesorio para diana de sisal",
+      "priceRange": "22 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Superficie blanca borrable en seco muy fácil de limpiar",
+        "Incluye rotuladores con borrador e imán integrado",
+        "Marco resistente para colgar junto a la diana",
+        "Espacio amplio para anotar varios jugadores"
+      ],
+      "pros": [
+        "Permite escribir la lista vertical de objetivos del Halve-It en segundos",
+        "No mancha con polvo de tiza el suelo ni los dardos",
+        "Útil también para 501, Cricket o Killer"
+      ],
+      "cons": [
+        "No lleva columnas preimpresas específicas para Split Score",
+        "Los rotuladores se gastan si olvidas taparlos"
+      ],
+      "analysis": "A diferencia del 501 clásico donde solo restas números, en Halve-It necesitas ver de un vistazo en qué ronda estás, cuál es el objetivo siguiente y cuánto llevas acumulado antes de dividirlo si fallas. Una pizarra blanca borrable como la Winmau Dry Wipe Magnetic Scoreboard es infinitamente más cómoda que la tiza tradicional porque te permite trazar las 7 u 8 filas de objetivos a la izquierda y llevar hasta 4 o 5 columnas de jugadores sin quedarte sin hueco. Además, puedes dejar apuntado tu récord personal en una esquina para intentar batirlo en sesiones en solitario.",
+      "queryES": "Winmau Dry Wipe pizarra dardos",
+      "queryUS": "Winmau Dry Wipe Magnetic Scoreboard darts"
+    },
+    {
+      "name": "Harrows Supergrip 90% Tungsteno",
+      "badge": "Precisión en dobles",
+      "bestFor": "Mejorar la consistencia en rondas de triples y Bullseye",
+      "weightGrams": "22g / 24g / 26g",
+      "materialOrTech": "90% Tungsteno con anillado profundo de alta tracción",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "42 € – 55 € / $46 – $60",
+      "keySpecs": [
+        "Barril recto clásico con anillado de agarre muy firme (4,5/5)",
+        "Incluye cañas Harrows Supergrip de policarbonato con anillo de bloqueo",
+        "Plumas Marathon de 100 micras resistentes",
+        "Disponible desde 21 g hasta 30 g"
+      ],
+      "pros": [
+        "Agarre constante que evita resbalones en la ronda tensa del Bullseye",
+        "Las cañas Supergrip sujetan la pluma con muchísima fuerza",
+        "Perfil fino ideal para meter tres dardos en el 20 o en el 16"
+      ],
+      "cons": [
+        "El anillado puede resultar algo áspero si prefieres tacto suave",
+        "Estética sencilla en tungsteno natural"
+      ],
+      "analysis": "Halve-It castiga sin piedad la falta de regularidad: basta con que un solo dardo clave mal en el Bullseye para perder la mitad de todo el trabajo de la partida. Los Harrows Supergrip 90% son unos aliados excelentes para este formato porque ofrecen un barril cilíndrico muy noble con un anillado profundo que elimina cualquier duda en el agarre bajo presión. Tanto si necesitas agrupar en el T20 durante la primera ronda como si buscas asegurar un doble lateral en la tercera, su equilibrio centrado responde con mucha fidelidad.",
+      "queryES": "Harrows Supergrip 90 dardos",
+      "queryUS": "Harrows Supergrip 90 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-basicas-halve-it",
+      "heading": "Cómo funciona exactamente la mecánica de Halve-It",
+      "level": 2,
+      "paragraphs": [
+        "El atractivo de Halve-It (conocido como Split Score en muchas dianas electrónicas) está en su montaña rusa emocional. Puedes ir ganando por 180 puntos de ventaja tras acertar un buen triple en la ronda cinco y, dos minutos después, fallar los tres intentos al Bullseye y ver cómo tu marcador se desploma a la mitad.",
+        "Cada jugador empieza con 0 puntos (o con un pequeño colchón de 40 puntos si queréis darle emoción desde el primer turno). En cada ronda hay un objetivo único obligatorio; cualquier dardo que caiga fuera de ese objetivo suma exactamente cero puntos."
+      ],
+      "bullets": [
+        "Si aciertas al menos 1 dardo en el objetivo de la ronda, sumas su valor a tu marcador (por ejemplo, dos sencillos de 20 y un triple 20 suman +100 puntos).",
+        "Si terminas los 3 dardos sin acertar ni una sola vez el objetivo, divides tu puntuación total entre 2.",
+        "Si al dividir sale un número decimal (como 75 ÷ 2 = 37,5), se acuerda antes de empezar si redondear siempre hacia arriba (38) o hacia abajo (37)."
+      ]
+    },
+    {
+      "id": "variantes-tabla-objetivos",
+      "heading": "Variantes de la tabla: versión corta vs versión completa",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única lista cerrada de rondas para Halve-It; los bares y las dianas electrónicas suelen usar entre 7 y 9 rondas combinando números altos, sectores bajos y zonas especiales como dobles, triples y el centro.",
+        "Lo importante es incluir al menos una ronda de 'cualquier doble', una de 'cualquier triple' y cerrar siempre con el Bullseye (25/50), que actúa como juez final de la partida."
+      ],
+      "bullets": [
+        "Versión clásica de 7 rondas: 20 → 16 → Cualquier Doble → 14 → Cualquier Triple → 12 → Bullseye.",
+        "Versión extendida de 9 rondas (estilo Split Score electrónico): 15 → 16 → Cualquier Doble → 17 → 18 → Cualquier Triple → 19 → 20 → Bullseye.",
+        "Variante para principiantes: permite que la ronda de Bullseye cuente con el 25 verde para salvar la división."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "En la ronda de 'Cualquier Doble' o 'Cualquier Triple', no hace falta acertar un número concreto: sirve el Doble 16, el Doble 20 o incluso el Doble 1 si te salva de dividir tu puntuación."
+      }
+    },
+    {
+      "id": "estrategia-asegurar-vs-arriesgar",
+      "heading": "Estrategia ganadora: cuándo asegurar y cuándo ir al triple",
+      "level": 2,
+      "paragraphs": [
+        "Quien juega Halve-It disparando siempre a ciegas al triple acaba perdiendo contra jugadores más conservadores. La clave táctica cambia radicalmente entre el primer dardo y el tercero de cada turno.",
+        "Con el primer dardo, si llevas pocos puntos o el número es amplio, puedes buscar el triple con tranquilidad. Pero si fallas los dos primeros dardos en el número 14 y ya acumulas 220 puntos en el marcador, el tercer dardo no debe buscar el T14: apunta al centro ancho del sencillo del 14 para proteger tu puntuación."
+      ],
+      "bullets": [
+        "En la ronda de 'Cualquier Doble', apunta al doble que tengas más mecanizado (normalmente D20, D16 o D18), no al que vale más si lo fallas mucho.",
+        "En la ronda de 'Cualquier Triple', el T20 y el T19 son los más rentables; si fallas los dos primeros, mantén la calma en el T19 que suele estar más despejado.",
+        "En el Bullseye final, si vas primero con mucha ventaja, el anillo verde de 25 puntos es suficiente para sellar la victoria sin arriesgar."
+      ]
+    },
+    {
+      "id": "entrenamiento-en-solitario",
+      "heading": "Cómo usar Halve-It para entrenar presión jugando solo",
+      "level": 2,
+      "paragraphs": [
+        "Halve-It es uno de los mejores juegos de entrenamiento individual porque te obliga a cambiar de altura y lado de la diana en cada visita, exactamente igual que ocurre en los cierres reales de 501.",
+        "Para medir tu progreso semana a semana, anota tu puntuación final al terminar las 7 rondas. Un jugador principiante suele terminar entre 80 y 150 puntos; un jugador intermedio sólido supera los 250 puntos; y pasar de 400 puntos exige no fallar ninguna división y conectar varios triples."
+      ],
+      "bullets": [
+        "Objetivo nivel inicial: terminar las 7 rondas superando los 120 puntos.",
+        "Objetivo nivel liga local: superar los 250 puntos sin sufrir ninguna división.",
+        "Objetivo avanzado: superar los 400 puntos acertando el Bullseye final."
+      ]
+    },
+    {
+      "id": "errores-comunes-puntuacion",
+      "heading": "Errores habituales al contar en Halve-It",
+      "level": 2,
+      "paragraphs": [
+        "En partidas con amigos sobre diana de sisal, el fallo más frecuente ocurre en la ronda de 'Cualquier Triple': si un jugador apunta al Triple 20 y el dardo cae en el Sencillo 20, ese dardo suma cero puntos, no 20. Solo puntúan los triples reales.",
+        "Lo mismo sucede en la ronda de 'Cualquier Doble' respecto al Bullseye rojo: en casi todas las reglas oficiales el Bullseye interior (50) cuenta como doble válido si se pacta al inicio, aunque lo más limpio es exigir cualquier doble del anillo exterior (D1 a D20)."
+      ],
+      "callout": {
+        "label": "Tip rápido",
+        "text": "Si juegas en diana electrónica, selecciona el juego 'Split Score' o 'Halve-It' en el menú para que la consola aplique automáticamente las divisiones."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos jugadores pueden jugar al Halve-It?",
+      "answer": "Se puede jugar desde 1 sola persona (como reto de entrenamiento) hasta grupos de 6 u 8 jugadores. Al ser un juego por rondas fijas de 7 a 9 turnos, la partida tiene una duración predecible y nadie queda eliminado antes del final."
+    },
+    {
+      "question": "¿Qué pasa si fallo en la primera ronda cuando tengo 0 puntos?",
+      "answer": "Como 0 dividido entre 2 sigue siendo 0, simplemente terminas la primera ronda con 0 puntos. Algunos grupos prefieren dar 40 puntos iniciales a cada jugador para que fallar la primera ronda ya duela desde el primer minuto."
+    },
+    {
+      "question": "¿En la ronda de un número concreto (ej. 16) valen sus dobles y triples?",
+      "answer": "Sí. Cuando el objetivo es un número específico como el 16, cuentan tanto el sencillo (16 puntos) como el doble (32 puntos) y el triple (48 puntos). Donde únicamente vale un anillo concreto es en las rondas especiales de 'Cualquier Doble' y 'Cualquier Triple'."
+    },
+    {
+      "question": "¿El Bullseye de 25 puntos evita dividir en la última ronda?",
+      "answer": "Sí, en el formato estándar de Halve-It tanto el anillo verde exterior (25 puntos) como el centro rojo (50 puntos) son objetivos válidos en la ronda final de Bullseye. Solo divides a la mitad si ningún dardo toca la diana central."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": 186,
+  "slug": "estrategia-avanzada-cricket-cerrar-vs-puntuar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Estrategia Avanzada de Cricket: Cuándo Cerrar vs Puntuar",
+  "metaDescription": "La regla de oro del Cricket competitivo: por qué nunca debes cerrar por detrás en el marcador y cómo presionar al rival en el 20 y el 19.",
+  "primaryKeyword": "estrategia avanzada cricket dardos ganar",
+  "secondaryKeywords": [
+    "estrategia avanzada cricket dardos ganar guia",
+    "estrategia avanzada cricket dardos ganar dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver estrategia avanzada cricket dardos ganar con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Arachnid Cricket Pro 800",
+    "Gran Board 3s"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Táctica de competición en Cricket)",
+    "tipOrBoardType": "Electrónica (Soft Tip) y Sisal (Steel Tip)",
+    "materialOrTungsten": "Estrategia 20, 19, 18, 17, 16, 15 y Bull",
+    "recommendedLevel": "Intermedio a Jugador de liga",
+    "keyAlert": "Si vas por detrás en puntos, cerrar el número del rival sin puntuar antes suele ser el camino más rápido a la derrota."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 2006,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla fundamental del Cricket competitivo es sencilla: si vas por delante en el marcador, cierra los números abiertos del rival para proteger tu ventaja; si vas por detrás, nunca cierres por miedo, abre el número más alto disponible y puntúa primero para obligarle a perseguirse a sí mismo. En la mayoría de partidas de liga electrónica y sisal, quien domina la iniciativa del marcador en el 20 y el 19 controla el ritmo del partido y fuerza al oponente a gastar dardos defensivos.",
+  "comparisonTable": {
+    "caption": "Matriz de decisión táctica en Cricket según tu situación en el marcador",
+    "headers": [
+      "Situación del partido",
+      "Rival tiene número abierto",
+      "Decisión óptima",
+      "Objetivo táctico"
+    ],
+    "rows": [
+      [
+        "Vas ganando en puntos",
+        "Sí (ej. tiene 19 abierto)",
+        "Cerrar el 19 de inmediato",
+        "Anular su fuente de puntos y mantener ventaja"
+      ],
+      [
+        "Vas perdiendo por 20-40 pts",
+        "Sí (ej. tiene 20 abierto)",
+        "Abrir 19 o 18 y puntuar",
+        "Igualar o superar su marcador antes de cerrar"
+      ],
+      [
+        "Empate a puntos (0-0)",
+        "No (inicio de partida)",
+        "Ir al 20 con 3 dardos",
+        "Marcar 20s o abrir y sumar ventaja desde turno 1"
+      ],
+      [
+        "Solo queda el Bull abierto",
+        "Ambos con todo cerrado",
+        "Asegurar ventaja > 25 pts",
+        "Obligar al rival a buscar dobles en el centro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arachnid Cricket Pro 800",
+      "badge": "La máquina clásica de Cricket",
+      "bestFor": "Entrenar lectura de marcador y variantes Cut-Throat con precisión de bar.",
+      "weightGrams": "Máximo 18 g (soft tip)",
+      "tipOrBoardType": "Diana electrónica 15.5 pulgadas",
+      "materialOrTech": "Segmentos NylonTough con 4 displays LED simultáneos",
+      "priceRange": "180 € – 230 € / $180 – $220",
+      "keySpecs": [
+        "7 variantes de Cricket integradas incluyendo Standard y Cut-Throat",
+        "4 pantallas LED tricolores para ver todas las marcas de un vistazo",
+        "Modo Solo Play contra la máquina para practicar ritmo bajo presión",
+        "Separadores finos que reducen rebotes en los triples de 20, 19 y 18"
+      ],
+      "pros": [
+        "Lectura instantánea de qué números siguen abiertos sin perder concentración",
+        "Segmentos muy resistentes a miles de impactos en el 20 y el 19",
+        "Tamaño oficial de liga americana y española de diana electrónica"
+      ],
+      "cons": [
+        "No tiene juego online por Bluetooth",
+        "Requiere adaptador de corriente cercano"
+      ],
+      "analysis": "En Cricket la velocidad de lectura del marcador lo es todo: si tardas cinco segundos en descifrar qué números ha cerrado tu rival, rompes tu ritmo de brazo. La Arachnid Cricket Pro 800 brilla justo aquí gracias a sus cuatro columnas LED tricolores independientes, diseñadas por los creadores originales del Cricket electrónico. Además, su modo de entrenamiento contra la CPU te obliga a tomar decisiones reales de cuándo cerrar y cuándo puntuar.",
+      "queryES": "Arachnid Cricket Pro 800 diana electronica",
+      "queryUS": "Arachnid Cricket Pro 800 electronic dartboard"
+    },
+    {
+      "name": "Gran Board 3s",
+      "badge": "Mejor para competir online",
+      "bestFor": "Practicar estrategia de Cricket contra rivales reales de todo el mundo.",
+      "weightGrams": "Máximo 18-20 g (soft tip)",
+      "tipOrBoardType": "Electrónica Bluetooth Smart 15.5 pulgadas",
+      "materialOrTech": "Segmentos insonorizados con app GranBoard",
+      "priceRange": "240 € – 280 € / $250 – $290",
+      "keySpecs": [
+        "Conexión Bluetooth con app en móvil o tablet para ligas online",
+        "Estadísticas reales de MPR (Marks Per Round) en Cricket",
+        "Anillo LED reactivo que señala visualmente los números activos",
+        "Almohadilla interna absorbente que reduce mucho el ruido en casa"
+      ],
+      "pros": [
+        "Juegas partidas reales de Cricket a cualquier hora contra rivales de tu nivel",
+        "Mide tu promedio de marcas por ronda (MPR) para ver si mejoras",
+        "Interfaz visual muy clara para partidas individuales y por parejas"
+      ],
+      "cons": [
+        "Necesitas un teléfono o tablet para ver el marcador",
+        "Precio superior a una diana electrónica tradicional sin app"
+      ],
+      "analysis": "La teoría táctica del Cricket solo se interioriza bajo presión real. Con la Gran Board 3s puedes disputar decenas de partidas semanales frente a jugadores reales desde el salón de casa, midiendo tu MPR (marcas por ronda) y comprobando cómo reaccionan distintos perfiles cuando abres el 19 en lugar de cerrar su 20.",
+      "queryES": "Gran Board 3s diana electronica",
+      "queryUS": "Gran Board 3s smart dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-numero-uno-del-principiante-cerrar-por-miedo",
+      "heading": "El error número uno en Cricket: cerrar el 20 cuando vas perdiendo",
+      "level": 2,
+      "paragraphs": [
+        "Imagina la situación más habitual en cualquier bar o liga: tu rival sale primero, acierta un Triple 20 y un 20 sencillo, y se pone con 20 puntos de ventaja y el 20 abierto. El noventa por ciento de los jugadores amateurs sube al oche pensando 'tengo que cerrarle el 20 ya para que no me mate'. Si gastas tus tres dardos en cerrar ese 20, consigues anularlo, sí, pero sigues 20 puntos abajo y le devuelves el turno al rival con el campo libre para abrir el 19.",
+        "Acabas de regalarle la iniciativa completa del partido. Si en su lugar ignoras su 20 y apuntas al 19, con un triple y un sencillo ya te pones 18 puntos por delante (o 19 si metes otro sencillo). Ahora es él quien tiene un problema: o te cierra el 19 gastando dardos defensivos, o sigue puntuando en el 20 sabiendo que tú puedes contestar en el 19."
+      ],
+      "bullets": [
+        "Ir detrás y cerrar = jugar a la defensiva sin reducir la desventaja en el marcador.",
+        "Ir detrás y abrir un número alto = recuperar la iniciativa y forzar errores del rival.",
+        "Solo cierra el número del rival por detrás si te sobran dardos tras haberle superado en puntos."
+      ],
+      "callout": {
+        "label": "Regla de oro del Cricket",
+        "text": "Nunca cierres un número por detrás en puntos. Primero iguala o ponte por delante en el marcador; solo entonces cierra para proteger tu ventaja."
+      }
+    },
+    {
+      "id": "la-regla-del-segundo-dardo-en-el-primer-turno",
+      "heading": "Qué hacer en tu primer turno según tus dos primeros dardos",
+      "level": 2,
+      "paragraphs": [
+        "La gestión de los tres dardos dentro de una misma visita define a los jugadores con buen MPR (Marks Per Round). Si sales tú en la partida y tus dos primeros dardos entran en el 20 sencillo (2 marcas), el tercer dardo tiene una misión clarísima: cerrar el 20 con otro sencillo o un triple. Si consigues dejarlo abierto en tu primera visita, obligas al rival a responder desde el minuto uno.",
+        "¿Qué ocurre si fallas el primer dardo en el 1 o el 5 y metes solo un 20 sencillo con el segundo? En ese escenario aún tienes una marca en el 20. Con el tercer dardo sigue siendo mejor tirar al 20 para dejar dos marcas y poder abrirlo y puntuar en tu siguiente turno, en lugar de dispersar tiros sueltos en el 19 sin completar ninguno."
+      ],
+      "bullets": [
+        "2 marcas en el 20 con los 2 primeros dardos: el tercero va al 20 para abrirlo.",
+        "Triple 20 en el primer dardo: los otros dos van directos al 20 para sumar 40 puntos inmediatos.",
+        "Si fallas los dos primeros dardos fuera del 20 (por ejemplo, al 5): usa el tercero para buscar una marca en el 20 o el 19 si prefieres cambiar de ritmo."
+      ],
+      "callout": {
+        "label": "El valor de los primeros 40 puntos",
+        "text": "Abrir un número en el turno 1 no sirve de nada si no le metes puntos encima. Un colchón inicial de 38 o 40 puntos cambia toda la psicología del rival."
+      }
+    },
+    {
+      "id": "cuanto-colchon-de-puntos-necesitas-antes-de-cerrar",
+      "heading": "Cuánto colchón de puntos necesitas antes de empezar a cerrar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores pecan de avaricia: abren el 20, ven que el rival ha fallado, y siguen machacando el 20 hasta sacarle 120 puntos de ventaja mientras el oponente va abriendo el 19 y el 18. El riesgo de acumular demasiados puntos en un solo número sin cerrar los demás es que, si el rival mete un par de triples seguidos en un número bajo que tú aún no tienes cerrado, te remonta en dos turnos.",
+        "En niveles medios (2,0 a 2,8 MPR), un colchón ideal equivale al doble del valor del número que el rival tiene abierto o está a punto de abrir. Por ejemplo, si vas 40 puntos arriba y el rival abre el 18, un par de 18s suyos (36 puntos) prácticamente te empatan. En cuanto estés 35-50 puntos arriba y el contrario abra un número alto, prioriza cerrárselo en lugar de seguir engordando tu marcador."
+      ],
+      "bullets": [
+        "Ventaja mínima segura con el 19/18 abiertos: al menos 40 a 60 puntos.",
+        "Ventaja segura llegando al 16/15: con 30-45 puntos suele bastar para forzar triples al rival.",
+        "Nunca dejes al rival puntuar gratis en un número abierto mientras tú tienes dardos fáciles para cerrarlo."
+      ],
+      "callout": {
+        "label": "Cálculo rápido de mesa",
+        "text": "Pregúntate siempre: '¿Me puede alcanzar el rival con 3 sencillos en su número abierto?'. Si la respuesta es sí, tu ventaja aún no es segura."
+      }
+    },
+    {
+      "id": "el-papel-del-bullseye-y-el-final-de-partida",
+      "heading": "Gestión del Bullseye al final: cuándo atacar el centro antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "El Bullseye es el cierre natural de cualquier partida igualada de Cricket, pero también puede usarse como arma táctica a mitad de juego. En diana electrónica (donde suele valer 50 puntos tanto el centro rojo como el verde, o 50/25 según reglamento), abrir el Bull con un par de marcas mientras vas por detrás te permite sumar de 25 en 25 o de 50 en 50, superando el valor de cualquier otro número.",
+        "Sin embargo, si vas ganando cuando ya solo quedan el 15 y el Bull por cerrar, tu prioridad absoluta es llegar al centro con ventaja en el marcador. Si entras en un duelo directo de Bull contra Bull yendo 25 puntos arriba, obligas a tu rival a acertar al menos un doble bull (o dos sencillos y un extra) solo para empatarte, mientras que tú ganas con tres marcas simples."
+      ],
+      "bullets": [
+        "Si el rival tiene 2 marcas en un número y tú 0, pero vas ganando por 50 puntos: muchas veces compensa cerrar el Bull antes que perseguir su número.",
+        "En Cut-Throat (donde los puntos suman en contra): la táctica se invierte ligeramente, pero el principio de no quedarse atrás sigue intacto.",
+        "No tengas miedo a tirar al 25/50 con el tercer dardo si estás a 1 marca de abrirlo y ya aseguraste los números altos."
+      ],
+      "callout": {
+        "label": "Cuidado con el 15",
+        "text": "Muchos jugadores dejan el 15 para el final y pierden el partido ahí porque está justo al lado del 10 y el 2. Practica el 15 tanto como el 19."
+      }
+    },
+    {
+      "id": "diferencias-entre-cricket-sisal-y-electronica",
+      "heading": "Diferencias tácticas entre Cricket de sisal (acero) y electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las reglas básicas son idénticas, la geometría de los tableros cambia el riesgo de cada decisión. En diana electrónica estándar de 15,5 pulgadas, los segmentos triples y dobles son notablemente más anchos que en una diana de pelo reglamentaria. Eso hace que los marcadores suban mucho más rápido y que una ventaja de 40 puntos pueda desaparecer en una sola ronda de tres triples.",
+        "En diana de sisal (punta de acero), los triples miden apenas 8 milímetros de ancho y el Outer Bull vale 25 puntos (no 50 como en muchas máquinas electrónicas de bar). Por eso en acero se ven partidas más tácticas donde cada marca sencilla cuenta y cerrar un número con dos sencillos y un fallo cuesta mucho más caro."
+      ],
+      "bullets": [
+        "En electrónica: sé más agresivo puntuando porque los rivales meten triples con mayor frecuencia.",
+        "En sisal: valora mucho los dobles exteriores si necesitas 2 marcas rápidas en el 18 o el 16.",
+        "Comprueba siempre si en tu liga el Bull en electrónica es Split (25/50) o Full Bull (50/50)."
+      ],
+      "callout": {
+        "label": "Consejo de entrenamiento",
+        "text": "Mide tu MPR (marcas por ronda) durante una semana. Subir de 1,8 a 2,3 MPR cambia por completo qué tácticas puedes ejecutar con éxito."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué dicen que nunca hay que cerrar por detrás en Cricket?",
+      "answer": "Porque si vas perdiendo y gastas tus tres dardos en cerrar el número del rival, sigues por detrás en el marcador y le cedes el turno para que abra el siguiente número libre (como el 19 o el 18). Al puntuar primero en tu propio número abierto, recuperas la ventaja y obligas al rival a defender."
+    },
+    {
+      "question": "¿Qué significa MPR en Cricket y cuál es un buen promedio?",
+      "answer": "MPR son las siglas de Marks Per Round (marcas por ronda de tres dardos). Un jugador principiante suele rondar 1,2–1,5 MPR; un jugador sólido de liga local está entre 2,0 y 2,7 MPR; y a partir de 3,0 MPR ya se considera nivel competitivo alto."
+    },
+    {
+      "question": "¿Cuál es la mejor estrategia en Cricket Cut-Throat?",
+      "answer": "En Cut-Throat los puntos se suman al rival que no ha cerrado ese número, y gana quien termina con menos puntos. Aquí conviene abrir rápido un número alto (20 o 19) para cargar de puntos a quien aún no lo cerró, y cerrar cuanto antes los números donde un rival fuerte ya te esté castigando."
+    },
+    {
+      "question": "¿Conviene tirar al 19 en lugar del 20 para empezar un Cricket?",
+      "answer": "Solo si tu lanzamiento es muchísimo más fiable en el 19 que en el 20. Matemáticamente el 20 da un punto más por marca (y 3 puntos más por triple), pero si tienes tendencia a abrir hacia la izquierda o derecha y fallar el 20 al 5/1, empezar en el 19 te da margen psicológico y mantiene buen ritmo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "puntas-conversoras-2ba-soft-tip-a-acero"
+  ]
+}

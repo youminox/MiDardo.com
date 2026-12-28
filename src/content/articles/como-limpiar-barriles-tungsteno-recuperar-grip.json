@@ -1,0 +1,226 @@
+{
+  "id": 242,
+  "slug": "como-limpiar-barriles-tungsteno-recuperar-grip",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Cómo Limpiar Barriles de Tungsteno sin Dañar el Recubrimiento",
+  "metaDescription": "Limpieza segura con agua tibia, jabón neutro, cepillo suave o ultrasonidos; qué líquidos abrasivos arruinan acabados PVD de titanio.",
+  "primaryKeyword": "como limpiar dardos de tungsteno recuperar agarre",
+  "secondaryKeywords": [
+    "como limpiar dardos de tungsteno recuperar agarre guia",
+    "como limpiar dardos de tungsteno recuperar agarre dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como limpiar dardos de tungsteno recuperar agarre con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Cult Envy 90%",
+    "Winmau MvG Exact"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18 g – 26 g (90%–95% tungsteno)",
+    "tipOrBoardType": "Acero y Soft Tip (desmontar antes)",
+    "materialOrTungsten": "Tungsteno natural o con baño PVD / Nitruro",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Nunca sumerjas barriles con baño PVD negro, dorado o arcoíris en limpiadores ácidos, lejía o vinagre concentrado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar barriles de tungsteno y recuperar su agarre original sin estropear el acabado, desmonta primero las cañas, plumas y puntas de plástico, y sumerge únicamente los barriles en agua tibia con unas gotas de jabón lavavajillas neutro durante 10 minutos. Después frota suavemente las ranuras del grip con un cepillo de dientes de cerdas blandas, aclara con agua limpia y seca por completo con un paño de microfibra. Si tienen suciedad incrustada en fresados tipo Pixel Grip, un limpiador ultrasónico con agua destilada devuelve el tacto de fábrica sin rayar el metal.",
+  "comparisonTable": {
+    "caption": "Métodos de limpieza según el acabado del barril de tungsteno",
+    "headers": [
+      "Método de limpieza",
+      "Tungsteno natural (sin baño)",
+      "Acabado PVD / Nitruro de titanio",
+      "Nivel de seguridad"
+    ],
+    "rows": [
+      [
+        "Agua tibia + jabón neutro + cepillo blando",
+        "Recomendado",
+        "Recomendado",
+        "Máxima seguridad"
+      ],
+      [
+        "Limpiador ultrasónico (solo agua tibia)",
+        "Excelente en grips complejos",
+        "Seguro en ciclos cortos (3 min)",
+        "Alta seguridad"
+      ],
+      [
+        "Alcohol isopropílico en paño",
+        "Seguro para desengrasar",
+        "Seguro de forma puntual",
+        "Media-Alta"
+      ],
+      [
+        "Vinagre, limón, lejía o estropajo metálico",
+        "Decolora y raya el metal",
+        "Destruye el recubrimiento PVD",
+        "Prohibido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Cult Envy 90%",
+      "badge": "Acabado PVD delicado",
+      "bestFor": "Jugadores que buscan agarre celular fresado y estética PVD negra/dorada que exige cuidado suave",
+      "weightGrams": "21 g – 26 g",
+      "materialOrTech": "Tungsteno 90% con recubrimiento PVD negro y dorado",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "priceRange": "75 € – 90 €",
+      "keySpecs": [
+        "Fresado celular de alta precisión en todo el barril",
+        "Recubrimiento PVD bicolor de alta resistencia al roce",
+        "Sistema de puntas intercambiables Swiss Point",
+        "Incluye cañas Pro Grip Evo y plumas Pro.Ultra"
+      ],
+      "pros": [
+        "Agarre muy uniforme si se mantienen limpias las celdas",
+        "Las puntas se pueden retirar fácilmente antes del lavado",
+        "Balance equilibrado para agarre medio o trasero"
+      ],
+      "cons": [
+        "El fresado celular acumula grasa de los dedos y cera con el uso",
+        "Los productos abrasivos apagan el brillo dorado del PVD"
+      ],
+      "analysis": "Los Target Cult Envy 90% son el ejemplo perfecto de por qué la limpieza suave marca la diferencia. Su fresado celular ofrece una sujeción excelente recién sacados de la caja, pero tras unas semanas de entrenamiento la mezcla de sudor, polvo de sisal y resina rellena las microceldas y vuelve el barril resbaladizo. Gracias al sistema Swiss Point puedes desenroscar las puntas metálicas en segundos, lavar los barriles en agua tibia con jabón neutro y un cepillo blando, y recuperar exactamente el grip original sin atacar el recubrimiento PVD negro y dorado.",
+      "queryES": "Target Cult Envy 90 dardos tungsteno",
+      "queryUS": "Target Cult Envy 90 tungsten darts"
+    },
+    {
+      "name": "Winmau MvG Exact",
+      "badge": "Tungsteno natural rugoso",
+      "bestFor": "Quienes prefieren un acabado arenado natural de mantenimiento sencillo y grip medio",
+      "weightGrams": "21,5 g – 24 g",
+      "materialOrTech": "Tungsteno 90% con acabado atomizado de agarre suave",
+      "tipOrBoardType": "Punta de acero fija",
+      "priceRange": "60 € – 75 €",
+      "keySpecs": [
+        "Microanillado fino diseñado según especificaciones de Michael van Gerwen",
+        "Acabado mate arenado sin capas de pintura",
+        "Peso emparejado Match Weighed a 0,05 g",
+        "Cañas Vecta y plumas Prism Alpha de serie"
+      ],
+      "pros": [
+        "No lleva pintura que pueda desconcharse al lavarlo",
+        "El microanillado recupera el tacto al instante tras un cepillado suave",
+        "Muy resistente al desgaste diario"
+      ],
+      "cons": [
+        "El acabado mate oscurece ligeramente con la grasa si no se limpia",
+        "Punta fija: hay que evitar mojar en exceso la unión interior si se usa ultrasonidos"
+      ],
+      "analysis": "Al carecer de barnices o baños delicados, los Winmau MvG Exact toleran muy bien el mantenimiento periódico. Su microanillado fino tiende a perder mordida cuando se acumula suciedad entre los surcos estrechos, dando la falsa sensación de que el barril se ha desgastado. Un simple remojo de diez minutos en agua tibia con lavavajillas neutro y un cepillado siguiendo la dirección de los anillos devuelve el tono gris mate original y la fricción exacta en los dedos.",
+      "queryES": "Winmau MvG Exact dardos tungsteno",
+      "queryUS": "Winmau MvG Exact tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pierden-grip-barriles",
+      "heading": "Por qué tus dardos resbalan aunque el metal siga intacto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores cambian de dardos pensando que el anillado se ha gastado, cuando en realidad el tungsteno es un metal extremadamente duro que tarda años en redondearse por el simple roce de los dedos. Lo que anula el agarre en el 90 % de los casos es una película invisible de grasa cutánea, sudor, restos de cera de agarre y polvo de sisal compactado dentro de las ranuras.",
+        "Cuando esa mezcla se seca en el fondo de un shark grip o de un fresado tipo Pixel Grip, reduce la profundidad efectiva del relieve. El resultado es un tacto jabonoso que te obliga a apretar más el dardo de lo normal, arruinando la soltura del lanzamiento."
+      ],
+      "bullets": [
+        "La grasa de la piel sella los microsurcos y disminuye el coeficiente de fricción.",
+        "La tiza, la resina y la cera de manos se solidifican entre los anillos tras varias sesiones.",
+        "El polvo de la diana de sisal se mezcla con la humedad ambiental y oscurece el tungsteno."
+      ]
+    },
+    {
+      "id": "paso-a-paso-limpieza-manual",
+      "heading": "Protocolo paso a paso: agua tibia, jabón neutro y cepillo blando",
+      "level": 2,
+      "paragraphs": [
+        "El método más seguro para cualquier barril, tenga o no recubrimiento PVD, solo requiere elementos que ya tienes en casa. Empieza desmontando por completo el dardo: retira las cañas, las plumas, los anillos O-ring y las puntas de plástico si juegas en soft tip.",
+        "Llena un recipiente pequeño con agua tibia (nunca hirviendo) y añade dos gotas de jabón lavavajillas neutro sin agentes abrasivos. Deja los barriles en remojo entre 10 y 15 minutos para ablandar la suciedad incrustada. Después, cepilla con un cepillo de dientes de cerdas suaves siguiendo el sentido de los surcos, aclara bajo el grifo y seca con microfibra antes de soplar el interior de la rosca."
+      ],
+      "bullets": [
+        "Desmonta siempre cañas y puntas de plástico; el agua caliente puede deformar el nailon.",
+        "Si tus dardos tienen puntas de acero fijas, evita sumergir el orificio de la punta más tiempo del necesario y sécalo bien para prevenir óxido en la punta de acero al carbono.",
+        "Deja reposar los barriles en vertical sobre papel absorbente 20 minutos antes de volver a montar las cañas."
+      ],
+      "callout": {
+        "label": "Truco práctico",
+        "text": "Enrolla la punta de una servilleta de papel y pásala por la rosca interna 2BA tras el lavado; absorberá la humedad oculta que suele oxidar los resortes o aflojar el nailon."
+      }
+    },
+    {
+      "id": "limpiador-ultrasonidos-ventajas",
+      "heading": "Cuándo merece la pena usar un limpiador ultrasónico",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas barriles con fresados muy cerrados, microceldas o moleteado agresivo (knurled), el cepillo de dientes no siempre llega al fondo de cada cavidad. En esos casos, un limpiador ultrasónico doméstico —como los de joyería o gafas— genera cavitación microscópica que desprende la suciedad sin contacto mecánico.",
+        "Utiliza exclusivamente agua destilada o agua tibia con una gota mínima de jabón neutro y programa ciclos cortos de 3 minutos. Evita colocar los tres barriles amontonados tocándose entre sí en la cubeta metálica; sepáralos sobre la cesta de plástico para que la vibración no cree microgolpes entre ellos."
+      ],
+      "bullets": [
+        "Ciclos cortos de 180 segundos bastan para limpiar fresados complejos.",
+        "Nunca metas barriles pintados con esmalte barato en ultrasonidos porque podría levantarse la pintura.",
+        "En acabados PVD de alta gama (nitruro de titanio), usa solo agua sin detergentes alcalinos."
+      ]
+    },
+    {
+      "id": "productos-prohibidos-pvd",
+      "heading": "Qué líquidos arruinan el recubrimiento PVD y los anillos de color",
+      "level": 2,
+      "paragraphs": [
+        "En foros antiguos todavía circula el consejo de sumergir los dardos en vinagre, zumo de limón, bicarbonato o limpiadores de plata. Eso puede funcionar en latón antiguo sin tratar, pero resulta fatal para los acabados modernos mediante deposición física de vapor (PVD) en negro, dorado, azul o bronce.",
+        "Los ácidos y los limpiadores con amoniaco atacan la capa superficial de nitruro, creando manchas irisadas irreversibles o levantando el color de los anillos decorativos. Tampoco uses estropajos verdes ni cepillos de latón: pulen las aristas del mecanizado y ahí sí perderás agarre de forma permanente."
+      ],
+      "bullets": [
+        "Prohibido: lejía, amoniaco, vinagre concentrado, acetona y pasta de dientes abrasiva.",
+        "Prohibido: estropajos abrasivos o lijas finas sobre el cuerpo del barril.",
+        "Si necesitas desinfectar rápido entre partidas de liga, basta una toallita con alcohol isopropílico al 70 % sin frotar en exceso."
+      ]
+    },
+    {
+      "id": "frecuencia-y-mantenimiento-diario",
+      "heading": "Cada cuánto limpiar tus dardos según tu frecuencia de juego",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta desmontar tus dardos cada tarde. Si juegas tres o cuatro horas a la semana en casa, una limpieza profunda al mes mantendrá el grip perfecto. Si compites en liga, entrenas a diario o tienes sudoración alta en las manos, conviene hacerlo cada 10 o 15 días.",
+        "Entre lavados, acostúmbrate a pasar un paño seco de microfibra al terminar cada sesión antes de guardar los dardos en el estuche. Eliminar el sudor fresco evita que se oxide el acero de las puntas y retrasa la acumulación de residuos en las zonas de agarre."
+      ],
+      "callout": {
+        "label": "Hábito de 10 segundos",
+        "text": "Lleva un pequeño paño de microfibra dentro de tu funda de dardos; secar los barriles al acabar el partido duplica el tiempo que mantienen su agarre limpio."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua oxida los barriles de tungsteno?",
+      "answer": "No, la aleación de tungsteno-níquel usada en dardos es prácticamente inoxidable frente al agua tibia. La única pieza que puede oxidarse si queda húmeda es la punta fija de acero al carbono, por lo que basta con secar bien todo el dardo al terminar."
+    },
+    {
+      "question": "¿Puedo usar alcohol etílico o gel hidroalcohólico para limpiarlos rápido?",
+      "answer": "El alcohol isopropílico o etílico en un paño limpia la grasa superficial de forma puntual, pero el gel hidroalcohólico contiene espesantes y glicerina que dejan residuos pegajosos en las ranuras. Es mucho mejor usar agua tibia y jabón neutro."
+    },
+    {
+      "question": "¿Cómo limpio la suciedad de la punta de acero si tiene restos de pintura de la diana?",
+      "answer": "Las puntas de acero sí admiten un repaso suave con un estropajo de cocina seco o una piedra de afilar dardos, siempre manteniendo la punta alejada del barril para no rayar el tungsteno ni el recubrimiento PVD."
+    }
+  ],
+  "relatedSlugs": [
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "target-luke-littler-gen-1-dardos-analisis",
+    "winmau-mvg-exact-dardos-analisis",
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica"
+  ]
+}

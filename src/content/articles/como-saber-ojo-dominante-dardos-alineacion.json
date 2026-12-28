@@ -1,0 +1,209 @@
+{
+  "id": 98,
+  "slug": "como-saber-ojo-dominante-dardos-alineacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Descubrir tu Ojo Dominante en Dardos y Corregir el Tiro",
+  "metaDescription": "Test de 10 segundos para saber si tienes dominancia ocular cruzada (mano diestra y ojo izquierdo) y cómo ajustar la postura de la cabeza.",
+  "primaryKeyword": "ojo dominante en dardos como alinear lanzamiento",
+  "secondaryKeywords": [
+    "ojo dominante en dardos como alinear lanzamiento guia",
+    "ojo dominante en dardos como alinear lanzamiento dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver ojo dominante en dardos como alinear lanzamiento con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6",
+    "Target Bolide Swiss Point"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Test de alineación visual)",
+    "tipOrBoardType": "Cualquier diana oficial",
+    "materialOrTungsten": "Alineación ojo-mano",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Nunca cierres un ojo al lanzar; usa la visión binocular ajustando el giro de cabeza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cuál es tu ojo dominante en dardos, forma un triángulo pequeño con las manos estiradas frente a ti, centra el Bullseye dentro de él con ambos ojos abiertos y cierra alternativamente un ojo y otro: el ojo que mantiene el centro de la diana encuadrado sin que salte es tu ojo dominante. Si eres diestro y tu ojo dominante es el izquierdo (dominancia cruzada), no debes cerrar ningún ojo; simplemente gira ligeramente la cabeza hacia la derecha o desplaza tu pie unos centímetros para alinear el dardo bajo ese ojo.",
+  "comparisonTable": {
+    "caption": "Ajustes técnicos según tu combinación de mano y ojo dominante",
+    "headers": [
+      "Combinación",
+      "Frecuencia",
+      "Problema Habitual",
+      "Ajuste Recomendado en el Oche"
+    ],
+    "rows": [
+      [
+        "Mano Derecha + Ojo Derecho",
+        "~65% jugadores",
+        "Ninguno si alineas hombro y codo",
+        "Retroceso hacia la mejilla o barbilla derecha"
+      ],
+      [
+        "Mano Izquierda + Ojo Izquierdo",
+        "~10% jugadores",
+        "Ninguno si alineas hombro izquierdo",
+        "Retroceso hacia la mejilla o barbilla izquierda"
+      ],
+      [
+        "Mano Derecha + Ojo Izquierdo (Cruzada)",
+        "~20% jugadores",
+        "Desvíos continuos hacia el 1 o el 5",
+        "Girar levemente la cabeza o llevar el dardo al centro/ojo izq."
+      ],
+      [
+        "Visión Central / Sin Dominancia Clara",
+        "~5% jugadores",
+        "Duda al apuntar con el barril",
+        "Apuntar por debajo de la barbilla centrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Diana Estándar Torneo",
+      "bestFor": "Realizar pruebas de alineación y puntería con alambres ultrafinos sin reflejos",
+      "weightGrams": "45 cm diámetro oficial",
+      "tipOrBoardType": "Sisal africano alta densidad",
+      "materialOrTech": "Alambre Density Control 60°",
+      "priceRange": "65 € - 80 € / $70 - $88",
+      "keySpecs": [
+        "Superficie mate sin brillos para enfocar el objetivo con claridad",
+        "Aro numérico antirreflejos de acero",
+        "Sistema de nivelación Rota-Lock incluido",
+        "Menor tasa de rebotes en triples y dobles"
+      ],
+      "pros": [
+        "Permite fijar la vista en fibras concretas del Triple 20",
+        "Durabilidad sobresaliente para sesiones diarias",
+        "Precio más contenido que la versión Dual Core"
+      ],
+      "cons": [
+        "No incluye aro protector de pared",
+        "Solo apta para dardos de punta de acero"
+      ],
+      "analysis": "Para trabajar la alineación visual necesitas una diana con buen contraste entre el sisal negro/rojo y unos alambres finos que no distraigan la vista. La Winmau Blade 6 estándar ofrece nitidez profesional para entrenar tu enfoque binocular.",
+      "queryES": "Winmau Blade 6 diana dardos sisal",
+      "queryUS": "Winmau Blade 6 dartboard"
+    },
+    {
+      "name": "Target Bolide Swiss Point",
+      "badge": "Control de Altura de Punta",
+      "bestFor": "Ajustar la visibilidad de la punta al apuntar cambiando entre 26mm y 35mm",
+      "weightGrams": "21g - 26g",
+      "tipOrBoardType": "Swiss Point intercambiable",
+      "materialOrTech": "90% Tungsteno arenado",
+      "priceRange": "50 € - 65 € / $55 - $70",
+      "keySpecs": [
+        "Puntas intercambiables en segundos (26mm, 30mm, 35mm)",
+        "Cinco formas de barril para cada agarre",
+        "Acabado mate arenado sin reflejos molestos",
+        "90% tungsteno de perfil compacto"
+      ],
+      "pros": [
+        "Permite elegir puntas negras o plata según tu contraste visual",
+        "Ayuda a quienes apuntan usando la punta como referencia",
+        "Calidad de fabricación muy consistente"
+      ],
+      "cons": [
+        "Requiere llave Swiss Point para cambiar puntas",
+        "No compatible con puntas a presión estándar"
+      ],
+      "analysis": "Muchos jugadores con dominancia cruzada utilizan la punta del dardo como mira visual antes de acelerar. Con los Target Bolide puedes probar puntas negras o doradas más largas para encontrar la referencia visual más nítida.",
+      "queryES": "Target Bolide Swiss Point 90 dardos",
+      "queryUS": "Target Bolide Swiss Point darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "test-triangulo-10-segundos",
+      "heading": "El test del triángulo en 10 segundos para saber tu ojo dominante",
+      "level": 2,
+      "paragraphs": [
+        "Ponte de pie frente a la diana con ambos ojos abiertos. Extiende ambos brazos hacia adelante y junta las manos formando una pequeña abertura triangular entre tus pulgares e índices. Mira a través de ese hueco y encuadra exactamente el centro rojo del Bullseye.",
+        "Sin mover las manos ni la cabeza, cierra primero el ojo izquierdo: si el Bullseye sigue dentro del triángulo, tu ojo dominante es el derecho. Si la diana desaparece hacia un lado y al cerrar el ojo derecho vuelve al centro, tu ojo dominante es el izquierdo."
+      ],
+      "bullets": [
+        "Realiza la prueba tres veces seguidas para confirmar el resultado.",
+        "No gires el cuello durante el test; mantén la cara frontal a la diana."
+      ]
+    },
+    {
+      "id": "problema-dominancia-cruzada",
+      "heading": "Dominancia ocular cruzada: por qué fallas al 1 o al 5",
+      "level": 2,
+      "paragraphs": [
+        "Aproximadamente uno de cada cinco jugadores diestros tiene el ojo izquierdo como dominante (como le ocurre a campeones históricos como Phil Taylor). El problema aparece cuando el jugador alinea el brazo derecho frente al ojo derecho por intuición, pero su cerebro calcula la trayectoria usando la perspectiva del ojo izquierdo.",
+        "Esa pequeña diferencia de unos seis centímetros entre pupilas provoca que veas el dardo alineado con el Triple 20 cuando en realidad está apuntando hacia el 1 o el 5."
+      ],
+      "callout": {
+        "label": "Error grave",
+        "text": "Nunca cierres o guiñes un ojo para apuntar en dardos: pierdes la percepción de profundidad (distancia a la diana) y generarás tiros cortos o largos."
+      }
+    },
+    {
+      "id": "tres-soluciones-dominancia-cruzada",
+      "heading": "Tres formas prácticas de corregir la dominancia cruzada",
+      "level": 2,
+      "paragraphs": [
+        "La primera solución consiste en girar la cabeza ligeramente hacia la derecha en el oche (adoptando una postura algo más frontal) para colocar tu ojo izquierdo más cerca de la línea del brazo derecho. La segunda opción es llevar el dardo en el retroceso hacia la barbilla o debajo del ojo izquierdo en lugar de la mejilla derecha.",
+        "La tercera alternativa, muy utilizada en circuito profesional, es desplazarse unos 15 centímetros hacia la derecha sobre la línea del oche. De este modo, tu brazo derecho apunta en diagonal suave justo bajo la línea visual de tu ojo izquierdo."
+      ]
+    },
+    {
+      "id": "apuntar-con-punta-vs-instinto",
+      "heading": "¿Hay que alinear la punta del dardo con el blanco?",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única regla: hay jugadores visuales que necesitan ver la punta exactamente debajo o sobre el Triple 20 en el punto de pausa, y jugadores instintivos que apenas miran el dardo porque enfocan toda su atención en el sisal.",
+        "Si notas que buscar la punta con la vista te genera dudas o bloqueos (dartitis leve), prueba a centrar tu mirada únicamente en un punto del segmento objetivo y deja que tu brazo complete el movimiento de forma fluida."
+      ]
+    },
+    {
+      "id": "iluminacion-y-contraste-visual",
+      "heading": "Cómo influye la iluminación de la diana en el enfoque ocular",
+      "level": 2,
+      "paragraphs": [
+        "Una diana mal iluminada con sombras proyectadas por los dardos ya clavados obliga a forzar la vista y altera la percepción del ojo dominante. Instalar un aro de luz LED de 360 grados elimina las sombras internas y mejora de inmediato la nitidez del Triple 20."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo jugar bien si tengo dominancia ocular cruzada?",
+      "answer": "Por supuesto. Grandes campeones mundiales como Phil Taylor o Eric Bristow han tenido dominancia cruzada. Solo requiere ser consciente de ella para ajustar la posición de la cabeza o el punto de retroceso del dardo y no luchar contra tu propia vista."
+    },
+    {
+      "question": "¿Es recomendable usar gafas de tiro o lentes de contacto para dardos?",
+      "answer": "Si necesitas corrección visual para ver nítidos los alambres a 2.37 metros, las lentes de contacto suelen funcionar mejor que las gafas tradicionales, porque al girar la cabeza en postura lateral el marco superior de las gafas puede estorbar la línea de visión."
+    },
+    {
+      "question": "¿Qué hago si en el test del triángulo veo dos imágenes del Bullseye?",
+      "answer": "Significa que no tienes una dominancia ocular muy marcada (visión central equilibrada). En ese caso, apunta llevando el dardo hacia el centro de tu barbilla o nariz en lugar de acercarlo a uno de los dos ojos."
+    },
+    {
+      "question": "¿Cambia el ojo dominante con los años?",
+      "answer": "Por lo general permanece estable toda la vida, aunque puede variar si sufres una pérdida notable de agudeza visual en uno de los dos ojos o tras una cirugía ocular."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 72,
+  "slug": "cierres-2-dardos-61-a-100-puntos-501",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Rutas de Cierre de 61 a 100 Puntos (Con 2 y 3 Dardos)",
+  "metaDescription": "La zona que decide el 70% de los legs: cómo cambia tu primer tiro si te quedan 3 dardos en mano frente a solo 2 dardos.",
+  "primaryKeyword": "cierres de 61 a 100 en dardos 2 dardos",
+  "secondaryKeywords": [
+    "cierres de 61 a 100 en dardos 2 dardos guia",
+    "cierres de 61 a 100 en dardos 2 dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver cierres de 61 a 100 en dardos 2 dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Outshot Dart Mat",
+    "Harrows Supergrip 90%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 24g",
+    "tipOrBoardType": "Punta de acero o electrónica (501)",
+    "materialOrTungsten": "85% - 90% tungsteno",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La gran trampa entre 61 y 100 es tirar la misma ruta cuando tienes 2 dardos en mano que cuando tienes 3; en números como 65 o 70 cambia por completo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La franja de 61 a 100 puntos decide la mayoría de los legs en 501 porque casi siempre te obliga a acertar un número simple o triple para dejar un doble válido. La diferencia clave está en cuántos dardos te quedan en la mano: con 3 dardos puedes usar rutas de simple + simple + doble (por ejemplo, en 70 tirar a T18 para dejar 16 o 18 simple para quedar en 52), mientras que con solo 2 dardos estás obligado a atacar el triple o el Bullseye (en 70, T20 + D5 o T18 + D8).",
+  "comparisonTable": {
+    "caption": "Cómo cambia la ruta entre 3 dardos y 2 dardos en mano (61–100)",
+    "headers": [
+      "Puntos",
+      "Con 3 dardos en mano",
+      "Con solo 2 dardos en mano",
+      "Motivo del cambio"
+    ],
+    "rows": [
+      [
+        "100",
+        "T20 - D20",
+        "T20 - D20",
+        "Única ruta directa de 2 dardos"
+      ],
+      [
+        "95",
+        "T19 - D19 (si 19 simple -> 76)",
+        "T19 - D19 (o Bull -> 45 imposible)",
+        "El 19 simple con 2 dardos ya no cierra"
+      ],
+      [
+        "82",
+        "Bull (50) - D16 | Con 25 -> 17 - D20",
+        "Bull - D16 (o T14 - D20)",
+        "Con 2 dardos, el 25 deja 57 (imposible en 1 dardo)"
+      ],
+      [
+        "70",
+        "T18 - D8 (con 18 -> 52: 20-D16)",
+        "T18 - D8 o T10 - D20",
+        "Con 2 dardos necesitas triple obligatorio"
+      ],
+      [
+        "65",
+        "25 (Bull) - D20 (con 50 -> D7? No, 15)",
+        "25 - D20 (si 50 -> imposible en 1 dardo)",
+        "Cuidado: si metes 50 quedan 15 (impar)"
+      ],
+      [
+        "61",
+        "T15 - D8 (con 15 -> 46: 14-D16)",
+        "25 - D18 o T15 - D8",
+        "25 + D18 es más ancho si fallas hacia el 50? No, deja 11"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Outshot Dart Mat",
+      "badge": "Referencia visual",
+      "bestFor": "Interiorizar de un vistazo las rutas de 61 a 100 durante tus partidas.",
+      "weightGrams": "2.2 kg aprox.",
+      "tipOrBoardType": "Alfombra con oche y tabla de cierres",
+      "materialOrTech": "Polipropileno antideslizante",
+      "priceRange": "40 € - 55 € / $45 - $60",
+      "keySpecs": [
+        "Línea reglamentaria de lanzamiento impresa",
+        "Tabla de checkouts visible en zona de lectura",
+        "Protege el suelo frente a caídas de punta",
+        "Dimensiones estándar de torneo"
+      ],
+      "pros": [
+        "Te ayuda a recordar qué triple atacar cuando te quedan 2 dardos",
+        "Evita errores tontos de suma bajo presión",
+        "Fácil de limpiar y guardar"
+      ],
+      "cons": [
+        "La tabla impresa asume siempre 3 dardos en mano",
+        "Requiere suelo liso para quedar plana"
+      ],
+      "analysis": "La mayor parte de los cierres que fallan los jugadores de club ocurren entre 61 y 100 puntos por elegir un primer número que no deja doble en dos dardos. Tener la Winmau Outshot Dart Mat en tu zona de entrenamiento te recuerda al instante la ruta base antes de lanzar.",
+      "queryES": "Winmau Outshot alfombra dardos cierres",
+      "queryUS": "Winmau Outshot dart mat checkout"
+    },
+    {
+      "name": "Harrows Supergrip 90%",
+      "badge": "Control seguro",
+      "bestFor": "Cambiar de objetivo con firmeza entre triples medios y dobles clave.",
+      "weightGrams": "21g - 26g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "90% tungsteno anillado profundo",
+      "priceRange": "45 € - 58 € / $50 - $64",
+      "keySpecs": [
+        "90% tungsteno con anillado profundo uniforme",
+        "Pesos disponibles cada gramo (21g a 26g)",
+        "Cañas Supergrip con anillos incluidos",
+        "Tolerancia estricta ±0,05 g"
+      ],
+      "pros": [
+        "Agarre firme cuando aumenta la tensión en el último dardo al doble",
+        "Excelente relación calidad-precio",
+        "Equilibrio muy noble en dobles altos y bajos"
+      ],
+      "cons": [
+        "Estética sobria tradicional",
+        "Las ranuras profundas requieren cepillado ocasional"
+      ],
+      "analysis": "Cuando llegas a 64 o 76 puntos con opción real de ganar el leg, el pulso suele acelerarse y el sudor aparece en las yemas. El anillado profundo del Harrows Supergrip 90% aporta esa seguridad extra para no soltar el dardo antes de tiempo al buscar D16 o D8.",
+      "queryES": "Harrows Supergrip 90 tungsteno dardos",
+      "queryUS": "Harrows Supergrip 90 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-61-a-100-decide-partidos",
+      "level": 2,
+      "heading": "Por qué entre 61 y 100 puntos se deciden el 70% de los legs",
+      "paragraphs": [
+        "Los cierres espectaculares de 140 o 170 salen en los resúmenes de televisión, pero la realidad de cualquier partido amateur o de liga es que siete de cada diez piernas se resuelven cuando ambos jugadores bajan de los 100 puntos. En esa zona, ya no ganas por hacer triples de 60 uno tras otro, sino por elegir el camino con mayor margen de error.",
+        "La diferencia entre un jugador que cierra en su primera oportunidad en 68 o 74 y otro que necesita tres visitas extra suele estar en entender cuántos dardos tiene en la mano antes de soltar el primero."
+      ]
+    },
+    {
+      "id": "diferencia-3-dardos-vs-2-dardos",
+      "level": 2,
+      "heading": "La regla de oro: 3 dardos en mano frente a 2 dardos en mano",
+      "paragraphs": [
+        "Cuando llegas a la línea de tiro con 72 puntos y tres dardos en la mano, tirar al Triple 16 es cómodo porque si metes el 16 simple te quedan 56 (16 + D20). Tienes margen para un fallo en el primer dardo y aun así tirar al doble con el tercero. Pero imagina que empezaste el turno en 92, fallaste el primer dardo al 20 simple y ahora tienes 72 puntos con solo dos dardos en la mano.",
+        "Con dos dardos en la mano ya no existe red de seguridad en el simple: si metes un 16 simple te quedas en 56 con un solo dardo, que no puedes cerrar. En ese escenario, la regla es absoluta: con dos dardos en la mano entre 61 y 100 puntos, solo existe el camino directo de triple + doble (o Bull + doble)."
+      ],
+      "bullets": [
+        "De 61 a 95 con 3 dardos: prioriza sectores donde el simple te deje 40, 36 o 32, o al menos un resto ≤ 60.",
+        "De 61 a 98 con 2 dardos: busca el triple que te deje tu mejor doble (ej. en 68 con 2 dardos, T20 + D4 o T16 + D10).",
+        "Números de 99: imposible en 2 dardos; con 3 dardos se juega T19 - 10 - D16 (o T19 - T14 imposible, perdón: 99 = T19 (57) -> quedan 42 -> 10 + D16)."
+      ],
+      "callout": {
+        "label": "Dato clave en 65",
+        "text": "Si tienes 65 puntos y tiras al 25 (Bull verde) para dejar D20, recuerda el riesgo: si clavas el centro rojo (50) te quedas en 15, obligándote a cuadrar con 7 + D4."
+      }
+    },
+    {
+      "id": "trampa-del-61-al-69",
+      "level": 2,
+      "heading": "La franja crítica de 61 a 69: cómo no quedarse sin tiro al doble",
+      "paragraphs": [
+        "Muchos jugadores se relajan al ver 64 o 68 en el marcador porque parecen números fáciles, y acaban perdiendo el leg por tirar sin pensar. En 64, por ejemplo, T16 + D8 es la ruta más noble con tres dardos: si fallas al 16 simple quedan 48 (16 + D16), y si fallas hacia el 8 te quedan 56 (16 + D20). ¡Incluso el error vecino te deja cómodo!",
+        "En 62, T10 + D16 tiene la misma magia: si das 10 simple te quedan 52 (20 + D16). En cambio, en 66 (T10 + D18 o T14 + D12), si das 10 simple quedas en 56 (T16? no, 16 + D20)."
+      ]
+    },
+    {
+      "id": "franja-70-a-80-elegir-tu-doble-favorito",
+      "level": 2,
+      "heading": "Franja de 70 a 80: construye siempre hacia D16 o D20",
+      "paragraphs": [
+        "Entre 70 y 80 casi todos los números tienen dos caminos válidos: uno hacia D20/D10 y otro hacia D16/D8. Por ejemplo, 76 puede jugarse por T20 + D8 (con 20 simple quedan 56 -> 16 + D20) o por T16 + D14 (con 16 simple quedan 60 -> 20 + D20). Ambas rutas son excelentes porque el simple te deja en 56 o 60, dos números limpios de dos dardos.",
+        "En 72 (T16 + D12) y 74 (T14 + D16), el primer objetivo está justo al lado del 16 y el 8, lo que minimiza el desplazamiento del brazo si fallas al simple."
+      ]
+    },
+    {
+      "id": "franja-81-a-100-la-importancia-del-bull",
+      "level": 2,
+      "heading": "Franja de 81 a 100: cuándo usar el 25/50 como comodín",
+      "paragraphs": [
+        "Entre 81 y 95, el Bullseye empieza a aparecer como opción inteligente cuando necesitas cerrar en dos dardos o cuando tienes un rival en 32. En 82 (Bull + D16), si tienes tres dardos y fallas al 25 verde te quedan 57 (17 + D20). En 85, tirar a T15 + D20 te deja 70 con 15 simple (18 + Bull o T18 + D8).",
+        "Finalmente, recuerda los cinco números entre 81 y 100 que jamás se cierran con 25 + doble ni con simple + doble: 99, 98 (T20-D19), 96 (T20-D18), 94 (T18-D20) y 92 (T20-D16). En todos ellos, el triple en el primer dardo es obligatorio si solo te quedan dos dardos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor ruta para 65 puntos con 2 dardos en la mano?",
+      "answer": "Con solo 2 dardos en la mano, muchos jugadores tiran al 25 (Bull verde) para dejar D20, aunque si metes el 50 rojo te quedas en 15 sin tiro directo. La alternativa más segura si dominas los triples es T19 + D4 (o T11 + D16), porque nunca te pasas ni te dejas un número impar."
+    },
+    {
+      "question": "¿Por qué en 80 se tira a T20 + D10 en lugar de D20 + D20?",
+      "answer": "Tirar a T20 + D10 es más seguro cuando tienes 3 dardos porque si fallas el T20 y metes 20 simple, te quedan 60 puntos, que se cierran limpio con 20 simple + D20. Tirar D20 + D20 es espectacular pero si fallas el primer dardo al 20 simple, sigues teniendo que hacer 20 + D20 sin margen."
+    },
+    {
+      "question": "¿Cómo se cierra 99 puntos en dardos?",
+      "answer": "99 es el único número por debajo de 100 que requiere obligatoriamente tres dardos sin importar cómo lo combines (máximo 2 dardos = 100 con T20+D20, pero 99 no tiene solución en 2). La ruta estándar es Triple 19 (57) para dejar 42, seguido de 10 simple y Doble 16."
+    },
+    {
+      "question": "¿Qué hago en 68 si me quedan 2 dardos?",
+      "answer": "Con 2 dardos en 68 debes tirar al Triple 20 para dejar Doble 4 (8), o al Triple 16 para dejar Doble 10 (20). Si tuvieras 3 dardos en 68, tirarías igualmente a T20 porque si metes 20 simple te quedan 48 (16 + D16)."
+    }
+  ],
+  "relatedSlugs": [
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "winmau-blade-6-triple-core-analisis",
+    "winmau-mvg-exact-dardos-analisis"
+  ]
+}

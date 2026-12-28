@@ -1,0 +1,225 @@
+{
+  "id": 148,
+  "slug": "dedo-en-la-punta-del-dardo-ventajas-inconvenientes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Apoyar un Dedo en la Punta del Dardo: Ventajas y Cuándo Usarlo",
+  "metaDescription": "Por qué jugadores de élite apoyan el índice o anular sobre la punta de acero y qué puntas con agarre nano/estriado facilitan este grip.",
+  "primaryKeyword": "poner dedo en la punta del dardo tecnica",
+  "secondaryKeywords": [
+    "poner dedo en la punta del dardo tecnica guia",
+    "poner dedo en la punta del dardo tecnica dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver poner dedo en la punta del dardo tecnica con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Swiss Point Storm",
+    "Target Luke Littler Gen 1"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Técnica de agarre)",
+    "tipOrBoardType": "Principalmente punta de acero (30-40 mm)",
+    "materialOrTungsten": "Puntas estriadas, nano-grip o cónicas (Storm)",
+    "recommendedLevel": "Intermedio y avanzado",
+    "keyAlert": "Si apoyas un dedo en la punta, una transición brusca con escalón entre barril y punta puede engancharte al soltar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Apoyar un dedo (normalmente el anular o el corazón, y en algunos casos el índice) sobre la punta del dardo es un recurso técnico usado por muchos jugadores profesionales para estabilizar la dirección del tiro y sentir exactamente hacia dónde apunta la nariz del dardo. Aporta un punto de referencia constante y evita que la punta cabecee en la suelta, pero exige puntas con buen agarre (nano o estriadas) y una transición suave sin escalón entre la punta y el barril, ya que de lo contrario el dedo puede frenar o desviar el lanzamiento.",
+  "comparisonTable": {
+    "caption": "Comparativa de tipos de punta de acero para jugadores que apoyan un dedo delante",
+    "headers": [
+      "Tipo de punta",
+      "Tracción para el dedo",
+      "Transición al barril",
+      "Desgaste de la diana de sisal"
+    ],
+    "rows": [
+      [
+        "Estándar lisa negra o cromada",
+        "Baja (puede resbalar)",
+        "Con escalón recto (lip)",
+        "Mínimo (muy suave con el sisal)"
+      ],
+      [
+        "Cónica lisa (tipo Storm Smooth)",
+        "Media",
+        "Sin escalón (flujo continuo)",
+        "Muy bajo y protege plumas"
+      ],
+      [
+        "Nano / microestriada (Storm Nano / Onyx)",
+        "Muy alta (antideslizante)",
+        "Sin escalón (en modelos Storm)",
+        "Moderado-alto en zona cercana al barril"
+      ],
+      [
+        "Larga estriada (35-40 mm)",
+        "Media-alta",
+        "Variable según modelo",
+        "Bajo en la punta, cuidado al sacar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Swiss Point Storm",
+      "badge": "Transición perfecta",
+      "bestFor": "Jugadores con dedo en la punta que usan dardos Target con sistema Swiss Point",
+      "weightGrams": "1,2 g aprox. por punta",
+      "materialOrTech": "Acero endurecido con perfil cónico sin escalón (flush fit)",
+      "tipOrBoardType": "Puntas intercambiables Swiss Point (26 mm, 30 mm, 35 mm)",
+      "priceRange": "12 € – 18 € (pack de 3)",
+      "keySpecs": [
+        "Diseño cónico que elimina el salto entre el barril y la punta",
+        "Disponibles en versiones Smooth, Diamond y Nano Grip para el dedo",
+        "Cambio en segundos con la llave Swiss Point",
+        "Varias longitudes para adaptarse a distintos apoyos de dedo"
+      ],
+      "pros": [
+        "Elimina por completo el escalón incómodo bajo la yema del dedo",
+        "La versión Storm Nano o Diamond da tracción constante sin resbalar",
+        "Protege las plumas al evitar choques frontales contra el borde del barril"
+      ],
+      "cons": [
+        "Solo compatibles con barriles Target con rosca Swiss Point",
+        "Las puntas con textura agresiva desgastan un poco más el sisal al extraerlas"
+      ],
+      "analysis": "Quien apoya el anular o el corazón justo donde nace la punta sabe lo molesto que es notar el borde recto del barril clavándose en la yema del dedo. Las Target Swiss Point Storm solucionan ese problema gracias a su collarín cónico que continúa la línea exacta del barril, creando una superficie fluida y cómoda para el dedo delantero.",
+      "queryES": "Target Swiss Point Storm puntas dardos",
+      "queryUS": "Target Swiss Point Storm points"
+    },
+    {
+      "name": "Target Luke Littler Gen 1",
+      "badge": "Referente pro de agarre delantero",
+      "bestFor": "Jugadores que apoyan un dedo en la punta y buscan un barril con diseño preparado",
+      "weightGrams": "22 g / 23 g / 24 g",
+      "materialOrTech": "90% tungsteno con sistema Swiss Point y recubrimiento PVD",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Aleación de 90% tungsteno con perfil recto equilibrado",
+        "Sistema Swiss Point de serie para montar puntas largas de 35-40 mm",
+        "Mecanizado Dual Pixel Grip en zona media y delantera",
+        "Acabado PVD negro de alta adherencia"
+      ],
+      "pros": [
+        "Pensado para combinar agarre central-delantero con apoyo en punta larga",
+        "Facilita cambiar a puntas largas en segundos sin prensa",
+        "Excelente equilibrio en vuelo con cañas cortas o integradas"
+      ],
+      "cons": [
+        "Precio de gama alta firma de jugador profesional",
+        "El agarre delantero puede resultar exigente si tienes dedos muy secos"
+      ],
+      "analysis": "Muchos aficionados han empezado a probar el dedo en la punta tras ver a campeones como Luke Littler o Michael Smith hacerlo con naturalidad. Los Target Luke Littler Gen 1 permiten experimentar con puntas largas y estriadas desde el primer día gracias al sistema Swiss Point, facilitando encontrar exactamente cuánta longitud de punta necesitas delante de tus dedos.",
+      "queryES": "Target Luke Littler Gen 1 dardos",
+      "queryUS": "Target Luke Littler Gen 1 darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-profesionales-apoyan-dedo-punta",
+      "heading": "Por qué muchos jugadores de élite apoyan un dedo en la punta",
+      "level": 2,
+      "paragraphs": [
+        "En un agarre tradicional de tres dedos, el pulgar y el índice sujetan el barril mientras el dedo corazón o el anular se apoya ligeramente en la parte delantera del propio barril. Sin embargo, quienes tienen dedos largos o usan barriles cortos o en forma de torpedo se quedan rápidamente sin espacio metálico delante y llevan de forma natural el anular —o incluso la yema del dedo corazón— hasta la punta de acero.",
+        "Lejos de ser un defecto, este apoyo delantero actúa como una guía direccional. Al tener contacto directo con la punta, percibes al instante si el dardo apunta ligeramente hacia arriba o hacia abajo antes de lanzar, reduciendo el cabeceo inicial en la fase de aceleración."
+      ],
+      "bullets": [
+        "Aporta una referencia táctil exacta para colocar los dedos siempre a la misma distancia.",
+        "Ayuda a mantener la nariz del dardo estable en lanzamientos rápidos o tensos.",
+        "Permite usar barriles más cortos (45-48 mm) sin sentir que te falta apoyo."
+      ]
+    },
+    {
+      "id": "ventajas-reales-de-este-agarre",
+      "heading": "Ventajas principales frente al agarre clásico en el barril",
+      "level": 2,
+      "paragraphs": [
+        "La primera ventaja es la sensación de puntería directa: al estar la yema de tu dedo guía prácticamente en la línea de la punta, sientes que estás señalando directamente al segmento de triple 20 o al doble que quieres cerrar.",
+        "La segunda ventaja aparece al usar barriles cónicos o bomb-shaped: como el centro de gravedad está adelantado, apoyar un dedo justo por delante ayuda a controlar el peso frontal y evita que el dardo salga con la punta caída hacia abajo."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "El dedo que toca la punta nunca debe apretar ni sujetar el peso del dardo; solo sirve de apoyo suave y guía. La sujeción principal sigue siendo entre el pulgar y el índice en el barril."
+      }
+    },
+    {
+      "id": "inconvenientes-y-errores-frecuentes",
+      "heading": "Inconvenientes y errores habituales al probar el dedo en la punta",
+      "level": 2,
+      "paragraphs": [
+        "El mayor riesgo de apoyar un dedo sobre la punta es que se quede enganchado una fracción de segundo tarde al soltar el dardo. Si presionas hacia un lado con la yema del anular o el corazón justo al abrir la mano, desviarás el dardo lateralmente hacia el 5 o el 1.",
+        "Otro inconveniente práctico aparece en dianas electrónicas: las puntas de plástico 2BA son mucho más cortas y flexibles que las de acero, por lo que apoyar un dedo en una punta blanda puede doblarla antes de lanzar o resultar muy incómodo."
+      ],
+      "bullets": [
+        "Evita apoyar la uña en lugar de la yema del dedo.",
+        "Si notas marcas o callos por el escalón del barril, cambia a puntas cónicas tipo Storm o coloca conos Trident 180.",
+        "No intentes copiar este agarre a la fuerza si tu mano se siente cómoda sujetando solo el barril."
+      ]
+    },
+    {
+      "id": "que-puntas-facilitan-este-grip",
+      "heading": "Qué tipo de puntas facilitan este agarre (longitud y textura)",
+      "level": 2,
+      "paragraphs": [
+        "Si decides incorporar el apoyo en la punta, el equipamiento marca una gran diferencia. Las puntas estándar cortas de 26 mm apenas dejan espacio libre fuera del barril (aún menos una vez clavadas o embutidas unos milímetros). Pasar a puntas de 30 mm, 32 mm o incluso 35 mm da margen cómodo para apoyar el dedo sin apretarlo contra el escalón metálico.",
+        "En cuanto a la textura, las puntas negras lisas suelen resbalar cuando sudas, mientras que las puntas con microestriado (nano grip, anillado o acabado arenado) ofrecen una referencia táctil suave que no falla ni con manos frías."
+      ],
+      "bullets": [
+        "Puntas de 30-35 mm: espacio ideal para dedos medios y largos.",
+        "Perfil cónico (Storm / Trident): elimina el salto recto entre barril y punta.",
+        "Textura nano o estriada suave: tracción sin raspar la piel ni destrozar el sisal."
+      ]
+    },
+    {
+      "id": "como-saber-si-te-conviene",
+      "heading": "Cómo probar si este agarre mejora tu lanzamiento en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si el dedo en la punta encaja con tu anatomía, haz una prueba sencilla en casa: lanza cinco rondas al 20 simple con tu agarre habitual y luego cinco rondas descansando suavemente la yema del anular sobre el primer tramo de la punta.",
+        "Fíjate en dos señales claras: si el dardo sale más recto con menos esfuerzo y entra en la diana con un ángulo más uniforme, vale la pena darle una semana de adaptación. Si notas tensión en los nudillos o los dardos se desvían hacia un lado al soltar, vuelve sin dudarlo a tu agarre natural sobre el barril."
+      ],
+      "bullets": [
+        "Grábate de perfil con el móvil para comprobar que el dedo delantero se abre al mismo tiempo que el pulgar.",
+        "Si cambias de puntas normales a puntas más largas de 35 mm, recuerda que el dardo entrará algo más recto en el sisal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal apoyar un dedo en la punta del dardo en torneos oficiales?",
+      "answer": "Sí, es completamente legal. El reglamento oficial de la DRA, WDF y PDC no impone ninguna restricción sobre qué dedos pueden tocar el barril, la punta o la caña mientras sujetas el dardo antes de soltarlo."
+    },
+    {
+      "question": "¿Se puede usar esta técnica en dardos de punta blanda (diana electrónica)?",
+      "answer": "Es mucho más difícil y menos recomendable. Las puntas de plástico miden unos 22-25 mm, son más gruesas y flexibles, y si presionas lateralmente con un dedo es fácil torcer la punta o engancharla al soltar. Funciona mejor en punta de acero."
+    },
+    {
+      "question": "¿Las puntas con agarre nano o estriado estropean la diana de sisal?",
+      "answer": "Las puntas con microestriado muy agresivo en toda su longitud pueden arrastrar algo más de fibra de sisal al sacar el dardo, pero si el agarre está solo cerca del cuello (donde apoya el dedo, sin entrar en la diana) el desgaste del tablero es prácticamente nulo."
+    },
+    {
+      "question": "¿Qué dedo se apoya normalmente en la punta?",
+      "answer": "Lo más habitual es apoyar la yema del dedo anular o del dedo corazón como punto de equilibrio frontal, mientras el pulgar y el índice sujetan el barril. Algunos jugadores con agarre de pinza delantera también deslizan el índice hasta el nacimiento de la punta."
+    }
+  ],
+  "relatedSlugs": [
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "diferencias-aerodinamica-dardos-soft-tip-vs-steel-tip"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": 245,
+  "slug": "red-dragon-razor-edge-diana-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dianas-sisal-profesionales",
+  "title": "Red Dragon Razor Edge Diana de Sisal: Análisis y Opiniones",
+  "metaDescription": "Evaluamos la diana sin grapas de Red Dragon: calidad de fibras, nivel de rebotes y cuándo conviene frente a la Winmau Blade 6 básica.",
+  "primaryKeyword": "red dragon razor edge diana sisal analisis",
+  "secondaryKeywords": [
+    "red dragon razor edge diana sisal analisis amazon",
+    "red dragon razor edge diana sisal analisis opiniones",
+    "Red Dragon Razor Edge Bristle precio",
+    "comparativa dianas sisal profesionales"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir red dragon razor edge diana sisal analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Red Dragon Razor Edge Bristle",
+    "Winmau Blade 6",
+    "Viper Shot King"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "4,8 kg aprox.",
+    "tipOrBoardType": "Diana de sisal reglamentaria (punta de acero)",
+    "materialOrTungsten": "Sisal africano de alta densidad + alambre triangular sin grapas",
+    "recommendedLevel": "Principiante a intermedio",
+    "keyAlert": "No incluye el sistema de nivelación Rota-Lock de tres ruedas que sí trae la Winmau Blade 6."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1853,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Red Dragon Razor Edge es una diana de sisal sin grapas pensada para quienes buscan dar el salto desde modelos básicos de corcho o alambre redondo sin pagar el sobreprecio de las gamas de competición televisiva. Ofrece dimensiones reglamentarias, sisal africano de buena autorreparación y un alambre angular delgado que reduce notablemente los rebotes. Frente a la Winmau Blade 6 estándar suele costar algo menos en ofertas puntuales, aunque si la diferencia en Amazon es inferior a 10 euros, la Blade 6 sigue siendo superior por su soporte Rota-Lock y su menor tasa de rebotes.",
+  "comparisonTable": {
+    "caption": "Comparativa de dianas de sisal de gama de entrada y media",
+    "headers": [
+      "Modelo",
+      "Tipo de alambre",
+      "Bullseye",
+      "Sistema de montaje",
+      "Densidad del sisal",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Red Dragon Razor Edge Bristle",
+        "Triangular fino sin grapas",
+        "Sin grapas",
+        "Soporte estándar en U + tacos",
+        "Media-Alta (sisal africano)",
+        "45 € – 60 €"
+      ],
+      [
+        "Winmau Blade 6",
+        "Ultrafino 60° Density Control",
+        "Sin grapas (25 % más fino)",
+        "Incluye 3 ruedas Rota-Lock",
+        "Alta (muy uniforme)",
+        "55 € – 70 €"
+      ],
+      [
+        "Viper Shot King",
+        "Redondo tradicional con grapas",
+        "Con grapas externas",
+        "Soporte básico de pared",
+        "Media (se marca antes)",
+        "35 € – 48 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Razor Edge Bristle",
+      "badge": "Buena gama media",
+      "bestFor": "Jugadores domésticos que buscan una diana sin grapas fiable y con buen sisal por debajo de 60 €",
+      "weightGrams": "4,8 kg aprox.",
+      "materialOrTech": "Sisal africano comprimido con araña de alambre fino angular",
+      "tipOrBoardType": "Diana de pelo reglamentaria (451 mm)",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Construcción 100 % libre de grapas en dobles, triples y bull",
+        "Alambre de perfil triangular que desvía la punta hacia el sisal",
+        "Anillo numérico metálico giratorio de bajo reflejo",
+        "Incluye kit de montaje en pared y cinta de medidas"
+      ],
+      "pros": [
+        "Elimina los rebotes clásicos de las dianas baratas con grapas",
+        "Colores vivos y buen contraste bajo iluminación LED",
+        "Sisal de densidad correcta que cierra los agujeros sin deshilacharse rápido"
+      ],
+      "cons": [
+        "No incluye ruedas niveladoras Rota-Lock ni soporte rápido",
+        "El alambre es algo más grueso que en la serie Winmau Blade 6"
+      ],
+      "analysis": "La Red Dragon Razor Edge cumple exactamente con lo que promete su nombre: ofrecer una experiencia real de diana profesional sin grapas a un precio contenido. Al carecer de grapas metálicas alrededor del bull y de los sectores de puntuación, la zona útil efectiva de dobles y triples aumenta de forma evidente frente a cualquier diana económica de grandes superficies. Su araña tiene un perfil angular que guía la punta hacia la fibra cuando el dardo roza el metal, reduciendo las caídas al suelo. En cuanto al sisal, muestra una compactación homogénea sin zonas excesivamente duras ni blandas, siempre que mantengas la buena costumbre de rotar el anillo numérico cada dos semanas. Su único punto mejorable es el montaje trasero clásico: en paredes ligeramente irregulares tendrás que calzarla con pequeños tacos de espuma o fieltro para evitar que vibre al impactar.",
+      "queryES": "Red Dragon Razor Edge diana sisal",
+      "queryUS": "Red Dragon Razor Edge bristle dartboard"
+    },
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Referente en calidad-precio",
+      "bestFor": "Quienes buscan la mejor durabilidad de sisal y nivelación fácil por pocos euros más",
+      "weightGrams": "5,0 kg aprox.",
+      "materialOrTech": "Sisal de África Oriental con alambre Density Control 60°",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Alambre ultrafino de 60 grados con tecnología Density Control",
+        "Sistema de montaje y nivelación Rota-Lock con tres ruedas traseras",
+        "Bullseye un 25 % más delgado para facilitar cierres en 50",
+        "Aprobada para competición oficial WDF"
+      ],
+      "pros": [
+        "Nivelación perfecta en 30 segundos sobre cualquier pared",
+        "Menor tasa de rebotes que la Razor Edge",
+        "Longevidad superior en el sector 20 si se rota regularmente"
+      ],
+      "cons": [
+        "Suele costar entre 10 € y 15 € más que la Red Dragon en oferta",
+        "El aro numérico blanco puede resultar algo brillante con focos directos"
+      ],
+      "analysis": "Es inevitable comparar la Razor Edge con la Winmau Blade 6 básica porque ambas comparten grupo empresarial y compiten en el mismo segmento doméstico avanzado. La Blade 6 justifica ese pequeño salto de precio con dos detalles reales: un alambre todavía más fino en el bullseye y el genial sistema Rota-Lock de tres ruedas traseras, que elimina cualquier cabeceo contra la pared sin inventos caseros. Si encuentras la Razor Edge por debajo de 48 euros es una compra magnífica; si están al mismo precio, ve a por la Blade 6.",
+      "queryES": "Winmau Blade 6 diana sisal",
+      "queryUS": "Winmau Blade 6 bristle dartboard"
+    },
+    {
+      "name": "Viper Shot King",
+      "badge": "Opción básica con grapas",
+      "bestFor": "Uso muy ocasional o presupuestos muy ajustados",
+      "weightGrams": "4,2 kg aprox.",
+      "materialOrTech": "Sisal básico con araña de alambre redondo y grapas",
+      "tipOrBoardType": "Diana de pelo recreativa",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "Diámetro reglamentario de 17,75 pulgadas (451 mm)",
+        "Alambre metálico galvanizado sujeto con grapas",
+        "Anillo numérico móvil para rotar desgaste",
+        "Incluye dos juegos básicos de dardos de latón"
+      ],
+      "pros": [
+        "Muy económica para probar si te enganchas a los dardos",
+        "Sisal superior al de cualquier diana de papel o corcho",
+        "Trae dardos básicos incluidos para empezar al momento"
+      ],
+      "cons": [
+        "Las grapas provocan bastantes rebotes cuando apuntas a dobles o triples",
+        "Los dardos incluidos son muy básicos y conviene cambiarlos pronto"
+      ],
+      "analysis": "La Viper Shot King aparece con frecuencia como alternativa barata en Amazon, especialmente en Estados Unidos y Latinoamérica. Aunque cumple con las medidas oficiales y supera con creces a las dianas de papel enrollado, su araña redonda con grapas visibles hace que los rebotes sean constantes en cuanto empiezas a agrupar dardos. Pagar un poco más por la Red Dragon Razor Edge te ahorra frustraciones y dardos rotos contra el suelo.",
+      "queryES": "Viper Shot King diana sisal",
+      "queryUS": "Viper Shot King sisal dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-sisal-razor-edge",
+      "heading": "Calidad del sisal y capacidad de autorreparación",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de cualquier diana de pelo es la densidad y longitud de sus fibras de sisal. En la Red Dragon Razor Edge, las fibras están comprimidas con firmeza suficiente para sujetar dardos pesados de 26 gramos sin que bailen, pero permiten que una punta estándar entre con suavidad sin exigir un lanzamiento violento.",
+        "Al retirar el dardo, las fibras recuperan su posición cerrando el orificio en pocos minutos. Como detalle visual, el teñido de los sectores rojo, verde y negro es limpio y homogéneo, sin manchas de tinta que invadan los bordes del alambre."
+      ],
+      "bullets": [
+        "Admite sin problemas dardos desde 18 g hasta 28 g con puntas estándar o cónicas.",
+        "Evita usar puntas con agarre agresivo tipo sierra si quieres alargar la vida útil del sisal.",
+        "No requiere humedecer jamás el tablero: el agua hincha la fibra y arruina la diana."
+      ]
+    },
+    {
+      "id": "alambre-sin-grapas-rebotes",
+      "heading": "Alambre triangular sin grapas: impacto real en tus partidas",
+      "level": 2,
+      "paragraphs": [
+        "Quien viene de jugar en una diana tradicional con grapas nota el cambio en el primer leg. En una diana económica, las grapas metálicas ocupan espacio justo en las esquinas de los triples y alrededor del 25 y el bullseye, expulsando hacia el suelo dardos que iban perfectamente dirigidos.",
+        "La araña de la Razor Edge está incrustada directamente en el sisal sin grapas externas y tiene un perfil afilado en forma de cuchilla triangular. Cuando la punta golpea el canto del alambre, resbala hacia un lado u otro entrando en el segmento en lugar de rebotar hacia atrás."
+      ],
+      "bullets": [
+        "Reducción drástica de bounce-outs (rebotes al suelo) frente a tableros con grapas.",
+        "Mayor superficie útil real en el doble y el triple 20.",
+        "El bullseye sin grapas evita destrozar puntas al sortear el saque."
+      ],
+      "callout": {
+        "label": "Consejo de durabilidad",
+        "text": "Gira la diana dos sectores hacia la izquierda cada 15 días de uso intensivo; así el antiguo 20 pasa a ser 12 o 14 y el desgaste se reparte por toda la circunferencia."
+      }
+    },
+    {
+      "id": "instalacion-nivelacion-pared",
+      "heading": "Instalación en pared y ausencia del sistema Rota-Lock",
+      "level": 2,
+      "paragraphs": [
+        "La caja de la Red Dragon Razor Edge incluye el soporte metálico clásico en forma de U, el tornillo central para la trasera de la diana y cuatro pequeños topes separadores. Es un montaje sencillo que cualquier persona resuelve en diez minutos con un taladro y un nivel de burbuja.",
+        "Sin embargo, al no contar con las tres ruedas traseras de ajuste de Winmau, es importante colocar los topes de fieltro o goma en la parte posterior con precisión para que el tablero quede totalmente plano contra el muro. Si notas un ligero golpeteo al impactar los dardos, basta con añadir un par de almohadillas adhesivas detrás del anillo exterior."
+      ],
+      "bullets": [
+        "Altura exacta del centro del Bullseye: 1,73 m desde el suelo.",
+        "Distancia de la línea de lanzamiento: 2,37 m desde la cara frontal de la diana.",
+        "Compatible con todos los protectores surround estándar de 45 cm."
+      ]
+    },
+    {
+      "id": "anillo-numerico-y-estetica",
+      "heading": "Anillo numérico metálico y visibilidad bajo iluminación",
+      "level": 2,
+      "paragraphs": [
+        "El aro numérico de la Razor Edge mantiene el formato clásico de alambre pintado en blanco mate. Al tener un acabado menos brillante que los aros cromados antiguos, evita reflejos molestos cuando instalas un aro de luz LED de 360 grados o un foco superior.",
+        "El anillo se extrae fácilmente tirando de sus cuatro clips de sujeción para poder rotar el tablero sin desmontar los números. Conviene hacer ese giro de forma regular para que el sisal del 20 no se ablande antes de tiempo."
+      ],
+      "bullets": [
+        "Números limpios de lectura rápida sin adornos innecesarios.",
+        "Aro desmontable en 5 segundos para rotar la diana.",
+        "Compatible con aros de luz tipo Target Corona, Winmau Polaris o focos de pinza."
+      ]
+    },
+    {
+      "id": "veredicto-razor-edge-vs-blade6",
+      "heading": "Red Dragon Razor Edge vs Winmau Blade 6: cuál comprar",
+      "level": 2,
+      "paragraphs": [
+        "La decisión final se resume en el precio que encuentres el día de la compra. Red Dragon Razor Edge es una diana honesta, sólida y muy superior a cualquier tablero con grapas. Para jugar en casa tres o cuatro tardes por semana cumple con nota alta y te durará varios años si la rotas con disciplina.",
+        "Aun así, el mercado coloca a menudo a la Winmau Blade 6 básica apenas 10 o 12 euros por encima. Si buscas la máxima facilidad de nivelación en pared irregular y el alambre más fino posible de su categoría, estirar el presupuesto hasta la Blade 6 merece la pena. Si pillas la Razor Edge en oferta clara por debajo de 50 euros, es una compra excelente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Red Dragon Razor Edge",
+    "paragraphs": [
+      "Asegúrate primero de tener claro el entorno donde vas a colgarla. Al pesar casi 5 kilos, si tu pared es de pladur o cartón-yeso necesitarás tacos de vuelco o tipo paraguas específicos para que el soporte central no ceda con los impactos. Además, es muy recomendable acompañar la compra con un protector de pared (surround) de espuma EVA para evitar agujeros en el muro durante los primeros intentos en dobles exteriores.",
+      "Por último, revisa el estado de las puntas de tus dardos antes de estrenarla. Si vienes de jugar en una diana vieja o se te han caído dardos al suelo dejando rebabas en la punta metálica, pasa una piedra de afilar para redondear suavemente el extremo: una punta con rebaba en forma de anzuelo arranca mechones de sisal nuevo al sacarla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Red Dragon Razor Edge para dardos de punta de plástico?",
+      "answer": "No es lo recomendable. Aunque una punta de plástico puede clavarse con fuerza en el sisal, rebota con mucha facilidad y desgasta la fibra de forma irregular. Esta diana está diseñada específicamente para dardos de punta de acero."
+    },
+    {
+      "question": "¿Incluye dardos dentro de la caja?",
+      "answer": "Por norma general la diana Red Dragon Razor Edge Bristle se vende sola con su kit de herrajes de montaje en pared, sin dardos ni protector surround, salvo que el vendedor indique expresamente un pack combinado."
+    },
+    {
+      "question": "¿Cuánto dura una diana Red Dragon Razor Edge con uso frecuente?",
+      "answer": "Rotando la diana cada dos semanas y evitando puntas con ranuras agresivas, un jugador doméstico que lance unas 5 horas semanales puede esperar entre 2 y 4 años de vida útil en buenas condiciones."
+    },
+    {
+      "question": "¿Es compatible con los sistemas de cámara automática como Scolia o Target Omni?",
+      "answer": "Sí, al tener diámetro reglamentario estándar y anillo numérico tradicional, puede utilizarse con sistemas de puntuación por cámara sin problema."
+    }
+  ],
+  "relatedSlugs": [
+    "winmau-dardos-dianas-mejores-modelos",
+    "altura-y-distancia-oficial-diana-dardos",
+    "cada-cuanto-rotar-diana-sisal-durar-mas",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "diferencias-aerodinamica-dardos-soft-tip-vs-steel-tip"
+  ]
+}

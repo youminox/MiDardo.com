@@ -1,0 +1,222 @@
+{
+  "id": 34,
+  "slug": "anatomia-dardo-partes-punta-barril-cana-pluma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Anatomía de un Dardo: Punta, Barril, Caña y Pluma Explicados",
+  "metaDescription": "Cómo interactúan las cuatro piezas de un dardo en el equilibrio y el vuelo, y cuál conviene cambiar primero para mejorar sin gastar de más.",
+  "primaryKeyword": "partes de un dardo anatomia completa",
+  "secondaryKeywords": [
+    "partes de un dardo anatomia completa guia",
+    "partes de un dardo anatomia completa dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver partes de un dardo anatomia completa con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Javelin",
+    "Target K-Flex"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18 g – 26 g según modalidad",
+    "tipOrBoardType": "Acero (fija/Swiss) o Plástico (rosca 2BA)",
+    "materialOrTungsten": "Tungsteno (barril) + Nailon/Policarbonato (caña/pluma)",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "El 90% del peso real del dardo está en el barril; cambiar cañas y plumas solo cuesta unos euros y modifica por completo el ángulo de entrada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un dardo moderno se compone de cuatro partes fundamentales: la punta (de acero para sisal o de plástico 2BA para electrónica), el barril (el cuerpo metálico donde agarras y donde reside casi todo el peso), la caña (el tubo que une el barril con la parte trasera y regula la longitud total) y la pluma (las aletas que estabilizan el vuelo en el aire). Antes de comprar dardos nuevos, probar distintas longitudes de caña y formas de pluma es la forma más barata de corregir cómo se clava el dardo.",
+  "comparisonTable": {
+    "caption": "Función física y frecuencia de reemplazo de cada parte del dardo",
+    "headers": [
+      "Componente",
+      "Función principal",
+      "Material habitual",
+      "Frecuencia de cambio"
+    ],
+    "rows": [
+      [
+        "Punta",
+        "Penetrar en la diana y evitar rebotes",
+        "Acero o nailon/plástico 2BA",
+        "Acero: años / Plástico: cada sesión"
+      ],
+      [
+        "Barril",
+        "Aportar peso, agarre y centro de gravedad",
+        "Tungsteno (80–95%) o latón",
+        "Prácticamente permanente"
+      ],
+      [
+        "Caña (Shaft)",
+        "Ajustar el equilibrio y distancia trasera",
+        "Nailon, policarbonato o aluminio",
+        "Cada pocas semanas por roturas"
+      ],
+      [
+        "Pluma (Flight)",
+        "Estabilizar la trayectoria y ángulo de entrada",
+        "Poliéster (75–150 micras) o moldeado",
+        "Semanal o mensual según grosor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Barril de referencia",
+      "bestFor": "Entender cómo rinde un buen barril recto de tungsteno al 85%",
+      "weightGrams": "20 g / 22 g / 24 g",
+      "materialOrTech": "85% Tungsteno con anillado profundo",
+      "tipOrBoardType": "Punta de acero estándar",
+      "priceRange": "25 € – 32 €",
+      "keySpecs": [
+        "Barril largo y fino de 54,6 mm con agarre marcado",
+        "85% tungsteno de alta durabilidad",
+        "Compatible con cualquier caña y pluma rosca 2BA",
+        "Excelente relación calidad-precio para dar el salto desde el latón"
+      ],
+      "pros": [
+        "Permite agrupar tres dardos con facilidad en el triple 20",
+        "Agarre muy claro para aprender a sujetar siempre igual",
+        "Precio muy contenido frente a modelos de firma"
+      ],
+      "cons": [
+        "El anillado profundo puede resultar agresivo al principio",
+        "Las cañas y plumas de serie son básicas"
+      ],
+      "analysis": "Los Red Dragon Javelin ilustran a la perfección por qué el barril es el corazón del dardo. Al estar fabricados en 85% tungsteno, consiguen un diámetro muy delgado manteniendo 22 o 24 gramos de peso, algo imposible con el latón barato. Su longitud generosa y su anillado profundo te permiten experimentar con distintas posiciones de los dedos antes de invertir en cañas más cortas o largas para afinar el vuelo.",
+      "queryES": "Red Dragon Javelin dardos tungsteno",
+      "queryUS": "Red Dragon Javelin tungsten darts"
+    },
+    {
+      "name": "Target K-Flex",
+      "badge": "Sistema caña + pluma integrado",
+      "bestFor": "Olvidarse de que las plumas se salgan y mantener siempre 90 grados",
+      "weightGrams": "1,3 g – 1,5 g aprox.",
+      "materialOrTech": "Polímero moldeado en una sola pieza flexible",
+      "tipOrBoardType": "Rosca 2BA universal (No.2 y No.6)",
+      "priceRange": "10 € – 13 €",
+      "keySpecs": [
+        "Caña y pluma fusionadas en un único cuerpo",
+        "Ángulos fijos de 90 grados para vuelo estable",
+        "Flexibilidad ligera que desvía impactos de otros dardos",
+        "Disponibles en longitudes Short, Intermediate y Medium"
+      ],
+      "pros": [
+        "Nunca se te cae una pluma al suelo tras lanzar",
+        "Duran muchísimo más que las plumas tradicionales plegables",
+        "Estética muy limpia y rosca 2BA resistente"
+      ],
+      "cons": [
+        "No puedes cambiar solo la pluma si se rompe una aleta",
+        "Pueden producir algún rebote más si no ceden ante un golpe frontal"
+      ],
+      "analysis": "Los sistemas integrados como Target K-Flex fusionan las dos piezas traseras del dardo —caña y pluma— en una sola estructura moldeada. Su gran ventaja práctica es la consistencia: las cuatro aletas mantienen siempre un ángulo perfecto de 90 grados, evitando los típicos desvíos provocados por una pluma doblada tras un choque. Disponibles en varias longitudes y formas (No.2 y No.6), son una mejora rápida y barata para cualquier barril.",
+      "queryES": "Target K-Flex plumas integradas dardos",
+      "queryUS": "Target K-Flex integrated dart flights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-punta-acero-vs-plastico",
+      "heading": "1. La punta: el primer punto de contacto con la diana",
+      "paragraphs": [
+        "La punta es el extremo delantero encargado de penetrar en la diana y sujetar todo el peso del dardo. En dianas de sisal (pelo) se emplean puntas de acero —normalmente fijas a presión en el barril, aunque sistemas como Target Swiss Point permiten desenroscarlas con una llave— de entre 26 mm y 38 mm.",
+        "En dianas electrónicas se utilizan puntas de plástico flexibles con rosca universal 2BA. Aunque parecen un elemento menor, su longitud y textura influyen directamente en los rebotes y en si puedes apoyar un dedo por delante del barril."
+      ],
+      "bullets": [
+        "Punta de acero lisa: entra suave, pero puede resbalar en sisal gastado si no se lija ligeramente.",
+        "Punta de acero con agarre (grip): ideal si apoyas el dedo anular o índice en la punta.",
+        "Punta de plástico 2BA: consumible barato que conviene llevar siempre de repuesto."
+      ]
+    },
+    {
+      "id": "el-barril-corazon-del-dardo",
+      "heading": "2. El barril: donde vive el peso y el equilibrio",
+      "paragraphs": [
+        "El barril es la parte metálica central que sujetas con los dedos y la única pieza que define el peso real de tu dardo (cuando compras dardos de 23 g, ese peso suele corresponder al barril más la punta de acero). El material marca la diferencia: el tungsteno es mucho más denso que el latón o el níquel-plata, lo que permite fabricar barriles muy finos sin perder gramos.",
+        "Además del porcentaje de tungsteno (normalmente entre 80% y 95%), el barril define la forma —recto, torpedo o bomba— y el tipo de mecanizado o agarre (anillado, moleteado, liso o festoneado)."
+      ],
+      "bullets": [
+        "Barril recto: el más versátil para empezar y para agrupar en triples.",
+        "Barril torpedo/gota: más ancho delante, ideal para lanzadores de agarre frontal.",
+        "Agarre: ni demasiado suave (resbala) ni tan agresivo que retenga el dedo al soltar."
+      ]
+    },
+    {
+      "id": "la-cana-regulacion-longitud",
+      "heading": "3. La caña (shaft): el regulador silencioso del balance",
+      "paragraphs": [
+        "La caña se enrosca en la parte trasera del barril mediante rosca 2BA y sujeta la pluma. Aunque pesa apenas entre 0,8 y 1,8 gramos, su longitud (Short ~35 mm, Intermediate ~41 mm, Medium ~48 mm) modifica por completo la palanca trasera del dardo.",
+        "Como regla práctica, una caña más corta hace que el dardo gire más rápido en el aire y entre más plano o ligeramente caído si lanzas fuerte; una caña más larga estabiliza mejor lanzamientos con parábola pronunciada y levanta la parte trasera al clavarse."
+      ],
+      "bullets": [
+        "Nailon/Policarbonato: ligeras, económicas y fáciles de reemplazar.",
+        "Aluminio: más pesadas atrás y rígidas, pero se doblan tras caídas al suelo.",
+        "Usa pequeños anillos metálicos o de goma en las ranuras de nailon para que no salte la pluma."
+      ],
+      "callout": {
+        "label": "Truco barato",
+        "text": "Antes de cambiar de dardos porque sientes que vuelan raros, compra un juego de cañas cortas y otro de cañas largas: cuesta menos de 4 euros y cambia la física del tiro."
+      }
+    },
+    {
+      "id": "la-pluma-aerodinamica",
+      "heading": "4. La pluma (flight): el timón que corrige tu suelta",
+      "paragraphs": [
+        "La pluma actúa exactamente igual que los estabilizadores de una flecha: genera resistencia aerodinámica atrás para que el dardo se alinee en la dirección de vuelo y entre limpio en la diana. Su tamaño y grosor (medido en micras: 75, 100 o 150) determinan cuánto frena el aire al dardo.",
+        "Una pluma grande estándar (No.2) perdona muchos errores de suelta y es la mejor opción para el 80% de jugadores. Las plumas más pequeñas (Slim o Kite) reducen la resistencia al aire para dardos ligeros o tiros muy tensos, pero amplifican cualquier vibración si sueltas torcido."
+      ],
+      "bullets": [
+        "Estándar (No.2 / No.6): máxima estabilidad y entrada con la cola ligeramente arriba.",
+        "Slim / Pear / Kite: menor superficie, vuelo más rápido y plano.",
+        "Grosor recomendado: 100 micras es el equilibrio ideal entre durabilidad y ligereza."
+      ]
+    },
+    {
+      "id": "que-cambiar-primero",
+      "heading": "Qué pieza cambiar primero para mejorar sin gastar dinero",
+      "paragraphs": [
+        "Si ya tienes unos barriles de tungsteno con los que te sientes cómodo en la mano, rara vez necesitas comprar otro juego completo para corregir la trayectoria. El orden lógico de ajuste empieza siempre por atrás: cambia primero la forma de la pluma, después la longitud de la caña.",
+        "Si el dardo se clava mirando hacia abajo (cola caída), prueba una pluma más grande o una caña más corta para generar más sustentación trasera. Si por el contrario entra demasiado inclinado hacia arriba y te tapa el triple 20, recorta superficie pasando a una pluma No.6 o Kite."
+      ],
+      "bullets": [
+        "Dardo clavado con la cola caída → pluma más grande o caña más corta.",
+        "Dardo demasiado inclinado hacia arriba → pluma más pequeña o caña más larga.",
+        "Si el agarre te hace daño o resbala → entonces sí toca cambiar de barril."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la parte más importante de un dardo?",
+      "answer": "El barril es la pieza principal porque concentra alrededor del 90% del peso total, define el grosor y determina cómo sujetas el dardo. No obstante, un buen barril volará mal si lo combinas con una caña o pluma inadecuadas para tu velocidad de lanzamiento."
+    },
+    {
+      "question": "¿Todas las cañas y puntas de plástico usan la misma rosca?",
+      "answer": "Casi todas usan el estándar 2BA, que es universal entre marcas como Winmau, Target, Red Dragon, Harrows, Mission o Cuesoul. Solo algunos modelos muy antiguos o específicos utilizan roscas distintas, por lo que cualquier repuesto 2BA actual te servirá sin problemas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre cañas de nailon y de aluminio?",
+      "answer": "Las de nailon o policarbonato son más ligeras, flexibles y económicas; cuando sufren un golpe fuerte suelen partirse y se reemplazan en segundos. Las de aluminio añaden algo más de peso atrás y no se parten fácil, pero pueden doblarse ligeramente tras caer al suelo y alterar el vuelo."
+    }
+  ],
+  "relatedSlugs": [
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "mejores-dardos-tungsteno-punta-acero",
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 74,
+  "slug": "como-cuadrar-numeros-impares-dejar-doble-par",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Cuadrar Números de 41 a 60 para Dejar Siempre Doble Par",
+  "metaDescription": "Truco definitivo para principiantes: cómo usar el 16, 17, 18, 19 y 20 simples para caer en D16 o D20 sin quedar atrapado en impares.",
+  "primaryKeyword": "como cuadrar numeros impares en dardos 41 a 60",
+  "secondaryKeywords": [
+    "como cuadrar numeros impares en dardos 41 a 60 guia",
+    "como cuadrar numeros impares en dardos 41 a 60 dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como cuadrar numeros impares en dardos 41 a 60 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Checkout Scoreboard",
+    "Red Dragon Amberjack 18"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 24g",
+    "tipOrBoardType": "Punta de acero o electrónica (501 Double Out)",
+    "materialOrTungsten": "85% - 90% tungsteno",
+    "recommendedLevel": "Principiante y nivel medio",
+    "keyAlert": "Nunca tires al 20 o al 16 por costumbre cuando te queda un número impar como 49 o 51; siempre acabarás en otro impar imposible de cerrar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1599,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cuadrar números entre 41 y 60 y dejar siempre un doble par cómodo (como D16, D20 o D12) con un solo dardo previo, aplica la regla de la paridad: si te queda un número par, resta un número par (16, 18 o 20); si te queda un número impar, estás obligado a restar un número impar (15, 17 o 19) cuyo sector vecino también te salve si te desvías. Por eso en 51 tiras al 19 (quedan 32/D16) y en 49 tiras al 17 (quedan 32/D16).",
+  "comparisonTable": {
+    "caption": "Guía rápida de dos dardos para cuadrar del 41 al 60 hacia D16 o D20",
+    "headers": [
+      "Puntos restantes",
+      "Objetivo 1.er dardo",
+      "Doble que deja",
+      "Qué pasa si fallas al vecino",
+      "Por qué elegirlo"
+    ],
+    "rows": [
+      [
+        "59",
+        "19 simple",
+        "D20 (40)",
+        "Con 7 -> 52 | Con 3 -> 56",
+        "Con 3 dardos, 7 y 3 siguen siendo pares"
+      ],
+      [
+        "57",
+        "17 simple",
+        "D20 (40)",
+        "Con 3 -> 54 | Con 2 -> 55",
+        "El 3 vecino también deja doble par"
+      ],
+      [
+        "55",
+        "15 simple",
+        "D20 (40)",
+        "Con 10 -> 45 | Con 2 -> 53",
+        "Camino directo al doble favorito D20"
+      ],
+      [
+        "53",
+        "13 simple",
+        "D20 (40)",
+        "Con 4 -> 49 | Con 6 -> 47",
+        "También válido 17 -> D18 (36)"
+      ],
+      [
+        "51",
+        "19 simple",
+        "D16 (32)",
+        "Con 7 -> 44 | Con 3 -> 48",
+        "Seguro total: 19, 7 y 3 son impares"
+      ],
+      [
+        "49",
+        "17 simple",
+        "D16 (32)",
+        "Con 3 -> 46 | Con 2 -> 47",
+        "Con 3 vecino aún te queda 46"
+      ],
+      [
+        "47",
+        "15 simple",
+        "D16 (32)",
+        "Con 10 -> 37 | Con 2 -> 45",
+        "También válido 7 -> D20 (40)"
+      ],
+      [
+        "45",
+        "13 simple",
+        "D16 (32)",
+        "Alternativa: 5 -> D20 (40)",
+        "Si fallas al 20 con 5? Quedan 25"
+      ],
+      [
+        "43",
+        "11 simple",
+        "D16 (32)",
+        "Con 14 -> 29 | Con 8 -> 35",
+        "Alternativa clásica: 3 -> D20 (40)"
+      ],
+      [
+        "41",
+        "9 simple",
+        "D16 (32)",
+        "Con 12 -> 29 | Con 14 -> 27",
+        "9 está rodeado de 12 y 14 (cuidado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Checkout Scoreboard",
+      "badge": "Apoyo visual",
+      "bestFor": "Evitar dudas al cuadrar números impares durante tus sesiones en casa.",
+      "weightGrams": "N/A (Pizarra)",
+      "tipOrBoardType": "Pizarra borrable de cierres",
+      "materialOrTech": "Acrílico resistente con tabla impresa",
+      "priceRange": "18 € - 25 € / $20 - $28",
+      "keySpecs": [
+        "Formato compacto para pared",
+        "Guía de checkouts impresa en el lateral",
+        "Superficie borrable en seco",
+        "Rotulador magnético incluido"
+      ],
+      "pros": [
+        "Te acostumbras a mirar el 19 o el 17 sin sacar el móvil",
+        "Muy práctica para partidos rápidos con amigos",
+        "Fácil de limpiar"
+      ],
+      "cons": [
+        "Rotulador incluido de duración limitada",
+        "Requiere colgarla junto a la diana"
+      ],
+      "analysis": "Cuando estás aprendiendo a cuadrar números impares entre 41 y 60, el mayor enemigo es la prisa: tiras por instinto al 20 o al 16 y te quedas atascado en 29 o 31. Tener el Target Checkout Scoreboard al lado te ayuda a reforzar visualmente el hábito correcto hasta que salga solo.",
+      "queryES": "Target pizarra dardos marcador checkout",
+      "queryUS": "Target darts checkout scoreboard"
+    },
+    {
+      "name": "Red Dragon Amberjack 18",
+      "badge": "Precisión en simples",
+      "bestFor": "Acertar con seguridad en los sectores del 19, 17 y 15 sin desvíos.",
+      "weightGrams": "21g, 23g, 25g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "90% tungsteno anillado medio",
+      "priceRange": "36 € - 45 € / $40 - $49",
+      "keySpecs": [
+        "90% tungsteno en longitud estándar de 50,8 mm",
+        "Agarre equilibrado con bandas naranjas",
+        "Tolerancia de peso emparejada",
+        "Cañas TRX y plumas incluidas"
+      ],
+      "pros": [
+        "Vuelo muy noble hacia los números bajos de la diana",
+        "Agarre cómodo sin tirones en la suelta",
+        "Excelente precio en 90% tungsteno"
+      ],
+      "cons": [
+        "La pintura naranja se marca con el uso",
+        "Accesorios de serie sencillos"
+      ],
+      "analysis": "Aunque parezca fácil acertar un número simple como el 17 o el 19 para dejar D16, los nervios de un cierre suelen provocar desvíos hacia los números vecinos. Un barril equilibrado al 90% de tungsteno como el Red Dragon Amberjack 18 te da una salida limpia y predecible para clavar ese simple preparatorio.",
+      "queryES": "Red Dragon Amberjack 18 90 tungsteno",
+      "queryUS": "Red Dragon Amberjack 18 90 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-matematica-de-la-paridad",
+      "level": 2,
+      "heading": "La regla de la paridad: el secreto que nadie explica al principio",
+      "paragraphs": [
+        "Todo doble en la diana es un número par (del D1 = 2 al D20 = 40, además del Bull = 50). Por lo tanto, si te queda un número impar entre 41 y 59 puntos, es matemáticamente imposible cerrarlo con un solo dardo y también es imposible llegar a un doble par restando otro número par.",
+        "La regla es tan simple como infalible: Par menos Par = Par; Impar menos Impar = Par. Si estás en 49 y tiras al 16 (par), te quedas en 33 (impar otra vez). En cambio, si tiras al 17 (impar), te quedas en 32 (D16). Entender esto elimina el 80% de los bloqueos de principiante."
+      ],
+      "callout": {
+        "label": "Regla mental instantánea",
+        "text": "Para dejar D16 (32) desde un número impar entre 41 y 51, resta mentalmente 32 a tu puntuación: el resultado es exactamente el número simple al que debes tirar (ej. 51 - 32 = 19; 49 - 32 = 17)."
+      }
+    },
+    {
+      "id": "la-magia-del-51-y-el-19",
+      "level": 2,
+      "heading": "Por qué el 19 es el sector más seguro en 51 y 59",
+      "paragraphs": [
+        "Fíjate en la distribución física de la diana alrededor del número 19: a su izquierda está el 7 y a su derecha está el 3. Los tres números (7, 19 y 3) son impares. Esto convierte al 19 en un auténtico salvavidas cuando te quedan 51 puntos.",
+        "Si aciertas el 19 simple, te quedan 32 (D16), el mejor doble posible. Si te desvías a la izquierda y metes un 7, te quedan 44 (sigues en par, cerrable con 12 + D16 en el siguiente turno); si te desvías a la derecha hacia el 3, te quedan 48 (16 + D16). Nunca te quedas atrapado en un número impar."
+      ],
+      "bullets": [
+        "En 51: tira al 19 (quedan 32). Si das 7 quedan 44; si das 3 quedan 48.",
+        "En 59: tira al 19 (quedan 40 / D20). Si das 7 quedan 52; si das 3 quedan 56.",
+        "Bonus en 57: tira al 17 (quedan 40). Si das 3 quedan 54; si das 2 (vecino derecho) quedan 55 (cuidado con el 2)."
+      ]
+    },
+    {
+      "id": "que-hacer-en-numeros-pares-42-a-60",
+      "level": 2,
+      "heading": "Números pares de 42 a 60: no los compliques",
+      "paragraphs": [
+        "Cuando el marcador muestra un número par entre 42 y 60, el trabajo ya está medio hecho: solo debes apuntar a un sector par que te deje D20 (40), D16 (32) o D18 (36), vigilando también que no te pases si metes el triple por accidente.",
+        "Por ejemplo, en 60 tira al 20 simple para dejar D20 (40); si metes T20 sin querer te pasas (bust), pero es un riesgo bajo en un sector tan ancho. En 56, si tiras al 16 simple para dejar D20 y clavas T16 (48), te quedas en 8 (D4), ¡sigue siendo un cierre vivo! En 52, tirar al 20 te deja D16, y si metes T20 te pasas; si quieres cero riesgo de pasarte con tres dardos, tira al 12 para dejar D20 (si das T12 = 36, quedan 16 / D8)."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-triple-accidental",
+      "level": 2,
+      "heading": "Cuidado con el triple accidental cuando solo quieres un simple",
+      "paragraphs": [
+        "Un clásico de los partidos de liga es quedarse en 45 puntos, tirar al 13 para dejar D16 y clavar sin querer el Triple 13 (39), quedándose en 6 (D3) o incluso pasándose si tiraste a un número mayor como 51 buscando 19 y metiste T19 (57 = bust).",
+        "Cuando solo necesitas un número simple grande para cuadrar tu doble, apunta deliberadamente a la zona ancha exterior del segmento, entre el alambre del triple y el alambre del doble. Tienes casi cuatro veces más superficie que en el triángulo interior y evitas sorpresas desagradables."
+      ]
+    },
+    {
+      "id": "rutina-de-5-minutos-para-automatizarlo",
+      "level": 2,
+      "heading": "Ejercicio de 5 minutos para no volver a pensar en la línea",
+      "paragraphs": [
+        "Antes de jugar un partido, dedica cinco minutos a recorrer mental y físicamente los cinco impares clave: 45, 47, 49, 51 y 57. Colócate en la línea y cierra cada uno con dos dardos (o tres si fallas el primer doble): 45 (13 -> D16), 47 (15 -> D16), 49 (17 -> D16), 51 (19 -> D16) y 57 (17 -> D20).",
+        "En menos de una semana habrás creado un reflejo automático: verás 49 en la pizarra y tu vista irá directa al 17 sin hacer ninguna resta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor forma de cerrar 51 puntos con 2 dardos?",
+      "answer": "La ruta universal para 51 con 2 dardos es tirar al 19 simple para dejar 32 (Doble 16). Además de dejar el mejor doble de la diana, el 19 está flanqueado por el 7 y el 3 (también impares), por lo que un desvío lateral te mantiene en un número par."
+    },
+    {
+      "question": "¿En 45 es mejor tirar al 13 (para D16) o al 5 (para D20)?",
+      "answer": "Si te quedan 2 dardos y te sientes cómodo en ambos, el 13 para D16 tiene la ventaja de que D16 se puede partir en D8 y D4 si fallas por dentro. Sin embargo, si tienes 3 dardos y fallas el 5 hacia el 20 te pasas... perdón: en 45, si tiras al 5 y das 20 simple, quedan 25; si tiras al 13 y das 4 o 6, quedan 41 o 39. Con 2 dardos, el 13 suele preferirse por dejar D16."
+    },
+    {
+      "question": "¿Qué pasa si en 41 tiro al 9 y doy 14 o 12?",
+      "answer": "El 41 es uno de los impares más traicioneros con solo 2 dardos porque el 9 está rodeado por dos números pares (14 y 12). Si metes 14 te quedan 27 y si metes 12 te quedan 29, ambos impares sin cierre en un dardo. La alternativa con 3 dardos es tirar al 9 con calma apuntando a la zona exterior ancha."
+    },
+    {
+      "question": "¿Por qué no tirar siempre al Bullseye en 50 cuando quedan 50?",
+      "answer": "Cuando te quedan exactamente 50 puntos y solo tienes 1 dardo en la mano, estás obligado a tirar al Bullseye rojo. Pero si te quedan 2 o 3 dardos en 50, es mucho más rentable tirar al 18 simple para dejar D16 (o al 10 simple para dejar D20), porque la probabilidad de acertar un simple ancho y luego un doble exterior supera ampliamente a la de clavar el centro rojo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "cuesoul-dardos-sistemas-rost-amazon"
+  ]
+}

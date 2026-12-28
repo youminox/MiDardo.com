@@ -1,0 +1,252 @@
+{
+  "id": 78,
+  "slug": "cuando-cambiar-triple-19-triple-18-cover-shooting",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cuándo Cambiar al Triple 19 o T18 (Cover Shooting)",
+  "metaDescription": "Cómo leer si tus dos primeros dardos tapan la cama del Triple 20 y cuándo bajar al 19 maximiza tus puntos por turno.",
+  "primaryKeyword": "cuando tirar al triple 19 en lugar del triple 20",
+  "secondaryKeywords": [
+    "cuando tirar al triple 19 en lugar del triple 20 guia",
+    "cuando tirar al triple 19 en lugar del triple 20 dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver cuando tirar al triple 19 en lugar del triple 20 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Bolide Swiss Point",
+    "Winmau Blade 6 Triple Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 24g (barriles finos 90% tungsteno)",
+    "tipOrBoardType": "Punta de acero sobre sisal",
+    "materialOrTungsten": "90% Tungsteno (menor diámetro para agrupar)",
+    "recommendedLevel": "Intermedio a avanzado (medias 55+)",
+    "keyAlert": "Tirar el tercer dardo al T20 cuando está bloqueado multiplica el riesgo de rebote y de caer en el 1 o el 5."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1800,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cover Shooting consiste en bajar del Triple 20 al Triple 19 (o al Triple 18) con tu segundo o tercer dardo cuando los anteriores obstruyen la línea visual o física de la cama del T20. Si el primer dardo queda bajo sobre el alambre superior del 20 o el segundo tapa la entrada central y tu brazo tiende a desviar hacia el 1 o el 5, cambiar al Triple 19 (57 puntos) protege tu media mucho mejor que forzar un 180 imposible.",
+  "comparisonTable": {
+    "caption": "Comparativa táctica entre insistir en T20 y cambiar a T19 o T18",
+    "headers": [
+      "Situación en la diana",
+      "Riesgo de seguir en T20",
+      "Objetivo Cover Shooting",
+      "Premio esperado",
+      "Cuándo aplicarlo"
+    ],
+    "rows": [
+      [
+        "1er dardo caído tapando el centro de T20",
+        "Chocar contra la pluma y caer al 1/5",
+        "Triple 19 (T19)",
+        "57 puntos (19 simple si fallas)",
+        "Siempre que no veas el alambre del T20"
+      ],
+      [
+        "2 dardos en T20 cerrando el hueco",
+        "Rebote o desvío fuera de cama",
+        "T19 (177) o T18 (174)",
+        "177 / 174 o asegurar 139",
+        "Si vas por delante y no necesitas 180"
+      ],
+      [
+        "Marcador en 197 o 194 tras 1er dardo",
+        "Dejar número incómodo o bogey",
+        "Triple 19 / Triple 18",
+        "Cuadrar cierre en 2 dardos",
+        "Final de leg para preparar outshot"
+      ],
+      [
+        "1er dardo en 1 o 5 por tendencia",
+        "Repetir fallo mecánico arriba",
+        "Triple 19",
+        "Reiniciar ángulo de lanzamiento",
+        "Cuando sientes tensión en el hombro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Bolide Swiss Point",
+      "badge": "Barril compacto y adaptable",
+      "bestFor": "Alternar entre T20 y T19 con puntas largas que dejan más hueco en la cama",
+      "weightGrams": "22g / 24g",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "materialOrTech": "90% Tungsteno con fresado radial",
+      "priceRange": "52€ - 65€",
+      "keySpecs": [
+        "Tungsteno al 90% de diámetro contenido para reducir bloqueos en el triple",
+        "Permite montar puntas Swiss Point de 30 mm o 35 mm para despejar la cama",
+        "Varios perfiles disponibles (01 recto, 03 torpedo, 05 bomba)",
+        "Acabado arenado con agarre consistente"
+      ],
+      "pros": [
+        "Las puntas largas de 30-35 mm dejan más sisal visible en el T20",
+        "Transición muy equilibrada hacia sectores inferiores como el T19",
+        "Cambio rápido de puntas sin prensa"
+      ],
+      "cons": [
+        "Las puntas largas requieren un lanzamiento más firme para no vibrar",
+        "Recambios específicos de la marca Target"
+      ],
+      "analysis": "Cuando practicas Cover Shooting, el diámetro del barril y la longitud de la punta influyen directamente en cuántas veces te ves obligado a bajar al 19. Los Target Bolide al 90% de tungsteno permiten montar puntas Swiss Point de 30 mm o 35 mm en segundos, lo que aleja ligeramente el cuerpo del barril y la pluma de la superficie del sisal. Así, si el primer dardo entra limpio, conservas más ángulo abierto para intentar el segundo en T20; y si queda caído bloqueando la entrada, el barril responde con gran estabilidad al bajar el brazo hacia el Triple 19.",
+      "queryES": "Target Bolide Swiss Point",
+      "queryUS": "Target Bolide Swiss Point tungsten darts"
+    },
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Máxima visibilidad",
+      "bestFor": "Distinguir con claridad los alambres y reducir rebotes al buscar huecos estrechos",
+      "weightGrams": "Estándar torneo 451 mm",
+      "tipOrBoardType": "Sisal africano Triple Core con fibra de carbono",
+      "materialOrTech": "Alambre Density Control ultrafino",
+      "priceRange": "105€ - 130€",
+      "keySpecs": [
+        "Base de sisal comprimida con carbono para una sujeción firme sin rebotes",
+        "Aro numérico láser anti-reflejos que facilita leer el sector 19 y 18",
+        "Alambres ultrafinos de 60 grados que maximizan el área útil del triple",
+        "Sistema de nivelación Rota-Lock integrado"
+      ],
+      "pros": [
+        "Mayor superficie real dentro de las camas de T20, T19 y T18",
+        "Colores muy contrastados bajo focos LED de aro",
+        "Durabilidad sobresaliente en sesiones diarias"
+      ],
+      "cons": [
+        "Es la diana más cara de la gama doméstica",
+        "Mismo cuidado necesario de rotación semanal"
+      ],
+      "analysis": "Para decidir en décimas de segundo si un dardo está tapando la cama del Triple 20 o si todavía queda espacio para colar el siguiente, necesitas una diana con alambres finos y cero brillos molestos. La Winmau Blade 6 Triple Core destaca por su aro numérico mate y sus segmentos muy definidos, lo que hace que bajar la vista del 20 al 19 resulte inmediato incluso con iluminación lateral.",
+      "queryES": "Winmau Blade 6 Triple Core",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-cover-shooting",
+      "heading": "Qué es el Cover Shooting y por qué los pros lo usan tanto",
+      "level": 2,
+      "paragraphs": [
+        "El término Cover Shooting define la decisión táctica de abandonar el Triple 20 a mitad de turno para buscar otro triple abierto, normalmente el Triple 19 o el Triple 18. A diferencia de lo que piensan muchos jugadores amateurs, no es una señal de cobardía ni de renunciar al 180, sino una herramienta matemática para proteger el promedio de tres dardos.",
+        "Cada vez que un dardo clavado en el 20 simple o en el borde del T20 tapa la zona central con su pluma, tu probabilidad de colar el siguiente dardo cae en picado. Si fuerzas el tiro y golpeas la pluma o la caña del dardo anterior, el desvío suele enviarte al 1, al 5 o directamente al suelo en un rebote de cero puntos."
+      ],
+      "bullets": [
+        "Triple 20 = 60 puntos; Triple 19 = 57 puntos (solo 3 puntos de diferencia).",
+        "Un rebote vale 0 puntos; un 19 simple asegura al menos 19 puntos frente a 1 o 5.",
+        "En partidas largas, sumar 134 o 137 en lugar de 81 gana más legs que perseguir 180s forzados."
+      ],
+      "callout": {
+        "label": "Cuenta rápida",
+        "text": "T20 + T20 + T19 suma 177 puntos, el segundo mayor marcador posible de una ronda, con la cama del 19 completamente limpia."
+      }
+    },
+    {
+      "id": "senales-para-bajar-al-19",
+      "heading": "Las 3 señales claras para bajar al Triple 19",
+      "level": 2,
+      "paragraphs": [
+        "Saber cuándo cambiar exige leer la posición exacta de tus dardos en dos segundos sin romper tu ritmo. La primera señal es el «bloqueo por caída»: si tu primer dardo entra en el Triple 20 o justo debajo en el 20 grande, pero su cola cae hacia abajo cubriendo el alambre superior del triple, estás tirando a ciegas si insistes arriba.",
+        "La segunda señal aparece tras dos dardos en el 20 simple o uno en el 1 y otro en el 5. Si notas que el hombro está tenso o que estás corrigiendo demasiado hacia los lados, bajar al Triple 19 resetea la línea vertical del brazo y suele devolver buenas sensaciones en el tercer dardo."
+      ],
+      "bullets": [
+        "Bloqueo visual: no distingues el alambre rojo del T20 por culpa de la pluma anterior.",
+        "Riesgo de choque: dos barriles ya ocupan el centro de la cama y tu dardo tiende a entrar plano.",
+        "Desconexión arriba: dos visitas seguidas clavando 1 y 5 te invitan a buscar aire fresco abajo."
+      ],
+      "callout": {
+        "label": "Excepción táctica",
+        "text": "Si tu rival está en 40 o 32 y tú necesitas obligatoriamente un 180 para dejar cierre, sigue arriba aunque el hueco sea mínimo."
+      }
+    },
+    {
+      "id": "cuando-elegir-t18-en-lugar-de-t19",
+      "heading": "Cuándo conviene el Triple 18 en lugar del Triple 19",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Triple 19 es el recurso por defecto, el Triple 18 (54 puntos) es una alternativa excelente en dos escenarios concretos. El primero es mecánico: algunos jugadores que lanzan desde el lado derecho del oche sienten que bajar hasta el 19 les obliga a agachar demasiado el codo, mientras que girar ligeramente hacia el 18 mantiene una altura de brazo casi idéntica a la del 20.",
+        "El segundo escenario es estratégico para cuadrar cierres. Con 234 puntos restantes, por ejemplo, T20 + T18 deja exactamente 120 puntos (Shanghai de 20). Si tienes 194, un T18 deja 140 y mantiene opciones limpias en la siguiente ronda."
+      ],
+      "bullets": [
+        "Altura cómoda: el T18 está más cerca de la horizontal del ojo que el T19.",
+        "Cuidado con los vecinos: a ambos lados del 18 están el 4 y el 1, ambos muy bajos.",
+        "El T19 tiene mejores vecinos para anotar (7 y 3, aunque bajos, están en la línea de descenso)."
+      ],
+      "callout": {
+        "label": "Consejo de oche",
+        "text": "Si usas T18 como cobertura, mantén la misma altura de suelta y gira solo unos milímetros la muñeca hacia la derecha."
+      }
+    },
+    {
+      "id": "errores-al-ejecutar-cover-shooting",
+      "heading": "Errores comunes al cambiar de sector a mitad de turno",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más típico al bajar al Triple 19 no es de puntería, sino de duda. Muchos jugadores deciden bajar en el último instante cuando ya tienen el brazo levantado, y ese cambio de última hora provoca que el dardo salga corto hacia el 7 o el 3.",
+        "Si vas a cambiar al 19, tómate medio segundo antes de levantar el dardo para fijar bien la vista en el centro de la cama del T19. Baja ligeramente el punto de mira con la cabeza y el hombro relajados, sin doblar la cintura de forma exagerada."
+      ],
+      "bullets": [
+        "Dudar con el brazo ya armado: decide el cambio antes de llevar el dardo atrás.",
+        "Doblar la espalda en lugar de ajustar el ángulo del brazo.",
+        "Tirar al T19 con la misma fuerza que al T20 cuando tu cuerpo pide una suelta más suave."
+      ],
+      "callout": {
+        "label": "Clave física",
+        "text": "Ajusta la elevación con el ángulo del hombro y la mirada, nunca hundiendo el torso hacia delante."
+      }
+    },
+    {
+      "id": "entrenamiento-transicion-20-19-18",
+      "heading": "Ejercicio práctico para automatizar el cambio 20-19-18",
+      "level": 2,
+      "paragraphs": [
+        "Para que el Cover Shooting funcione en partido, tu brazo debe conocer la distancia exacta entre el T20, el T19 y el T18 sin pensar. Un entrenamiento sencillo de 15 minutos consiste en jugar rondas de «177 y 174».",
+        "En cada turno tiras el primer dardo al T20, el segundo al T19 y el tercero al T18, anotando únicamente cuando todos entran dentro del sector correcto (simple o triple). Cuando domines el cambio de altura sin fallar de sector, pasa a exigir al menos un triple por ronda."
+      ],
+      "bullets": [
+        "Serie 1 (calentamiento): 20 - 19 - 18 en simple para calibrar el salto vertical y lateral.",
+        "Serie 2 (realista): T20 - T20 - T19 simulando un bloqueo en el tercer dardo.",
+        "Serie 3 (bajo presión): si fallas de sector, reinicias el contador de rondas limpias."
+      ],
+      "callout": {
+        "label": "Meta realista",
+        "text": "Cuando logres meter los tres dardos en su sector correspondiente 8 de cada 10 veces, tu promedio en 501 subirá de forma natural."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los profesionales tiran al Triple 19 si ya metieron dos en el Triple 20?",
+      "answer": "Porque si los dos primeros dardos quedan muy juntos o ligeramente caídos, tapan la entrada del Triple 20. En esa situación, buscar el 180 tiene alto riesgo de rebote (0 puntos) o de caer en el 1 o el 5, mientras que el Triple 19 está despejado y permite firmar 177 puntos."
+    },
+    {
+      "question": "¿Es mejor bajar al Triple 19 o al Triple 18?",
+      "answer": "Por norma general es mejor el Triple 19 porque suma 57 puntos frente a 54 del T18 y además ayuda a cuadrar muchos cierres habituales. Sin embargo, si tu ángulo natural de brazo se siente mucho más cómodo girando a la derecha que bajando en vertical, el T18 puede darte mejor porcentaje de acierto."
+    },
+    {
+      "question": "¿Debo cambiar al 19 si el primer dardo cae en el 20 simple?",
+      "answer": "Depende de dónde haya caído exactamente. Si quedó en la parte baja del 20 simple dejando el Triple 20 totalmente visible por encima, sigue arriba. Si quedó justo en el borde inferior del T20 tapando la cama con la pluma, baja al Triple 19 sin dudarlo."
+    },
+    {
+      "question": "¿Influye el tipo de dardo en la necesidad de hacer Cover Shooting?",
+      "answer": "Sí, mucho. Los barriles de latón gruesos o las plumas muy anchas bloquean más espacio en la diana y obligan a cambiar al 19 con más frecuencia. Usar barriles finos de 90% tungsteno y puntas algo más largas deja más hueco libre en el Triple 20."
+    }
+  ],
+  "relatedSlugs": [
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejores-plumas-profesionales-dardos",
+    "mejores-puntas-repuesto-soft-tip-steel-tip"
+  ]
+}

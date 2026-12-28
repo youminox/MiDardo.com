@@ -1,0 +1,228 @@
+{
+  "id": 118,
+  "slug": "como-jugar-around-the-clock-vuelta-al-mundo-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Around the Clock (La Vuelta al Mundo): Reglas y Variantes Pro",
+  "metaDescription": "El mejor juego para principiantes y calentamiento: recorre del 1 al 20 + Bull y aplica variantes de dobles y triples para subir el reto.",
+  "primaryKeyword": "around the clock vuelta al mundo dardos reglas",
+  "secondaryKeywords": [
+    "around the clock vuelta al mundo dardos reglas guia",
+    "around the clock vuelta al mundo dardos reglas dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver around the clock vuelta al mundo dardos reglas con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Javelin",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "16 g - 24 g",
+    "tipOrBoardType": "Sisal o Electrónica",
+    "materialOrTungsten": "Indiferente",
+    "recommendedLevel": "Iniciación a Profesional (calentamiento)",
+    "keyAlert": "En modo estándar vale cualquier parte del sector (simple, doble o triple); en modo Pro solo cuentan dobles o triples."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1453,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Around the Clock (conocido en español como 'La Vuelta al Mundo' o 'El Reloj') es un juego en el que debes acertar todos los números de la diana en orden correlativo del 1 al 20 y terminar en el Bullseye (centro). En la versión clásica vale cualquier zona del número (simple, doble o triple) y puedes usar los tres dardos de tu turno para avanzar varios números seguidos. Para subir la dificultad, los jugadores avanzados juegan las variantes de 'Solo Dobles' o 'Solo Triples'.",
+  "comparisonTable": {
+    "caption": "Variantes de Around the Clock según tu nivel de puntería",
+    "headers": [
+      "Variante",
+      "Qué cuenta para avanzar",
+      "Regla especial",
+      "Objetivo de dardos (referencia)"
+    ],
+    "rows": [
+      [
+        "Clásico (Iniciación)",
+        "Simple, Doble o Triple",
+        "Avanzas de 1 en 1; el Bull final cierra",
+        "Menos de 40-50 dardos"
+      ],
+      [
+        "Con salto (Fast Track)",
+        "Simple = +1, Doble = +2, Triple = +3",
+        "Acelera muchísimo la partida en grupo",
+        "Menos de 25 dardos"
+      ],
+      [
+        "Solo Dobles (Bob / Pro)",
+        "Únicamente el anillo Doble (1 al 20 + D-Bull)",
+        "Calentamiento real de cierres para 501",
+        "Menos de 60 dardos"
+      ],
+      [
+        "Solo Triples (Élite)",
+        "Únicamente el anillo Triple (1 al 20 + Bull)",
+        "Máxima exigencia de precisión",
+        "Menos de 90 dardos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Barril recto para recorrer el reloj",
+      "bestFor": "Principiantes e intermedios que quieren ganar consistencia en todos los sectores.",
+      "weightGrams": "22 g o 24 g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "85% Tungsteno con anillado profundo uniforme",
+      "priceRange": "28 € - 36 € / $32 - $42",
+      "keySpecs": [
+        "Barril recto de 54,6 mm con agarre continuo de punta a cola",
+        "85% tungsteno a precio de iniciación",
+        "Peso equilibrado ideal para aprender a apuntar a sectores laterales y bajos",
+        "Incluye cañas TRX y plumas Hardcore resistentes"
+      ],
+      "pros": [
+        "No requiere adaptarse a formas raras ni rebajes complejos",
+        "Agarre firme que ayuda a controlar lanzamientos hacia el 11, 6 o 3",
+        "Muy duradero frente a caídas y rebotes en el alambre"
+      ],
+      "cons": [
+        "Largo considerable (54,6 mm) si prefieres dardos muy cortos",
+        "Punta fija tradicional"
+      ],
+      "analysis": "Around the Clock es el juego perfecto para estrenar un juego de tungsteno serio como los Red Dragon Javelin. Al obligarte a lanzar hacia los cuatro puntos cardinales del tablero, necesitas un dardo que responda igual de bien cuando apuntas arriba al 20 que cuando bajas la muñeca hacia el 3 o el 19. El perfil recto y el anillado uniforme del Javelin te dan esa referencia constante en los dedos para completar la vuelta del 1 al 20 en cada vez menos rondas.",
+      "queryES": "Red Dragon Javelin dardos tungsteno",
+      "queryUS": "Red Dragon Javelin tungsten darts"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Sisal silencioso de doble densidad",
+      "bestFor": "Sesiones diarias de calentamiento con alrededor de 100 lanzamientos por tarde.",
+      "weightGrams": "5.0 kg (tablero)",
+      "tipOrBoardType": "Punta de acero (sisal)",
+      "materialOrTech": "Sisal Dual Core de África Oriental sin costuras visibles",
+      "priceRange": "75 € - 95 € / $85 - $100",
+      "keySpecs": [
+        "Núcleo exterior de menor compresión para que dardos suaves claven sin rebotar",
+        "Núcleo interior de alta densidad para alargar la vida útil del sisal",
+        "Alambre ultra fino Density Control en 60 grados",
+        "Sistema de fijación Rota-Lock con tres puntos de nivelación"
+      ],
+      "pros": [
+        "Reduce los rebotes cuando practicas Around the Clock en modo Solo Dobles",
+        "Superficie lisa sin venas visibles que distrae menos al cambiar de número",
+        "Aro numérico desmontable y muy legible"
+      ],
+      "cons": [
+        "Cuesta algo más que la Blade 6 estándar",
+        "Sigue siendo necesario rotarla periódicamente si luego juegas mucho al 20"
+      ],
+      "analysis": "Si juegas Around the Clock en la variante de Solo Dobles, vas a castigar constantemente el anillo exterior pegado al alambre. La Winmau Blade 6 Dual Core destaca precisamente ahí: su capa exterior ligeramente más blanda absorbe la punta con suavidad incluso cuando el dardo roza el alambre fino del doble, evitando esos rebotes desesperantes que cortan tu racha.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-basicas-vuelta-al-mundo",
+      "heading": "Reglas oficiales de Around the Clock paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El objetivo es sencillo: ser el primero en completar la secuencia numérica del 1 al 20 en orden ascendente y cerrar finalmente en el Bullseye. Cada jugador lanza tres dardos por turno. Si aciertas el número que te toca con el primer dardo, pasas automáticamente al siguiente número con el segundo dardo del mismo turno.",
+        "Por ejemplo, si empiezas en el 1 y clavas 1, 2 y 3 en tu primera tirada, en la siguiente ronda ya estarás buscando el 4. Si fallas los tres dardos intentando dar al 4, te quedas en el 4 hasta tu próximo turno."
+      ],
+      "bullets": [
+        "Orden obligatorio: 1, 2, 3, 4... hasta el 20, y después el centro (25 o 50 según acordéis).",
+        "No importa si el dardo entra en el simple, doble o triple en el modo estándar.",
+        "Gana quien acierte el Bullseye final antes que los demás."
+      ],
+      "callout": {
+        "label": "Regla de cierre habitual",
+        "text": "Antes de empezar, acordad si el último tiro vale tanto en el anillo verde (25) como en el centro rojo (50), o si es obligatorio cerrar con Bull rojo (50)."
+      }
+    },
+    {
+      "id": "variante-con-salto-y-bonus",
+      "heading": "La variante con salto (Dobles +2, Triples +3) para jugar en grupo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando juegan cuatro o cinco amigos con distinto nivel, la versión clásica puede hacerse algo lenta si alguien se atasca tres rondas en el 11 o en el 14. Para hacerlo mucho más dinámico existe la regla de salto: si estás buscando un número y clavas su Doble, avanzas dos posiciones; si clavas su Triple, avanzas tres de golpe.",
+        "Así, si estás en el 5 y metes un Triple 5, pasas directamente al 8. Esta regla premia la puntería fina y permite remontadas espectaculares en los últimos turnos."
+      ],
+      "bullets": [
+        "Simple = avanzas 1 número.",
+        "Doble = avanzas 2 números (por ejemplo, del 7 al 9).",
+        "Triple = avanzas 3 números (por ejemplo, del 10 al 13).",
+        "El salto nunca puede saltarse el Bull final: del 18 con triple paras en el 20 o en el Bull según pactéis."
+      ]
+    },
+    {
+      "id": "variantes-pro-dobles-y-triples",
+      "heading": "Variantes Pro: Around the Clock a Dobles y a Triples",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ya superas el modo estándar en menos de 35 o 40 dardos sin despeinarte, es el momento de pasar al Around the Clock en Dobles. La mecánica es idéntica, pero solo avanzas si clavas el anillo exterior del Doble de cada número del 1 al 20, terminando en el Doble Bull (50).",
+        "Es probablemente el mejor entrenamiento directo para 501 que existe, porque te obliga a dominar dobles incómodos como el D13, D11 o D9 que rara vez practicas en partidos normales. Los jugadores de élite también lo juegan en Solo Triples o en orden inverso (del 20 al 1)."
+      ],
+      "bullets": [
+        "Modo Dobles: apunta tus dardos totales para medir tu mejora semanal.",
+        "Modo '3 en la cama': variante extrema donde tienes que meter los 3 dardos en el mismo número antes de pasar al siguiente.",
+        "Modo Inverso: del 20 al 1, empezando por el centro hacia fuera."
+      ]
+    },
+    {
+      "id": "por-que-es-el-mejor-calentamiento",
+      "heading": "Por qué usarlo como rutina de calentamiento de 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores llegan al bar o se ponen frente a la diana en casa y empiezan a tirar al 20 en frío durante veinte minutos. El problema de hacer eso es que no calibras la altura ni la apertura lateral del brazo en todo el tablero.",
+        "Jugar una vuelta rápida de Around the Clock antes de empezar una partida de 501 o Cricket despierta el codo, ajusta la vista a los cuatro cuadrantes de la diana y te obliga a concentrarte en objetivos concretos desde el primer dardo."
+      ],
+      "bullets": [
+        "Calientas arriba (20, 5, 1), a los lados (11, 6), abajo (3, 19, 17) y en el centro (Bull).",
+        "Evitas la frustración de fallar en frío al 20 y empezar el partido desanimado.",
+        "Toma menos de 8 minutos en solitario."
+      ]
+    },
+    {
+      "id": "consejos-para-bajar-tu-record",
+      "heading": "Tres trucos para bajar de 35 dardos en solitario",
+      "level": 2,
+      "paragraphs": [
+        "El primer truco es no perder el ritmo cuando cambias de número dentro del mismo turno: antes incluso de lanzar el primer dardo, ten claro visualmente dónde está el número siguiente en el tablero (por ejemplo, si tiras al 15, ya sabes que el 16 está al otro lado abajo a la izquierda).",
+        "El segundo truco es apuntar siempre al centro del sector simple grande (la cuña ancha exterior entre el triple y el doble), nunca al borde interior cerca del bull donde los triángulos son muy estrechos."
+      ],
+      "bullets": [
+        "Apunta al simple exterior amplio, no al simple interior estrecho.",
+        "Memoriza los saltos más largos alrededor del reloj (del 1 al 2, del 6 al 7, del 14 al 15).",
+        "Lleva la cuenta de cuántos dardos necesitas cada semana en una nota del móvil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la puntuación perfecta en Around the Clock?",
+      "answer": "La partida teórica perfecta consta de 21 dardos exactos (7 turnos de 3 dardos): acertando del 1 al 20 más el Bullseye sin fallar ni un solo lanzamiento."
+    },
+    {
+      "question": "¿En Around the Clock cuenta el Bullseye de 25 o solo el de 50?",
+      "answer": "Depende de lo que acuerden los jugadores antes de empezar. En el modo casual y en la mayoría de dianas electrónicas estándar valen tanto el anillo exterior (25) como el centro rojo (50); en la variante de Solo Dobles es obligatorio cerrar con el centro rojo (50)."
+    },
+    {
+      "question": "¿Cómo aparece este juego en las dianas electrónicas?",
+      "answer": "Suele aparecer bajo el nombre 'Around the Clock', 'Clock', 'Shanghai' (ojo, son distintos) o 'Count Up 1-20', dependiendo de la marca de la diana (Karella, Viper, Arachnid o Gran Board)."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "target-corona-vision-luz-led-analisis",
+    "target-k-flex-vs-condor-axe"
+  ]
+}

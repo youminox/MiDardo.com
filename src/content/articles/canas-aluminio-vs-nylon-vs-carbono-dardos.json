@@ -1,0 +1,204 @@
+{
+  "id": 202,
+  "slug": "canas-aluminio-vs-nylon-vs-carbono-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Cañas de Aluminio vs Nylon vs Carbono: Ventajas y Fallos",
+  "metaDescription": "Comparamos peso, tendencia a aflojarse, deformación tras caídas al suelo y durabilidad real para elegir el eje óptimo.",
+  "primaryKeyword": "canas de aluminio vs nylon vs carbono dardos",
+  "secondaryKeywords": [
+    "canas de aluminio vs nylon vs carbono dardos guia",
+    "canas de aluminio vs nylon vs carbono dardos dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver canas de aluminio vs nylon vs carbono dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Supergrip Carbon",
+    "Red Dragon Nitrotech"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "0,8 g – 1,8 g por caña",
+    "tipOrBoardType": "Rosca estándar 2BA (acero y soft tip)",
+    "materialOrTungsten": "Nylon / Policarbonato / Aluminio / Fibra de Carbono",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Una caña de aluminio doblada aunque sea medio milímetro provoca vibración en el aire y no tiene arreglo fiable."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cañas de nylon (y policarbonato reforzado) ofrecen la mejor relación calidad-precio porque no se doblan de forma permanente y agarran bien el barril sin aflojarse; las de carbono combinan rigidez extrema, ligereza y gran resistencia a impactos; mientras que las de aluminio aportan más peso atrás y estética metálica, pero se desenroscan con facilidad sin junta tórica y se tuercen tras caídas o golpes Robin Hood. Para el 80 % de jugadores, nylon reforzado o carbono es la opción más fiable.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre cañas de aluminio, nylon y fibra de carbono",
+    "headers": [
+      "Material de la caña",
+      "Peso aproximado (Medium)",
+      "Tendencia a aflojarse",
+      "Comportamiento ante golpes",
+      "Durabilidad media",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Aluminio",
+        "1,5 g – 1,8 g",
+        "Alta (requiere O-ring de goma)",
+        "Se dobla y queda descentrada",
+        "Media (sensible a caídas)",
+        "Quien busca retrasar el centro de gravedad"
+      ],
+      [
+        "Nylon / Policarbonato",
+        "0,9 g – 1,2 g",
+        "Muy baja (la rosca muerde)",
+        "Flexa o parte limpio si recibe Robin Hood",
+        "Alta y muy barata de reponer",
+        "Uso diario en torneo y entrenamiento"
+      ],
+      [
+        "Carbono / Composite",
+        "0,8 g – 1,1 g",
+        "Muy baja",
+        "Alta rigidez; soporta miles de tiros",
+        "Muy alta",
+        "Jugadores que buscan estabilidad sin peso atrás"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Supergrip Carbon",
+      "badge": "Favorita en carbono",
+      "bestFor": "Máxima durabilidad y sujeción de pluma sin que el eje se doble ni se afloje",
+      "weightGrams": "1,0 g aprox. (Medium)",
+      "materialOrTech": "Composite de fibra de carbono con anillo metálico de apriete",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "priceRange": "5 € – 8 € (juego de 3)",
+      "keySpecs": [
+        "Cuerpo de compuesto de carbono de alta rigidez",
+        "Anillo metálico de precisión en las cuatro patillas",
+        "Disponible en Short (33 mm), Midi (40 mm) y Medium (47 mm)",
+        "Rosca 2BA firme que no se desenrosca sola"
+      ],
+      "pros": [
+        "Agarra las plumas con una fuerza muy superior al nylon básico",
+        "Mantiene la rectitud perfecta tras cientos de caídas",
+        "No requiere juntas tóricas para mantenerse apretada"
+      ],
+      "cons": [
+        "Algo más cara que una caña de nylon convencional",
+        "Si un dardo entra justo en el centro (Robin Hood), puede dañar la patilla"
+      ],
+      "analysis": "Las Harrows Supergrip Carbon representan el punto dulce entre la resistencia del carbono y la practicidad del plástico técnico. A diferencia del aluminio, si tu dardo rebota contra el alambre y cae al suelo, el eje no se dobla un milímetro ocultando una vibración en el aire: o aguanta intacto o, tras un impacto extremo, se rompe de forma evidente para que lo cambies. Además, su sistema de anillo metálico aprieta la pluma para que no salga volando en cada agrupación.",
+      "queryES": "Harrows Supergrip Carbon canas dardos",
+      "queryUS": "Harrows Supergrip Carbon dart shafts"
+    },
+    {
+      "name": "Red Dragon Nitrotech",
+      "badge": "Híbrido inteligente",
+      "bestFor": "Combinar la rosca firme del policarbonato con un cabezal metálico anti-rotura",
+      "weightGrams": "1,1 g aprox. (Medium)",
+      "materialOrTech": "Cuerpo de polímero transparente + pinza superior de aluminio",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "priceRange": "4 € – 7 € (juego de 3)",
+      "keySpecs": [
+        "Cuerpo en polímero de alta resistencia con colores translúcidos",
+        "Cabezal superior metálico que sujeta la pluma a presión",
+        "Disponible en Short, Intermediate y Medium",
+        "Rosca 2BA autoblocante"
+      ],
+      "pros": [
+        "Elimina el típico problema de patillas abiertas en cañas de nylon",
+        "No se desenrosca del barril entre rondas",
+        "Excelente relación resistencia-precio"
+      ],
+      "cons": [
+        "El cabezal metálico puede deformarse si sufre un impacto trasero directo",
+        "Insertar plumas gruesas de 150 micras requiere algo de fuerza"
+      ],
+      "analysis": "Las Red Dragon Nitrotech atacan justo el punto débil de ambos mundos: usan un cuerpo de polímero para que la rosca no se afloje ni se doble por caídas, y rematan la punta con unas patillas de aluminio anodizado que sujetan la pluma como un tornillo de banco. Para jugadores cansados de recoger plumas del suelo después de cada visita al T20, son una alternativa estupenda y económica.",
+      "queryES": "Red Dragon Nitrotech canas dardos",
+      "queryUS": "Red Dragon Nitrotech dart shafts"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el material de la caña cambia el vuelo y el mantenimiento",
+      "paragraphs": [
+        "A menudo pensamos en la caña solo por su longitud (Short, Intermediate o Medium), pero el material del que está fabricada modifica dos factores decisivos: cuánto peso añade a la cola del dardo y cómo reacciona cuando los dardos chocan entre sí dentro de un triple.",
+        "Una diferencia de 0,7 gramos entre una caña de nylon y una de aluminio macizo puede parecer insignificante en la báscula, pero al estar situada en el extremo trasero actúa como un contrapeso con brazo de palanca. Eso desplaza ligeramente hacia atrás el centro de gravedad y hace que el dardo entre un poco más plano o con la cola más baja."
+      ],
+      "bullets": [
+        "Más peso atrás (aluminio): tiende a bajar la cola si lanzas suave.",
+        "Menos peso atrás (nylon/carbono): deja que el barril mande en la parábola.",
+        "Rigidez estructural: evita oscilaciones parásitas al soltar."
+      ]
+    },
+    {
+      "heading": "Cañas de aluminio: ventajas reales y por qué casi han desaparecido en pros",
+      "paragraphs": [
+        "Durante décadas las cañas de aluminio fueron sinónimo de dardo 'bueno' frente al plástico barato, pero hoy apenas se ven en el circuito profesional. Su principal virtud es que aportan rigidez estética y un extra de peso trasero que algunos jugadores con barriles cortos o muy pesados agradecen.",
+        "Sin embargo, tienen dos defectos crónicos en uso real. Primero, metal contra metal no tiene fricción elástica: sin una arandela de goma (O-ring), se desenroscan solas cada pocas rondas. Segundo, cuando un dardo rebota y golpea el suelo, el aluminio se dobla ligeramente; aunque intentes enderezarlo a mano, rara vez queda perfectamente concéntrico y provoca coleo en el aire."
+      ],
+      "callout": {
+        "label": "Si usas aluminio, usa O-rings",
+        "text": "Monta siempre pequeñas juntas tóricas de goma entre la rosca de la caña de aluminio y el barril; sin ellas tendrás que apretar los dardos antes de cada visita."
+      }
+    },
+    {
+      "heading": "Cañas de nylon y policarbonato: el estándar fiable de competición",
+      "paragraphs": [
+        "Las cañas modernas de nylon y policarbonato técnico (como Target Pro Grip o Harrows Supergrip) dominan las ligas y torneos por una razón práctica: son ligeras, económicas y predecibles. Al ser de polímero, la rosca 2BA cede unas micras al apretarse contra el tungsteno y queda fija sin necesidad de juntas de goma.",
+        "Además, el nylon nunca te engaña con una torcedura invisible. Si recibe un golpe fatal de otro dardo, la patilla se rompe y la cambias en diez segundos por apenas un euro, sabiendo siempre que tus tres dardos vuelan rectos. Si las combinas con un perforador Flight Punch y anillos metálicos, su vida útil se multiplica."
+      ]
+    },
+    {
+      "heading": "Cañas de fibra de carbono y sistemas híbridos: ¿merecen la pena?",
+      "paragraphs": [
+        "Las cañas de carbono o composite de carbono buscan ofrecer lo mejor del plástico y del metal sin sus inconvenientes. Pesan casi lo mismo que el nylon, no se desenroscan del barril y poseen una rigidez altísima que transmite una sensación muy sólida al lanzar.",
+        "Su precio es aproximadamente el doble o el triple que el de un juego de nylon estándar, pero en la práctica suelen durar bastante más porque resisten mejor los impactos laterales y las caídas sobre suelo duro. También existen modelos híbridos con base de polímero y cabeza de aluminio (como las Nitrotech) que ofrecen un término medio excelente."
+      ],
+      "bullets": [
+        "Carbono puro/composite: máxima rectitud y ligereza.",
+        "Híbridas polímero + aluminio: gran retención de pluma sin aflojarse.",
+        "Ideales si ya agrupas cerca del T20 y rompes muchas patillas de plástico."
+      ]
+    },
+    {
+      "heading": "Cómo elegir según tu tipo de suelo, tu diana y tu agarre",
+      "paragraphs": [
+        "Si juegas en casa sobre suelo de baldosa, hormigón o tarima sin alfombra gruesa, descarta el aluminio: en cuanto sufras dos o tres rebotes contra el alambre acabarás con cañas torcidas. El nylon reforzado o el carbono aguantan mucho mejor esos golpes.",
+        "Si por el contrario usas un barril muy corto y delantero y notas que el dardo cae de nariz demasiado rápido, probar unas cañas de aluminio o unas de latón/titanio puede darte ese pequeño contrapeso trasero que equilibra tu trayectoria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me desenroscan siempre las cañas de aluminio?",
+      "answer": "Porque la rosca metálica de la caña y el interior metálico del barril no generan suficiente fricción al vibrar en cada impacto contra la diana. La solución es colocar una junta tórica de goma (O-ring) en la base de la rosca antes de enroscarla, o cambiar a cañas de nylon o carbono."
+    },
+    {
+      "question": "¿Las cañas de carbono se rompen con un Robin Hood?",
+      "answer": "Pueden llegar a partirse si la punta de acero entra exactamente entre las patillas con mucha fuerza, igual que ocurre con el nylon. No obstante, soportan mucho mejor los golpes oblicuos y las caídas al suelo sin doblarse."
+    },
+    {
+      "question": "¿Afecta el material de la caña al peso oficial del dardo?",
+      "answer": "Sí, aunque poco: una caña Medium de nylon pesa alrededor de 1 gramo, mientras que una de aluminio ronda 1,6 gramos. En dardos de punta blanda cerca del límite de 18 o 20 gramos conviene tenerlo en cuenta, aunque rara vez supone un problema reglamentario."
+    }
+  ],
+  "relatedSlugs": [
+    "grosor-plumas-dardos-75-100-150-micras",
+    "longitud-cana-dardos-short-intermediate-medium",
+    "mejores-plumas-integradas-dardos",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado"
+  ]
+}

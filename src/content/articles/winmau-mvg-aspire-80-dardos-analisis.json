@@ -1,0 +1,272 @@
+{
+  "id": 113,
+  "slug": "winmau-mvg-aspire-80-dardos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dardos-punta-acero",
+  "title": "Winmau MvG Aspire 80%: Análisis de los Van Gerwen Económicos",
+  "metaDescription": "Evaluamos los Winmau MvG Aspire 80% tungsteno: diseño anillado bicolor, buena entrada al catálogo profesional y comparativa con Javelin.",
+  "primaryKeyword": "winmau mvg aspire 80 dardos analisis",
+  "secondaryKeywords": [
+    "winmau mvg aspire 80 dardos analisis amazon",
+    "winmau mvg aspire 80 dardos analisis opiniones",
+    "Winmau MvG Aspire precio",
+    "comparativa dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir winmau mvg aspire 80 dardos analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Winmau MvG Aspire",
+    "Winmau MvG Exact",
+    "Red Dragon Javelin"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22 g, 23 g, 24 g (steel) / 18 g - 20 g (soft)",
+    "tipOrBoardType": "Punta de acero fija (también versión Soft Tip)",
+    "materialOrTungsten": "80% Tungsteno con anillado negro y verde",
+    "recommendedLevel": "Iniciación seria a Intermedio",
+    "keyAlert": "No confundir los Aspire (80% tungsteno, ~35-45 €) con los Exact (90% tungsteno, ~75 €)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1879,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Winmau MvG Aspire 80% son la versión accesible de la línea oficial de Michael van Gerwen. Fabricados en tungsteno al 80% con un barril recto clásico, acabado negro/verde y un anillado continuo muy limpio, ofrecen un agarre suave-medio ideal para principiantes que quieren dejar atrás el latón y para fans del jugador neerlandés que no quieren gastar los 75-85 € de los MvG Exact.",
+  "comparisonTable": {
+    "caption": "Winmau MvG Aspire 80% frente a MvG Exact y Red Dragon Javelin",
+    "headers": [
+      "Modelo",
+      "Tungsteno",
+      "Diámetro (en 22-23 g)",
+      "Nivel de agarre",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Winmau MvG Aspire",
+        "80%",
+        "6,6 mm (23 g)",
+        "Suave-Medio (2,5 / 5)",
+        "35 € - 45 € / $40 - $50"
+      ],
+      [
+        "Winmau MvG Exact",
+        "90%",
+        "6,25 mm (23 g)",
+        "Medio-Alto con arenado (3,5 / 5)",
+        "72 € - 88 € / $80 - $95"
+      ],
+      [
+        "Red Dragon Javelin",
+        "85%",
+        "6,35 mm (22 g)",
+        "Alto / Profundo (4 / 5)",
+        "28 € - 36 € / $32 - $42"
+      ],
+      [
+        "Winmau Navigator 3",
+        "90%",
+        "6,4 mm (23 g)",
+        "Medio clásico (3 / 5)",
+        "38 € - 46 € / $42 - $52"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau MvG Aspire 80%",
+      "badge": "Entrada oficial MvG",
+      "bestFor": "Seguidores de Van Gerwen y principiantes que buscan un barril recto cómodo y duradero.",
+      "weightGrams": "22 g, 23 g, 24 g (punta acero)",
+      "tipOrBoardType": "Punta de acero fija negra",
+      "materialOrTech": "80% Tungsteno con surcos anillados PVD negro y verde",
+      "priceRange": "35 € - 45 € / $40 - $50",
+      "keySpecs": [
+        "Longitud equilibrada de 50,8 mm con perfil completamente cilíndrico",
+        "Anillado uniforme dividido en tres zonas con acentos verdes de la firma MvG",
+        "Incluye cañas Winmau Nylon y plumas Prism Alpha de Michael van Gerwen",
+        "Calibración de peso garantizada por Winmau (±0,05 g)"
+      ],
+      "pros": [
+        "Precio muy accesible para ser un producto oficial con acabado trabajado",
+        "Agarre amable que no engancha los dedos al soltar, genial para aprender técnica",
+        "Estética negra y verde muy reconocible y elegante"
+      ],
+      "cons": [
+        "Al ser 80% tungsteno son ligeramente más gruesos (6,6 mm) que unos de 90%",
+        "La pintura verde de los anillos puede saltar si chocan mucho entre sí"
+      ],
+      "analysis": "Los Winmau MvG Aspire cumplen exactamente lo que prometen: trasladar la geometría recta y directa que ha usado Michael van Gerwen durante toda su carrera a un precio asumible para cualquier aficionado. Con 50,8 mm de largo y 6,6 mm de grosor en 23 gramos, se sienten muy manejables en la mano desde la primera tirada. El anillado no es agresivo; tiene esa profundidad justa que te da seguridad sin obligarte a pelearte con el barril en el momento de la suelta. Frente a dardos baratos de latón, el salto en agrupación y equilibrio es abismal, convirtiéndolos en un primer juego excelente para regalar o para entrenar en casa cada tarde.",
+      "queryES": "Winmau MvG Aspire 80 dardos",
+      "queryUS": "Winmau MvG Aspire 80 tungsten darts"
+    },
+    {
+      "name": "Winmau MvG Exact 90%",
+      "badge": "El modelo de competición real",
+      "bestFor": "Jugadores avanzados que buscan el barril fino exacto de Michael van Gerwen.",
+      "weightGrams": "21.5 g, 23 g, 25 g",
+      "tipOrBoardType": "Punta de acero fija",
+      "materialOrTech": "90% Tungsteno con micro-granallado hand-blasted",
+      "priceRange": "72 € - 88 € / $80 - $95",
+      "keySpecs": [
+        "Diámetro ultra fino de 6,25 mm en 23 g gracias al 90% tungsteno",
+        "Acabado mate arenado gris oscuro sin pinturas brillantes",
+        "Longitud de 53 mm ligeramente superior al Aspire",
+        "Incluye cañas Vecta y plumas MvG Prism Delta"
+      ],
+      "pros": [
+        "Más espacio en el Triple 20 al ser visiblemente más delgado",
+        "Agarre con tacto seco superior cuando sudan las manos",
+        "Envejecimiento impecable sin pintura que se desconche"
+      ],
+      "cons": [
+        "Casi el doble de precio que los Aspire",
+        "El acabado arenado puede resultar algo áspero al principio para manos sensibles"
+      ],
+      "analysis": "Si comparas los Aspire con los Exact mano a mano, notas enseguida por qué cuestan el doble. Los MvG Exact no solo suben al 90% de tungsteno para adelgazar el barril hasta los 6,25 mm, sino que cambian el tacto liso pintado por un acabado granallado a mano que ofrece mucha más fricción controlada. Si ya juegas ligas y tu promedio supera los 60-65 puntos, merece la pena estirar el presupuesto al Exact; si estás empezando o buscas un dardo cómodo por debajo de 45 euros, el Aspire sigue siendo más sensato.",
+      "queryES": "Winmau MvG Exact 90 dardos",
+      "queryUS": "Winmau MvG Exact 90 tungsten darts"
+    },
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Alternativa más fina y económica",
+      "bestFor": "Quienes priorizan agarre profundo y máximo ahorro sobre la marca MvG.",
+      "weightGrams": "20 g, 22 g, 24 g",
+      "tipOrBoardType": "Punta de acero fija",
+      "materialOrTech": "85% Tungsteno natural sin recubrimiento",
+      "priceRange": "28 € - 36 € / $32 - $42",
+      "keySpecs": [
+        "85% tungsteno que permite un diámetro más fino (6,35 mm en 22 g)",
+        "Longitud de 54,6 mm, más largo que el Aspire",
+        "Anillado profundo agresivo de extremo a extremo",
+        "Precio habitualmente por debajo de los 35 euros en Amazon"
+      ],
+      "pros": [
+        "Más barato y con mayor porcentaje de tungsteno (85% vs 80%)",
+        "Sin pinturas ni recubrimientos que se marquen con el uso",
+        "Agarre excelente para quienes sufren con barriles resbaladizos"
+      ],
+      "cons": [
+        "Puede resultar demasiado largo (54,6 mm) para manos pequeñas",
+        "El anillado profundo engancha algo más si tienes piel muy seca"
+      ],
+      "analysis": "En términos puramente técnicos, los Red Dragon Javelin superan a los MvG Aspire en porcentaje de tungsteno (85% frente a 80%) y en precio. Sin embargo, son dos sensaciones muy distintas: el Javelin es muy largo y tiene un agarre agresivo de nivel 4/5, mientras que el Aspire es más corto (50,8 mm) y mucho más suave al tacto. Si te gusta soltar el dardo con suavidad sin que los anillos muerdan la yema del dedo, el Aspire te resultará bastante más agradable.",
+      "queryES": "Red Dragon Javelin dardos tungsteno",
+      "queryUS": "Red Dragon Javelin tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-medidas-aspire",
+      "heading": "Diseño, dimensiones y equilibrio del Winmau MvG Aspire",
+      "level": 2,
+      "paragraphs": [
+        "El Winmau MvG Aspire adopta una silueta recta tradicional de 50,8 mm de longitud, una medida muy equilibrada que no resulta ni corta ni excesivamente larga. Su diámetro oscila entre 6,5 mm (en 22 g) y 6,75 mm (en 24 g), manteniendo un centro de gravedad neutro exactamente en la mitad del barril.",
+        "Estéticamente combina el metal natural con un recubrimiento PVD negro en la zona de los anillos y dos franjas verdes características de Michael van Gerwen. Incluye un punto liso con el logo de MvG grabado con láser justo en el centro, que sirve como referencia táctil natural para saber dónde colocas el pulgar."
+      ],
+      "bullets": [
+        "Longitud: 50,8 mm en casi toda la gama estándar de acero.",
+        "Balance: 50/50 neutro, válido para agarre delantero, central o trasero.",
+        "Presentación: incluye 3 cañas cortas/medias y 3 plumas Prism Alpha de 100 micras."
+      ],
+      "callout": {
+        "label": "Detalle práctico",
+        "text": "La pequeña banda lisa central sin anillos ayuda muchísimo a los principiantes a colocar siempre el pulgar o el índice en el mismo milímetro del barril."
+      }
+    },
+    {
+      "id": "agarre-suelta-y-vuelo",
+      "heading": "Comportamiento en la mano: nivel de agarre y estabilidad en vuelo",
+      "level": 2,
+      "paragraphs": [
+        "El punto fuerte del MvG Aspire es su accesibilidad técnica. Muchos jugadores novatos compran dardos con agarres extremos creyendo que así tirarán mejor, y acaban desviando el tiro hacia el 5 o el 1 porque el barril se queda pegado a la yema al soltar. El Aspire tiene un anillado redondeado de profundidad media que ofrece tracción segura sin enganches.",
+        "Con las cañas de nylon y las plumas estándar Prism Alpha incluidas, el dardo describe un vuelo recto y predecible. Si notas que entra ligeramente caído en tu diana, basta con pasar a una caña un punto más corta o a un sistema integrado tipo K-Flex."
+      ],
+      "bullets": [
+        "Nivel de grip: 2,5 sobre 5 (cómodo y predecible).",
+        "Apto para lanzadores rápidos y medios.",
+        "Las puntas negras de fábrica clavan muy bien en sisal sin deslizar."
+      ]
+    },
+    {
+      "id": "80-vs-90-tungsteno-importa",
+      "heading": "¿Se nota mucho el 80% de tungsteno frente al 90%?",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia real entre un 80% y un 90% de tungsteno en un mismo peso (por ejemplo 23 gramos) está en el grosor: el Aspire mide unos 6,6 mm de ancho frente a los 6,25 mm del Exact. Esos 0,35 milímetros no parecen gran cosa en papel, pero cuando buscas meter tres dardos dentro de la estrecha franja roja del Triple 20 (de apenas 8 mm de alto), cada décima cuenta.",
+        "Dicho esto, si tu media actual está entre 35 y 55 puntos por turno, un barril de 6,6 mm no va a limitar tus puntuaciones en absoluto; al contrario, un barril ligeramente más grueso suele dar mayor sensación de control a quienes están consolidando su agarre."
+      ],
+      "bullets": [
+        "80% tungsteno = 6,6 mm de grosor, suficiente para hacer 180s sin problemas.",
+        "90% tungsteno = 6,25 mm, ventaja real cuando ya agrupas en triples de forma constante.",
+        "En durabilidad, ambos son igual de resistentes frente a caídas."
+      ]
+    },
+    {
+      "id": "aspire-en-soft-tip-electronica",
+      "heading": "También en Soft Tip: cómo rinde la versión de punta de plástico",
+      "level": 2,
+      "paragraphs": [
+        "Winmau también fabrica el MvG Aspire en versión Soft Tip (punta de plástico) en 18 g y 20 g de peso total montado. En diana electrónica de 2 agujeros, ese perfil recto de grosor moderado resulta muy estable y no sufre tanto en los impactos contra el plástico como otros barriles ultra finos.",
+        "Si juegas en diana electrónica doméstica como la Karella CB-90 o Gran Board, asegúrate de elegir la versión de 18 gramos (peso total) para no castigar los sensores."
+      ],
+      "bullets": [
+        "Versión Soft Tip disponible en 18 g y 20 g.",
+        "Rosca estándar 2BA compatible con puntas Lippoint, Condor Tip o Target Pixel.",
+        "Mismo diseño estético negro y verde que la versión de acero."
+      ]
+    },
+    {
+      "id": "mejoras-recomendadas-para-aspire",
+      "heading": "Tres mejoras baratas para exprimir tus MvG Aspire desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el set viene listo para jugar nada más abrir el blíster, las cañas básicas de plástico pueden partirse en la primera caída sobre suelo duro. Tener un paquete de repuesto de cañas Winmau Vecta, Harrows Supergrip o unas plumas integradas K-Flex evita interrupciones en mitad de una partida.",
+        "También es muy recomendable guardar un par de protectores de punta o un estuche sencillo para llevarlos protegidos si juegas fuera de casa."
+      ],
+      "bullets": [
+        "Cambia las cañas incluidas por cañas de nylon reforzado o sistema integrado.",
+        "Usa un estuche rígido básico (tipo Winmau Urban o Target Takoma) para no doblar plumas.",
+        "Limpia el polvo de las manos con una gamuza seca para conservar el tacto del anillado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el peso de tus Winmau MvG Aspire en Amazon",
+    "paragraphs": [
+      "En Amazon España y USA encontrarás los MvG Aspire principalmente en 22 g, 23 g y 24 g para punta de acero. Si es tu primer juego de dardos de tungsteno, el peso de 23 gramos es el punto dulce universal: ofrece suficiente masa para que el dardo mantenga la trayectoria recta incluso si tu brazo tiembla levemente al soltar, sin resultar pesado tras cuarenta minutos de partido. Si ya tiras con dardos pesados de bar o tienes un lanzamiento muy suave, los 24 g te darán un extra de empuje.",
+      "Revisa con atención la descripción del vendedor antes de pagar para confirmar que compras los MvG Aspire Steel Tip (si tienes diana de sisal) y no la versión Soft Tip de 18 g. El precio justo de este modelo ronda los 35 a 45 euros; si los ves por encima de 55 €, compara directamente con unos Winmau Navigator 3 o unos Target Exo 90%."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Winmau MvG Aspire son los dardos que usa Michael van Gerwen en televisión?",
+      "answer": "No exactamente. Michael van Gerwen usa su modelo de gama alta de 90% tungsteno (MvG Exact o Adrenalin según temporada) en 21,5 g o 23 g. Los Aspire son la réplica de gama entrada en 80% tungsteno pensada para aficionados."
+    },
+    {
+      "question": "¿Qué peso de MvG Aspire es mejor para empezar?",
+      "answer": "Para diana de sisal (punta de acero), 22 g o 23 g son los pesos más equilibrados y recomendables para aprender una técnica limpia sin forzar el hombro ni perder control."
+    },
+    {
+      "question": "¿Vienen con estuche de transporte incluido?",
+      "answer": "Los MvG Aspire suelen venir en blíster con un protector de plástico sencillo para las puntas, las cañas y las plumas, pero no incluyen estuche rígido con cremallera."
+    },
+    {
+      "question": "¿Se borra el color verde y negro de los barriles con el uso?",
+      "answer": "El negro PVD aguanta bastante bien, pero con los choques habituales entre dardos en el Triple 20 es normal que aparezcan pequeñas marcas o pérdida de pintura en los bordes de los anillos con el paso de los meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-dardos-tungsteno-punta-acero",
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "target-luke-littler-gen-1-dardos-analisis",
+    "mejores-protectores-pared-surround-diana",
+    "mejores-soportes-tripode-diana-sin-taladrar"
+  ]
+}

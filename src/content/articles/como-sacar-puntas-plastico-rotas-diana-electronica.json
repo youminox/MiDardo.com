@@ -1,0 +1,223 @@
+{
+  "id": 41,
+  "slug": "como-sacar-puntas-plastico-rotas-diana-electronica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-electronicas-smart",
+  "title": "Cómo Sacar Puntas de Plástico Rotas en una Diana Electrónica",
+  "metaDescription": "Método correcto empujando hacia adentro con extractor sin usar taladros ni quemar el plástico para no arruinar la membrana de sensores.",
+  "primaryKeyword": "como sacar puntas rotas de una diana electronica",
+  "secondaryKeywords": [
+    "como sacar puntas rotas de una diana electronica guia",
+    "como sacar puntas rotas de una diana electronica dardos",
+    "como mejorar en dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como sacar puntas rotas de una diana electronica con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Point Extractor",
+    "L-Style Premium Lippoint"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Mantenimiento)",
+    "tipOrBoardType": "Dianas electrónicas de plástico (Soft Tip)",
+    "materialOrTungsten": "Extractor de puntas + puntas de nailon flexible",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Las puntas rotas en una diana electrónica NUNCA se sacan tirando hacia fuera con alicates ni quemándolas; siempre se empujan hacia dentro."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1388,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar una punta de plástico rota en una diana electrónica, nunca tires hacia afuera ni intentes derretirla: debes empujarla hacia adentro usando una herramienta extractora específica (o una llave Allen fina de 1,5 mm) hasta que el trozo caiga por detrás del segmento en el hueco de recogida. Después, simplemente vacía los restos por la tapa trasera cuando se acumulen, o deja que caigan al fondo de la carcasa sin presionar la membrana de sensores.",
+  "comparisonTable": {
+    "caption": "Métodos seguros vs peligrosos para retirar puntas partidas",
+    "headers": [
+      "Método",
+      "Seguridad para la diana",
+      "Efectividad",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Extractor específico (Harrows / Target)",
+        "Total",
+        "Inmediata (2 segundos)",
+        "Método oficial recomendado"
+      ],
+      [
+        "Llave Allen o punzón romo de 1,5 mm",
+        "Alta (sin golpear fuerte)",
+        "Muy alta",
+        "Buena alternativa casera"
+      ],
+      [
+        "Alicates o pinzas tirando hacia fuera",
+        "Baja (puede abrir el orificio)",
+        "Muy baja si está a ras",
+        "Evitar si no sobresale"
+      ],
+      [
+        "Aguja caliente o taladro",
+        "Peligrosa (derrite o perfora)",
+        "Destructiva",
+        "Prohibido: daña la matriz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Point Extractor",
+      "badge": "Herramienta imprescindible",
+      "bestFor": "Expulsar puntas partidas al ras en dos segundos sin dañar el segmento",
+      "weightGrams": "25 g aprox.",
+      "materialOrTech": "Cuerpo metálico con vástago calibrado",
+      "tipOrBoardType": "Compatible con todos los agujeros de dianas electrónicas",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Vástago de diámetro exacto para orificios estándar soft tip",
+        "Tope de seguridad que evita hundir la herramienta hasta los sensores",
+        "Cuerpo compacto para llevar en cualquier estuche de dardos",
+        "Mango estriado antideslizante"
+      ],
+      "pros": [
+        "Muy económico y prácticamente eterno",
+        "No ensancha ni deforma el agujero del segmento plástico",
+        "Evita que te hagas daño en los dedos empujando con objetos improvisados"
+      ],
+      "cons": [
+        "Si empujas con demasiada fuerza bruta puedes marcar la goma trasera",
+        "Solo sirve para dianas electrónicas"
+      ],
+      "analysis": "El Harrows Point Extractor cuesta lo mismo que un paquete de cañas y te ahorra decenas de disgustos. A diferencia de usar un destornillador fino o un clavo —que suelen resbalar o tener la punta afilada y pueden perforar la lámina de contactos—, este extractor tiene el diámetro justo del orificio de la diana y un extremo plano que empuja el resto de plástico roto con un golpe suave y controlado.",
+      "queryES": "Harrows Point Extractor saca puntas dardos",
+      "queryUS": "Harrows Dart Tip Extractor"
+    },
+    {
+      "name": "L-Style Premium Lippoint",
+      "badge": "Puntas que no se parten",
+      "bestFor": "Reducir al mínimo las roturas de puntas en dianas electrónicas",
+      "weightGrams": "0,3 g aprox. por punta",
+      "materialOrTech": "Nailon japonés de alta tenacidad (rosca 2BA)",
+      "tipOrBoardType": "Punta de plástico 2BA estándar",
+      "priceRange": "6 € – 9 € (bolsa 30 uds)",
+      "keySpecs": [
+        "Fabricación japonesa con plástico flexible de alta resistencia",
+        "Microtextura en la punta que agarra bien y evita rebotes",
+        "Base reforzada en la unión con la rosca 2BA",
+        "Disponibles en versión estándar (24,5 mm) y Short"
+      ],
+      "pros": [
+        "Se doblan antes que partirse al ras dentro del segmento",
+        "Reducción drástica de atascos en el tablero",
+        "Rosca 2BA muy precisa que no se afloja fácilmente"
+      ],
+      "cons": [
+        "Más caras que las bolsas genéricas de 100 puntas baratas",
+        "Con el calor del verano pueden doblarse si las guardas apretadas"
+      ],
+      "analysis": "La mejor forma de no tener que sacar puntas rotas es dejar de comprar bolsas de puntas quebradizas de plástico reciclado. Las L-Style Premium Lippoint son el estándar de oro en ligas electrónicas porque su mezcla de nailon cede y se dobla en los impactos oblicuos en lugar de partirse a ras del segmento. Además, su agarre estriado evita que el dardo rebote al chocar contra el separador.",
+      "queryES": "L-Style Lippoint puntas plastico 2BA",
+      "queryUS": "L-Style Lippoint 2BA soft tips"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empujar-hacia-adentro",
+      "heading": "Por qué se empujan hacia dentro y no se sacan hacia fuera",
+      "paragraphs": [
+        "Los agujeros de una diana electrónica tienen una forma ligeramente cónica o recta calibrada para atrapar la punta de plástico por fricción. Cuando una punta se parte al ras —o queda apenas un milímetro asomando— intentar agarrarla con pinzas o alicates suele aplastar más el plástico o rayar los bordes del segmento.",
+        "Detrás de cada segmento hay una fina lámina de goma amortiguadora y un hueco libre antes de la matriz electrónica (o un espacio interior diseñado precisamente para recoger puntas partidas). Por eso el diseño de cualquier diana electrónica asume que las puntas rotas caen hacia el interior."
+      ],
+      "bullets": [
+        "Tirar hacia fuera suele romper el trozo en pedazos más pequeños.",
+        "Empujar hacia dentro libera el agujero en dos segundos.",
+        "Las dianas modernas tienen cámara trasera para acumular esos restos."
+      ]
+    },
+    {
+      "id": "metodo-paso-a-paso-seguro",
+      "heading": "Cómo sacar la punta rota paso a paso sin dañar los sensores",
+      "paragraphs": [
+        "Coloca la punta plana de tu extractor (o en su defecto una llave Allen roma de 1,5 mm, nunca un objeto afilado) apoyada perpendicularmente sobre el trozo de plástico atascado. Aplica una presión firme y constante con la palma de la mano hasta notar un pequeño 'clic' cuando el trozo atraviesa el segmento.",
+        "En cuanto notes que el trozo ha cedido y ha caído detrás del segmento, deja de empujar inmediatamente. No sigas apretando hacia el fondo porque podrías presionar o marcar la membrana de contactos que registra la puntuación."
+      ],
+      "bullets": [
+        "1. Apoya el extractor recto sobre el centro de la punta rota.",
+        "2. Presiona de forma controlada (sin golpes de martillo).",
+        "3. Para en cuanto el resto plástico pase al otro lado del segmento.",
+        "4. Si notas el segmento atascado después, dale un par de toques suaves con el dedo para liberar el sensor."
+      ],
+      "callout": {
+        "label": "Regla de seguridad",
+        "text": "Si el trozo atascado se queda bloqueado y no cede con presión manual normal, NO des martillazos: abre los tornillos traseros de la diana y retíralo desde dentro."
+      }
+    },
+    {
+      "id": "que-no-hacer-nunca",
+      "heading": "Tres errores fatales que destruyen tu diana electrónica",
+      "paragraphs": [
+        "En internet circulan trucos caseros muy peligrosos, como calentar un clip o una aguja con un mechero para fundir la punta rota y tirar de ella al enfriarse. El problema es que el plástico derretido se suelda literalmente a las paredes del agujero del segmento, inutilizándolo para siempre.",
+        "Otro error clásico es usar una broca fina con taladro eléctrico o un tornillo roscachapa: basta un milímetro de exceso para perforar la matriz de circuitos impresa detrás de la goma y dejar muerto todo un sector del tablero."
+      ],
+      "bullets": [
+        "Nunca uses fuego, agujas calientes ni soldadores.",
+        "Nunca metas un taladro ni brocas giratorias.",
+        "Nunca uses pegamento instantáneo (cianocrilato) para pegar otro palillo a la punta rota."
+      ]
+    },
+    {
+      "id": "cuando-limpiar-interior-diana",
+      "heading": "Cómo vaciar las puntas acumuladas dentro de la diana",
+      "paragraphs": [
+        "Si juegas mucho en casa y has empujado decenas de puntas rotas hacia el interior, llegará un día en que oigas un sonido de sonajero o notes que un segmento se queda 'pisado' marcando puntos solo (el famoso segmento fantasma). Eso ocurre cuando un trozo de plástico viejo queda atrapado entre el segmento y la lámina sensora.",
+        "Cada seis meses o cuando falle un sector, descuelga la diana, retira los tornillos de la carcasa trasera sobre una mesa despejada y sacude suavemente todos los restos acumulados. Aprovecha para pasar un paño seco por la goma interior y volver a cerrar."
+      ],
+      "bullets": [
+        "Un segmento que marca solo suele deberse a una punta rota atrapada detrás.",
+        "Haz una limpieza interna cada 6–12 meses si juegas con frecuencia.",
+        "Hazlo con la diana desenchufada y sin pilas."
+      ]
+    },
+    {
+      "id": "como-sacar-rosca-rota-del-barril",
+      "heading": "Bonus: qué hacer si la punta se parte dejando la rosca dentro del barril",
+      "paragraphs": [
+        "A veces la punta no se queda en la diana, sino que se parte justo a ras de la rosca 2BA dentro de tu dardo de tungsteno. Aquí la técnica cambia por completo porque no puedes empujar hacia dentro: calienta ligeramente la punta de un destornillador plano muy fino (solo lo justo para marcar el plástico, fuera del barril), presiónalo un segundo sobre el plástico atascado para hacer una muesca, deja enfriar 10 segundos y desenrosca suavemente en sentido antihorario.",
+        "También existen extractores específicos tipo sacacorchos pequeño para roscas 2BA que caben en cualquier estuche."
+      ],
+      "bullets": [
+        "Para rosca rota en barril: usa muesca con destornillador fino o extractor 2BA.",
+        "Gira siempre en sentido contrario a las agujas del reloj.",
+        "No uses fuerza excesiva para no dañar los hilos metálicos del barril."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea la diana electrónica si dejo las puntas rotas dentro?",
+      "answer": "Unas pocas puntas caídas en la cámara inferior no suelen causar problemas inmediatos. Sin embargo, si se acumulan demasiadas o una queda atascada verticalmente detrás de la goma de un segmento, puede provocar lecturas falsas o dejar ese número bloqueado hasta que abras la tapa trasera y la limpies."
+    },
+    {
+      "question": "¿Qué hago si un trozo de punta rota no baja al empujar con el extractor?",
+      "answer": "No fuerces con un martillo ni golpees fuerte, porque romperías la lámina de sensores. Desenchufa la diana, retira los tornillos de la tapa trasera con cuidado y empuja o retira ese segmento plástico desde el interior."
+    },
+    {
+      "question": "¿Por qué se me rompen tantas puntas de plástico en mi diana?",
+      "answer": "Suele deberse a dos causas: puntas económicas de plástico demasiado rígido y quebradizo, o dardos que superan los 20 gramos golpeando muy fuerte. Pasar a puntas flexibles de calidad (como L-Style Lippoint o Condor Tip) reduce las roturas en más de un 80%."
+    }
+  ],
+  "relatedSlugs": [
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "gran-board-3s-diana-bluetooth-analisis",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "grosor-plumas-dardos-75-100-150-micras"
+  ]
+}

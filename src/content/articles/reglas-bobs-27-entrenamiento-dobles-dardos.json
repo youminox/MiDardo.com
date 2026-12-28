@@ -1,0 +1,227 @@
+{
+  "id": 55,
+  "slug": "reglas-bobs-27-entrenamiento-dobles-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Bob's 27 en Dardos: Reglas del Test Definitivo de Dobles",
+  "metaDescription": "Aprende a jugar al clásico ejercicio de Bob Anderson: empiezas con 27 puntos, recorres del D1 al D20 y mides tu progresión real en cierres.",
+  "primaryKeyword": "reglas bobs 27 dardos entrenamiento dobles",
+  "secondaryKeywords": [
+    "reglas bobs 27 dardos entrenamiento dobles guia",
+    "reglas bobs 27 dardos entrenamiento dobles dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas bobs 27 dardos entrenamiento dobles con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Practice Rings",
+    "Target Bolide Swiss Point"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Rutina de entrenamiento)",
+    "tipOrBoardType": "Apto para diana de sisal y electrónica",
+    "materialOrTungsten": "Control de presión en dobles D1–D20",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Si fallas los 3 dardos en un doble, restas el valor de ese doble; si llegas a 0 o menos, pierdes"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Bob's 27 es el ejercicio de entrenamiento de dobles creado por el campeón Bob Anderson. Empiezas con 27 puntos en el marcador y lanzas tres dardos a cada doble en orden, del D1 al D20 (y opcionalmente el Bull al final). Cada acierto suma el valor de ese doble; si fallas los tres dardos en una ronda, restas el valor del doble. Si tu marcador baja de cero, la partida termina.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia y baremo de puntuación en Bob's 27",
+    "headers": [
+      "Puntuación final",
+      "Nivel estimado",
+      "Qué indica sobre tu juego"
+    ],
+    "rows": [
+      [
+        "Eliminado antes del D12",
+        "Iniciación (<40 media)",
+        "Falta consistencia en el agarre o en la lectura de altura"
+      ],
+      [
+        "1 – 150 puntos (completado)",
+        "Intermedio de liga (45-55 media)",
+        "Base sólida; ya cierras con cierta regularidad bajo presión"
+      ],
+      [
+        "151 – 350 puntos",
+        "Club avanzado (60-70 media)",
+        "Buena precisión en dobles clave y capacidad de repetir aciertos"
+      ],
+      [
+        "Más de 400 puntos",
+        "Competición seria (+75 media)",
+        "Excelente porcentaje de cierre; listo para torneos exigentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Bolide Swiss Point 90% Tungsteno",
+      "badge": "Precisión Dobles",
+      "bestFor": "Entrenamientos exigentes de agrupación y dobles donde necesitas puntas limpias y perfil fino",
+      "weightGrams": "22 g / 23 g / 24 g",
+      "tipOrBoardType": "Punta de acero intercambiable Swiss Point",
+      "materialOrTech": "Tungsteno 90% con fresado radial y acabado arenado",
+      "priceRange": "50 € – 65 €",
+      "keySpecs": [
+        "Cinco perfiles disponibles (recto, torpedo, bomba) para tu agarre",
+        "Sistema Swiss Point para cambiar puntas de 26, 30 o 35 mm",
+        "Diámetro reducido de 90% tungsteno para meter varios dobles juntos",
+        "Agarre constante sin engancharse en los dedos al soltar"
+      ],
+      "pros": [
+        "Permite montar puntas más largas (30-35 mm) que despejan la visual sobre el alambre del doble",
+        "Excelente capacidad para agrupar dos o tres dardos dentro del mismo D16 o D20",
+        "Relación calidad-precio sobresaliente en gama media-alta"
+      ],
+      "cons": [
+        "Requiere llave Swiss Point para sustituir puntas",
+        "En entrenamientos intensivos conviene llevar puntas de repuesto"
+      ],
+      "analysis": "En ejercicios como Bob's 27, donde tienes que meter dos o tres dardos en un sector de apenas 8 milímetros de ancho para disparar tu puntuación, el grosor del barril y la longitud de la punta importan mucho. Los Target Bolide 90% permiten montar puntas Swiss Point de 30 o 35 milímetros que dejan más espacio visual entre el barril y el alambre exterior, facilitando colocar el segundo y tercer dardo junto al primero cuando ya acertaste el doble.",
+      "queryES": "Target Bolide Swiss Point dardos",
+      "queryUS": "Target Bolide Swiss Point darts"
+    },
+    {
+      "name": "Winmau Practice Rings",
+      "badge": "Apoyo Visual",
+      "bestFor": "Jugadores de iniciación que se quedan eliminados pronto en Bob's 27 y necesitan referencias",
+      "weightGrams": "150 g",
+      "tipOrBoardType": "Pines de sujeción para diana de sisal",
+      "materialOrTech": "Polímero flexible de alta visibilidad",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Aros de 5 tamaños para entrenar precisión progresiva",
+        "Se fijan sobre cualquier doble del tablero en segundos",
+        "Incluye ejercicios estructurados para mejorar dobles",
+        "No daña las fibras de sisal al retirarlo"
+      ],
+      "pros": [
+        "Ayuda a enfocar la mirada en el centro del doble antes de soltar",
+        "Permite practicar los dobles que más te cuestan (como D11 o D14)",
+        "Accesorio económico y muy duradero"
+      ],
+      "cons": [
+        "No es compatible con dianas electrónicas",
+        "Conviene retirarlo al jugar partidas reales"
+      ],
+      "analysis": "Si en tus primeros intentos de Bob's 27 caes eliminado alrededor del D8 o D10, usar los Winmau Practice Rings en sesiones previas de calentamiento acelera mucho tu curva de aprendizaje. Colocar un aro de referencia sobre los dobles laterales (como D6, D11 o D14) entrena tu ojo para no dispersar el tiro cuando sales de tu zona de confort del D16 y D20.",
+      "queryES": "Winmau Practice Rings dardos",
+      "queryUS": "Winmau Practice Rings darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-juega-paso-a-paso",
+      "heading": "Reglas oficiales de Bob's 27 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Empiezas con 27 puntos en tu marcador. En la primera ronda lanzas tres dardos al Doble 1 (que vale 2 puntos). Si aciertas un dardo, sumas 2 puntos (27 + 2 = 29). Si aciertas dos, sumas 4 puntos. Si fallas los tres, restas 2 puntos (27 - 2 = 25).",
+        "En la segunda ronda pasas al Doble 2 (4 puntos por acierto, o -4 si fallas los tres), luego al Doble 3 (6 puntos), y así sucesivamente hasta llegar al Doble 20 (40 puntos por acierto). La partida termina si completas el D20 con saldo positivo o si en algún momento tu puntuación cae a cero o negativo."
+      ],
+      "bullets": [
+        "Inicio: 27 puntos exactos.",
+        "Ronda N: lanzas 3 dardos al Doble N (valor = 2 × N).",
+        "Aciertas K dardos (1, 2 o 3): sumas K × (2 × N).",
+        "Fallas los 3 dardos: restas 2 × N una sola vez."
+      ],
+      "callout": {
+        "label": "Variante pro",
+        "text": "Muchos jugadores añaden el Bull (50 puntos) como ronda 21 tras completar el D20: cada centro rojo suma +50 y fallar los tres resta -50."
+      }
+    },
+    {
+      "id": "por-que-es-tan-efectivo",
+      "heading": "Por qué Bob's 27 supera a tirar dobles sin puntuación",
+      "level": 2,
+      "paragraphs": [
+        "Tirar al D16 diez minutos seguidos sin llevar cuenta no simula la presión real de un partido. En Bob's 27, cuando llegas al Doble 15 o al Doble 18 con solo 40 puntos en el marcador, sabes que fallar los tres dardos te deja casi eliminado.",
+        "Esa tensión controlada replica exactamente las pulsaciones del dardo de cierre en una manga decisiva. Además, te obliga a tirar a dobles incómodos que rara vez practicas por gusto, como el D7, el D11 o el D15."
+      ],
+      "bullets": [
+        "Simula presión real desde la ronda del D10 en adelante.",
+        "Te obliga a recorrer los 360 grados del tablero.",
+        "Ofrece una cifra objetiva para medir si mejoras mes a mes."
+      ]
+    },
+    {
+      "id": "variante-para-principiantes",
+      "heading": "Adaptación recomendada si estás empezando",
+      "level": 2,
+      "paragraphs": [
+        "Si llevas pocos meses jugando en steel tip, es totalmente normal quedarte en cero alrededor del D9 o D11, porque las penalizaciones a partir del D10 (-20, -22, -24...) son muy duras. Quedarte fuera a mitad de ejercicio puede resultar frustrante.",
+        "Para aprovechar igualmente la rutina sin perder el estímulo, juega en modo 'sin eliminación' (permitiendo puntuación negativa hasta terminar en D20) o empieza con 50 puntos en lugar de 27 hasta que logres terminar la vuelta estándar."
+      ],
+      "bullets": [
+        "Modo completo: permite números negativos y anota tu saldo final al llegar a D20.",
+        "Modo 50 puntos: te da un colchón extra para practicar los dobles altos del D14 al D20.",
+        "Anota tu récord semanal en una app o libreta junto a la diana."
+      ]
+    },
+    {
+      "id": "estrategia-para-subir-puntuacion",
+      "heading": "Claves técnicas para superar los 200 puntos",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para lograr grandes puntuaciones en Bob's 27 está en dos factores: no desperdiciar los dobles bajos del D1 al D8 (donde sumar varios dardos crea un colchón vital) y corregir el primer fallo sin prisa.",
+        "Si el primer dardo se queda ligeramente por dentro en el sencillo, no cambies tu mecánica; sube o ajusta apenas un par de milímetros la trayectoria para el segundo. Meter un solo dardo en el D16, D18 y D20 ya supone 108 puntos limpios en tres rondas."
+      ],
+      "bullets": [
+        "Tómate una pausa breve antes de lanzar en D14, D16, D18 y D20.",
+        "Usa el primer dardo fallado como marcador visual de altura.",
+        "No aceleres el tercer dardo por miedo a restar: mantén el mismo ritmo de brazo."
+      ]
+    },
+    {
+      "id": "frecuencia-entrenamiento",
+      "heading": "Cómo integrarlo en tu rutina semanal",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta jugar cinco partidas de Bob's 27 al día. De hecho, hacer una o dos pasadas al final de tu sesión de entrenamiento de 30 minutos funciona mucho mejor porque llegas con el brazo caliente y ligeramente fatigado, igual que al final de un partido.",
+        "Puedes usar aplicaciones gratuitas en el móvil (como MyDartTraining o Russ Bray) que llevan la cuenta automáticamente para que tú solo tengas que concentrarte en la diana."
+      ],
+      "bullets": [
+        "Calienta 10 minutos en T20/T19 y agrupación antes de empezar Bob's 27.",
+        "Juega 1 o 2 rondas completas de Bob's 27 al día, tres o cuatro días por semana.",
+        "Combínalo con partidas de 501 contra la máquina para aplicar la puntería en cierres reales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el juego se llama Bob's 27 y se empieza exactamente con 27 puntos?",
+      "answer": "Lleva el nombre de Bob Anderson, campeón del mundo BDO en 1988. Se empieza con 27 puntos porque, curiosamente, la suma de los primeros dobles (o la base mínima que él calculó para sobrevivir a los primeros errores sin caer a cero de inmediato) encajaba en 27 como cifra equilibrada y exigente."
+    },
+    {
+      "question": "¿Qué pasa si en Bob's 27 clavo un dardo en el sencillo del número en lugar del doble?",
+      "answer": "No suma nada ni cuenta como acierto. En Bob's 27 únicamente cuentan los dardos clavados dentro del anillo exterior del doble correspondiente a esa ronda. Si metes tres sencillos y ningún doble, restas el valor del doble."
+    },
+    {
+      "question": "¿Se puede jugar a Bob's 27 en una diana electrónica?",
+      "answer": "Sí, perfectamente. De hecho, muchas dianas electrónicas modernas incluyen el juego bajo el nombre 'Bob 27' o 'Double Training', aunque también puedes jugarlo en modo libre llevando la cuenta en una aplicación del móvil."
+    },
+    {
+      "question": "¿Qué puntuación se considera buena en Bob's 27?",
+      "answer": "Completar los 20 dobles con saldo positivo (aunque sea con 15 o 20 puntos) ya demuestra un nivel decente de aficionado. Superar los 150 puntos indica buena mano en cierres, y pasar de 300-400 puntos es propio de jugadores de liga alta."
+    }
+  ],
+  "relatedSlugs": [
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "karella-cb-90-diana-electronica-armario",
+    "mejores-dardos-punta-plastico-soft-tip"
+  ]
+}

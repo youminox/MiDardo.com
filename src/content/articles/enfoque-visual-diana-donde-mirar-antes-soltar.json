@@ -1,0 +1,241 @@
+{
+  "id": 156,
+  "slug": "enfoque-visual-diana-donde-mirar-antes-soltar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Enfoque Visual en Dardos: Dónde Clavar la Mirada Exacta",
+  "metaDescription": "La técnica de reducir tu objetivo a un milímetro concreto dentro del sector rojo y cómo evitar la fatiga ocular en partidas largas.",
+  "primaryKeyword": "donde mirar en la diana al lanzar dardos",
+  "secondaryKeywords": [
+    "donde mirar en la diana al lanzar dardos guia",
+    "donde mirar en la diana al lanzar dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver donde mirar en la diana al lanzar dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Corona Vision",
+    "Winmau Plasma LED"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Técnica visual)",
+    "tipOrBoardType": "Sisal y diana electrónica",
+    "materialOrTungsten": "Concentración e iluminación",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Mirar todo el rectángulo del triple 20 dispersa el tiro; fija la vista en un único punto milimétrico como la cabeza de un alfiler."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1710,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al lanzar un dardo debes clavar la mirada exactamente en el objetivo de la diana, nunca en tu mano ni en la punta del dardo. El secreto de los profesionales es no mirar «el triple 20» de forma genérica, sino elegir un punto diminuto dentro del segmento —como una fibra concreta del sisal o la base de un dardo ya clavado— y mantener la vista fija ahí hasta que el dardo impacte. Si tienes visión desenfocada por sombras, una luz circular LED elimina el cansancio ocular.",
+  "comparisonTable": {
+    "caption": "Diferencias entre tipos de enfoque visual y su impacto en la precisión",
+    "headers": [
+      "Tipo de enfoque",
+      "Qué mira el jugador",
+      "Resultado habitual",
+      "Corrección recomendada"
+    ],
+    "rows": [
+      [
+        "Enfoque amplio",
+        "Todo el rectángulo rojo del T20",
+        "Dispersión por el 20 simple, 5 y 1",
+        "Reducir el blanco a un punto de 1 mm"
+      ],
+      [
+        "Enfoque en el dardo",
+        "La punta al alinear frente al ojo",
+        "Tiro corto o desviación lateral",
+        "Dejar el dardo en visión periférica"
+      ],
+      [
+        "Enfoque milimétrico",
+        "Un poro o alambre concreto del objetivo",
+        "Agrupación cerrada y consistente",
+        "Mantener el foco tras soltar (quiet eye)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Corona Vision",
+      "badge": "Sin sombras",
+      "bestFor": "Iluminar el 100% de la diana con luz uniforme de 360 grados",
+      "weightGrams": "1,4 kg aprox.",
+      "materialOrTech": "Aro magnético con 123 LEDs blancos neutros",
+      "tipOrBoardType": "Compatible con dianas de sisal (con o sin surround)",
+      "priceRange": "75 € – 92 €",
+      "keySpecs": [
+        "123 diodos LED de luz blanca neutra sin parpadeo",
+        "Fijación magnética instantánea sobre el aro metálico de la diana",
+        "Elimina por completo las sombras de los dardos ya clavados",
+        "Cable de alimentación largo con interruptor integrado"
+      ],
+      "pros": [
+        "Se monta y desmonta en 30 segundos sin taladrar la pared",
+        "Contraste excelente para distinguir fibras y alambres en triples",
+        "Reduce drásticamente la fatiga ocular en entrenamientos nocturnos"
+      ],
+      "cons": [
+        "Requiere un enchufe cerca de la zona de tiro",
+        "No encaja directamente en algunas dianas electrónicas muy anchas"
+      ],
+      "analysis": "La calidad de tu enfoque visual depende directamente de cómo esté iluminada la diana. Con una lámpara de techo normal, el primer dardo que clavas en el 20 proyecta una sombra justo encima del triple, obligando a tus ojos a forzar la vista. El Target Corona Vision resuelve este problema rodeando la diana con 123 LEDs en 360 grados que eliminan cualquier sombra. Su sistema de patas magnéticas se agarra directamente al borde metálico de cualquier diana de sisal estándar, creando una luz uniforme que hace que cada poro de la fibra destaque con nitidez para clavar la mirada.",
+      "queryES": "Target Corona Vision luz LED dardos",
+      "queryUS": "Target Corona Vision dartboard light"
+    },
+    {
+      "name": "Winmau Plasma LED",
+      "badge": "Fijación rígida",
+      "bestFor": "Instalaciones fijas en pared o armario con máxima rigidez",
+      "weightGrams": "1,6 kg aprox.",
+      "materialOrTech": "Aro de aluminio negro con tira LED de 2000 lúmenes",
+      "tipOrBoardType": "Sisal (montaje a pared)",
+      "priceRange": "80 € – 98 €",
+      "keySpecs": [
+        "Potencia lumínica de 2000 lúmenes en tono blanco frío",
+        "Estructura de aluminio resistente a impactos accidentales",
+        "Fijación directa a la pared alrededor de la diana",
+        "Compatible con cualquier surround de competición"
+      ],
+      "pros": [
+        "No se mueve si golpeas el aro al sacar los dardos",
+        "Deja mucho espacio libre entre el aro y el sisal",
+        "Iluminación muy potente incluso en habitaciones oscuras"
+      ],
+      "cons": [
+        "Exige hacer agujeros en la pared para atornillar los soportes",
+        "Menos portátil que el sistema magnético de Target"
+      ],
+      "analysis": "Si tienes una zona de dardos permanente y quieres una iluminación firme que no se mueva nunca, el Winmau Plasma LED ofrece 2000 lúmenes de luz blanca limpia con un montaje atornillado directamente a la pared. Al quedar ligeramente más separado del borde de la diana, te permite rotar la diana de sisal sin tener que desmontar el aro de luz.",
+      "queryES": "Winmau Plasma LED luz dardos",
+      "queryUS": "Winmau Plasma dartboard light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mirar-objetivo-no-dardo",
+      "heading": "La regla número uno: mira al blanco, nunca a la punta",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente en jugadores que empiezan es intentar «apuntar como con una escopeta», enfocando la vista primero en la punta del dardo y luego intentando superponerla sobre el número 20. Cuando haces eso, tu cerebro cambia constantemente la distancia focal entre un objeto a 30 centímetros y otro a 2,37 metros, provocando cansancio y dudas en el momento de soltar.",
+        "La coordinación ojo-mano funciona mucho mejor cuando fijas el 100% de tu atención visual en la diana. Tu mano, tu antebrazo y la punta del dardo deben quedar únicamente en tu visión periférica, igual que cuando lanzas una bola de papel a una papelera sin mirarte los dedos."
+      ],
+      "bullets": [
+        "Fija la vista en la diana antes incluso de levantar el brazo.",
+        "Mantén el dardo fuera del foco nítido: solo necesitas intuir su silueta.",
+        "No cambies el enfoque hacia el dardo durante el backswing."
+      ],
+      "callout": {
+        "label": "Dato fisiológico",
+        "text": "El ojo humano tarda unas décimas de segundo en reenfocar de cerca a lejos; cambiar el foco en mitad del lanzamiento rompe el ritmo del tiro."
+      }
+    },
+    {
+      "id": "apunta-pequeno-falla-pequeno",
+      "heading": "Apunta pequeño para fallar pequeño: el punto de un milímetro",
+      "level": 2,
+      "paragraphs": [
+        "El segmento del triple 20 mide aproximadamente 8 milímetros de alto por 32 milímetros de ancho. Si miras todo ese rectángulo rojo de forma vaga, tu brazo interpreta que cualquier punto de esa zona vale, y tus errores naturales se ampliarán hacia el 20 simple o los laterales del 5 y el 1.",
+        "En cambio, si buscas un detalle microscópico —una pequeña grieta del sisal, un punto negro justo en el centro del triple o el borde inferior del alambre superior—, tu margen de tolerancia mental se estrecha. Aunque el tiro no sea perfecto, los fallos se quedarán mucho más cerca de ese milímetro elegido."
+      ],
+      "bullets": [
+        "En el triple 20, elige un punto ligeramente por encima del centro para dejar sitio debajo.",
+        "En dobles, apunta justo al centro geométrico entre los dos alambres.",
+        "Si el primer dardo entra bien, usa el punto exacto donde entró su punta como nuevo blanco."
+      ],
+      "callout": {
+        "label": "Efecto marcador",
+        "text": "Cuando un dardo ya está clavado en el triple 20, mirar la unión exacta entre su punta y el sisal es el mejor punto de anclaje visual posible para los otros dos."
+      }
+    },
+    {
+      "id": "ojo-dominante-y-alineacion",
+      "heading": "Cómo descubrir tu ojo dominante y alinear el brazo",
+      "level": 2,
+      "paragraphs": [
+        "No todo el mundo apunta con el ojo del mismo lado que su mano de tiro. Aproximadamente un 30% de los jugadores diestros tienen dominio cruzado (ojo izquierdo dominante), lo que explica por qué a veces al poner el brazo recto frente a la cara sienten que el dardo tapa el 20 o apunta hacia el 5.",
+        "Para comprobarlo, estira ambos brazos, forma un pequeño triángulo con los pulgares e índices y encuadra el centro del Bullseye con los dos ojos abiertos. Luego cierra primero el izquierdo y después el derecho: el ojo con el que el Bullseye sigue centrado dentro del triángulo es tu ojo dominante. Si es el contrario a tu mano, basta con girar ligeramente la cabeza o situar la mano unos centímetros hacia el centro al armar el tiro."
+      ],
+      "bullets": [
+        "Lanza siempre con los dos ojos abiertos para conservar la percepción de profundidad.",
+        "Si tienes ojo cruzado, alinea el brazo bajo el ojo dominante, no bajo el hombro.",
+        "No fuerces el cuello: un giro suave de 10-15 grados basta."
+      ],
+      "callout": {
+        "label": "Nunca cierres un ojo",
+        "text": "Guiñar un ojo al lanzar dardos elimina la visión estereoscópica y hace mucho más difícil calcular la distancia real de 2,37 metros."
+      }
+    },
+    {
+      "id": "tecnica-quiet-eye",
+      "heading": "La técnica del «Quiet Eye» antes y después de soltar",
+      "level": 2,
+      "paragraphs": [
+        "En psicología deportiva se conoce como «Quiet Eye» (ojo quieto) al periodo final de fijación visual ininterrumpida sobre el objetivo justo antes de iniciar el movimiento crítico. Los estudios en dardos demuestran que los jugadores con medias altas mantienen la mirada fija sobre ese punto milimétrico durante al menos medio segundo antes de empezar el backswing y la sostienen hasta después de que el dardo toca la diana.",
+        "Si apartas la vista hacia abajo para coger el siguiente dardo de la mano contraria justo cuando el primero aún va por el aire, estás acortando tu seguimiento final y provocando tiros cortos."
+      ],
+      "bullets": [
+        "Mira el objetivo medio segundo estable antes de mover el brazo.",
+        "No bajes la vista para preparar el siguiente dardo hasta oír el impacto.",
+        "Mantén los párpados relajados para evitar parpadeos involuntarios al soltar."
+      ],
+      "callout": {
+        "label": "Rutina de 3 segundos",
+        "text": "Clava la mirada -> respira suave -> arma y suelta -> ve el dardo clavarse -> entonces coge el siguiente dardo."
+      }
+    },
+    {
+      "id": "fatiga-ocular-y-contraste",
+      "heading": "Fatiga ocular en partidas largas y cómo evitarla",
+      "level": 2,
+      "paragraphs": [
+        "Después de 45 minutos entrenando en casa, es común notar que los alambres de la diana empiezan a «bailar» o que te cuesta distinguir el borde rojo del triple 20. Esto ocurre casi siempre por dos motivos: iluminación deficiente con sombras duras o fijar la vista con demasiada tensión entre turno y turno.",
+        "Acostúmbrate a relajar la vista mientras caminas a recoger los dardos mirando brevemente hacia un punto lejano o neutro de la habitación antes de volver al oche. Y si entrenas de noche, asegúrate de que el foco de la diana no deslumbre ni deje zonas en penumbra."
+      ],
+      "bullets": [
+        "Descansa la vista 5 segundos mientras caminas hacia la diana.",
+        "Parpadea de forma consciente al volver a la línea de tiro.",
+        "Usa iluminación perimetral sin brillos en los alambres."
+      ],
+      "callout": {
+        "label": "Higiene visual",
+        "text": "Si usas gafas graduadas y notas que la montura superior te estorba al mirar arriba, prueba a levantar ligeramente la barbilla en la postura inicial."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor mirar el centro exacto del triple 20 o el alambre superior?",
+      "answer": "La mayoría de entrenadores recomiendan apuntar ligeramente por encima del centro del triple 20, cerca del primer tercio superior, pero dentro del rojo. De ese modo, si el primer dardo cae un poco bajo sigue entrando en el triple, y si entra en tu punto elegido deja espacio libre debajo para apilar el segundo y el tercer dardo."
+    },
+    {
+      "question": "¿Qué hago si el primer dardo clavado me tapa exactamente el sitio donde quiero tirar el segundo?",
+      "answer": "En lugar de intentar mirar a través de la pluma o mover la cabeza bruscamente, elige un nuevo punto de referencia justo por debajo o a un milímetro lateral del barril ya clavado (la entrada en el sisal). Si el primer dardo tapa por completo la visión desde tu ángulo, da un pequeño paso lateral dentro del oche sin pasar la línea."
+    },
+    {
+      "question": "¿Puedo entrenar con un solo ojo cerrado si tengo dominio cruzado?",
+      "answer": "No es recomendable. Cerrar un ojo elimina la percepción de profundidad a 2,37 metros y genera tensión facial innecesaria. Es mucho más efectivo mantener ambos ojos abiertos y alinear ligeramente tu postura o la posición de armado bajo el ojo dominante."
+    },
+    {
+      "question": "¿Realmente se nota tanto poner un aro de luz LED en la diana?",
+      "answer": "Sí, es una de las mejoras con mayor impacto inmediato en casa. Al eliminar las sombras proyectadas por los propios dardos y por tu cuerpo, tus ojos distinguen sin esfuerzo los límites de cada sector y sufren mucha menos fatiga en sesiones de más de media hora."
+    }
+  ],
+  "relatedSlugs": [
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion"
+  ]
+}

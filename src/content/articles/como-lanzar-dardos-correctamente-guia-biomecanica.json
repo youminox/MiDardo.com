@@ -1,0 +1,217 @@
+{
+  "id": 92,
+  "slug": "como-lanzar-dardos-correctamente-guia-biomecanica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Lanzar Dardos Correctamente: Guía Biomecánica Completa",
+  "metaDescription": "Aprende la secuencia exacta desde la postura del pie en el oche hasta la extensión final del brazo para lanzar recto desde el primer día.",
+  "primaryKeyword": "como lanzar dardos correctamente tecnica paso a paso",
+  "secondaryKeywords": [
+    "como lanzar dardos correctamente tecnica paso a paso guia",
+    "como lanzar dardos correctamente tecnica paso a paso dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como lanzar dardos correctamente tecnica paso a paso con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Javelin",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g - 24g (recomendado para aprender)",
+    "tipOrBoardType": "Acero o Electrónica",
+    "materialOrTungsten": "85% - 90% Tungsteno",
+    "recommendedLevel": "Principiante a Intermedio",
+    "keyAlert": "No muevas el hombro durante la fase de aceleración; el codo es tu única bisagra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1301,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Lanzar dardos correctamente consiste en reducir las articulaciones móviles al mínimo para lograr un movimiento repetible en un solo plano vertical. La secuencia biomecánica se divide en cinco fases: apoyar el pie dominante firme sobre el oche cargando el 80% del peso delante, alinear hombro, codo y diana en línea recta, sujetar el dardo con suavidad en su centro de gravedad, llevar el antebrazo hacia atrás manteniendo el codo fijo en altura y acelerar hacia el objetivo completando la extensión del brazo (follow-through) tras soltar.",
+  "comparisonTable": {
+    "caption": "Fases biomecánicas del lanzamiento y errores más frecuentes",
+    "headers": [
+      "Fase del Tiro",
+      "Objetivo Técnico",
+      "Error Habitual",
+      "Consecuencia en Diana"
+    ],
+    "rows": [
+      [
+        "1. Postura (Stance)",
+        "Base inmóvil, 80% peso en pie delantero",
+        "Balancear la cadera al tirar",
+        "Dispersión horizontal (1 y 5)"
+      ],
+      [
+        "2. Agarre (Grip)",
+        "Presión mínima con 2 a 4 dedos",
+        "Apretar el barril con tensión",
+        "Suelta tardía y tiros bajos"
+      ],
+      [
+        "3. Apunte (Aim)",
+        "Alinear ojo dominante, mano y blanco",
+        "Mover el codo hacia afuera",
+        "Trayectoria curva lateral"
+      ],
+      [
+        "4. Retroceso (Drawback)",
+        "Llevar antebrazo atrás sin bajar codo",
+        "Dejar caer el codo antes de acelerar",
+        "Dardos cortos debajo del Triple 20"
+      ],
+      [
+        "5. Extensión (Follow-through)",
+        "Estirar el brazo por completo apuntando",
+        "Frenar el brazo al soltar",
+        "Falta de fuerza y caída prematura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Ideal para Aprender Técnica",
+      "bestFor": "Jugadores que buscan un barril recto equilibrado para fijar un tiro consistente",
+      "weightGrams": "22g o 24g",
+      "tipOrBoardType": "Punta de acero estándar",
+      "materialOrTech": "85% Tungsteno con anillado profundo uniforme",
+      "priceRange": "28 € - 35 € / $30 - $38",
+      "keySpecs": [
+        "Barril recto largo de 54.6 mm ideal para agarres de 3 o 4 dedos",
+        "85% tungsteno con perfil fino y estable",
+        "Anillado separado para sentir siempre la misma posición",
+        "Peso ideal en 22g o 24g para notar la trayectoria"
+      ],
+      "pros": [
+        "Permite probar agarre delantero, central o trasero sin cambiar de dardo",
+        "Excelente equilibrio para leer si el dardo entra recto o inclinado en la diana",
+        "Precio muy accesible con calidad de competición"
+      ],
+      "cons": [
+        "Su longitud de 54.6 mm puede resultar larga para manos muy pequeñas",
+        "No incluye estuche rígido de transporte"
+      ],
+      "analysis": "Para consolidar una buena mecánica de lanzamiento conviene evitar barriles con formas extrañas o pesos extremos. El Red Dragon Javelin en 22g o 24g ofrece un cilindro recto con anillado uniforme que te ayuda a sentir exactamente dónde colocas los dedos en cada serie, acelerando el aprendizaje de la memoria muscular.",
+      "queryES": "Red Dragon Javelin 85 tungsteno dardos",
+      "queryUS": "Red Dragon Javelin 85 tungsten darts"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana de Entrenamiento Pro",
+      "bestFor": "Entrenar en casa con rebote mínimo gracias a sus alambres ultrafinos",
+      "weightGrams": "Estándar torneo (45 cm diámetro)",
+      "tipOrBoardType": "Sisal africano de doble densidad",
+      "materialOrTech": "Alambre Density Control sin grapas",
+      "priceRange": "85 € - 105 € / $90 - $115",
+      "keySpecs": [
+        "Núcleo exterior blando para absorber impactos suaves",
+        "Núcleo interior denso para frenar tiros potentes",
+        "Sistema Rota-Lock de nivelación rápida en pared",
+        "Aro numérico antirreflejos de acero"
+      ],
+      "pros": [
+        "Reduce drásticamente los rebotes cuando agrupas tres dardos juntos",
+        "Autocuración superior del sisal tras sesiones diarias",
+        "Instalación nivelada en menos de cinco minutos"
+      ],
+      "cons": [
+        "Requiere un aro protector (surround) aparte si estás empezando",
+        "Precio superior a dianas básicas con alambre redondo"
+      ],
+      "analysis": "Practicar la técnica sobre una diana barata de alambre grueso genera frustración por rebotes constantes. La Winmau Blade 6 Dual Core recibe el dardo con suavidad y permite evaluar con precisión el ángulo de entrada de tus plumas para corregir errores de suelta.",
+      "queryES": "Winmau Blade 6 Dual Core diana dardos",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "postura-base-estabilidad",
+      "heading": "La postura sobre el oche: construir una base inmóvil",
+      "level": 2,
+      "paragraphs": [
+        "Todo lanzamiento preciso empieza en el suelo. Coloca el pie correspondiente a tu brazo lanzador justo detrás de la línea del oche (a 2.37 metros en punta de acero o 2.44 metros en electrónica). Puedes orientar el pie en paralelo a la línea o en un ángulo cercano a 45 grados, siempre que sientas el tobillo bloqueado y cómodo.",
+        "Carga aproximadamente el 80% de tu peso corporal sobre esa pierna delantera y utiliza el pie trasero únicamente como contrapeso para mantener el equilibrio. Si levantas el talón trasero ligeramente, asegúrate de no balancear la cadera ni inclinar el torso hacia adelante mientras aceleras el brazo."
+      ],
+      "bullets": [
+        "Mantén la espalda recta pero sin rigidez cervical.",
+        "Evita apoyar el pie delantero de puntillas; toda la planta debe dar firmeza.",
+        "Alinea tu hombro lanzador en el mismo plano vertical que el centro de la diana."
+      ]
+    },
+    {
+      "id": "agarre-control-barril",
+      "heading": "Cómo sujetar el dardo sin generar tensión en la muñeca",
+      "level": 2,
+      "paragraphs": [
+        "Busca el punto de equilibrio del dardo apoyando el barril sobre un dedo. Coloca el pulgar justo en esa zona o ligeramente por detrás, y usa el índice y el dedo corazón por el lado opuesto para estabilizar la punta hacia arriba. No existe un número mágico de dedos: tres o cuatro suelen aportar mayor estabilidad a quienes empiezan.",
+        "La regla de oro del agarre es aplicar la presión mínima necesaria para que el dardo no se caiga al mover el brazo hacia atrás. Si aprietas el metal con fuerza, tensas los tendones del antebrazo y la suelta será irregular."
+      ],
+      "callout": {
+        "label": "Prueba rápida",
+        "text": "Sujeta el dardo como si sostuvieras una patata frita crujiente: firme para que no caiga, pero sin romperla."
+      }
+    },
+    {
+      "id": "alineacion-codo-palanca",
+      "heading": "El codo como bisagra fija y el plano de lanzamiento",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de lanzar una piedra o un balón, en los dardos el hombro debe permanecer quieto. Eleva el brazo hasta que el codo apunte hacia la diana formando aproximadamente un ángulo de 90 grados entre el bíceps y el antebrazo. Esa altura de codo actúa como el eje de una catapulta.",
+        "Cuando lleves el dardo hacia atrás en dirección a tu ojo dominante o barbilla, solo debe moverse la articulación del codo. Si notas que el codo cae hacia las costillas durante el retroceso y luego sube al acelerar, tendrás que compensar con la muñeca y perderás consistencia vertical."
+      ]
+    },
+    {
+      "id": "aceleracion-suelta-follow-through",
+      "heading": "Aceleración, punto de suelta y follow-through completo",
+      "level": 2,
+      "paragraphs": [
+        "El lanzamiento hacia adelante debe ser fluido y progresivo, nunca un latigazo brusco. Suelta el dardo abriendo los dedos de forma simultánea cuando el antebrazo alcance aproximadamente la mitad de su recorrido ascendente, justo antes de que el brazo quede completamente estirado.",
+        "Una vez que el dardo ha abandonado tus dedos, no frenes el movimiento. Deja que el brazo termine su extensión natural apuntando hacia el segmento objetivo con la muñeca relajada hacia abajo. Ese acompañamiento final (follow-through) garantiza que la trayectoria previa al lanzamiento haya sido limpia."
+      ]
+    },
+    {
+      "id": "rutina-primeros-30-dias",
+      "heading": "Cómo entrenar la mecánica sin obsesionarse con el Triple 20",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras semanas, tu objetivo no es sumar 180 puntos, sino agrupar los tres dardos cerca unos de otros. Un ejercicio excelente consiste en lanzar tandas al centro de la diana (Bull) o al segmento del 20 grande fijándote únicamente en si los dardos quedan clavados con el mismo ángulo.",
+        "Grábate de perfil con el móvil durante dos minutos. Verás al instante si tu cabeza se mueve al tirar, si bajas el codo en el retroceso o si cortas el follow-through antes de tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia y altura oficial para colocar la diana?",
+      "answer": "El centro del Bullseye debe estar a 1.73 metros del suelo en todas las modalidades. La línea de lanzamiento (oche) se coloca a 2.37 metros en dianas de punta de acero y a 2.44 metros en dianas electrónicas de punta de plástico, medidos en horizontal desde la cara frontal de la diana."
+    },
+    {
+      "question": "¿Por qué mis dardos se desvían siempre hacia el 1 o el 5?",
+      "answer": "La desviación lateral hacia el 1 o el 5 suele deberse a dos causas: girar la muñeca hacia un lado en el momento de soltar o tener el codo desalineado respecto al ojo dominante. Revisa que tu hombro, codo y mano formen una línea recta hacia el 20."
+    },
+    {
+      "question": "¿Es mejor empezar con dardos pesados o ligeros?",
+      "answer": "Para aprender la técnica de punta de acero lo ideal es situarse entre 22 y 24 gramos. Los dardos demasiado ligeros (18g o menos) amplifican cualquier pequeño temblor de la mano, mientras que los muy pesados (28g+) fatigan el brazo antes de completar una sesión de entrenamiento."
+    },
+    {
+      "question": "¿Debo mirar la mano o el segmento de la diana al apuntar?",
+      "answer": "Fija la vista exclusivamente en un punto diminuto dentro del segmento que quieres acertar, como una fibra concreta del sisal o la intersección del alambre. Tu cerebro calculará automáticamente la fuerza y el ángulo de suelta gracias a la visión periférica."
+    }
+  ],
+  "relatedSlugs": [
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out"
+  ]
+}

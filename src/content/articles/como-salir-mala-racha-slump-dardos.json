@@ -1,0 +1,247 @@
+{
+  "id": 164,
+  "slug": "como-salir-mala-racha-slump-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Salir de una Mala Racha (Slump) sin Cambiar de Dardos",
+  "metaDescription": "Plan de reinicio técnico de 7 días basado en volver a fundamentos básicos y agrupar en el centro antes de tocar tu equipamiento.",
+  "primaryKeyword": "como salir de una mala racha en dardos",
+  "secondaryKeywords": [
+    "como salir de una mala racha en dardos guia",
+    "como salir de una mala racha en dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como salir de una mala racha en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Practice Rings",
+    "Red Dragon Javelin"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Tu peso habitual (no cambies de dardos)",
+    "tipOrBoardType": "Sisal y Electrónica",
+    "materialOrTungsten": "Plan de reinicio técnico de 7 días",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Cambiar de barriles cada dos semanas durante un bache destruye la memoria muscular y alarga la mala racha."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1654,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando entras en una mala racha (slump) en dardos, el peor error es comprar dardos nuevos o cambiar de cañas cada dos días: el problema casi nunca está en el tungsteno, sino en pequeños vicios acumulados en tu postura, tu suelta o tu ansiedad por mirar el marcador. La solución más efectiva es aplicar un reinicio de 7 días dejando de jugar al 501, volviendo a tirar sin contar puntos solo para agrupar en el Bull o en sectores grandes, y revisando tus tres pilares básicos: pies quietos, codo estable y extensión completa.",
+  "comparisonTable": {
+    "caption": "Plan de reinicio técnico de 7 días para superar un bache de puntería",
+    "headers": [
+      "Fase",
+      "Días",
+      "Objetivo del entrenamiento",
+      "Regla estricta"
+    ],
+    "rows": [
+      [
+        "Desconexión y ritmo",
+        "Días 1 - 2",
+        "Tirar al centro (Bull) sin mirar puntuación",
+        "Cero partidas de 501 ni apps de media"
+      ],
+      [
+        "Agrupación pura",
+        "Días 3 - 4",
+        "Meter 3 dardos juntos en sectores grandes (20, 19, 16)",
+        "Usar anillos de práctica o blanco amplio"
+      ],
+      [
+        "Chequeo mecánico",
+        "Días 5 - 6",
+        "Grabar perfil y corregir codo / follow-through",
+        "Pausa limpia en cada dardo"
+      ],
+      [
+        "Vuelta progresiva",
+        "Día 7",
+        "Partida corta de entrenamiento con dobles sencillos",
+        "Evaluar sensaciones, no el resultado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Practice Rings",
+      "badge": "Herramienta de reinicio",
+      "bestFor": "Recuperar la confianza agrupando sin obsesionarse con el Triple 20",
+      "weightGrams": "150 g aprox. (kit)",
+      "materialOrTech": "Aros magnéticos/sujetos con chinchetas en 5 diámetros progresivos",
+      "tipOrBoardType": "Para diana de sisal",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "5 tamaños de anillos desde grande (principiante) hasta tamaño triple",
+        "Incluye tarjetas de puntuación y guía de ejercicios",
+        "Se colocan en cualquier zona de la diana en segundos",
+        "Fomenta la agrupación visual en lugar del castigo por fallar"
+      ],
+      "pros": [
+        "Reduce la frustración durante un bache al darte objetivos alcanzables",
+        "Ideal para entrenar en el centro o en sectores simples",
+        "Muy económico y reutilizable"
+      ],
+      "cons": [
+        "No sirve para dianas electrónicas",
+        "Si golpeas mucho el aro de plástico puede moverse algún alfiler"
+      ],
+      "analysis": "Durante una mala racha, el Triple 20 se convierte en un enemigo psicológico: cada dardo que entra en el 5 o el 1 refuerza tu frustración. Los Winmau Practice Rings te permiten romper ese bucle colocando un aro amplio en el 20 o en el centro de la diana. Tu único objetivo pasa a ser meter los tres dardos dentro del círculo, recuperando la sensación de acierto y ritmo fluido antes de volver a exigirte precisión milimétrica.",
+      "queryES": "Winmau Practice Rings anillos entrenamiento dardos",
+      "queryUS": "Winmau Practice Rings darts"
+    },
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Referencia neutra",
+      "bestFor": "Solo si vienes de latón barato y necesitas un único juego fijo de tungsteno",
+      "weightGrams": "20 g / 22 g / 24 g",
+      "materialOrTech": "85% tungsteno con barril recto clásico",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Geometría recta neutra de 54,0 mm",
+        "85% tungsteno de alta durabilidad",
+        "Agarre anillado firme y predecible",
+        "Precio muy contenido"
+      ],
+      "pros": [
+        "Permite fijar un estándar estable sin gastar una fortuna",
+        "Agarre claro para evitar dudas en la colocación de los dedos",
+        "Muy resistente a caídas durante sesiones intensas"
+      ],
+      "cons": [
+        "No compres otro juego si ya tienes unos buenos dardos de tungsteno",
+        "Longitud de 54 mm algo larga para manos muy pequeñas"
+      ],
+      "analysis": "Si ya juegas con un buen barril de tungsteno, no compres nada nuevo hasta superar tu bache. El Red Dragon Javelin solo tiene sentido si estabas jugando con dardos gruesos de latón o cambiando de modelo cada semana y necesitas un único juego recto, honesto y económico con el que comprometerte durante los próximos seis meses.",
+      "queryES": "Red Dragon Javelin dardos tungsteno",
+      "queryUS": "Red Dragon Javelin tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-cambiar-de-dardos",
+      "heading": "La trampa de cambiar de dardos cada vez que bajas tu media",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llevas dos semanas tirando por debajo de tu nivel habitual, es tentador culpar al equipamiento: piensas que tus cañas son demasiado largas, que el barril resbala o que necesitas dos gramos más. Compras unos dardos nuevos, el primer día te concentras el doble por la novedad y metes un par de 140… pero al tercer día vuelves exactamente al mismo problema.",
+        "Cambiar de equipo en pleno bache añade ruido a tu memoria muscular. Si ya has tenido buenas partidas con tus dardos actuales, sabes con certeza que el material funciona. Deja tus barriles, cañas y plumas exactamente como están durante todo el proceso de recuperación."
+      ],
+      "bullets": [
+        "Un barril nuevo solo da un efecto placebo de 48 horas.",
+        "Cambiar de peso altera tu ángulo de suelta sin resolver el vicio de fondo.",
+        "Solo cambia consumibles si una pluma está rota o una caña doblada."
+      ],
+      "callout": {
+        "label": "Compromiso de 30 días",
+        "text": "Guarda cualquier otro juego de dardos en un cajón durante un mes y obliga a tu cerebro a resolver el tiro con tu equipo titular."
+      }
+    },
+    {
+      "id": "dejar-de-contar-puntos-48-horas",
+      "heading": "Días 1 y 2: apaga la app de medias y tira sin marcador",
+      "level": 2,
+      "paragraphs": [
+        "El mayor combustible de una mala racha es la obsesión por la media de tres dardos. Cuando ves en la pantalla del móvil que estás en 42 de media en lugar de tus 60 habituales, empiezas a tensar el hombro, a corregir a la fuerza cada dardo fallado y a acelerar la suelta para quitarte el turno de encima.",
+        "Durante los dos primeros días del reinicio, apaga el marcador por completo. Quédate en el oche con seis dardos (o tres) y dedica 20 minutos únicamente a lanzar al centro de la diana (alrededor del Bull) buscando que los tres dardos salgan con el mismo ritmo y caigan cerca unos de otros, sin importar si suman 25, 1 o 18."
+      ],
+      "bullets": [
+        "No mires estadísticas de 3DA ni porcentajes de cierre durante 48 horas.",
+        "Concéntrate solo en cómo se siente la salida del dardo en tus dedos.",
+        "Si un dardo se va al 1, no corrijas el siguiente; repite el mismo gesto limpio."
+      ],
+      "callout": {
+        "label": "Por qué funciona",
+        "text": "Al eliminar la presión de los puntos, tu sistema nervioso suelta la rigidez del antebrazo y recupera la fluidez natural."
+      }
+    },
+    {
+      "id": "agrupar-en-centro-y-sectores-amplios",
+      "heading": "Días 3 y 4: ejercicios de agrupación en zonas grandes",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de castigarte fallando el diminuto Triple 20 una y otra vez, baja el listón de exigencia visual pero mantén la exigencia técnica. Escoge un sector amplio —por ejemplo, el 20 grande o el círculo del 25/50— o coloca un anillo de práctica amplio.",
+        "Tu objetivo es encadenar rondas donde los tres dardos queden agrupados en un radio de tres o cuatro centímetros. Da igual si el grupo cae un poco arriba o a la derecha: si los tres dardos van juntos, tu mecánica es repetitiva y solo necesitarás un ajuste mínimo de mira después."
+      ],
+      "bullets": [
+        "Usa la regla del «primer dardo como guía»: tira el 2º y 3º a tocar el 1º.",
+        "Alterna sesiones de 10 minutos al Bull y 10 minutos al sector del 19.",
+        "Descansa 5 minutos si notas cansancio en el hombro o en la vista."
+      ],
+      "callout": {
+        "label": "Clave técnica",
+        "text": "Agrupar tres dardos juntos en el 5 es mejor señal mecánica que meter un 60 con un dardo en el T20, otro en el 12 y otro en el 1."
+      }
+    },
+    {
+      "id": "auditoria-3-fundamentos-basicos",
+      "heading": "Días 5 y 6: revisa tus tres pilares con el móvil",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las malas rachas nacen de un pequeño desvío inconsciente que se ha ido colando semana tras semana: adelantar el peso demasiado, dejar caer el codo antes de tiempo o cortar la extensión final del brazo por miedo a fallar.",
+        "Grábate dos minutos de perfil y dos minutos de frente con el móvil apoyado. Compruébalo con calma: ¿tienes los pies completamente quietos hasta que sale el tercer dardo? ¿Mantiene el codo su altura durante el armado? ¿Estiras por completo el brazo apuntando al objetivo tras soltar? Corregir un solo detalle de esos tres suele devolver la puntería de golpe."
+      ],
+      "bullets": [
+        "Base firme: el talón trasero puede elevarse, pero la cadera no debe balancearse.",
+        "Codo estable: actúa como bisagra fija en el aire.",
+        "Follow-through completo: termina cada tiro con los dedos apuntando a la diana."
+      ],
+      "callout": {
+        "label": "Fallo típico de slump",
+        "text": "En momentos de duda, muchos jugadores frenan el brazo justo al soltar («acortan el tiro»), provocando que casi todos los dardos caigan bajos al 3 o al 19."
+      }
+    },
+    {
+      "id": "vuelta-al-501-y-prevencion",
+      "heading": "Día 7: regreso gradual al juego real sin presión",
+      "level": 2,
+      "paragraphs": [
+        "En el séptimo día vuelve a jugar partidas cortas de 501 o Cricket, pero con un enfoque distinto: no juegues contra un bot difícil que te aplaste en 15 dardos. Juega contra un nivel cómodo o simplemente haz rondas de Around the Clock en sectores simples y dobles fáciles (D20, D16, D10, D8).",
+        "Acepta que los dardos son un deporte de rachas y que incluso los profesionales del Top 10 mundial pasan semanas con medias ocho o diez puntos por debajo de su estándar. Cuando vuelva un mal día, corta la sesión tras 20 minutos en lugar de quedarte dos horas machacando errores."
+      ],
+      "bullets": [
+        "Limita las sesiones malas a 20-25 minutos de calidad.",
+        "Empieza cada día con 5 minutos de agrupación libre antes de abrir la app.",
+        "Celebra los buenos gestos técnicos aunque el dardo entre en el alambre."
+      ],
+      "callout": {
+        "label": "Regla preventiva",
+        "text": "Nunca termines un entrenamiento enfadado: haz tus últimos 3 lanzamientos a un objetivo fácil (como el 20 grande) y vete con buena sensación."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto suele durar una mala racha normal en dardos?",
+      "answer": "Un bache pasajero por cansancio o estrés suele durar entre 3 y 10 días si no entras en pánico. Lo que alarga una mala racha durante meses es empezar a cambiar de dardos, modificar el agarre cada tarde o forzar sesiones maratonianas de tres horas tirando mal."
+    },
+    {
+      "question": "¿Es buena idea dejar de jugar unos días por completo?",
+      "answer": "Sí, descansar 48 o 72 horas sin tocar la diana puede hacer maravillas cuando estás mentalmente saturado. Permite olvidar los últimos fallos y volver al oche con la mente limpia para aplicar el plan de reinicio desde cero."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una mala racha normal y la «dartitis»?",
+      "answer": "Una mala racha implica que lanzas con fluidez pero con menos puntería de la habitual. La dartitis es un bloqueo neuromuscular involuntario que te impide soltar el dardo en el momento deseado o hace que tu brazo se quede congelado en el armado. Si notas ese bloqueo físico, busca ejercicios específicos de suelta sin mirar a la diana."
+    },
+    {
+      "question": "¿Sirve cambiar la forma de las plumas para salir de un bache?",
+      "answer": "Solo si tus plumas actuales están muy deterioradas o si estás usando formas extremas como Slim o Pear con poca estabilidad. Volver temporalmente a una pluma clásica Standard No.2 de 100 micras puede ayudar a estabilizar el vuelo, pero no cambies de barriles ni de peso."
+    }
+  ],
+  "relatedSlugs": [
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "mejores-dianas-electronicas-casa",
+    "mejores-dianas-sisal-profesionales"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 166,
+  "slug": "como-anotar-arbitrar-chalker-partida-501",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo Anotar y Arbitrar (Chalker) una Partida Oficial de 501",
+  "metaDescription": "Protocolo y etiqueta del anotador en clubes y ligas: posición corporal, silencio, cuándo cantar el resto y qué puedes responder si pregunta el jugador.",
+  "primaryKeyword": "como anotar una partida de dardos chalker marcador",
+  "secondaryKeywords": [
+    "como anotar una partida de dardos chalker marcador guia",
+    "como anotar una partida de dardos chalker marcador dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como anotar una partida de dardos chalker marcador con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Dry Wipe Magnetic Scoreboard",
+    "Dartsmate Elite"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento)",
+    "tipOrBoardType": "Punta de Acero (Sisal) y Liga",
+    "materialOrTungsten": "Pizarra, rotulador o marcador digital",
+    "recommendedLevel": "Jugadores de club, liga y torneo",
+    "keyAlert": "Nunca cantes el cierre sugerido salvo que el jugador te pregunte el resto exacto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "10 min de lectura",
+  "wordCount": 1998,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chalker o anotador en una partida oficial de 501 tiene la responsabilidad de sumar cada tirada de tres dardos, restar el total del marcador acumulado y mantener la neutralidad absoluta junto a la diana. Debe permanecer completamente inmóvil mientras el jugador apunta, no distraer con movimientos ni sonidos, y esperar a que el jugador retire sus dardos antes de escribir o borrar. Solo puede informar de la puntuación restante cuando el jugador lo solicita expresamente, sin sugerir jamás combinaciones de cierre.",
+  "comparisonTable": {
+    "caption": "Protocolo de actuación del chalker según la situación de partido",
+    "headers": [
+      "Situación en el oche",
+      "Qué debe hacer el chalker",
+      "Qué está estrictamente prohibido",
+      "Referencia reglamentaria"
+    ],
+    "rows": [
+      [
+        "Jugador lanzando",
+        "Permanecer quieto, de lado y en silencio",
+        "Mover brazos, respirar fuerte o mirar el móvil",
+        "Etiqueta WDF / DRA"
+      ],
+      [
+        "Dardo dudoso en alambre",
+        "Esperar a comprobar dónde entra la punta",
+        "Tocar los dardos antes de cantar la tirada",
+        "Regla de punta en sisal"
+      ],
+      [
+        "Jugador pregunta qué queda",
+        "Responder solo el número exacto restante",
+        "Decir la ruta (ej. T20-T20-D20)",
+        "Prohibido coaching"
+      ],
+      [
+        "Bust (pasarse de cero)",
+        "Cantar 'No score' y mantener el resto previo",
+        "Restar puntos parciales de dardos válidos",
+        "Regla oficial 501"
+      ],
+      [
+        "Cierre en doble o bull",
+        "Verificar que la punta tocó el doble y cantar 'Game shot'",
+        "Validar si el dardo cayó antes de retirarlo",
+        "Validación de cierre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Dry Wipe Magnetic Scoreboard",
+      "badge": "Pizarra Oficial de Club",
+      "bestFor": "Ligas locales, bares y zonas de entrenamiento con anotación manual tradicional",
+      "weightGrams": "1.2 kg",
+      "tipOrBoardType": "Pizarra borrable en seco",
+      "materialOrTech": "Superficie magnética de alta visibilidad con columnas 501",
+      "priceRange": "20€ - 35€",
+      "keySpecs": [
+        "Columnas dobles preimpresas para jugador local y visitante",
+        "Superficie borrable en seco sin manchas residuales",
+        "Incluye rotulador y borrador magnético",
+        "Formato vertical optimizado para colgar junto a la diana"
+      ],
+      "pros": [
+        "Lectura clara a más de 3 metros desde el oche",
+        "No depende de enchufes ni baterías en locales concurridos",
+        "Permite practicar el cálculo mental rápido del chalker"
+      ],
+      "cons": [
+        "Requiere recambio periódico de rotuladores de pizarra",
+        "El cálculo de medias y estadísticas debe hacerse aparte"
+      ],
+      "analysis": "La Winmau Dry Wipe Magnetic Scoreboard sigue siendo la referencia clásica para entender la función del chalker en clubes de punta de acero. Su diseño vertical en dos columnas separa limpiamente el turno de cada jugador y facilita anotar tanto la tirada conseguida como el resto actualizado tras la resta. Al no depender de pantallas ni cables, soporta sin problemas el ritmo intenso de jornadas de liga con varios partidos consecutivos. Además, su superficie blanca de alto contraste permite que el jugador en el oche compruebe su puntuación de un vistazo rápido sin perder la concentración ni forzar la vista bajo iluminación focal.",
+      "queryES": "Winmau Dry Wipe Magnetic Scoreboard pizarra dardos",
+      "queryUS": "Winmau Dry Wipe Magnetic Scoreboard darts"
+    },
+    {
+      "name": "Dartsmate Elite",
+      "badge": "Marcador Electrónico Pro",
+      "bestFor": "Chalkers y clubes que buscan rapidez sin errores de resta en torneos largos",
+      "weightGrams": "850 g",
+      "tipOrBoardType": "Marcador digital de pared",
+      "materialOrTech": "Teclado numérico dedicado con cálculo automático de piernas y sets",
+      "priceRange": "75€ - 110€",
+      "keySpecs": [
+        "Teclado físico táctil con botones específicos para 180, 140 y 100",
+        "Cálculo automático de media por dardo (3DA) y historial de tiradas",
+        "Pantalla LED de dígitos grandes visibles con poca luz",
+        "Modos programables para 501, 301, 701 y control de sets"
+      ],
+      "pros": [
+        "Elimina errores humanos de resta bajo presión en finales apretados",
+        "Acelera el ritmo del partido al mostrar el resto al instante",
+        "Guarda estadísticas reales de medias al terminar el leg"
+      ],
+      "cons": [
+        "Precio superior frente a una pizarra convencional",
+        "Necesita toma de corriente cercana a la zona de diana"
+      ],
+      "analysis": "El Dartsmate Elite es el estándar de facto en muchos pubs británicos y clubes federados europeos cuando se busca agilizar el trabajo del anotador sin recurrir a cámaras automáticas. En lugar de sumar y restar mentalmente bajo la presión de un leg decisivo, el chalker introduce cada dardo o el total de la visita en su teclado numérico y el panel actualiza el resto al instante. Su gran ventaja frente a una tablet es la robustez de los botones físicos y unos dígitos LED de alto contraste que no generan reflejos molestos. Es una herramienta muy fiable para ligas con tiempos ajustados.",
+      "queryES": "Dartsmate Elite marcador electronico dardos",
+      "queryUS": "Dartsmate Elite electronic dart scorer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicion-corporal-etiqueta-chalker",
+      "heading": "Posición corporal y etiqueta junto a la diana",
+      "level": 2,
+      "paragraphs": [
+        "La primera regla de un buen chalker es pasar completamente desapercibido mientras el jugador está en el oche. Debes colocarte a un lado de la diana, nunca dentro del cono visual directo del lanzador, manteniendo los hombros paralelos a la pared y las manos quietas detrás de la espalda o sujetando el rotulador sin gesticular. Si te mueves para anticipar dónde caerá el tercer dardo, romperás el ritmo visual del jugador.",
+        "Incluso un suspiro, un paso lateral o mirar la pantalla del móvil puede invalidar la concentración de alguien que está cerrando un doble decisivo. En competiciones oficiales de la WDF o ligas nacionales, el anotador debe esperar a que los tres dardos estén clavados y el jugador dé un paso hacia la diana para recuperarlos antes de acercarse a comprobar un impacto dudoso."
+      ],
+      "bullets": [
+        "Mantén al menos un metro de separación lateral respecto al borde exterior del surround.",
+        "Evita llevar ropa con colores muy llamativos o reflectantes bajo el foco LED.",
+        "No hables ni comentes tiradas con el público mientras dure el leg.",
+        "Guarda silencio absoluto desde que el jugador pisa el oche hasta que suelta el tercer dardo."
+      ],
+      "callout": {
+        "label": "Regla de oro del oche",
+        "text": "Si el jugador te mira antes de lanzar el último dardo, mantén la vista fija en el suelo o en la pizarra sin hacer gestos afirmativos ni negativos."
+      }
+    },
+    {
+      "id": "como-anotar-en-pizarra-501",
+      "heading": "Cómo estructurar la pizarra y restar sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "El formato estándar de anotación en pizarra divide el tablero en dos columnas principales encabezadas por los nombres de ambos jugadores y el número 501 en la parte superior. A la izquierda de cada columna se suele anotar la puntuación obtenida en la visita (por ejemplo, 60, 100 o 140) y justo a su derecha, o debajo tras una línea, el nuevo resto actualizado.",
+        "Para no perder velocidad mental, conviene entrenar la resta por bloques de decenas y centenas en lugar de restar dígito a dígito. Por ejemplo, si un jugador tiene 341 y anota 85, resta primero 100 para llegar a 241 y suma 15 para obtener 256. Este método reduce drásticamente los errores en visitas rápidas como 57, 81 o 95."
+      ],
+      "bullets": [
+        "Tacha con una línea limpia el resto anterior antes de escribir el nuevo saldo.",
+        "Si un jugador anota un 180, márcalo claramente y espera a que retire los dardos antes de escribir.",
+        "En caso de 'bust' (pasarse de cero o quedarse en 1 en Double Out), anota '0' o 'NS' (No Score) y deja intacto el resto anterior.",
+        "Al terminar el leg, anota el número de dardos empleados si la liga registra el mejor leg o la media."
+      ],
+      "callout": {
+        "label": "Truco de cálculo rápido",
+        "text": "Cuando el jugador suma 41, 45 o 26, piensa en 'restar 40 y ajustar 1 o 5', o 'restar 30 y sumar 4'. Mantendrás el ritmo del partido sin pausas incómodas."
+      }
+    },
+    {
+      "id": "que-puedes-decir-cuando-pregunta-el-jugador",
+      "heading": "Qué puedes responder si el jugador pregunta el resto",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más frecuentes en ligas amateur ocurre cuando un jugador en zona de cierre se gira y pregunta cuánto le queda. Como chalker, estás obligado a responder únicamente la cifra numérica exacta que figura en el marcador, por ejemplo 'Te quedan 82' o '82 restantes'. Bajo ningún concepto puedes añadir '82, ve al bull' ni indicar qué triple o doble debe buscar.",
+        "Si el jugador te pregunta qué ha sumado su primer o segundo dardo dentro de la misma visita (por ejemplo, si el dardo tapó la visión del segmento), puedes confirmarle el valor de ese dardo concreto ('Ese es triple 20' o 'Es sencillo 19') siempre que te lo pida expresamente y sin calcularle la ruta de cierre."
+      ],
+      "bullets": [
+        "Permitido: decir el resto exacto ('Te quedan 68') cuando el jugador lo solicita.",
+        "Permitido: confirmar si un dardo previo entró en triple, doble o sencillo si el jugador pregunta.",
+        "Prohibido: cantar 'Necesitas doble 16' o 'Tira al 19' sin o con pregunta previa.",
+        "Prohibido: avisar de un fallo de cálculo del rival o hacer señales con la mano."
+      ],
+      "callout": {
+        "label": "Sin coaching",
+        "text": "Sugerir una combinación de checkout equivale a coaching ilegal y puede suponer la repetición del leg o una sanción en torneos federados."
+      }
+    },
+    {
+      "id": "dardos-dudosos-alambre-y-rebotes",
+      "heading": "Cómo arbitrar dardos pegados al alambre y rebotes",
+      "level": 2,
+      "paragraphs": [
+        "La regla fundamental de validez en dardos de punta de acero establece que un dardo solo puntúa si la punta metálica permanece en contacto con la superficie de sisal en el momento en que el jugador retira los dardos o el árbitro valida la tirada. Si un dardo cae al suelo antes de que el jugador llegue a la diana, vale cero puntos aunque hubiera tocado el triple 20.",
+        "Cuando un dardo queda inclinado junto al alambre divisor, nunca lo toques ni lo muevas para ver mejor. Acércate lateralmente a la altura del segmento y observa exactamente por qué lado del alambre penetra la punta en el sisal, ya que el cuerpo o la pluma pueden quedar inclinados hacia el sector vecino por el ángulo de entrada."
+      ],
+      "bullets": [
+        "Cuenta exclusivamente el sector donde la punta metálica perfora el sisal.",
+        "Si un dardo queda colgando de otro sin tocar la diana, su puntuación es cero.",
+        "En un rebote (bounce out), no se repite el lanzamiento salvo rotura evidente de la diana.",
+        "Si el tercer dardo cierra el leg en doble y cae al suelo antes de ser retirado, el cierre no es válido."
+      ],
+      "callout": {
+        "label": "La vista manda",
+        "text": "Agáchate o inclina la cabeza al nivel del segmento antes de cantar: desde abajo o desde un lado el ángulo del barril engaña con frecuencia."
+      }
+    },
+    {
+      "id": "errores-en-el-marcador-como-corregirlos",
+      "heading": "Cómo corregir un error en la suma o resta del marcador",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los anotadores experimentados cometen errores en sesiones largas. Si detectas un fallo en una resta antes de que el jugador siguiente realice su próximo lanzamiento, puedes corregirlo de inmediato avisando a ambos participantes con claridad. Una vez que el rival ha lanzado su primer dardo del turno siguiente, el marcador previo suele quedar consolidado en la mayoría de reglamentos de liga, salvo acuerdo explícito o error evidente en pantalla digital.",
+        "Por eso es recomendable repasar mentalmente la resta mientras el jugador camina hacia la diana y de vuelta al oche. Si ambos jugadores llevan la cuenta mental de sus cierres y detectan una discrepancia antes de lanzar, se corrige sobre la pizarra manteniendo la deportividad y dejando constancia de la corrección."
+      ],
+      "bullets": [
+        "Verifica siempre el resto cuando baje de 170 puntos, donde cualquier error altera la ruta de cierre.",
+        "No borres toda la columna si te equivocas: tacha la cifra errónea y escribe la correcta al lado.",
+        "En marcadores digitales como Dartsmate, utiliza el botón 'Undo' inmediatamente antes de confirmar el turno.",
+        "Si hay disputa entre jugadores sobre un dardo ya retirado, prevalece el criterio del chalker."
+      ],
+      "callout": {
+        "label": "Atención bajo 170",
+        "text": "A partir de 170 puntos restantes, comprueba dos veces cada resta: un error de 2 puntos puede hacer que el jugador tire a un doble equivocado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede el chalker cantar el doble que le queda al jugador si este se lo pide?",
+      "answer": "No. El chalker solo puede decir la puntuación total restante (por ejemplo, '40' o '32'), pero nunca puede decir 'Doble 20' ni 'Doble 16'. Indicar el segmento exacto al que debe tirar se considera asistencia técnica o coaching y está prohibido en cualquier competición oficial."
+    },
+    {
+      "question": "¿Qué pasa si el jugador saca los dardos antes de que el chalker cante la puntuación?",
+      "answer": "Si el jugador retira los dardos de la diana antes de que el anotador haya podido verificar y cantar el puntaje, el jugador pierde el derecho a reclamar cualquier dardo dudoso. En torneos estrictos, el árbitro puede incluso anular la tirada si no fue posible comprobarla visualmente."
+    },
+    {
+      "question": "¿Quién tiene que hacer de chalker en una liga de bares o torneo amateur?",
+      "answer": "Por norma general en ligas locales y cuadros eliminatorios, el jugador que pierde el partido anterior en esa diana debe quedarse a anotar el siguiente encuentro, o bien los equipos alternan un anotador en cada pierna o partido."
+    },
+    {
+      "question": "¿Qué significa exactamente 'No Score' o 'Bust' en 501?",
+      "answer": "Significa que el jugador ha superado los puntos que le quedaban para llegar a cero, se ha quedado en 1 punto restante en modalidad Double Out, o ha llegado a cero sin usar un doble o el bull central. Toda la visita queda anulada y vuelve al marcador anterior."
+    }
+  ],
+  "relatedSlugs": [
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-luces-led-diana-sin-sombras",
+    "mejores-plumas-integradas-dardos"
+  ]
+}

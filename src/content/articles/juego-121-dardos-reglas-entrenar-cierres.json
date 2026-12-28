@@ -1,0 +1,233 @@
+{
+  "id": 62,
+  "slug": "juego-121-dardos-reglas-entrenar-cierres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "El Juego del 121 en Dardos: Reglas para Dominar Checkouts",
+  "metaDescription": "Cómo entrenar cierres altos en 9 dardos subiendo de 121 a 170: la rutina favorita de jugadores de liga para perder el miedo al doble.",
+  "primaryKeyword": "juego 121 dardos reglas entrenamientos cierres",
+  "secondaryKeywords": [
+    "juego 121 dardos reglas entrenamientos cierres guia",
+    "juego 121 dardos reglas entrenamientos cierres dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver juego 121 dardos reglas entrenamientos cierres con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Checkout Scoreboard",
+    "Winmau Outshot Dart Mat"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Cualquier peso (21g - 24g)",
+    "tipOrBoardType": "Punta de acero o electrónica",
+    "materialOrTungsten": "Apto para toda diana reglamentaria",
+    "recommendedLevel": "Principiante avanzado a competición",
+    "keyAlert": "No hagas trampas perdonándote un dardo extra; la presión del noveno dardo es justo lo que entrena tu cabeza para los partidos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1658,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El juego del 121 consiste en intentar cerrar exactamente 121 puntos usando un máximo de nueve dardos (tres visitas a la línea de tiro), finalizando obligatoriamente en un doble o en el Bullseye. Si consigues el cierre, en la siguiente ronda subes un punto para atacar el 122; si fallas, retrocedes un punto o vuelves al inicio según la variante elegida. Es el ejercicio más efectivo para memorizar rutas de checkout reales bajo presión.",
+  "comparisonTable": {
+    "caption": "Variantes oficiales de progresión en el entrenamiento del 121",
+    "headers": [
+      "Nivel de dificultad",
+      "Dardos por objetivo",
+      "Penalización por fallo",
+      "Objetivo de sesión",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Iniciación (Seguro)",
+        "9 dardos (3 visitas)",
+        "Bajas 1 punto (mínimo 121)",
+        "Llegar a 126 en 20 min",
+        "Jugadores de promedio 40-55"
+      ],
+      [
+        "Liga estándar",
+        "9 dardos (3 visitas)",
+        "Vuelves a tu último punto de control (121, 130, 140)",
+        "Alcanzar 135+",
+        "Jugadores de liga local (55-70)"
+      ],
+      [
+        "Modo PDC (Castigo)",
+        "9 dardos (3 visitas)",
+        "Reinicias desde 121 tras cada fallo",
+        "Superar el 130 sin fallar",
+        "Competidores (+70 de media)"
+      ],
+      [
+        "Sprint de 6 dardos",
+        "6 dardos (2 visitas)",
+        "Bajas 1 punto (mínimo 121)",
+        "Subir 5 puntos seguidos",
+        "Entrenamiento rápido de doble"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Checkout Scoreboard",
+      "badge": "Apoyo visual",
+      "bestFor": "Seguir tus rondas de 121 y memorizar rutas sin sacar el móvil.",
+      "weightGrams": "N/A (Pizarra de pared)",
+      "tipOrBoardType": "Pizarra borrable de alta visibilidad",
+      "materialOrTech": "Superficie acrílica resistente con rotulador incluido",
+      "priceRange": "18 € - 25 € / $20 - $28",
+      "keySpecs": [
+        "Tabla de cierres integrada para consulta rápida",
+        "Superficie de borrado en seco de fácil limpieza",
+        "Formato compacto para colgar junto al surround",
+        "Incluye rotulador magnético con borrador"
+      ],
+      "pros": [
+        "Evita distracciones con el teléfono mientras entrenas",
+        "Permite anotar tu récord diario en el juego del 121",
+        "Ayuda a interiorizar combinaciones de dos y tres dardos"
+      ],
+      "cons": [
+        "Requiere espacio libre en la pared junto a la diana",
+        "Los rotuladores de serie se gastan rápido con uso diario"
+      ],
+      "analysis": "Cuando practicas el juego del 121 en solitario, consultar una aplicación en el móvil cada dos minutos rompe el ritmo muscular y la concentración. Tener una pizarra de checkout justo al lado de la diana resuelve ese problema al instante: anotas el número actual, miras de reojo la ruta recomendada si dudas en un desvío y mantienes los ojos enfocados en el sisal. Es una herramienta sencilla y barata que ordena cualquier sesión de entrenamiento en casa.",
+      "queryES": "pizarra dardos marcador borrable checkout",
+      "queryUS": "darts dry erase scoreboard checkout chart"
+    },
+    {
+      "name": "Winmau Outshot Dart Mat",
+      "badge": "Oche + Guía",
+      "bestFor": "Proteger el suelo y tener la tabla de cierres bajo tus pies.",
+      "weightGrams": "2.2 kg aprox.",
+      "tipOrBoardType": "Alfombra oficial con línea de tiro (oche)",
+      "materialOrTech": "Polipropileno antideslizante con impresión de cierres",
+      "priceRange": "40 € - 55 € / $45 - $60",
+      "keySpecs": [
+        "Medidas reglamentarias de distancia para punta de acero",
+        "Tabla completa de checkouts impresa en el tapete",
+        "Base de goma antideslizante para evitar tropiezos",
+        "Protege el parqué o suelo de rebotes puntuales"
+      ],
+      "pros": [
+        "Dos funciones en una: oche exacto y recordatorio de rutas",
+        "Se enrolla en segundos si no tienes sala fija",
+        "Muy útil para evitar dudas entre 121 y 170"
+      ],
+      "cons": [
+        "Las esquinas tardan un par de días en quedar totalmente planas",
+        "No absorbe impactos pesados de barriles muy gruesos si caen de punta"
+      ],
+      "analysis": "La alfombra Winmau Outshot Dart Mat combina la línea reglamentaria de lanzamiento con una guía visual de cierres estampada directamente en la zona de espera. Durante el juego del 121 resulta muy práctica: tras recoger los dardos y caminar hacia atrás, basta un vistazo rápido al suelo para confirmar qué triple necesitas si fallaste el primer tiro y te quedaste en un número incómodo como 103 o 97.",
+      "queryES": "Winmau Outshot alfombra dardos cierres",
+      "queryUS": "Winmau Outshot dart mat checkout"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-basicas-del-121",
+      "level": 2,
+      "heading": "Reglas exactas paso a paso para jugar al 121",
+      "paragraphs": [
+        "La mecánica del juego del 121 es directa y no necesita compañeros ni aplicaciones complejas. Te colocas en la línea de tiro con el marcador inicial fijado en 121 puntos y dispones de un límite estricto de nueve dardos (tres turnos de tres dardos) para dejar el marcador exactamente en cero cerrando con un doble o con el centro rojo (Bullseye).",
+        "Si consigues completar el cierre dentro de esos nueve dardos —ya sea con el cuarto dardo o en el último suspiro con el noveno—, anotas un acierto y tu siguiente objetivo sube a 122 puntos. Si agotas las tres visitas sin cerrar, bajas un punto o regresas a tu último hito de seguridad, dependiendo de las reglas que pactes antes de empezar."
+      ],
+      "bullets": [
+        "Siempre empiezas la ronda en 121 (o en el objetivo alcanzado en la tanda anterior).",
+        "Tienes 9 dardos máximo para bajar a cero cumpliendo la regla del doble final.",
+        "Si te pasas (bust) en una visita, pierdes los dardos restantes de ese turno igual que en un partido real de 501.",
+        "La sesión termina al completar un tiempo fijado (por ejemplo, 20 minutos) o al llegar a un techo como 130 o 140."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si fallas el primer dardo en 121 y clavas un 20 simple en lugar de T20, te quedan 101. No lances por instinto: recalcula al instante hacia T17 (51) para dejar Bull (50), o T20 para dejar D20/D10 según tu resto."
+      }
+    },
+    {
+      "id": "por-que-empezar-en-121",
+      "level": 2,
+      "heading": "Por qué 121 y no otro número para entrenar",
+      "paragraphs": [
+        "El número 121 marca la frontera psicológica y matemática donde casi cualquier jugador amateur empieza a dudar. Se puede cerrar en tres dardos por dos caminos clásicos: T20 + T11 + D14, o bien la ruta profesional más segura de T17 + T18 + D8 (que si empiezas con 17 simple te deja 104, todavía vivo en dos dardos si metes T18 y Bull).",
+        "Al encadenar 121, 122, 123 y 124, obligas a tu cerebro a resolver situaciones reales de partido una tras otra. No entrenas el triple aislado ni el doble aislado en vacío: entrenas la transición completa entre anotar fuerte, cuadrar el resto con inteligencia y rematar bajo la presión de saber que solo te quedan dos o tres dardos en la mano."
+      ]
+    },
+    {
+      "id": "rutas-clave-121-a-130",
+      "level": 2,
+      "heading": "Rutas recomendadas de 121 a 130 para maximizar tus aciertos",
+      "paragraphs": [
+        "En el juego del 121 dispones de nueve dardos, lo que cambia ligeramente la estrategia frente a un cierre urgente de último turno en liga. En tu primera visita puedes permitirte atacar el Triple 20 para bajar rápido hacia zonas cómodas de dos dardos, aunque aprender las rutas de 3 dardos desde el inicio acelera muchísimo tu progreso.",
+        "Memorizar el primer dardo correcto entre 121 y 130 marca la diferencia entre quedarte en un número impar molesto o dejarte un doble par favorito como D16, D20 o D8."
+      ],
+      "bullets": [
+        "121: T20 - T11 - D14 (o T17 - 18 - Bull si buscas seguridad desde el primer tiro).",
+        "122: T18 - T20 - D4 (si metes 18 simple te quedan 104, manejable).",
+        "123: T19 - T16 - D9 (con 19 simple bajas a 104).",
+        "124: T20 - T16 - D8 (con 20 simple quedas en 104).",
+        "125: 25 (Bull verde) - T20 - D20 (si metes Bull rojo de 50, te quedan 75)."
+      ]
+    },
+    {
+      "id": "adaptar-reglas-a-tu-nivel",
+      "level": 2,
+      "heading": "Cómo adaptar el sistema de puntos de control a tu nivel",
+      "paragraphs": [
+        "Un error muy común al descubrir el juego del 121 es intentar copiar la versión extrema que usan los profesionales en YouTube, donde un solo fallo te devuelve desde 135 hasta 121. Si tu media actual ronda los 45 o 50 puntos por visita, esa regla te generará frustración en diez minutos porque casi nunca subirás de 123.",
+        "La solución práctica es establecer puntos de control o checkpoints cada cinco o diez puntos. Por ejemplo, si alcanzas 125, ya no bajas de 125 aunque falles la siguiente ronda; o bien aplicas la regla de retroceder solo un punto por cada intento fallido. Así mantienes la tensión competitiva sin convertir el entrenamiento en un castigo interminable."
+      ],
+      "callout": {
+        "label": "Modo multijugador",
+        "text": "El 121 también funciona genial con un amigo: ambos empiezan en 121 y alternan sus visitas de 3 dardos hasta completar 9 dardos propios. Gana quien llegue más arriba tras 15 minutos."
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-como-corregirlos",
+      "level": 2,
+      "heading": "Tres errores típicos que frenan tu mejora en este ejercicio",
+      "paragraphs": [
+        "El primer error es tirar sin contar antes de sacar el primer dardo. Cuando ves 124 en la pizarra tras seis dardos jugados, debes saber exactamente qué pasa si aciertas el triple y qué pasa si metes el número simple. Improvisar con el brazo ya levantado rompe la fluidez del lanzamiento.",
+        "El segundo fallo consiste en descuidar la postura cuando ya solo te queda un dardo en la mano para el doble. Tómate medio segundo extra para fijar el codo y respirar antes del noveno dardo; en partidos reales de liga, ese instante de calma vale más que diez triples seguidos."
+      ],
+      "bullets": [
+        "No aceleres el tercer dardo cuando ves cerca el cierre; mantén exactamente la misma cadencia que en el primero.",
+        "Anota tu récord máximo de la semana en una libreta o pizarra para medir tu evolución mensual.",
+        "Combina el 121 con 10 minutos de Bob's 27 si notas que el problema no es calcular la ruta, sino clavar el doble final."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos dardos se permiten en el juego del 121?",
+      "answer": "La versión clásica y más extendida otorga exactamente nueve dardos (tres turnos completos de tres dardos) para cerrar cada número objetivo. Los jugadores muy avanzados a veces reducen el límite a seis dardos para simular escenarios de máxima exigencia en competición."
+    },
+    {
+      "question": "¿Qué pasa si me paso de puntos (bust) en el juego del 121?",
+      "answer": "Se aplica la misma norma que en el 501 oficial: si superas los puntos restantes, dejas el marcador en 1 o bajas a cero sin usar un doble o el Bullseye, la visita queda anulada. Vuelves a la puntuación que tenías al inicio de ese turno y pierdes los dardos que te sobraban en la mano."
+    },
+    {
+      "question": "¿Puedo jugar al 121 en diana electrónica de punta blanda?",
+      "answer": "Sí, es igual de útil en diana electrónica. La única diferencia es que en muchas ligas de punta blanda se juega con cierre abierto (sin doble obligatorio) o con el Bull entero valiendo 50 puntos; si entrenas para mejorar tu puntería general, mantén igualmente el requisito del doble final en tu entrenamiento."
+    },
+    {
+      "question": "¿Es mejor empezar por el juego del 121 o por Bob's 27?",
+      "answer": "Si fallas la mayoría de los dobles porque aún no dominas los bordes de la diana, empieza por Bob's 27 o por rondas alrededor del reloj en dobles. El juego del 121 rinde mucho más cuando ya tienes una base aceptable en los sectores simples y necesitas aprender a enlazar triples con cierres reales."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "mejores-plumas-integradas-dardos",
+    "mejores-protectores-pared-surround-diana"
+  ]
+}

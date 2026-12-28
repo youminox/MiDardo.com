@@ -1,0 +1,250 @@
+{
+  "id": 59,
+  "slug": "tabla-cierres-checkouts-dardos-170-al-41",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Tabla Completa de Cierres (Checkouts) de Dardos del 170 al 41",
+  "metaDescription": "Guía maestra de rutas óptimas de cierre en 501 Double Out con la lógica matemática detrás de cada combinación para no memorizar a ciegas.",
+  "primaryKeyword": "tabla de cierres checkouts dardos 170",
+  "secondaryKeywords": [
+    "tabla de cierres checkouts dardos 170 guia",
+    "tabla de cierres checkouts dardos 170 dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver tabla de cierres checkouts dardos 170 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Outshot Dart Mat",
+    "Target Checkout Scoreboard"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Estrategia 501 Double Out)",
+    "tipOrBoardType": "Cualquier diana en 501",
+    "materialOrTungsten": "Rutas óptimas 170–41",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Prioriza rutas donde fallar el triple al sencillo siga dejando un doble válido"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1644,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tabla de cierres (checkouts) muestra la combinación óptima de 2 o 3 dardos para bajar desde cualquier puntuación entre 170 y 41 hasta cero terminando en doble (Double Out). La regla clave no es memorizar 120 números de golpe, sino elegir el primer triple de modo que, si fallas y entras en el sencillo, sigas teniendo opción de cerrar o de dejar tu doble favorito (D16 o D20).",
+  "comparisonTable": {
+    "caption": "Rutas clave de referencia por tramos de puntuación (170 al 41)",
+    "headers": [
+      "Tramo / Puntos",
+      "Ruta óptima (3 o 2 dardos)",
+      "Lógica si fallas el primer dardo al sencillo"
+    ],
+    "rows": [
+      [
+        "170 (Máximo)",
+        "T20 – T20 – Bull",
+        "20 sencillo deja 150 (solo preparación)"
+      ],
+      [
+        "167 / 164 / 161",
+        "T20–T19–Bull / T20–T18–Bull / T20–T17–Bull",
+        "T19 primero en 167/164 también permite ajustar"
+      ],
+      [
+        "160 / 158 / 156",
+        "T20–T20–D20 / T20–T20–D19 / T20–T20–D18",
+        "Cierres de doble alto tras dos triples"
+      ],
+      [
+        "130 – 121 (Bull finish)",
+        "121: T20–T11–D14 (o T17–20–Bull)",
+        "20 sencillo en 121 deja 101 (T20–9–D16)"
+      ],
+      [
+        "100 / 96 / 92",
+        "T20–D20 / T20–D18 / T20–D16",
+        "20 sencillo deja 80 / 76 / 72 (cierre con T20 o T16)"
+      ],
+      [
+        "81 – 85 (zona T19/T15)",
+        "85: T15–D20 | 82: Bull–D16 | 81: T19–D12",
+        "15 sencillo en 85 deja 70 (T18–D16? No: T10–D20)"
+      ],
+      [
+        "61 – 70 (2 dardos)",
+        "68: T20–D4 | 64: T16–D8 | 61: T15–D8",
+        "Sencillo en 64 (16) deja 48 (16–D16)"
+      ],
+      [
+        "41 – 50 (sencillo + doble)",
+        "50: 18–D16 (o Bull) | 48: 16–D16 | 41: 9–D16",
+        "Con 3 dardos nunca tires a triple entre 41 y 50"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Outshot Dart Mat (Alfombra con Checkouts)",
+      "badge": "Doble Función",
+      "bestFor": "Proteger el suelo de parquet y tener la tabla de cierres impresa justo bajo tus pies",
+      "weightGrams": "2,1 kg",
+      "tipOrBoardType": "Alfombra de juego con medidas oche y tabla de checkouts",
+      "materialOrTech": "Tejido de nailon resistente con base de goma antideslizante",
+      "priceRange": "40 € – 55 €",
+      "keySpecs": [
+        "Impresión de rutas oficiales de cierre en la parte frontal",
+        "Marcas de línea de tiro integradas para 2,37 m y 2,44 m",
+        "Protege el suelo de madera o cerámica frente a rebotes de acero",
+        "Enrollable en segundos para guardar tras entrenar"
+      ],
+      "pros": [
+        "Dos en uno: protege el suelo y enseña los cierres",
+        "Te evita tener que mirar el móvil entre lanzamientos",
+        "Base firme que no se desliza al apoyar el pie delantero"
+      ],
+      "cons": [
+        "En habitaciones oscuras cuesta leer los números pequeños del suelo",
+        "No sustituye a un oche rígido elevado si quieres tope físico"
+      ],
+      "analysis": "La Winmau Outshot Dart Mat es una de las formas más prácticas de aprender la tabla de cierres sin estudiar de memoria. Mientras proteges el suelo de tu salón frente a las puntas de acero, tienes impresas justo delante del oche las combinaciones óptimas desde 170 hasta 41. Al consultarla de un vistazo antes de empezar cada visita de cierre, terminas interiorizando por qué en 64 se tira al 16 o por qué en 85 se va al 15.",
+      "queryES": "Winmau Outshot Dart Mat alfombra",
+      "queryUS": "Winmau Outshot Dart Mat"
+    },
+    {
+      "name": "Target Checkout Scoreboard",
+      "badge": "Consulta Rápida",
+      "bestFor": "Tener la guía de cierres a la altura de los ojos junto al marcador",
+      "weightGrams": "650 g",
+      "tipOrBoardType": "Pizarra de pared borrable",
+      "materialOrTech": "Panel rígido con tabla completa impresa",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Tabla de checkouts impresa en el lateral del marcador",
+        "Espacio para anotar sets y legs de dos jugadores",
+        "Fácil lectura desde la línea de tiro de 2,37 m",
+        "Instalación rápida junto a cualquier diana de sisal"
+      ],
+      "pros": [
+        "A la altura natural de la vista, sin tener que agachar la cabeza",
+        "Acelera las partidas entre amigos principiantes",
+        "Muy útil para repasar rutas de 2 dardos entre 61 y 99"
+      ],
+      "cons": [
+        "Requiere rotulador borrable",
+        "No tiene memoria digital de medias"
+      ],
+      "analysis": "Cuando estás empezando a cerrar partidas de 501, pararte a calcular qué tirar con 93 o 74 puntos rompe por completo tu ritmo de brazo. La Target Checkout Scoreboard coloca la tabla justo al lado de donde apuntas la puntuación, permitiendo mirar de reojo la ruta correcta antes de coger aire y lanzar.",
+      "queryES": "Target Checkout Scoreboard pizarra",
+      "queryUS": "Target Checkout Scoreboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "logica-tramo-41-60",
+      "heading": "Del 41 al 60: la regla de oro de un solo sencillo + doble",
+      "level": 2,
+      "paragraphs": [
+        "Entre 41 y 60 puntos (salvo excepciones con 2 dardos en mano), la lógica es sencillísima: busca un número sencillo que al restarlo te deje 32 (D16) o 40 (D20). Nunca necesitas arriesgar un triple teniendo tres dardos en la mano.",
+        "Por ejemplo, en 52 tiras al 12 (dejas 40) o al 20 (dejas 32). Si fallas ligeramente el 12 y metes 9 o 5, sigues sin pasarte y puedes ajustar con el segundo dardo. En 41, tiras al 9 para dejar D16, o al 1 para dejar D20 (aunque el 9 tiene al lado el 12 y el 14, por lo que si fallas al 12 aún dejas 29, mientras que en el 9→14 dejas 27)."
+      ],
+      "bullets": [
+        "41: 9 → D16 (si fallas al 14 queda 27).",
+        "48: 16 → D16 (segurísimo: el 16 está junto al 8 y al 7).",
+        "52: 20 → D16 (si metes 5, queda 47; 7 → D20).",
+        "56: 16 → D20 (o T16 → D4 si solo te quedan 2 dardos)."
+      ],
+      "callout": {
+        "label": "Truco de seguridad",
+        "text": "En el tramo 41–50, apunta al centro amplio del sector sencillo exterior: es el objetivo más grande de toda la diana y te garantiza dos dardos al doble."
+      }
+    },
+    {
+      "id": "logica-tramo-61-100",
+      "heading": "Del 61 al 100: rutas de dos dardos con plan B en el sencillo",
+      "level": 2,
+      "paragraphs": [
+        "Entre 61 y 100 puntos necesitas un triple (o el Bull) más un doble para cerrar en dos dardos. El secreto para elegir el primer triple correcto no es el cierre directo, sino qué ocurre cuando fallas al sencillo teniendo tres dardos en la mano.",
+        "Fíjate en el 64: si tiras a T16 (48) para dejar D8 (16), y fallas metiendo un 16 sencillo, te quedan 48 puntos. Con los dos dardos restantes puedes tirar 16 sencillo para dejar D16 (32). Lo mismo pasa en 68 (T20→D4; si metes 20 queda 48→16–D16) o en 92 (T20→D16; si metes 20 queda 72→T16–D12 o T20–D6)."
+      ],
+      "bullets": [
+        "61: T15 → D8 (15 sencillo deja 46 → 14–D16).",
+        "65: 25 (Outer Bull) → D20 (25 o 50 siempre dejan cierre limpio en 2 dardos).",
+        "82: Bull → D16 (25 sencillo deja 57 → 17–D20).",
+        "96: T20 → D18 (20 sencillo deja 76 → T20–D8)."
+      ]
+    },
+    {
+      "id": "logica-tramo-101-130",
+      "heading": "Del 101 al 130: por qué cambian las rutas según te queden 3 o 2 dardos",
+      "level": 2,
+      "paragraphs": [
+        "En el tramo de 101 a 130 necesitas al menos un triple para llegar a un doble o al Bull. Aquí la clave es mirar siempre si el primer sencillo te deja por debajo de 100 (cierre de dos dardos) o si te deja en un número muerto.",
+        "Un ejemplo clásico es el 121: si tiras al T20 y metes un 20 sencillo, te quedan 101 (que aún cierra con T20–9–D16 o T17–Bull). Por eso muchos jugadores prefieren empezar 121 en T20 (T20–T11–D14) o en T17 (T17–T18–D8, donde un 17 sencillo deja 104)."
+      ],
+      "bullets": [
+        "101: T20 → 9 → D16 (o T17 → Bull).",
+        "110: T20 → 18 → D16 (20 sencillo deja 90 → T18–D18).",
+        "120 (Shanghai): T20 → 20 → D20 (si metes 20 sencillo, te queda 100).",
+        "126: T19 → T19 → D6 (o T19 → 19 → Bull)."
+      ]
+    },
+    {
+      "id": "logica-tramo-131-170",
+      "heading": "Del 131 al 170: dos triples obligatorios y el Bull de cierre",
+      "level": 2,
+      "paragraphs": [
+        "Por encima de 130 puntos no hay margen para errores: necesitas acertar dos triples (o un triple y dos dobles/Bull en casos muy concretos como 132: Bull–Bull–D16) para tener opción de cerrar.",
+        "En este tramo, excepto en los siete números bogey (169, 168, 166, 165, 163, 162 y 159), la prioridad es sumar dos triples altos que conduzcan a un doble limpio o al Bull de 50."
+      ],
+      "bullets": [
+        "170: T20 – T20 – Bull (The Big Fish).",
+        "167: T20 – T19 – Bull.",
+        "164: T20 – T18 – Bull (o T19 – T19 – Bull).",
+        "141: T20 – T19 – D12 (o T20 – T15 – D18)."
+      ]
+    },
+    {
+      "id": "cuando-desviarse-de-la-tabla",
+      "heading": "Cuándo conviene saltarse la tabla estándar según el rival",
+      "level": 2,
+      "paragraphs": [
+        "La tabla estándar asume que el rival está en zona de cierre y necesitas aprovechar cualquier oportunidad mínima en esa misma visita. Sin embargo, si tienes 135 puntos y tu oponente aún está en 280, no tiene sentido forzar un cierre arriesgado por el Bull.",
+        "En esa situación, tirar tres dardos cómodos al T20 para bajar con seguridad a 75 o 35 es mucho más inteligente que ir saltando de sector en sector. Adapta siempre la tabla al marcador del rival y a tu doble favorito."
+      ],
+      "bullets": [
+        "Si el rival está por debajo de 100: sigue la ruta agresiva de la tabla.",
+        "Si el rival está por encima de 200: prioriza dejar 32 o 40 cómodos para el siguiente turno.",
+        "Si solo te quedan 2 dardos en números como 56 o 54, tendrás que ir a T16 o T14."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor forma de memorizar la tabla de cierres sin agobiarse?",
+      "answer": "No intentes memorizar del 170 al 41 de golpe. Empieza dominando primero el tramo 41–60 (un sencillo para dejar 32 o 40), luego memoriza las rutas clave de dos dardos entre 61 y 100 (como 64, 68, 72, 80, 85, 92, 96) y deja los cierres altos por encima de 120 para el final."
+    },
+    {
+      "question": "¿Por qué en 81 o 85 mucha gente tira al 15 o al 19 en vez del 20?",
+      "answer": "Porque en 85, si tiras al T20 y fallas metiendo un 20 sencillo, te quedan 65 puntos (que requieren un Bull o un triple para cerrar con los dos dardos restantes). Si tiras a T15 (45→D20) y metes 15 sencillo, te quedan 70 (T18–D8 o T10–D20), o si tiras a T19 (57→D14) y metes 19, quedan 66 (T10–D18)."
+    },
+    {
+      "question": "¿Qué significa 'Bust' al intentar un checkout?",
+      "answer": "Hacer 'Bust' significa pasarse de la puntuación exacta necesaria para llegar a cero, dejar 1 punto (imposible de cerrar en doble) o llegar a cero sin que el último dardo sea un doble o el Bull rojo. Cuando ocurre, tu turno termina al instante y recuperas la puntuación que tenías antes de lanzar."
+    },
+    {
+      "question": "¿Sirve la misma tabla de cierres para 301 que para 501?",
+      "answer": "Sí, exactamente la misma. Tanto en 301 Double Out como en 501 Double Out la fase final de cierre desde 170 hasta 2 sigue exactamente las mismas matemáticas y rutas."
+    }
+  ],
+  "relatedSlugs": [
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "mejores-dianas-sisal-profesionales",
+    "mejores-luces-led-diana-sin-sombras"
+  ]
+}

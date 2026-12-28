@@ -1,0 +1,222 @@
+{
+  "id": 146,
+  "slug": "dardo-rebota-cae-robin-hood-puntua-reglas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "¿Puntúa un Dardo que Cae, Rebota o Hace Robin Hood?",
+  "metaDescription": "Qué dicta exactamente el reglamento DRA/WDF sobre dardos que se desprenden antes de recogerlos, puntas clavadas en otra caña o alambre.",
+  "primaryKeyword": "si un dardo se cae o hace robin hood puntua",
+  "secondaryKeywords": [
+    "si un dardo se cae o hace robin hood puntua guia",
+    "si un dardo se cae o hace robin hood puntua dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver si un dardo se cae o hace robin hood puntua con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target K-Flex",
+    "Condor Axe"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Reglamento oficial DRA / WDF / PDC",
+    "tipOrBoardType": "Punta de acero (regla física) vs Electrónica (sensor)",
+    "materialOrTungsten": "Puntuación válida al recoger",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "En punta de acero, un dardo que cae al suelo antes de ser retirado por el jugador vale exactamente 0 puntos, aunque hubiera tocado el triple 20."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1531,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el reglamento oficial de la DRA y la WDF en dardos de punta de acero, un dardo solo puntúa si permanece clavado en la diana (con la punta tocando o apoyada dentro del tablero) hasta el momento en que el jugador lo recoge tras finalizar su turno y el árbitro canta la puntuación. Un dardo que rebota o cae al suelo antes de recogerlo suma 0 puntos, y un Robin Hood (clavado en la caña o pluma de otro dardo sin tocar el sisal) también vale 0 puntos.",
+  "comparisonTable": {
+    "caption": "Qué puntúa y qué no puntúa según el reglamento oficial (Acero vs Electrónica)",
+    "headers": [
+      "Situación en la diana",
+      "Diana de Sisal (DRA / WDF)",
+      "Diana Electrónica (Soft Tip)",
+      "Puntuación final"
+    ],
+    "rows": [
+      [
+        "Rebota en el alambre y cae",
+        "No puntúa",
+        "Puntúa si activa el sensor antes de caer",
+        "0 en acero / Según sensor en electrónica"
+      ],
+      [
+        "Se clava pero cae antes de recogerlo",
+        "No puntúa",
+        "Puntúa si registró el impacto en la matriz",
+        "0 en acero / Válido en soft tip"
+      ],
+      [
+        "Robin Hood (clavado en otro dardo)",
+        "No puntúa (punta no toca la diana)",
+        "No puntúa (no toca el segmento)",
+        "0 puntos en ambos casos"
+      ],
+      [
+        "Cuelga sostenido por otro dardo y la punta toca el sisal",
+        "Sí puntúa según dónde toca la punta",
+        "Solo si presionó el segmento al entrar",
+        "Válido en acero si la punta toca el sector"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target K-Flex",
+      "badge": "Adiós Robin Hood",
+      "bestFor": "Eliminar por completo los Robin Hood y reducir desvíos por choque trasero",
+      "weightGrams": "1,4 g aprox. (caña + pluma)",
+      "materialOrTech": "Polímero moldeado de una sola pieza caña-pluma",
+      "tipOrBoardType": "Rosca estándar 2BA (acero y soft tip)",
+      "priceRange": "10 € – 13 €",
+      "keySpecs": [
+        "Diseño integrado sin ranuras traseras donde pueda clavarse otra punta",
+        "Sistema flexible en el vástago que desvía el dardo entrante sin partirse",
+        "Ángulo fijo perfecto de 90 grados entre aletas",
+        "Disponible en formas No. 2, No. 6 y longitudes Short, Intermediate y Medium"
+      ],
+      "pros": [
+        "Imposible hacer un Robin Hood que rompa la caña y anule puntos",
+        "Mayor vida útil que las cañas de nylon convencionales",
+        "Mantiene la aerodinámica constante en cada tiro"
+      ],
+      "cons": [
+        "Si golpeas muy fuerte otra K-Flex puede provocar algún desvío o rebote",
+        "No permite combinar colores distintos entre caña y pluma"
+      ],
+      "analysis": "La forma más sencilla de evitar perder puntos por un Robin Hood en plena partida de 501 es eliminar el hueco trasero de la caña donde se encaja la punta del siguiente dardo. Las Target K-Flex integran caña y pluma en una única pieza sólida y ligeramente flexible: cuando el segundo dardo golpea la cola del primero, la caña flexa lo justo para dejarlo pasar hacia el segmento en lugar de clavarse y quedar suspendido con 0 puntos.",
+      "queryES": "Target K-Flex plumas integradas dardos",
+      "queryUS": "Target K-Flex integrated flights"
+    },
+    {
+      "name": "Condor Axe",
+      "badge": "Máxima rigidez y duración",
+      "bestFor": "Jugadores que buscan cero Robin Hood con tacto rígido y sonido nítido",
+      "weightGrams": "1,6 g aprox.",
+      "materialOrTech": "Resina especial de alta resistencia en una pieza",
+      "tipOrBoardType": "Rosca universal 2BA",
+      "priceRange": "14 € – 18 €",
+      "keySpecs": [
+        "Construcción rígida de una sola pieza imposible de separar",
+        "Aletas de 0,4 mm que recuperan su forma tras ser presionadas",
+        "Elimina anillas, coronas y ranuras abiertas",
+        "Gran estabilidad en vuelo para barriles medios y pesados"
+      ],
+      "pros": [
+        "Resistencia sobresaliente frente a impactos directos de puntas de acero",
+        "Cero puntos perdidos por Robin Hood",
+        "Conserva los 90 grados exactos durante meses"
+      ],
+      "cons": [
+        "Precio ligeramente superior al de K-Flex",
+        "Al ser más rígida, los roces fuertes pueden desviar algo más el dardo entrante"
+      ],
+      "analysis": "Las Condor Axe fueron pioneras en popularizar las plumas integradas rígidas entre jugadores de competición. Al no existir unión ni pestañas metálicas detrás del dardo, desaparece el riesgo de partir una caña con un Robin Hood. Además, su resina especial soporta miles de agrupaciones cerradas en el T20 sin deformarse.",
+      "queryES": "Condor Axe plumas integradas dardos",
+      "queryUS": "Condor Axe integrated flights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-punta-en-la-diana",
+      "heading": "La regla de oro en punta de acero: la punta manda",
+      "level": 2,
+      "paragraphs": [
+        "En el reglamento internacional de dardos de punta de acero (DRA y WDF), hay un principio que resuelve casi todas las dudas arbitrales: un dardo puntúa únicamente por el lugar donde su punta toca la superficie de la diana, y solo si permanece allí hasta que el jugador lo retira.",
+        "No importa en qué ángulo entre el barril ni si la parte trasera queda apoyada en otro segmento. Si la punta está clavada dentro del alambre del triple 20, aunque el barril apunte hacia el 5 o el 1, el dardo vale 60 puntos. Si la punta toca el suelo antes de que llegues al tablero, vale cero."
+      ],
+      "bullets": [
+        "Si un dardo se cae justo cuando das el primer paso hacia la diana, la puntuación queda anulada.",
+        "En competición oficial, si el dardo cae mientras lo estás tocando para sacarlo tras haber sido cantado, el punto suele mantenerse."
+      ]
+    },
+    {
+      "id": "que-pasa-si-dardo-rebota-o-cae",
+      "heading": "Qué ocurre cuando un dardo rebota en el alambre o se desprende solo",
+      "level": 2,
+      "paragraphs": [
+        "Si lanzas un dardo, golpea la araña metálica, el anillo de números o un barril clavado y sale rebotado hacia el suelo, ese tiro se considera jugado y suma 0 puntos. Bajo ninguna circunstancia puedes volver a lanzarlo, ni siquiera en partidas amistosas si aplicas las reglas oficiales.",
+        "También ocurre en ocasiones que el segundo dardo golpea con fuerza el primer dardo ya clavado y lo hace caer al suelo. Aunque el primer dardo hubiera entrado en el T20, al desprenderse antes de finalizar la mano y recogerlos, pasa a valer 0 puntos."
+      ],
+      "callout": {
+        "label": "Ojo si te pasa mucho",
+        "text": "Si tus dardos se sueltan solos del sisal con frecuencia, afila las puntas con una piedra abrasiva para quitar el pulido brillante o revisa si el alambre de tu diana es demasiado grueso."
+      }
+    },
+    {
+      "id": "regla-del-robin-hood",
+      "heading": "Por qué el Robin Hood vale 0 puntos (aunque parezca espectacular)",
+      "level": 2,
+      "paragraphs": [
+        "Hacer un Robin Hood —clavar la punta de tu segundo o tercer dardo en la parte trasera de la caña o entre las alas de la pluma de un dardo ya clavado— es espectacular a la vista, pero frustrante en el marcador. Como la punta del nuevo dardo queda suspendida en el aire sin tocar la superficie de sisal de la diana, su puntuación oficial es exactamente 0.",
+        "Además de perder los puntos potenciales de ese tiro, un Robin Hood suele abrir o partir las pestañas de las cañas de nylon o aluminio, obligándote a cambiar la caña en mitad de la partida."
+      ],
+      "bullets": [
+        "Solo puntuaría si el segundo dardo se desliza por la caña y su punta llega a tocar físicamente el sisal.",
+        "Usar anillas de bloqueo, protectores de pluma o sistemas integrados como K-Flex o Condor Axe evita este problema."
+      ]
+    },
+    {
+      "id": "diferencia-clave-en-diana-electronica",
+      "heading": "La gran diferencia en dianas electrónicas (soft tip)",
+      "level": 2,
+      "paragraphs": [
+        "En las dianas electrónicas de plástico el criterio cambia por completo debido a cómo funciona la máquina. En soft tip manda el sensor electrónico: si un dardo golpea un segmento con fuerza suficiente para activar el registro de la matriz y acto seguido rebota y cae al suelo, la máquina ya ha sumado los puntos y el reglamento de soft tip los da por válidos.",
+        "Por el contrario, si un dardo queda colgando de forma milagrosa pero no llegó a hundir el segmento para cerrar el circuito, la diana marcará cero y tampoco podrás reclamar el punto manualmente, salvo que el reglamento específico de tu liga local indique lo contrario."
+      ],
+      "bullets": [
+        "En soft tip nunca toques la diana para validar un dardo que no marcó.",
+        "Un Robin Hood en diana electrónica también marca 0 porque no toca ningún segmento."
+      ]
+    },
+    {
+      "id": "dardo-cambiado-o-colgado-en-alambre",
+      "heading": "Casos raros: dardos colgados de la pluma o tocando el alambre",
+      "level": 2,
+      "paragraphs": [
+        "A veces un dardo rebota en el alambre y queda enganchado horizontalmente entre dos dardos clavados, sin que la punta toque el sisal. Igual que en el Robin Hood, al no haber contacto de la punta con la superficie de puntuación, ese dardo vale 0 puntos.",
+        "Si en cambio el dardo se queda colgado inclinado sobre otro dardo y la punta sí está tocando ligeramente el sector del 20 o del doble, el árbitro comprobará visualmente que toca la diana antes de retirarlos y dará por buena la puntuación."
+      ],
+      "bullets": [
+        "Nunca toques ni muevas los dardos antes de que el marcador o tu rival confirmen la puntuación en casos dudosos.",
+        "Si la punta se clava exactamente sobre el borde interior de un alambre fino, cuenta el lado hacia el que entra la punta en el sisal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi tercer dardo tira al suelo el primero que estaba en el triple 20, pierdo esos 60 puntos?",
+      "answer": "Sí, en punta de acero pierdes los 60 puntos del primer dardo. Para puntuar, todos los dardos deben permanecer en la diana hasta que finalizas tu turno de tres lanzamientos y el marcador canta o valida la tirada antes de recogerlos."
+    },
+    {
+      "question": "¿Puedo repetir el lanzamiento si un dardo rebota sin clavarse?",
+      "answer": "No. En cualquier modalidad oficial de 501, Cricket o 301, un dardo que sale de tu mano hacia la diana y rebota cuenta como uno de tus tres dardos del turno, sumando 0 puntos."
+    },
+    {
+      "question": "¿Qué pasa si el dardo se cae justo cuando estoy extendiendo la mano para cogerlo?",
+      "answer": "Según la normativa WDF y PDC, si el árbitro ya ha cantado la puntuación total de tu turno y el dardo cae al ir a retirarlo, la puntuación sigue siendo válida. Si cae antes de que te acerques y antes de que se cante el tanteo, vale 0."
+    },
+    {
+      "question": "¿Sirven los protectores de pluma metálicos para evitar el Robin Hood?",
+      "answer": "Ayudan bastante a proteger el borde trasero donde se juntan las cuatro aletas, desviando muchos impactos. Sin embargo, no cubren la unión entre la caña y la pluma; la única solución total son las plumas integradas de una pieza o sistemas como L-Style con Champagne Ring."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "diferencias-aerodinamica-dardos-soft-tip-vs-steel-tip"
+  ]
+}

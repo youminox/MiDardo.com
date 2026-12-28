@@ -1,0 +1,207 @@
+{
+  "id": 200,
+  "slug": "que-es-nine-darter-partida-perfecta-9-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Qué es un Nine-Darter: Todas las Combinaciones de 9 Dardos",
+  "metaDescription": "La obra maestra del 501: ruta clásica 180-180-141, variantes alternativas con 177 y 167 y los nueve dardos más famosos de la historia.",
+  "primaryKeyword": "que es un nine darter partida perfecta 9 dardos",
+  "secondaryKeywords": [
+    "que es un nine darter partida perfecta 9 dardos guia",
+    "que es un nine darter partida perfecta 9 dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que es un nine darter partida perfecta 9 dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Luke Littler Gen 1",
+    "Winmau MvG Exact"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21 g – 24 g (estándar profesional PDC)",
+    "tipOrBoardType": "501 Double Out (Sisal / Acero)",
+    "materialOrTungsten": "90 % Tungsteno",
+    "recommendedLevel": "Élite profesional (referencia teórica 501)",
+    "keyAlert": "Para lograr un nine-darter en 501 Double Out es obligatorio cerrar exactamente a cero con un doble o con el Bullseye (50)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un nine-darter (o partida perfecta de 9 dardos) es la forma más rápida matemáticamente posible de ganar un leg de 501 Double Out: reducir los 501 puntos a cero exacto lanzando únicamente nueve dardos (tres visitas de tres dardos) y cerrando con un doble o el Bullseye. La ruta más famosa es 180 + 180 + 141 (T20, T19, D12), aunque existen decenas de combinaciones válidas alternando T20, T19 y T18.",
+  "comparisonTable": {
+    "caption": "Rutas más habituales para completar un Nine-Darter en 501 Double Out",
+    "headers": [
+      "Ruta",
+      "Visita 1 (3 dardos)",
+      "Visita 2 (3 dardos)",
+      "Visita 3 (Cierre)",
+      "Por qué la eligen los pros"
+    ],
+    "rows": [
+      [
+        "Clásica (141 final)",
+        "180 (T20-T20-T20)",
+        "180 (T20-T20-T20)",
+        "141 (T20-T19-D12)",
+        "Máxima inercia en el T20 y cierre cómodo en D12"
+      ],
+      [
+        "Alternativa D18",
+        "180 (T20-T20-T20)",
+        "177 (T20-T20-T19)",
+        "144 (T20-T20-D12)",
+        "Permite seguir en T20 tras cambiar una vez en el 6.º dardo"
+      ],
+      [
+        "Variante 167 (Bull)",
+        "180 (T20-T20-T20)",
+        "154 (T20-T18-T18) / 177...",
+        "167 (T20-T19-Bull)",
+        "Usada cuando se falla un triple o se busca el Bull final"
+      ],
+      [
+        "Ruta de Phil Taylor (D18)",
+        "177 (T20-T20-T19)",
+        "180 (T20-T20-T20)",
+        "144 (T20-T20-D12)",
+        "Evita chocar dardos en el T20 si los dos primeros tapan"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Luke Littler Gen 1",
+      "badge": "Dardo de récord",
+      "bestFor": "Jugadores que buscan un barril recto largo de 90 % tungsteno con grip constante",
+      "weightGrams": "22 g, 23 g, 24 g",
+      "materialOrTech": "90 % tungsteno con recubrimiento PVD negro y puntas Swiss Point",
+      "tipOrBoardType": "Punta de acero (Swiss Point)",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Barril recto largo (~52 mm) ideal para agarre multi-dedo",
+        "Sistema Dual Pixel Grip en todo el cuerpo",
+        "Puntas intercambiables Swiss Point de 26 mm",
+        "Incluye sistema integrado K-Flex de serie en packs recientes o cañas Pro Grip"
+      ],
+      "pros": [
+        "Equilibrio impecable para agrupar tres dardos dentro del Triple 20",
+        "Cambio rápido de puntas en menos de un minuto",
+        "Excelente agarre en toda la longitud del barril"
+      ],
+      "cons": [
+        "Precio elevado de gama Signature",
+        "Su longitud de 52 mm puede resultar larga para manos pequeñas"
+      ],
+      "analysis": "Luke Littler se convirtió en uno de los nombres propios de la historia reciente al firmar varios nine-darters televisados con apenas 17 años usando este mismo perfil. Su barril Gen 1 al 90 % de tungsteno destaca por una longitud generosa de 52 mm y un grip Pixel uniforme que permite apoyar varios dedos sin perder estabilidad. Para quien entrena 501 buscando máximas anotaciones de 180, su delgadez facilita colar el tercer dardo cuando el segmento ya está apretado.",
+      "queryES": "Target Luke Littler Gen 1 dardos",
+      "queryUS": "Target Luke Littler Gen 1 darts"
+    },
+    {
+      "name": "Winmau MvG Exact",
+      "badge": "Estilo agresivo",
+      "bestFor": "Lanzadores rápidos que prefieren un barril cilíndrico clásico de tacto suave",
+      "weightGrams": "21,5 g, 23 g, 24 g",
+      "materialOrTech": "90 % tungsteno con fresado anillado clásico y acabado mate",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Peso intermedio característico de 21,5 g usado por Michael van Gerwen",
+        "Anillos uniformes de agarre medio-suave",
+        "Tolerancia de peso de competición",
+        "Incluye cañas Vecta y plumas Prism Alpha"
+      ],
+      "pros": [
+        "Suelta ultrarrápida sin enganches en los dedos",
+        "Perfil recto atemporal fácil de adaptar a cualquier agarre",
+        "Gran durabilidad del acabado mate"
+      ],
+      "cons": [
+        "El agarre suave puede resbalar si tienes manos muy secas",
+        "No lleva sistema de puntas intercambiables rápidas"
+      ],
+      "analysis": "Michael van Gerwen es otro de los grandes especialistas históricos en legs perfectos, incluyendo su recordado intento de dos nine-darters consecutivos en el mismo partido. Los Winmau MvG Exact replican exactamente sus especificaciones: un cilindro recto sin florituras, con anillos de agarre moderado que salen limpios de la mano a alta velocidad. Si buscas un dardo sobrio para competir en 501 con ritmo ágil, sigue siendo una referencia.",
+      "queryES": "Winmau MvG Exact dardos",
+      "queryUS": "Winmau MvG Exact darts"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el 9 es el mínimo matemático en 501 Double Out",
+      "paragraphs": [
+        "La máxima puntuación posible con un solo dardo es 60 (Triple 20), lo que da un tope de 180 puntos por cada visita de tres dardos. Con seis dardos solo puedes sumar como máximo 360 puntos, quedando todavía 141 por restar; con siete dardos, el mínimo restante sería 81, pero necesitas al menos otro dardo para cerrar en doble.",
+        "Con ocho dardos tampoco es posible porque, aunque sumes 420 puntos en siete tiros (siete Triple 20), te quedarían 81 puntos, una cifra impar que no existe como doble en la diana (el doble más alto es D20 = 40 y el Bull vale 50). Por tanto, 9 dardos es el límite absoluto del juego."
+      ],
+      "bullets": [
+        "6 dardos máximo: 360 puntos (restan 141).",
+        "7 dardos máximo: 420 puntos (restan 81, imposible de cerrar en 1 dardo).",
+        "8 dardos: matemáticamente imposible en formato Double Out estándar."
+      ]
+    },
+    {
+      "heading": "La ruta clásica 180 + 180 + 141 y sus variantes matemáticas",
+      "paragraphs": [
+        "Cuando ves a un profesional encadenar seis Triple 20 consecutivos, el pabellón entero contiene la respiración esperando el 141 final: Triple 20 (60), Triple 19 (57) y Doble 12 (24). Es la secuencia más popular porque mantiene el ritmo visual en el T20 hasta el séptimo dardo y termina en D12, un doble muy cómodo en la parte superior izquierda.",
+        "Sin embargo, existen exactamente 3.944 combinaciones ordenadas distintas para cerrar 501 en nueve dardos (o 71 si no contamos el orden dentro de los primeros tiros). Algunas alternativas muy vistas en televisión son 180 + 177 + 144 (T20-T20-D12) o rutas espectaculares con cierre en el centro de la diana (Bullseye = 50), como 180 + 154 + 167 (T20-T19-Bull)."
+      ],
+      "callout": {
+        "label": "El caso especial del Double In",
+        "text": "En torneos como el World Grand Prix (formato Double In / Double Out), el primer dardo debe ser doble o Bull. La ruta perfecta pasa por abrir con D20 (40) o Bull (50): por ejemplo, 160 (D20-T20-T20) + 180 + 161 (T20-T17-Bull) o 170 (Bull-T20-T20) + 180 + 151 (T20-T17-D20)."
+      }
+    },
+    {
+      "heading": "Los nine-darters más icónicos de la historia de los dardos",
+      "paragraphs": [
+        "El primero retransmitido por televisión en la historia lo firmó John Lowe en 1984 durante el World Matchplay, utilizando la ruta 180 + 180 + 141 con cierre en D18 tras optar por T17 y T18 en lugar de T19 (T17-T18-D18 = 141). Aquel hito le valió un premio de 102.000 libras de la época.",
+        "Años después, Phil Taylor elevó la hazaña a otro nivel en la Premier League de 2010 al convertirse en el único jugador que ha logrado dos nine-darters en un mismo partido televisado (ante James Wade). También es legendario el nueve dardos de Michael Smith frente a Michael van Gerwen en la final del Mundial de 2023, justo en el leg siguiente a que Van Gerwen fallara el D12 por milímetros."
+      ]
+    },
+    {
+      "heading": "Qué probabilidades reales tiene un jugador amateur de lograr uno",
+      "paragraphs": [
+        "Para un jugador amateur de liga local que promedia entre 60 y 75 puntos por visita, enlazar nueve dardos perfectos requiere una combinación extrema de precisión y fortuna: hablamos de clavar al menos siete triples en segmentos de apenas 8 milímetros de ancho y rematar un doble sin margen de error.",
+        "Incluso entre los mejores profesionales del circuito PDC, muchos jugadores con medias superiores a 100 puntos tardan años en conseguir uno delante de las cámaras. Si alguna vez te quedas a uno o dos dardos en tu partida casera, ya habrás rozado uno de los momentos más emocionantes de este deporte."
+      ],
+      "bullets": [
+        "Requiere un mínimo de 7 triples + 1 triple o doble + 1 doble final.",
+        "El último dardo soporta una presión psicológica máxima al tener todo el público pendiente.",
+        "El promedio de una partida de 9 dardos es de 167,00 puntos por visita."
+      ]
+    },
+    {
+      "heading": "Cómo entrenar para acercarte a tus primeros cierres rápidos",
+      "paragraphs": [
+        "Aunque el nine-darter sea un objetivo casi mítico fuera del circuito profesional, entrenar sus piezas por separado mejora muchísimo tu nivel en 501. Practica de vez en cuando el cierre de 141 (T20-T19-D12) y el de 167 (T20-T19-Bull) como ejercicios aislados de acabado.",
+        "De ese modo automatizas el cambio rápido desde el T20 hacia el T19 y hacia el D12 sin tener que pararte a calcular en mitad de la visita, una habilidad que te dará muchísimas victorias en legs reales de 15 o 18 dardos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la única forma de hacer un nine-darter en 501 Double In / Double Out?",
+      "answer": "Al tener que empezar obligatoriamente con un doble, la ruta más habitual es 160 (D20-T20-T20) + 180 + 161 (T20-T17-Bull), aunque también son válidas 160 + 177 + 164 (T20-T18-Bull) o abrir con el centro: 170 (Bull-T20-T20) + 180 + 151."
+    },
+    {
+      "question": "¿Se puede hacer un nine-darter en diana electrónica de punta blanda?",
+      "answer": "Sí, en reglas 501 Double Out de soft tip también existe el nine-darter, aunque en muchas ligas recreativas se juega con formato Master Out (cerrando con doble o triple) o Open Out, lo que amplía todavía más las combinaciones posibles en el último dardo."
+    },
+    {
+      "question": "¿Cuántos nine-darters se han visto en finales del Mundial de la PDC?",
+      "answer": "Solo se han logrado dos en toda la historia de la final del Campeonato del Mundo PDC: el de Adrian Lewis en 2011 ante Gary Anderson y el inolvidable de Michael Smith en 2023 ante Michael van Gerwen."
+    }
+  ],
+  "relatedSlugs": [
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "diferencias-aerodinamica-dardos-soft-tip-vs-steel-tip",
+    "espacio-minimo-montar-zona-dardos-casa"
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": 165,
+  "slug": "condor-plumas-integradas-axe-zero-stress",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "plumas-canas-puntas",
+  "title": "Condor Darts: Comparativa Condor Axe vs Condor Zero Stress",
+  "metaDescription": "Todo sobre la marca pionera en sistemas integrados de una pieza: cuándo elegir la rigidez de Condor Axe y cuándo la flexibilidad de Zero Stress.",
+  "primaryKeyword": "plumas integradas condor axe zero stress",
+  "secondaryKeywords": [
+    "plumas integradas condor axe zero stress amazon",
+    "plumas integradas condor axe zero stress opiniones",
+    "Condor Axe Standard precio",
+    "comparativa plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir plumas integradas condor axe zero stress en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Condor Axe Standard",
+    "Condor Axe Small",
+    "Condor Zero Stress"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "1,1 g - 1,6 g (caña + pluma integrada)",
+    "tipOrBoardType": "Rosca universal 2BA (Acero y Soft Tip)",
+    "materialOrTungsten": "Resina especial rígida (Axe) vs Polímero flexible (Zero Stress)",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La Condor Axe es rígida como un cristal y dura meses, pero en sisal muy cerrado puede provocar algún desvío; la Zero Stress cede al choque."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "10 min de lectura",
+  "wordCount": 2060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Condor es la marca japonesa que inventó el sistema integrado de caña y pluma en una sola pieza, eliminando para siempre las plumas que se sueltan y los Robin Hood. Su gama se divide en dos familias claras: Condor Axe, fabricada en una resina rígida de 0,4 mm que mantiene un ángulo perfecto de 90 grados y dura muchísimo en acero y electrónica; y Condor Zero Stress, hecha en un material blando y elástico que se dobla al impacto para evitar rebotes y desvíos en agrupaciones cerradas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Condor Axe y Condor Zero Stress en Amazon",
+    "headers": [
+      "Modelo",
+      "Material y rigidez",
+      "Forma de pluma",
+      "Comportamiento al choque",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Condor Axe Standard",
+        "Resina dura rígida (0,4 mm)",
+        "Standard (No.2)",
+        "Sólida, sonido metálico/cristalino",
+        "Máxima estabilidad y durabilidad en 501"
+      ],
+      [
+        "Condor Axe Small",
+        "Resina dura rígida (0,4 mm)",
+        "Small / Shape (No.6)",
+        "Sólida con menor perfil visual",
+        "Agrupación cerrada en triples y barriles largos"
+      ],
+      [
+        "Condor Zero Stress",
+        "Polímero blando elástico",
+        "Standard / Small / Teardrop",
+        "Se dobla y recupera su forma",
+        "Evitar desvíos en sisal y suavizar el vuelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Condor Axe Standard",
+      "badge": "Estrella de la marca",
+      "bestFor": "Jugadores que buscan durabilidad extrema, cero montajes y ángulo fijo a 90°",
+      "weightGrams": "1,4 g - 1,6 g según longitud de caña",
+      "materialOrTech": "Resina especial de alta rigidez (0,4 mm de grosor de aleta)",
+      "tipOrBoardType": "Rosca 2BA universal (Acero y Soft Tip)",
+      "priceRange": "12 € – 16 € (juego de 3)",
+      "keySpecs": [
+        "Caña y pluma moldeadas en una sola pieza sin uniones",
+        "Aletas de 0,4 mm ultrafuertes que mantienen 90 grados exactos",
+        "Disponibles en longitudes Short (21,5 mm), Medium (27,5 mm) y Long (33,5 mm)",
+        "Sonido característico y vuelo muy recto gracias a su rigidez"
+      ],
+      "pros": [
+        "Prácticamente irrompibles: un juego aguanta varios meses de uso diario",
+        "Cero pérdidas de tiempo recogiendo plumas del suelo",
+        "Peso constante y aerodinámica idéntica en los tres dardos"
+      ],
+      "cons": [
+        "Ligeramente más pesadas que una caña de nylon + pluma fina",
+        "Al ser tan rígidas, un impacto directo de otro dardo puede desviarlo algo"
+      ],
+      "analysis": "La Condor Axe Standard es el producto que revolucionó el mercado de accesorios hace unos años y que hoy imitan marcas como Target con sus K-Flex. Fabricada en una resina patentada de altísima dureza, ofrece unas aletas de apenas 0,4 mm que no se doblan ni siquiera si pisas el dardo por accidente, recuperando su ángulo perfecto de 90 grados al instante. En la mano añade un pequeño extra de peso trasero (alrededor de 1,5 g el conjunto) que ayuda a que el dardo vuele muy asentado, especialmente con barriles de 20 a 24 gramos. Su durabilidad es tan alta que, pese a costar más que un juego de plumas sueltas, acaba saliendo mucho más barata a lo largo del año.",
+      "queryES": "Condor Axe Standard plumas integradas dardos",
+      "queryUS": "Condor Axe Standard dart flights"
+    },
+    {
+      "name": "Condor Axe Small",
+      "badge": "Favorita de competición",
+      "bestFor": "Quienes agrupan muy cerrado en T20 y prefieren menos superficie trasera",
+      "weightGrams": "1,3 g - 1,5 g según longitud",
+      "materialOrTech": "Resina rígida Axe en formato compacto (equivale a No.6 Shape)",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "priceRange": "12 € – 16 € (juego de 3)",
+      "keySpecs": [
+        "Forma Small (equivalente a No.6 / Shape) ligeramente más estrecha",
+        "Misma resina rígida de 0,4 mm prácticamente indestructible",
+        "Disponible en acabados lisos, translúcidos y diseños Neon/Metallic",
+        "Compatible con barriles rectos, torpedo o largos"
+      ],
+      "pros": [
+        "Tapa menos visión en la diana cuando ya hay dos dardos clavados",
+        "Vuelo ligeramente más rápido y tenso que la Standard",
+        "Reduce ligeramente la probabilidad de choque entre plumas rígidas"
+      ],
+      "cons": [
+        "Estabiliza un poco menos que la Standard si tu suelta tiene mucha vibración",
+        "Misma sensibilidad a roscas que pueden aflojarse sin junta tórica"
+      ],
+      "analysis": "Dentro del catálogo de Condor Axe, la versión Small (equivalente a la clásica forma Shape o No.6 europea) es probablemente la preferida por los jugadores habituales de 501. Conserva toda la resistencia casi eterna del material Axe y la comodidad de olvidarte de montar plumas para siempre, pero recorta unos milímetros de ancho en cada aleta. Esa pequeña reducción hace que el dardo entre un punto más rápido en la diana y deje más hueco visual libre en el triple 20, reduciendo además esos rebotes secos que a veces ocurren cuando dos plumas Axe Standard chocan de lleno.",
+      "queryES": "Condor Axe Small plumas integradas",
+      "queryUS": "Condor Axe Small dart flights"
+    },
+    {
+      "name": "Condor Zero Stress",
+      "badge": "Máxima flexibilidad",
+      "bestFor": "Jugadores que odian los desvíos por choque entre plumas en sisal",
+      "weightGrams": "1,1 g - 1,4 g",
+      "materialOrTech": "Polímero flexible blando de una sola pieza",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "priceRange": "9 € – 13 € (juego de 3)",
+      "keySpecs": [
+        "Cuerpo y aletas blandos que ceden al contacto con otro dardo",
+        "Construcción de una pieza sin riesgo de Robin Hood",
+        "Más ligera que la gama Axe rígida",
+        "Disponible en colores sólidos y translúcidos"
+      ],
+      "pros": [
+        "Prácticamente elimina los desvíos bruscos al rozar el dardo anterior",
+        "Precio ligeramente más económico que la serie Axe",
+        "Más ligera, apenas altera el centro de gravedad de barriles ligeros"
+      ],
+      "cons": [
+        "Si se guarda aplastada durante días en un estuche plano puede coger forma",
+        "Las aletas blandas se marcan antes por los filos de la punta de acero"
+      ],
+      "analysis": "Antes de existir la gama Axe, Condor se dio a conocer con la serie original Condor Zero Stress. Su filosofía es exactamente la contraria a la rigidez cristalina de las Axe: aquí tanto la caña como la pluma están moldeadas en un polímero flexible y suave. Cuando lanzas el segundo o tercer dardo muy pegado al primero y la punta roza la pluma ya clavada, la aleta de la Zero Stress se aparta cediendo el paso sin desviar la trayectoria. Además, al pesar un poco menos, funciona de maravilla en dardos ligeros de soft tip (17-19 g) donde la Axe puede sentirse algo cabezona atrás.",
+      "queryES": "Condor Zero Stress plumas integradas dardos",
+      "queryUS": "Condor Zero Stress dart flights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-una-pieza-condor",
+      "heading": "Por qué Condor inventó el concepto «Zero Stress»",
+      "level": 2,
+      "paragraphs": [
+        "El nombre de la marca no es casual: el objetivo era eliminar el estrés de que se te caiga una pluma en mitad de una ronda decisiva o de romper una caña por un impacto trasero. Al fundir caña y pluma en una sola pieza, desaparece el punto más débil del dardo tradicional.",
+        "Hoy en día casi todas las grandes marcas tienen su versión integrada, pero Condor sigue siendo la referencia por el control de calidad de sus roscas 2BA y por ofrecer dos materiales claramente diferenciados según tu estilo de juego."
+      ],
+      "bullets": [
+        "Imposible sufrir un Robin Hood (no hay ranura donde clavarse).",
+        "Ángulo constante de 90 grados entre las cuatro aletas.",
+        "Ahorro notable a medio plazo frente a cambiar cañas y plumas cada semana."
+      ],
+      "callout": {
+        "label": "Dato de mantenimiento",
+        "text": "Al ser piezas duraderas que no cambias cada semana, conviene poner una junta tórica de goma (O-ring) en la rosca 2BA para que no se desenrosquen con las vibraciones."
+      }
+    },
+    {
+      "id": "axe-rigida-vs-zero-stress-blanda",
+      "heading": "Condor Axe frente a Zero Stress: la gran diferencia en vuelo y choque",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre Axe y Zero Stress se reduce a cómo reaccionan tus dardos cuando entran juntos en el triple 20. La Condor Axe es rígida: estabiliza el dardo al instante con una precisión milimétrica, hace un sonido seco muy característico al chocar y resiste cientos de impactos sin deshilacharse. Sin embargo, si tiras con muy poca parábola y golpeas de lleno la pluma del primer dardo, esa rigidez puede empujar ligeramente el nuevo dardo hacia el 5 o el 1.",
+        "La Condor Zero Stress sacrifica parte de esa rigidez extrema a cambio de ceder como una bisagra blanda cuando otro dardo la roza. A cambio, es algo más blanda al guardarla en estuches estrechos y muestra antes pequeños cortes en el borde de la pluma si tiras puntas muy afiladas."
+      ],
+      "bullets": [
+        "Elige Axe si priorizas máxima duración y estabilidad aerodinámica pura.",
+        "Elige Zero Stress si agrupas muy cerrado en acero y sufres desvíos por choque.",
+        "En diana electrónica (soft tip), la Axe dura prácticamente años enteros."
+      ],
+      "callout": {
+        "label": "Truco con puntas de acero",
+        "text": "Si usas Condor Axe en punta de acero, evita puntas con escalón brusco en la nariz del barril (o usa conos protectores) para alargar todavía más la vida de las aletas."
+      }
+    },
+    {
+      "id": "guia-de-tallas-condor",
+      "heading": "Equivalencia de longitudes en Condor: Short, Medium y Long",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que confunde a muchos compradores en Amazon es que Condor mide sus tallas desde el final de la rosca hasta donde empieza la pluma, lo que da cifras que parecen más cortas que las cañas tradicionales, aunque puestas en el dardo equivalen exactamente a las medidas habituales.",
+        "La talla S (Short, 21,5 mm) equivale a una caña corta europea; la talla M (Medium, 27,5 mm) corresponde a la popular medida intermedia/Tweenie de unos 41 mm; y la talla L (Long, 33,5 mm) equivale a una caña Medium larga tradicional."
+      ],
+      "bullets": [
+        "S (Short - 21,5 mm): para barriles largos (>53 mm) o tiro muy rápido.",
+        "M (Medium - 27,5 mm): la medida más equilibrada y vendida (equivale a Tweenie).",
+        "L (Long - 33,5 mm): para barriles cortos/bomba o trayectorias muy arqueadas."
+      ],
+      "callout": {
+        "label": "Si dudas de talla",
+        "text": "La talla M (27,5 mm) en Condor Axe Small o Standard es el punto de partida perfecto para la inmensa mayoría de barriles rectos de 50-52 mm."
+      }
+    },
+    {
+      "id": "standard-vs-small-vs-kite",
+      "heading": "Qué forma elegir: Standard, Small o Teardrop",
+      "level": 2,
+      "paragraphs": [
+        "En la gama Condor encontrarás principalmente la forma Standard (equivalente a No.2, ancha y cuadrada) y la forma Small (equivalente a No.6 Shape, ligeramente más estrecha y redondeada). También existen opciones como Teardrop o Slim para jugadores con lanzamientos muy tensos y rápidos.",
+        "Para la mayoría de jugadores de 501, la Condor Axe Standard da el mayor control y perdona más los errores de suelta, mientras que la Axe Small aporta ese punto extra de limpieza visual en los triples y dobles."
+      ],
+      "bullets": [
+        "Standard: máxima sustentación para tiros suaves o medios.",
+        "Small: equilibrio perfecto entre control y menor estorbo visual.",
+        "Teardrop/Slim: solo si sabes que necesitas poca resistencia atrás."
+      ],
+      "callout": {
+        "label": "Impacto del peso",
+        "text": "Ten en cuenta que una Condor Axe pesa unos 0,3-0,4 gramos más que una caña de nylon normal; eso retrasa muy ligeramente el equilibrio del dardo."
+      }
+    },
+    {
+      "id": "cuidado-de-la-rosca-y-estuche",
+      "heading": "Cómo cuidar la rosca y transportar las Condor sin doblarlas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las Condor Axe resisten caídas al suelo sin partirse con muchísima más solvencia que el plástico convencional, siguen teniendo una rosca 2BA que debes tratar con un mínimo de mimo. No las aprietes a lo bruto con alicates; basta con enroscarlas firme a mano y añadir una pequeña junta tórica de goma para evitar que se aflojen.",
+        "Para transportarlas, evita siempre las fundas planas donde las aletas queden aplastadas. Un estuche rígido profundo o un protector de caja asegura que tanto las Axe como las Zero Stress conserven sus 90 grados intactos."
+      ],
+      "bullets": [
+        "Usa O-rings de goma en la rosca 2BA para evitar aflojamientos.",
+        "Guárdalas en estuches rígidos profundos sin aplastar las aletas.",
+        "Si una Zero Stress se dobla un poco, déjala recta sobre la mesa o aplica aire tibio suave."
+      ],
+      "callout": {
+        "label": "Durabilidad real",
+        "text": "Muchos jugadores de soft tip llevan usando el mismo juego de Condor Axe durante más de un año completo sin cambiar ni una sola pieza."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Condor Axe o Zero Stress: decisión final según tu modalidad",
+    "paragraphs": [
+      "Si juegas principalmente en diana electrónica (soft tip) o quieres olvidarte por completo de comprar repuestos durante meses en punta de acero, elige sin dudar la gama Condor Axe. Para barriles rectos de 50 a 52 mm, la combinación Condor Axe Small en talla M (27,5 mm) es una de las más equilibradas del mercado actual, mientras que la Axe Standard en talla M aporta un extra de estabilidad si prefieres trayectorias algo más pausadas.",
+      "Reserva las Condor Zero Stress para dos escenarios concretos: si juegas en punta de acero con una agrupación muy cerrada y notas que las plumas rígidas desvían tus tiros al rozarse en el triple 20, o si lanzas dardos muy ligeros (16-18 g) y quieres minimizar el peso trasero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las plumas Condor Axe para cualquier marca de dardos?",
+      "answer": "Sí, todas las Condor Axe y Zero Stress utilizan la rosca estándar internacional 2BA, por lo que encajan perfectamente en barriles de Winmau, Target, Red Dragon, Harrows, Unicorn y prácticamente cualquier fabricante de acero o soft tip."
+    },
+    {
+      "question": "¿Es verdad que las Condor Axe provocan más rebotes en diana de sisal?",
+      "answer": "Al ser rígidas y no doblarse cuando otro dardo golpea la aleta, pueden desviar ligeramente un tiro que impacta de lleno en la parte trasera de la pluma, aunque rara vez provocan que el dardo caiga al suelo. Si te ocurre con frecuencia, pasar de forma Standard a Small o probar las Zero Stress soluciona el problema."
+    },
+    {
+      "question": "¿Cuánto pesa una Condor Axe comparada con una caña y pluma normal?",
+      "answer": "Una caña de nylon estándar más una pluma de 100 micras suele pesar entre 1,1 y 1,2 gramos. Una Condor Axe en talla M pesa alrededor de 1,45 gramos, es decir, apenas 0,3 gramos más. Es una diferencia muy sutil que la mayoría de jugadores agradece por estabilidad."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Condor Axe y Target K-Flex?",
+      "answer": "Ambos son sistemas integrados rígidos de una sola pieza con ángulo de 90 grados. Las Condor Axe fueron las pioneras y tienen un tacto ligeramente más duro y pesado, mientras que las Target K-Flex incorporan un pequeño cuello flexible en la caña para absorber parte del impacto. Las dos opciones ofrecen una durabilidad excelente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntas-repuesto-soft-tip-steel-tip",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "grosor-plumas-dardos-75-100-150-micras",
+    "mejores-dianas-sisal-profesionales",
+    "mejores-luces-led-diana-sin-sombras"
+  ]
+}

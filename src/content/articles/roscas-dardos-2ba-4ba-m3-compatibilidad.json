@@ -1,0 +1,231 @@
+{
+  "id": 58,
+  "slug": "roscas-dardos-2ba-4ba-m3-compatibilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-plastico",
+  "title": "Rosca 2BA vs 4BA vs M3 en Dardos: Guía de Compatibilidad",
+  "metaDescription": "Cómo saber qué rosca llevan tus barriles para no equivocarte jamás al comprar cañas, puntas soft tip o conversoras de acero en Amazon.",
+  "primaryKeyword": "que es rosca 2ba 4ba en dardos compatibilidad",
+  "secondaryKeywords": [
+    "que es rosca 2ba 4ba en dardos compatibilidad guia",
+    "que es rosca 2ba 4ba en dardos compatibilidad dardos",
+    "como mejorar en dardos punta plastico"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que es rosca 2ba 4ba en dardos compatibilidad con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "L-Style Premium Lippoint",
+    "Mission Titan Pro Conversion Points"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Estándar de rosca)",
+    "tipOrBoardType": "2BA (universal) / 4BA (No.5) / M3",
+    "materialOrTungsten": "Compatibilidad de cañas y puntas",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Más del 95% de cañas y puntas actuales usan rosca 2BA (~4,7 mm exterior)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1395,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La rosca 2BA (unos 4,7 mm de diámetro) es el estándar universal en más del 95% de las cañas y puntas de plástico actuales. La rosca 4BA (también llamada No.5 en Japón, ~3,6 mm) es mucho más fina y se usa en barriles japoneses de punta delgada o modelos antiguos, mientras que M3 (~3 mm) es una rosca métrica muy estrecha exclusiva de ciertos barriles finos europeos y no es compatible con 2BA.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de roscas 2BA, 4BA (No.5) y M3 en dardos",
+    "headers": [
+      "Tipo de rosca",
+      "Diámetro aproximado",
+      "Uso principal hoy",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "2BA (Estándar)",
+        "~4,7 mm (3/16\")",
+        "Casi todas las cañas y puntas soft tip actuales",
+        "Universal (Target, Winmau, Harrows, Red Dragon)"
+      ],
+      [
+        "4BA / No.5",
+        "~3,6 mm",
+        "Puntas japonesas finas (No.5) y dardos antiguos",
+        "Solo con barriles 4BA / No.5"
+      ],
+      [
+        "M3 (Métrica)",
+        "~3,0 mm",
+        "Barriles extrafinos alemanes/suizos",
+        "Exclusiva M3 (rosca hembra o macho inversa)"
+      ],
+      [
+        "1/4\" (6 mm)",
+        "~6,3 mm",
+        "Dardos muy antiguos de latón o recreativos",
+        "Obsoleta, incompatible con 2BA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "L-Style Premium Lippoint (Puntas 2BA)",
+      "badge": "Punta 2BA Top",
+      "bestFor": "Jugar en diana electrónica con puntas 2BA que no se aflojan ni se parten con facilidad",
+      "weightGrams": "0,3 g por punta",
+      "tipOrBoardType": "Rosca 2BA estándar (25 mm)",
+      "materialOrTech": "Nailon japonés de alta tenacidad con micro-agarre",
+      "priceRange": "7 € – 10 € (bolsa de 30 uds)",
+      "keySpecs": [
+        "Rosca 2BA con base antideslizante para apretar con los dedos",
+        "Punta texturizada que agarra firme sin atascar los segmentos",
+        "Baja tasa de rotura en caídas sobre suelo duro",
+        "Compatibles con cualquier barril 2BA estándar"
+      ],
+      "pros": [
+        "No se desenroscan tras cada visita gracias a su tope ajustado",
+        "Excelente durabilidad en máquinas de bar y Gran Board",
+        "Fáciles de extraer si alguna llega a doblarse"
+      ],
+      "cons": [
+        "Más caras por unidad que las puntas genéricas a granel",
+        "No sirven para barriles No.5 (4BA) ni M3"
+      ],
+      "analysis": "Las L-Style Premium Lippoint son el referente absoluto cuando compras puntas 2BA. Su secreto está en la precisión de la rosca y en la resistencia del nailon: muchas puntas baratas tienen roscas ligeramente holgadas que se aflojan tras tres lanzamientos, obligándote a apretarlas constantemente. Las Lippoint encajan firmes en cualquier barril 2BA y mantienen la rigidez incluso con dardos de 19 o 20 gramos.",
+      "queryES": "L-Style Premium Lippoint 2BA",
+      "queryUS": "L-Style Premium Lippoint 2BA"
+    },
+    {
+      "name": "Mission Titan Pro Conversion Points (2BA)",
+      "badge": "Conversora Acero",
+      "bestFor": "Transformar tus dardos soft tip 2BA en dardos de punta de acero para diana de sisal",
+      "weightGrams": "1,1 g – 2,2 g según versión",
+      "tipOrBoardType": "Conversora de rosca 2BA a punta de acero",
+      "materialOrTech": "Titanio mecanizado con junta tórica de goma (O-ring)",
+      "priceRange": "12 € – 18 € (juego de 3)",
+      "keySpecs": [
+        "Rosca 2BA estándar compatible con barriles soft tip",
+        "Fabricación en titanio ligero para no alterar en exceso el balance",
+        "Disponible en 26 mm, 30 mm y 34 mm (lisas o ranuradas)",
+        "Incluye junta tórica (O-ring) para evitar que se aflojen en el sisal"
+      ],
+      "pros": [
+        "Permiten usar tus barriles de electrónica directamente en sisal",
+        "El titanio añade apenas 1,1 g (mucho menos que el acero o latón)",
+        "El O-ring mantiene la punta apretada tras decenas de impactos"
+      ],
+      "cons": [
+        "Solo compatibles con rosca 2BA",
+        "Las versiones con ranuras desgastan un poco más rápido el sisal si no giras el dardo"
+      ],
+      "analysis": "Las Mission Titan Pro Conversion Points demuestran la gran ventaja práctica de tener barriles con rosca 2BA: con un simple giro de muñeca pasas de diana electrónica a sisal. Al estar mecanizadas en titanio, evitan añadir 3 gramos pesados en la punta como ocurre con conversoras baratas de latón o acero macizo, conservando mucho mejor el equilibrio original del barril. La junta tórica incluida es clave para que no se aflojen al sacar los dardos del tablero.",
+      "queryES": "Mission Titan Pro Conversion Points 2BA",
+      "queryUS": "Mission Titan Pro Conversion Points 2BA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-rosca-2ba",
+      "heading": "Rosca 2BA: el estándar universal que usa casi todo el mundo",
+      "level": 2,
+      "paragraphs": [
+        "El nombre 2BA proviene de la antigua norma británica British Association de tornillería fina (unos 4,7 mm de diámetro exterior). Aunque nació hace décadas, se consolidó como la medida única mundial para la parte trasera de casi todos los barriles de acero y plástico, así como para la delantera de los barriles soft tip.",
+        "Si compras un juego de dardos moderno de Target, Winmau, Harrows, Red Dragon, Unicorn, Cuesoul o Mission, puedes dar prácticamente por seguro que tanto la caña como la punta soft tip son 2BA."
+      ],
+      "bullets": [
+        "Diámetro exterior de la rosca macho: ~4,7 mm.",
+        "Compatible con cañas estándar, sistemas integrados (K-Flex, Condor) y puntas conversoras.",
+        "Puedes usar juntas tóricas de goma (O-rings) si una caña de aluminio se afloja."
+      ],
+      "callout": {
+        "label": "Regla práctica",
+        "text": "Si en la ficha de Amazon o de la tienda no especifica el tipo de rosca de una caña o punta soft tip, en el 99% de los casos es rosca 2BA."
+      }
+    },
+    {
+      "id": "rosca-4ba-y-no5",
+      "heading": "Rosca 4BA (y No.5): dónde aparece y por qué confunde",
+      "level": 2,
+      "paragraphs": [
+        "La rosca 4BA mide alrededor de 3,6 milímetros de diámetro y es mucho más estrecha que la 2BA. Antiguamente era frecuente en algunos modelos europeos clásicos, pero hoy sobrevive principalmente en Japón bajo el nombre comercial de No.5 para puntas de plástico.",
+        "Las marcas japonesas (como Monster o Dynasty) utilizan rosca No.5/4BA en la punta delantera de ciertos barriles de perfil ultrafino porque una rosca 2BA de 4,7 mm dejaría muy poca pared de tungsteno alrededor del cono frontal."
+      ],
+      "bullets": [
+        "Nunca intentes forzar una punta 2BA en un agujero 4BA/No.5 ni viceversa.",
+        "En barriles No.5, la parte trasera para la caña suele seguir siendo 2BA estándar.",
+        "Si compras dardos japoneses de segunda mano, revisa siempre si la punta es 2BA o No.5."
+      ]
+    },
+    {
+      "id": "rosca-m3-europea",
+      "heading": "Rosca M3: la excepción métrica de barriles extrafinos",
+      "level": 2,
+      "paragraphs": [
+        "La rosca M3 (métrica de 3 milímetros) se encuentra en gamas muy concretas de fabricantes alemanes o suizos que diseñan barriles de soft tip extremadamente delgados (por debajo de 5,8 mm de diámetro).",
+        "A menudo los dardos M3 invierten la lógica habitual: el barril lleva un espárrago macho M3 sobresaliendo, y tanto la punta como la caña M3 son huecas (hembra). Esto hace imposible usar cañas o plumas integradas convencionales 2BA sin adaptadores específicos."
+      ],
+      "bullets": [
+        "Diámetro: 3,0 mm métrico.",
+        "Muy limitada en variedad de cañas, plumas integradas y puntas de repuesto.",
+        "Evítala si quieres tener libertad para comprar accesorios en cualquier tienda."
+      ]
+    },
+    {
+      "id": "como-identificar-tu-rosca-en-casa",
+      "heading": "Cómo saber qué rosca tienen tus dardos en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes dudas con unos dardos antiguos o sin caja, mide el diámetro de la rosca macho con una regla escolar o un calibre. Si ronda los 4,5–4,7 mm (casi medio centímetro), es 2BA sin lugar a dudas.",
+        "Si mide unos 3,5–3,6 mm es 4BA/No.5, y si mide exactamente 3 mm es M3. Otra prueba rápida es probar una caña moderna cualquiera: como casi todas las cañas son 2BA, si enrosca suave hasta el fondo en la parte trasera o delantera del barril, ya tienes la confirmación."
+      ],
+      "bullets": [
+        "~4,7 mm = 2BA (estándar actual).",
+        "~3,6 mm = 4BA / No.5.",
+        "~3,0 mm = M3 (métrica)."
+      ]
+    },
+    {
+      "id": "cuidados-para-no-pasar-la-rosca",
+      "heading": "Cómo evitar que se parta una caña o punta dentro de la rosca",
+      "level": 2,
+      "paragraphs": [
+        "El accidente más habitual con roscas 2BA ocurre cuando una caña de nailon o una punta de plástico se parte a ras del barril tras un rebote en el suelo. Por suerte, sacar el trozo atrapado es muy sencillo sin dañar el tungsteno.",
+        "Calienta la punta de un destornillador fino o de un extractor específico, presiónalo un segundo sobre el plástico atascado para que haga muesca y desenrosca en sentido antihorario. Nunca uses brocas metálicas ni pegamento dentro de la rosca."
+      ],
+      "bullets": [
+        "Lleva siempre un extractor de puntas/cañas rotas en tu estuche (cuesta menos de 5 €).",
+        "No aprietes las puntas 2BA con alicates: basta con girar firme con los dedos.",
+        "Añade un O-ring de goma en cañas metálicas o puntas conversoras para que no vibren."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las plumas integradas como Target K-Flex o Condor Axe son rosca 2BA?",
+      "answer": "Sí, la práctica totalidad de sistemas integrados del mercado (Target K-Flex, Condor Axe, Cuesoul ROST, Winmau Fusion) se fabrican exclusivamente con rosca 2BA, ya que es el estándar de más del 95% de los barriles actuales."
+    },
+    {
+      "question": "¿Puedo poner puntas conversoras de acero en unos dardos con rosca 4BA o M3?",
+      "answer": "Solo si compras puntas conversoras específicas para 4BA/No.5 o M3, que son bastante más difíciles de encontrar y ofrecen menos variedad de longitudes. Si quieres alternar plástico y acero con facilidad, asegúrate de que tus barriles sean 2BA."
+    },
+    {
+      "question": "¿Por qué se me aflojan las cañas de aluminio en mi barril 2BA?",
+      "answer": "El metal contra metal (aluminio contra tungsteno) no absorbe las vibraciones del impacto y tiende a desenroscarse tras cada visita. Colocando una pequeña junta tórica de goma (O-ring) en la base de la rosca se soluciona por completo."
+    },
+    {
+      "question": "¿Las puntas 2BA de marcas distintas (Harrows, Target, L-Style) son intercambiables?",
+      "answer": "Sí, todas comparten el mismo paso de rosca 2BA y encajan en cualquier barril 2BA. Lo único que cambia ligeramente de una marca a otra es la tolerancia del plástico, la longitud de la punta y la firmeza con la que queda ajustada."
+    }
+  ],
+  "relatedSlugs": [
+    "cuesoul-dardos-sistemas-rost-amazon",
+    "dardos-soft-tip-18-gramos-tungsteno",
+    "puntas-conversoras-2ba-soft-tip-a-acero",
+    "mejores-luces-led-diana-sin-sombras",
+    "mejores-marcadores-electronicos-pizarras-dardos"
+  ]
+}

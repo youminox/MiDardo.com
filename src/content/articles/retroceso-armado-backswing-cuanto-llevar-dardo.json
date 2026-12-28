@@ -1,0 +1,241 @@
+{
+  "id": 152,
+  "slug": "retroceso-armado-backswing-cuanto-llevar-dardo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "El Armado del Brazo (Backswing): Hasta Dónde Retroceder",
+  "metaDescription": "Compara armados cortos y explosivos tipo Luke Littler frente a retrocesos profundos hacia el pómulo y halla tu punto de anclaje estable.",
+  "primaryKeyword": "backswing armado brazo lanzar dardos",
+  "secondaryKeywords": [
+    "backswing armado brazo lanzar dardos guia",
+    "backswing armado brazo lanzar dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver backswing armado brazo lanzar dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Luke Littler Loadout",
+    "Winmau MvG Exact"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21 g - 24 g",
+    "tipOrBoardType": "Técnica válida en Steel Tip y Soft Tip",
+    "materialOrTungsten": "Mecánica de lanzamiento",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Un backswing demasiado largo o apresurado rompe la alineación del codo y multiplica los fallos laterales al 5 y al 1."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1641,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe una distancia única perfecta para el retroceso o backswing en dardos, pero sí una regla innegociable: debes detener el dardo siempre en el mismo punto de anclaje sin bajar el codo. Un armado corto (como el de Luke Littler o Michael van Gerwen) reduce el margen de error lateral, mientras que un armado profundo hasta cerca del pómulo o la barbilla aporta más recorrido para acelerar con suavidad. Lo importante es que el movimiento hacia atrás sea más lento que la aceleración hacia delante.",
+  "comparisonTable": {
+    "caption": "Tipos de armado (backswing) según recorrido, ventajas y riesgos habituales",
+    "headers": [
+      "Tipo de backswing",
+      "Punto de anclaje",
+      "Ventaja principal",
+      "Error más frecuente"
+    ],
+    "rows": [
+      [
+        "Corto y explosivo",
+        "Frente a la vista / nariz",
+        "Menos tiempo para desviar el antebrazo",
+        "Falta de potencia en tiros altos (D20)"
+      ],
+      [
+        "Medio (clásico)",
+        "Altura del pómulo u ojo dominante",
+        "Equilibrio ideal entre control y ritmo",
+        "Apurar el cambio de dirección sin pausa"
+      ],
+      [
+        "Profundo o largo",
+        "Cerca de la barbilla o la oreja",
+        "Aceleración progresiva con menos tensión",
+        "Hundir el codo o girar la muñeca atrás"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Luke Littler Loadout",
+      "badge": "Ideal armado corto",
+      "bestFor": "Jugadores con backswing compacto y tiro rápido de muñeca-antebrazo",
+      "weightGrams": "22 g / 23 g / 24 g",
+      "materialOrTech": "90% tungsteno con anillado radial de agarre medio",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "priceRange": "55 € – 68 €",
+      "keySpecs": [
+        "Barril recto de 52,0 mm con equilibrio muy neutro",
+        "Puntas intercambiables Swiss Point de 26 mm",
+        "Agarre radial uniforme ideal para sueltas rápidas",
+        "Tungsteno al 90% con acabado PVD negro"
+      ],
+      "pros": [
+        "No cabecea en recorridos cortos gracias a su longitud equilibrada",
+        "Permite acelerar en pocos centímetros sin perder control",
+        "Sistema Swiss Point práctico para cambiar puntas en segundos"
+      ],
+      "cons": [
+        "Requiere llave específica para cambiar las puntas",
+        "El agarre medio puede parecer suave si vienes de barriles muy agresivos"
+      ],
+      "analysis": "El Target Luke Littler Loadout refleja a la perfección las necesidades de un jugador con backswing corto y explosivo. Al tener poco recorrido para acelerar el dardo hacia la diana, necesitas un barril recto y bien balanceado de 90% tungsteno que responda al instante sin sensación de pesadez en la cola. Su longitud de 52 mm ofrece estabilidad de sobra para colocar los dedos con rapidez, mientras que su anillado radial garantiza que el dardo no resbale durante el cambio brusco de dirección entre el retroceso y el lanzamiento.",
+      "queryES": "Target Luke Littler Loadout dardos",
+      "queryUS": "Target Luke Littler Loadout darts"
+    },
+    {
+      "name": "Winmau MvG Exact",
+      "badge": "Para ritmo fluido",
+      "bestFor": "Quienes buscan una transición limpia entre armado y aceleración",
+      "weightGrams": "21,5 g / 23 g / 24 g",
+      "materialOrTech": "90% tungsteno con acabado arenado de baja fricción",
+      "tipOrBoardType": "Punta de acero negra",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "Barril de 53,0 mm con centro de gravedad equilibrado",
+        "Acabado mate arenado que evita enganches en la suelta",
+        "Emparejado de precisión de +/- 0,05 g",
+        "Diámetro estilizado de 6,25 mm en 21,5 g"
+      ],
+      "pros": [
+        "Transición trasera muy fluida sin enganches en los dedos",
+        "Excelente agrupación en el triple 20",
+        "Muy resistente al desgaste diario"
+      ],
+      "cons": [
+        "Tacto demasiado liso para principiantes",
+        "Precio de gama alta sin puntas intercambiables"
+      ],
+      "analysis": "El Winmau MvG Exact está pensado para un ritmo de tiro fluido donde el armado y el lanzamiento forman un único gesto continuo. Su superficie arenada de baja fricción permite que, independientemente de si retrocedes poco o hasta el pómulo, la suelta sea predecible y sin tirones.",
+      "queryES": "Winmau MvG Exact dardos",
+      "queryUS": "Winmau MvG Exact darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-backswing",
+      "heading": "Qué ocurre realmente durante el armado del brazo",
+      "level": 2,
+      "paragraphs": [
+        "El backswing es la fase en la que flexionas el codo para llevar el dardo desde la posición inicial de apuntado hacia tu cara antes de impulsarlo hacia la diana. Aunque muchos principiantes creen que sirve para coger fuerza bruta, su función principal es cargar ligeramente el antebrazo y alinear el plano de tiro con tu ojo dominante.",
+        "Cuando el retroceso es limpio, el codo permanece prácticamente fijo en el espacio como una bisagra estable. Solo se mueve el antebrazo hacia atrás, manteniendo el dardo apuntando ligeramente hacia arriba o paralelo al suelo según tu agarre."
+      ],
+      "bullets": [
+        "Sirve para marcar un punto de referencia constante antes de acelerar.",
+        "Permite que el brazo salga con inercia natural y sin rigidez.",
+        "Debe ser siempre más pausado que la fase de lanzamiento."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Retrocede despacio, acelera suave y suelta firme. Si tiras el brazo hacia atrás a toda velocidad, perderás el control de la punta."
+      }
+    },
+    {
+      "id": "armado-corto-vs-largo",
+      "heading": "Armado corto explosivo frente a retroceso profundo",
+      "level": 2,
+      "paragraphs": [
+        "Un backswing corto detiene el dardo apenas unos centímetros por detrás de la posición de apuntado, sin acercarse demasiado a la cara. Jugadores como Luke Littler o Michael van Gerwen utilizan este estilo porque, al recorrer menos distancia, hay menos margen para que el antebrazo se tuerza hacia la izquierda o la derecha. A cambio, exige generar velocidad en muy poco espacio con un golpe seco y coordinado.",
+        "En el extremo opuesto, un armado profundo lleva la mano cerca del pómulo, la barbilla o incluso el lateral de la oreja, como hacen lanzadores más clásicos y pausados. Al tener más recorrido disponible, puedes acelerar de forma gradual y usar dardos algo más ligeros sin sentir que haces fuerza. El peligro aquí es que, si llevas la mano demasiado atrás, el codo tiende a caerse o abrirse hacia fuera."
+      ],
+      "bullets": [
+        "Armado corto: ideal si tienes reflejos rápidos y te cuesta mantener el codo quieto.",
+        "Armado profundo: útil si notas rigidez en el hombro o tiras dardos de 18-20 g.",
+        "En ambos casos, el codo nunca debe bajar durante el retroceso."
+      ],
+      "callout": {
+        "label": "Señal de alarma",
+        "text": "Si al retroceder te golpeas las gafas, la barbilla o tienes que inclinar la cabeza para dejar pasar el dardo, estás llevando el backswing demasiado atrás."
+      }
+    },
+    {
+      "id": "punto-de-anclaje-estable",
+      "heading": "Cómo encontrar tu punto de anclaje sin forzar la postura",
+      "level": 2,
+      "paragraphs": [
+        "El punto de anclaje es el lugar exacto donde tu mano frena una fracción de segundo antes de iniciar el viaje hacia la diana. No hace falta tocar físicamente la cara; de hecho, muchos jugadores mantienen una referencia visual o espacial a tres o cuatro centímetros del pómulo o debajo del ojo dominante.",
+        "Para descubrir el tuyo de forma natural, ponte frente a la diana, apunta al 20 y haz tres retrocesos seguidos sin soltar el dardo. El punto donde tu antebrazo frena solo, sin que notes tirantez en el bíceps ni en el cuello, es tu límite anatómico cómodo."
+      ],
+      "bullets": [
+        "Alinea siempre la punta del dardo con el plano entre tu ojo y el objetivo.",
+        "Evita girar la muñeca hacia dentro al llegar al final del retroceso.",
+        "Mantén la misma velocidad de armado en los tres dardos de la mano."
+      ],
+      "callout": {
+        "label": "Prueba del vídeo",
+        "text": "Grábate de perfil con el móvil durante una tanda de 15 dardos: comprobarás enseguida si en el tercer dardo estás acortando o alargando el armado por prisa."
+      }
+    },
+    {
+      "id": "errores-en-transicion",
+      "heading": "El error más común: la transición brusca y el efecto tirachinas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos fallos inexplicables hacia el doble 1 o el triple 5 no nacen al soltar el dardo, sino justo en el cambio de sentido del backswing. Cuando un jugador lleva el brazo hacia atrás demasiado rápido y rebota de golpe hacia delante como un muelle, los dedos pierden sensibilidad sobre el barril y el codo sufre un tirón vertical.",
+        "La transición entre retroceder y avanzar debe parecerse al balanceo de un péndulo o al gesto de lanzar una piedra plana sobre el agua: hay una desaceleración suave al llegar atrás y una aceleración progresiva hacia el objetivo, terminando siempre con la extensión completa del brazo (follow-through)."
+      ],
+      "bullets": [
+        "Evita el rebote nervioso en el punto más bajo del armado.",
+        "No cambies la presión de los dedos al invertir el movimiento.",
+        "Acompaña siempre el tiro hasta estirar el brazo hacia la diana."
+      ],
+      "callout": {
+        "label": "Ejercicio de control",
+        "text": "Dedica 10 minutos a hacer una micro-pausa consciente de medio segundo en tu punto de anclaje antes de lanzar; notarás cómo desaparecen los dardos descontrolados."
+      }
+    },
+    {
+      "id": "adaptar-peso-y-pluma-al-armado",
+      "heading": "Relación entre tu backswing y el equipamiento que usas",
+      "level": 2,
+      "paragraphs": [
+        "Tu forma de armar el brazo también influye en qué dardo te conviene. Si tienes un backswing muy corto y rápido, los barriles ligeramente más pesados (23-24 g) y las plumas estándar No.2 o No.6 ayudan a que el dardo estabilice rápido en los primeros centímetros de vuelo. En cambio, un armado largo y cadencioso suele llevarse muy bien con pesos de 20-22 g y cañas medias que dibujan una parábola suave.",
+        "Si cambias de técnica para acortar tu retroceso, dale al menos dos semanas de adaptación antes de tocar nada de tu equipo. Muchas veces la sensación de que el dardo «no llega» al triple 20 desaparece en cuanto tu brazo aprende a acelerar con limpieza."
+      ],
+      "bullets": [
+        "Armado corto: agradece barriles rectos de centro equilibrado y pluma ancha.",
+        "Armado largo: permite jugar con menos peso y trayectorias más arqueadas.",
+        "No compenses un mal armado apretando más fuerte el barril."
+      ],
+      "callout": {
+        "label": "Paciencia técnica",
+        "text": "Cualquier ajuste en la longitud del backswing empeora tu media los primeros 3 días antes de estabilizarse; no abandones el cambio en la primera partida."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor hacer una pausa en el backswing o tirar seguido?",
+      "answer": "La mayoría de jugadores modernos hacen un movimiento fluido sin parada total, pero con una clara desaceleración en el punto trasero. Una pausa muy larga puede generar tensión muscular o bloqueo (dartitis), mientras que no frenar nada provoca tirones. Busca un cambio de ritmo suave y continuo."
+    },
+    {
+      "question": "¿Por qué mis dardos se quedan bajos cuando intento acortar el armado?",
+      "answer": "Es completamente normal al principio porque reduces la distancia de aceleración y todavía no aplicas suficiente extensión final (follow-through). Para corregirlo sin volver atrás, concéntrate en estirar por completo el brazo apuntando al objetivo después de soltar, en lugar de frenar la mano a mitad de camino."
+    },
+    {
+      "question": "¿Tengo que tocarme la cara o la barbilla al retroceder el brazo?",
+      "answer": "No es obligatorio y para muchos jugadores resulta contraproducente porque obliga a inclinar el cuello o desviar el codo. Tocar ligeramente la barbilla sirve como referencia física inicial si eres principiante, pero a medio plazo conviene situar el punto de anclaje unos centímetros por delante de la cara."
+    },
+    {
+      "question": "¿Cómo sé si mi backswing está torcido hacia un lado?",
+      "answer": "Colócate frente a un espejo o grábate de frente lanzando sin soltar el dardo (solo simulando el gesto). Si ves que tu mano se va hacia la oreja derecha (si eres diestro) o cruza por delante de la nariz hacia la izquierda, tu plano de tiro no está alineado con el ojo dominante."
+    }
+  ],
+  "relatedSlugs": [
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "grosor-plumas-dardos-75-100-150-micras"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": 254,
+  "slug": "records-historicos-dardos-medias-mas-altas-180s",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Récords Históricos de los Dardos: Medias +123 y Más 180s",
+  "metaDescription": "Repaso a las marcas más asombrosas televisadas de Michael van Gerwen, Phil Taylor, Michael Smith y Luke Littler en grandes torneos.",
+  "primaryKeyword": "records historicos dardos media mas alta 180",
+  "secondaryKeywords": [
+    "records historicos dardos media mas alta 180 guia",
+    "records historicos dardos media mas alta 180 dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver records historicos dardos media mas alta 180 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau MvG Exact",
+    "Target Luke Littler Gen 1"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21 g – 26 g (rango habitual de campeones PDC)",
+    "tipOrBoardType": "Diana de sisal profesional (punta de acero)",
+    "materialOrTungsten": "90% Tungsteno de competición",
+    "recommendedLevel": "Aficionados, historia y competición",
+    "keyAlert": "Una media de 123 puntos por 3 dardos significa cerrar cada leg de 501 en apenas 12,2 dardos de promedio durante todo un partido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1413,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El récord histórico de la media más alta jamás registrada en un partido televisado de la PDC pertenece a Michael van Gerwen, quien firmó unos estratosféricos 123,40 puntos por cada tres dardos ante Michael Smith en la Premier League de 2016. En un Campeonato del Mundo del Ally Pally, el récord absoluto sigue en poder de Phil Taylor con 111,21 de media en la final de 2009, mientras que en número de 180s destacan las finales épicas entre Gary Anderson, Michael van Gerwen, Michael Smith y la irrupción precoz de Luke Littler rompiendo marcas de precocidad.",
+  "comparisonTable": {
+    "caption": "Récords televisados históricos de la PDC en medias y 180s",
+    "headers": [
+      "Hito / Categoría",
+      "Jugador",
+      "Marca registrada",
+      "Torneo y año"
+    ],
+    "rows": [
+      [
+        "Media más alta televisada",
+        "Michael van Gerwen",
+        "123,40 de media",
+        "Premier League 2016 (vs M. Smith)"
+      ],
+      [
+        "Media más alta en Mundial PDC",
+        "Michael van Gerwen",
+        "114,05 de media (semifinal)",
+        "World Championship 2017 (vs R. van Barneveld)"
+      ],
+      [
+        "Más 180s en una final del Mundial",
+        "Michael Smith / Gary Anderson / MvG",
+        "22 máximos individuales (42 combinados en 2017)",
+        "World Championship 2017 y 2023"
+      ],
+      [
+        "Campeón del Mundo más joven",
+        "Luke Littler",
+        "17 años (subcampeón con 16)",
+        "World Championship 2025"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau MvG Exact (90% Tungsteno)",
+      "badge": "Dardo de récord",
+      "bestFor": "Jugadores que admiran el estilo rápido de Michael van Gerwen y buscan microanillado natural",
+      "weightGrams": "21,5 g – 24 g",
+      "materialOrTech": "Tungsteno 90% con acabado atomizado y ranurado fino",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "60 € – 75 €",
+      "keySpecs": [
+        "Especificación exacta utilizada por Michael van Gerwen en Winmau",
+        "Acabado natural arenado con microanillos de fricción suave-media",
+        "Emparejamiento Match Weighed de precisión 0,05 g",
+        "Barril recto clásico de 53 mm aprox."
+      ],
+      "pros": [
+        "Tacto limpio sin pinturas que se desconchen",
+        "Gran equilibrio para lanzamientos rápidos y fluidos",
+        "Muy duradero frente al desgaste diario"
+      ],
+      "cons": [
+        "Agarre discreto si prefieres barriles muy agresivos",
+        "Las puntas negras de serie pierden el color con el sisal"
+      ],
+      "analysis": "El Winmau MvG Exact representa la sencillez llevada al extremo competitivo: un barril recto de 90 % tungsteno sin fresados extravagantes ni colores llamativos, diseñado para salir limpio de la mano a gran velocidad. Entender que las grandes medias por encima de 120 se consiguen con geometrías así de directas ayuda a valorar la importancia de la comodidad sobre el adorno.",
+      "queryES": "Winmau MvG Exact dardos tungsteno",
+      "queryUS": "Winmau MvG Exact tungsten darts"
+    },
+    {
+      "name": "Target Luke Littler Gen 1 (90% Tungsteno)",
+      "badge": "Fenómeno histórico",
+      "bestFor": "Quienes buscan el dardo oficial del campeón más joven de la historia con Pixel Grip",
+      "weightGrams": "22 g – 24 g",
+      "materialOrTech": "Tungsteno 90% con Dual Pixel Grip, PVD negro y Swiss Point",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "priceRange": "100 € – 120 €",
+      "keySpecs": [
+        "Barril largo de 52 mm con agarre Dual Pixel Grip",
+        "Puntas intercambiables Swiss Point de 26 mm",
+        "Recubrimiento PVD negro con detalles morados",
+        "Emparejado de alta precisión Target"
+      ],
+      "pros": [
+        "Agarre muy seguro tanto para dedos adelantados como retrasados",
+        "Cambio rápido de puntas en segundos",
+        "Acabado estético de gama alta"
+      ],
+      "cons": [
+        "Precio elevado de edición signature",
+        "El fresado Pixel requiere limpieza periódica"
+      ],
+      "analysis": "Con los Target Luke Littler Gen 1, el prodigio inglés pulverizó récords de precocidad y series de 180s en el Alexandra Palace y la Premier League. Su diseño largo de 52 mm con agarre celular permite repetir lanzamientos constantes bajo máxima presión.",
+      "queryES": "Target Luke Littler Gen 1 dardos",
+      "queryUS": "Target Luke Littler Gen 1 darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-dia-que-mvg-alcanzo-123-40",
+      "heading": "123,40 de media: la noche imposible de Michael van Gerwen en 2016",
+      "level": 2,
+      "paragraphs": [
+        "El 25 de febrero de 2016 en Aberdeen, durante la cuarta jornada de la Premier League, el público presenció la exhibición estadística más brutal jamás emitida por televisión. Michael van Gerwen derrotó a Michael Smith por 7-1 firmando una media oficial de 123,40 puntos por cada tres dardos.",
+        "Para dimensionar esa cifra, conviene recordar que ganar un leg de 501 en 12 dardos equivale a una media de 125,25. Van Gerwen promedió poco más de 12 dardos por pierna durante ocho legs seguidos, conectando siete 180s, cerrando piernas en 11 y 12 dardos y fallando apenas un par de dobles en toda la noche."
+      ],
+      "bullets": [
+        "Superó el récord anterior de Phil Taylor (118,66 en el UK Open 2010).",
+        "En un momento del partido llegó a rozar los 130 de media antes del último leg.",
+        "Incluso jugando a ese nivel estratosférico, Michael Smith promedió 91,41 y solo pudo ganar una pierna."
+      ]
+    },
+    {
+      "id": "phil-taylor-y-la-era-de-la-regularidad",
+      "heading": "Phil Taylor: 16 mundiales y el muro de los 110+ en torneos largos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Van Gerwen posee el pico más alto en un partido corto de liga, Phil 'The Power' Taylor sigue siendo sinónimo de excelencia sostenida en formatos largos de sets. En la final del Campeonato del Mundo de 2009 ante Raymond van Barneveld (7-1), Taylor promedió 110,94 puntos —algunas estadísticas de la época redondean a 111,21 antes de ajustes—, una marca legendaria para una final al mejor de 13 sets.",
+        "Además, en la final del World Matchplay de 2010 y en la Premier League de ese mismo año, Taylor fue el primer jugador en la historia en clavar dos cierres de nueve dardos (nine-darters) en un mismo partido televisado, un hito que parecía ciencia ficción."
+      ],
+      "bullets": [
+        "16 Campeonatos del Mundo ganados (14 en la PDC y 2 en la BDO).",
+        "Dos nine-darters en una sola final (Premier League 2010 vs James Wade).",
+        "Más de 200 títulos profesionales a lo largo de su carrera."
+      ]
+    },
+    {
+      "id": "tormentas-de-180s-anderson-smith-y-littler",
+      "heading": "Lluvias de 180s: de Anderson vs MvG al leg perfecto de Smith",
+      "level": 2,
+      "paragraphs": [
+        "Si hablamos de triples de 20 consecutivos, dos finales del Campeonato del Mundo han quedado grabadas a fuego. En 2017, Michael van Gerwen y Gary Anderson combinaron 42 máximos de 180 puntos en la final (22 de Anderson y 20 de MvG), convirtiendo el escenario del Ally Pally en un bombardeo constante.",
+        "En la final de 2023 entre Michael Smith y el propio Van Gerwen no solo volvieron a llover los máximos —con 22 de Smith—, sino que se vivió el que muchos consideran el mejor leg de la historia de los dardos: ambos jugadores fallaron por milímetros o avanzaron hacia el 9-darter en el mismo juego, rematando Michael Smith con un cierre perfecto de 9 dardos (T20-T20-T20, T20-T20-T20, T20-T19-D12) justo después de que MvG fallara el D12 por un alambre."
+      ],
+      "bullets": [
+        "42 máximos de 180 combinados en la final del Mundial 2017.",
+        "1.000+ máximos superados en una sola edición del Campeonato del Mundo moderno.",
+        "El nine-darter televisado más icónico en una final mundialista (Smith, 2023)."
+      ],
+      "callout": {
+        "label": "Dato histórico",
+        "text": "Un nine-darter (cerrar 501 en 9 dardos) requiere al menos siete triples, un doble o triple intermedio y un doble final perfecto; la ruta más clásica suma 180 + 180 + 141."
+      }
+    },
+    {
+      "id": "luke-littler-y-la-nueva-generacion",
+      "heading": "Luke Littler y la explosión de récords juveniles",
+      "level": 2,
+      "paragraphs": [
+        "La llegada de Luke 'The Nuke' Littler en 2024 y 2025 reescribió todos los libros de precocidad. Alcanzó la final del Mundial PDC con solo 16 años y levantó el trofeo Sid Waddell en enero de 2025 con 17 años y 347 días, convirtiéndose en el campeón mundial más joven de la historia y destrozando el antiguo récord de Michael van Gerwen (24 años).",
+        "Pero su impacto no es solo de edad: Littler ha superado las barreras de 180s por temporada en el circuito ProTour y en la Premier League, demostrando que la nueva generación entrena desde la infancia con sistemas de análisis de vídeo, dianas sin grapas y estándares de precisión que hace veinte años no existían."
+      ],
+      "bullets": [
+        "Campeón del Mundo PDC más joven de todos los tiempos (17 años).",
+        "Múltiples nine-darters televisados en su primera temporada como profesional.",
+        "Medias habituales por encima de 105 puntos en rondas decisivas."
+      ]
+    },
+    {
+      "id": "que-podemos-aprender-los-aficionados",
+      "heading": "Qué enseñan estos récords a cualquier jugador de liga",
+      "level": 2,
+      "paragraphs": [
+        "Aunque promediar 120 puntos parezca de otro planeta, analizar cómo logran esas cifras los profesionales deja lecciones muy prácticas. Ninguno de ellos cambia de agarre ni de dardo cada semana: confían en un juego de tungsteno al 90 % cómodo y mantienen la misma rutina rítmica en cada visita al oche.",
+        "Más importante aún: incluso en el partido de los 123,40 puntos de Van Gerwen, la diferencia real frente a otros grandes partidos no estuvo solo en los 180s, sino en no regalar turnos en los dobles de cierre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la media más alta posible en un leg de 501?",
+      "answer": "En un único leg perfecto de 9 dardos, la media equivale a 167,00 puntos por cada tres dardos (501 dividido entre 3 turnos de 3 dardos). En un partido completo televisado, el récord real sigue siendo 123,40 de Michael van Gerwen."
+    },
+    {
+      "question": "¿Quién tiene más nine-darters televisados en la historia?",
+      "answer": "Phil Taylor lidera el ranking histórico de cierres de 9 dardos en televisión con 11 registrados en su carrera, seguido de cerca por Michael van Gerwen y Raymond van Barneveld."
+    },
+    {
+      "question": "¿Por qué las medias actuales son mucho más altas que en los años 80?",
+      "answer": "Por dos motivos principales: el entrenamiento profesionalizado a tiempo completo y la evolución del material, especialmente las dianas de sisal modernas con alambre ultrafino sin grapas y los barriles finos de 90 % tungsteno que permiten agrupar tres dardos en el mismo triple."
+    }
+  ],
+  "relatedSlugs": [
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado"
+  ]
+}

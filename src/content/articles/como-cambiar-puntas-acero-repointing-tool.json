@@ -1,0 +1,216 @@
+{
+  "id": 238,
+  "slug": "como-cambiar-puntas-acero-repointing-tool",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Cómo Cambiar Puntas de Acero con Prensa vs Swiss Point",
+  "metaDescription": "Tutorial paso a paso para sustituir puntas prensadas tradicionales sin torcerlas y en qué casos el sistema roscado Swiss Point te ahorra la prensa.",
+  "primaryKeyword": "como cambiar puntas de dardos de acero repointing",
+  "secondaryKeywords": [
+    "como cambiar puntas de dardos de acero repointing guia",
+    "como cambiar puntas de dardos de acero repointing dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como cambiar puntas de dardos de acero repointing con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Mission R-Point Expert Repointing Tool",
+    "Target Bolide Swiss Point"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "1,0 g – 1,5 g por punta",
+    "tipOrBoardType": "Puntas de acero prensadas vs roscadas Swiss Point",
+    "materialOrTungsten": "Acero endurecido (26 mm a 40 mm)",
+    "recommendedLevel": "Intermedio a avanzado",
+    "keyAlert": "Nunca golpees una punta con martillo para meterla en el barril: la torcerás o rajarás el tungsteno."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las puntas de acero tradicionales van sujetas por presión mecánica dentro del barril, por lo que para cambiarlas sin doblarlas necesitas una prensa extractora (repointing tool) que tire de la punta vieja en eje recto y empuje la nueva al tope. En cambio, si tus barriles utilizan el sistema roscado Swiss Point de Target, solo necesitas una pequeña llave hexagonal de bolsillo para desenroscar la punta usada y montar otra medida en treinta segundos.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas de cambio de puntas: Prensa Repointing vs Swiss Point",
+    "headers": [
+      "Aspecto",
+      "Puntas prensadas + Prensa (Repointing Tool)",
+      "Sistema roscado Target Swiss Point"
+    ],
+    "rows": [
+      [
+        "Compatibilidad",
+        "99% de marcas (Winmau, Mission, Harrows, Red Dragon)",
+        "Exclusivo de barriles Target con rosca SP"
+      ],
+      [
+        "Herramienta necesaria",
+        "Prensa mecánica de acero (45 € – 65 €)",
+        "Llave SP de bolsillo (incluida con los dardos)"
+      ],
+      [
+        "Tiempo de cambio",
+        "5 – 10 minutos por juego de 3 dardos",
+        "30 segundos por juego de 3 dardos"
+      ],
+      [
+        "Resistencia a impactos",
+        "Muy alta (sección sólida continua)",
+        "Alta, con muesca de rotura controlada exterior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mission R-Point Expert Repointing Tool",
+      "badge": "Prensa recomendada",
+      "bestFor": "Cambiar puntas prensadas de cualquier marca en casa o en club con precisión axial",
+      "weightGrams": "420 g aprox.",
+      "materialOrTech": "Acero mecanizado con husillo de presión",
+      "tipOrBoardType": "Herramienta para puntas Steel Tip",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Compatible con barriles rosca 2BA tras desmontar la caña",
+        "Mordaza de alta sujeción que no resbala sobre puntas lisas o negras",
+        "Incluye llaves Allen para apretar la mordaza con seguridad",
+        "Permite regular la profundidad exacta de inserción"
+      ],
+      "pros": [
+        "Funciona con casi cualquier dardo de punta prensada del mercado",
+        "Mantiene la punta completamente recta respecto al eje del barril",
+        "Inversión única muy duradera si compartes uso con amigos"
+      ],
+      "cons": [
+        "Coste elevado si solo vas a cambiar un juego de puntas en toda tu vida",
+        "Requiere algo de fuerza controlada al apretar los tornillos de mordaza"
+      ],
+      "analysis": "La Mission R-Point Expert Repointing Tool es una de las prensas más cómodas y fiables para sustituir puntas de acero tradicionales sin mandar tus dardos a una tienda. Su chasis metálico guía el barril perfectamente alineado mientras el husillo extrae la punta vieja sin hacer palanca lateral. Además, a la hora de insertar una punta nueva (por ejemplo, pasar de 26 mm a 32 mm o montar puntas cónicas Storm), te permite medir con exactitud cuánto sobresale cada punta para que los tres dardos queden idénticos al milímetro.",
+      "queryES": "Mission R-Point Expert Repointing Tool",
+      "queryUS": "Mission R-Point Expert dart repointing tool"
+    },
+    {
+      "name": "Target Bolide Swiss Point",
+      "badge": "Sin necesidad de prensa",
+      "bestFor": "Jugadores que quieren experimentar con distintos largos y estilos de punta en segundos",
+      "weightGrams": "21 g – 25 g",
+      "materialOrTech": "90% tungsteno con rosca patentada Swiss Point",
+      "tipOrBoardType": "Dardos con puntas intercambiables",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Sistema roscado Swiss Point integrado en la nariz del barril",
+        "Incluye llave SP para cambiar puntas en medio de un partido",
+        "Compatible con toda la gama de puntas SP (26, 30, 35, 40 mm)",
+        "Barriles al 90% de tungsteno en varios perfiles (01 a 05)"
+      ],
+      "pros": [
+        "Cero herramientas pesadas ni prensas necesarias",
+        "Si rompes una punta en un torneo la cambias en menos de un minuto",
+        "Variedad enorme de acabados (lisas, Storm, Nano, Firepoint)"
+      ],
+      "cons": [
+        "Solo puedes usar repuestos oficiales Swiss Point",
+        "Las puntas SP son algo más caras que las puntas prensadas sueltas"
+      ],
+      "analysis": "Si la idea de comprar una prensa de 50 euros y hacer fuerza con llaves Allen te da pereza, la gama Target Bolide Swiss Point resuelve el problema de raíz. Gracias al sistema de rosca cónica patentado por Target, cambiar de unas puntas lisas de 26 mm a unas Storm de 35 mm lleva menos tiempo que cambiar una pluma. Es la puerta de entrada más equilibrada por precio al ecosistema Swiss Point con un barril de 90% tungsteno muy versátil.",
+      "queryES": "Target Bolide Swiss Point dardos",
+      "queryUS": "Target Bolide Swiss Point darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambiar-puntas-acero",
+      "heading": "1. Cuándo y por qué conviene cambiar las puntas de acero",
+      "paragraphs": [
+        "Aunque una punta de acero parece eterna comparada con una de plástico, hay tres razones habituales para sustituirlas: rotura tras un rebote contra suelo duro, desgaste por afilados repetidos o simplemente querer mejorar tu agrupación cambiando a puntas más largas (de 26 mm a 32-35 mm) o con perfil cónico sin escalón.",
+        "También muchos jugadores cambian las puntas cromadas resbaladizas que traen de serie algunos barriles por puntas negras o con micro-agarre para que se claven con más seguridad en la diana."
+      ],
+      "bullets": [
+        "Puntas de 26 mm: estándar clásico, muy resistentes a caídas.",
+        "Puntas de 32-35 mm: dejan más espacio libre en el triple 20 para agrupar barriles."
+      ],
+      "callout": {
+        "label": "Regla de compatibilidad",
+        "text": "Casi todas las puntas prensadas tienen un diámetro de base de ~2,35 mm, pero existen ligeras tolerancias entre marcas; si una entra muy floja necesitarás una gota de fijador."
+      }
+    },
+    {
+      "id": "tutorial-prensa-repointing-paso-a-paso",
+      "heading": "2. Tutorial paso a paso para usar una prensa Repointing Tool",
+      "paragraphs": [
+        "Primero, retira la caña y la pluma del barril. Enrosca el barril por su parte trasera (rosca 2BA) en el adaptador móvil de la prensa hasta que haga tope suave. Desliza el carro hacia delante para introducir la punta vieja dentro de la mordaza de sujeción y aprieta firmemente los dos tornillos de la mordaza con la llave Allen.",
+        "Ahora gira la manivela principal en sentido contrario para tirar del barril hacia atrás mientras la mordaza sujeta la punta. Notarás una resistencia firme inicial y, de repente, la punta saldrá limpia del alojamiento. Limpia el interior del orificio del barril con un bastoncillo o aire, coloca la punta nueva en la mordaza dejando fuera la longitud deseada, y gira la manivela hacia delante hasta que el barril asiente por completo."
+      ],
+      "bullets": [
+        "Mide con un calibre o regla la longitud visible del primer dardo para dejar los otros dos idénticos.",
+        "Si la punta nueva entra ligeramente suelta (pasa a veces mezclando marcas), aplica una micro-gota de Loctite 243 o pegamento suave en la base antes de prensar."
+      ]
+    },
+    {
+      "id": "errores-comunes-sin-prensa",
+      "heading": "3. Qué pasa si intentas cambiar puntas sin prensa (y por qué evitarlo)",
+      "paragraphs": [
+        "En foros antiguos se ven trucos caseros usando un tornillo de banco, alicates de presión y un martillo para sacar y meter puntas prensadas. El problema es que el acero endurecido de la punta y la aleación de tungsteno del barril no admiten errores de alineación.",
+        "Basta un milímetro de inclinación al golpear para que la punta entre torcida, deje el dardo descentrado en vuelo o directamente raje la punta cónica del barril de tungsteno. Si no quieres invertir en una prensa para un único cambio, la mayoría de tiendas físicas de dardos hacen el repointing por unos 5-8 euros."
+      ],
+      "bullets": [
+        "No apliques calor con soplete al barril de tungsteno: puedes destemplar o arruinar el recubrimiento PVD.",
+        "No uses alicates normales sobre la zona de agarre de la punta si vas a reutilizarla."
+      ]
+    },
+    {
+      "id": "como-funciona-swiss-point",
+      "heading": "4. Cómo funciona el sistema roscado Swiss Point de Target",
+      "paragraphs": [
+        "Target revolucionó el cambio de puntas con el sistema Swiss Point. En lugar de ir prensada a presión, la punta lleva una pequeña rosca cónica en su extremo y una base hexagonal justo por delante de la nariz del barril.",
+        "Con la llave metálica incluida en la caja de los dardos, encajas el hexágono, giras un cuarto de vuelta para desbloquear y desenroscas con los dedos. A diferencia de las antiguas puntas roscadas 2BA que se aflojaban cada dos tiros, el cono de bloqueo de Swiss Point queda fijo por fricción y no se suelta al clavarse en el sisal."
+      ],
+      "bullets": [
+        "Permite cambiar de puntas cortas a largas en mitad de una sesión de entrenamiento.",
+        "Recuerda no apretar en exceso con la llave: basta un toque firme al llegar al tope."
+      ]
+    },
+    {
+      "id": "cual-elegir-prensa-o-swiss-point",
+      "heading": "5. ¿Qué sistema te conviene más según tu perfil de jugador?",
+      "paragraphs": [
+        "Si ya tienes unos dardos favoritos de Winmau, Mission, Harrows o Red Dragon con los que tiras cómodo y simplemente quieres probar puntas más largas o cambiar una dañada, comprar una prensa entre dos o tres compañeros de club es la solución más lógica y universal.",
+        "Por el contrario, si estás a punto de comprar un juego nuevo de dardos y te gusta experimentar con longitudes, puntas Storm sin escalón o distintos niveles de agarre en la punta, elegir un modelo Target con tecnología Swiss Point te ahorrará complicaciones para siempre."
+      ],
+      "bullets": [
+        "Prensa Repointing: libertad total de marcas y puntas más económicas.",
+        "Swiss Point: comodidad instantánea y seguridad si partes una punta en torneo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las puntas de acero prensadas tienen el mismo grosor de inserción?",
+      "answer": "La gran mayoría ronda los 2,35 mm de diámetro en el tramo que entra dentro del barril, pero hay pequeñas variaciones de centésimas de milímetro entre fabricantes (por ejemplo, Target, Mission y Winmau). Por eso en ocasiones una punta nueva entra muy justa y otras veces requiere una gota de fijador de roscas o cianoacrilato en gel."
+    },
+    {
+      "question": "¿Puedo poner puntas Target Swiss Point en unos dardos Winmau o Mission?",
+      "answer": "No. Las puntas Swiss Point requieren obligatoriamente que el interior del barril esté mecanizado con la rosca cónica específica patentada por Target. Si las intentas prensar en un barril tradicional no encajarán bien y se romperán."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar las puntas en una tienda especializada si no compro prensa?",
+      "answer": "Habitualmente las tiendas físicas de dardos cobran entre 3 y 8 euros de mano de obra por cambiar el juego de tres puntas, más el precio de las puntas nuevas (que suelen costar entre 4 y 12 euros según modelo)."
+    },
+    {
+      "question": "¿Se aflojan las puntas prensadas con el tiempo?",
+      "answer": "Si se han prensado correctamente con la herramienta adecuada en un orificio limpio, quedan fijadas de por vida por presión mecánica y no se aflojan ni giran al jugar en sisal."
+    }
+  ],
+  "relatedSlugs": [
+    "longitud-cana-dardos-short-intermediate-medium",
+    "mejores-plumas-integradas-dardos",
+    "target-k-flex-vs-condor-axe",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "puntas-conversoras-2ba-soft-tip-a-acero"
+  ]
+}

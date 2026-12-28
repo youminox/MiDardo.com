@@ -1,0 +1,241 @@
+{
+  "id": 190,
+  "slug": "tactica-cricket-parejas-gestion-turnos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Táctica en Cricket por Parejas: Reparto de Roles y Bloqueo",
+  "metaDescription": "Cómo coordinar a un anotador fuerte y un cerrador preciso cuando jugáis Cricket 2 contra 2 en liga electrónica o de sisal.",
+  "primaryKeyword": "estrategia cricket por parejas dardos",
+  "secondaryKeywords": [
+    "estrategia cricket por parejas dardos guia",
+    "estrategia cricket por parejas dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver estrategia cricket por parejas dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Karella CB-90",
+    "Harrows Supergrip Soft Tip"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Estrategia 2 vs 2 en Cricket)",
+    "tipOrBoardType": "Electrónica (Soft Tip) y Sisal (Steel Tip)",
+    "materialOrTungsten": "Gestión de turnos, bloqueo y reparto de roles",
+    "recommendedLevel": "Jugadores de liga por equipos y parejas",
+    "keyAlert": "En Cricket por parejas, cada jugador solo vuelve a tirar cada cuatro turnos: desperdiciar una visita en cerrar por miedo cuesta el partido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "9 min de lectura",
+  "wordCount": 1789,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cricket por parejas (2 contra 2) cambia por completo la dinámica del juego individual porque tu equipo espera dos turnos rivales entre cada lanzamiento de un mismo jugador. La táctica ganadora exige definir dos roles claros según el orden de tiro: el jugador de choque o anotador (encargado de abrir rápido el 20 y el 19 para crear colchón de puntos) y el cerrador táctico (especializado en rematar números a 1 o 2 marcas y bloquear las amenazas rivales). Comunicarse antes de subir al oche evita tirar dardos sin objetivo común.",
+  "comparisonTable": {
+    "caption": "Reparto de roles óptimo en una pareja competitiva de Cricket",
+    "headers": [
+      "Rol en la pareja",
+      "Orden ideal",
+      "Fortaleza principal",
+      "Misión táctica clave"
+    ],
+    "rows": [
+      [
+        "Anotador / Ancla (Jugador A)",
+        "1.º en lanzar (o 2.º si hay nivel parejo)",
+        "Alto MPR en 20, 19 y 18",
+        "Abrir números altos y generar ventaja temprana de puntos"
+      ],
+      [
+        "Cerrador / Táctico (Jugador B)",
+        "2.º en lanzar del equipo",
+        "Regularidad en 17, 16, 15 y Bull",
+        "Rematar aperturas a medias y proteger números amenazados"
+      ],
+      [
+        "Pareja equilibrada",
+        "Según salida (Bull-off)",
+        "Ambos > 2,5 MPR",
+        "Alternar presión ofensiva y cierres según el marcador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Karella CB-90",
+      "badge": "Ideal para ligas de bar en casa",
+      "bestFor": "Entrenar partidas 2 contra 2 en casa con estética y medidas de máquina de salón.",
+      "weightGrams": "Máximo 18 g (soft tip)",
+      "tipOrBoardType": "Electrónica 15.5 pulgadas con puertas",
+      "materialOrTech": "Armario de madera/plástico con segmentos de torneo",
+      "priceRange": "150 € – 195 € / $165 – $210",
+      "keySpecs": [
+        "Formato gabinete con puertas plegables y portadardos integrados",
+        "Diámetro oficial de 15,5 pulgadas (2 agujeros) compatible con ligas europeas",
+        "Modos de Cricket por equipos y soporte hasta 16 jugadores",
+        "Pantallas LED claras para seguir el marcador por parejas"
+      ],
+      "pros": [
+        "Mantiene todo el equipo recogido detrás de sus puertas cuando no se juega",
+        "Muy buena respuesta de impacto para entrenar con amigos",
+        "Precio contenido para ser una diana estilo mueble"
+      ],
+      "cons": [
+        "No incluye juego online por aplicación móvil",
+        "El plástico del marco es algo más ruidoso que una diana de sisal"
+      ],
+      "analysis": "La Karella CB-90 es una de las dianas electrónicas más populares en Europa para montar en casa un rincón de entrenamiento fiel a las ligas de bares. Su modo por equipos facilita disputar decenas de partidas de Cricket 2 contra 2 con amigos, practicando la lectura rápida del marcador compartido y acostumbrándose al ritmo real de espera entre turnos.",
+      "queryES": "Karella CB-90 diana electronica",
+      "queryUS": "Karella CB-90 electronic dartboard"
+    },
+    {
+      "name": "Harrows Supergrip Soft Tip",
+      "badge": "Dardos fiables para liga",
+      "bestFor": "Jugadores de Cricket que necesitan máximo agarre en la suelta bajo presión.",
+      "weightGrams": "18 g (peso completo)",
+      "tipOrBoardType": "Punta blanda 2BA (soft tip)",
+      "materialOrTech": "90% tungsteno con anillado profundo Supergrip",
+      "priceRange": "42 € – 52 € / $45 – $56",
+      "keySpecs": [
+        "90% de tungsteno en barril recto fino para agrupar 3 dardos en el T20 o T19",
+        "Anillado profundo de agarre alto que no resbala",
+        "Incluye cañas Supergrip y plumas Marathon",
+        "Peso reglamentario de 18 g compatible con cualquier diana electrónica"
+      ],
+      "pros": [
+        "Excelente control en tiros decisivos de cierre en el 16, 15 o Bull",
+        "Diámetro estrecho que facilita meter dos y tres marcas seguidas",
+        "Muy buena relación calidad-precio en 90% tungsteno"
+      ],
+      "cons": [
+        "El agarre agresivo requiere un par de sesiones para acostumbrar la yema",
+        "Las puntas blandas de serie conviene cambiarlas por unas más resistentes"
+      ],
+      "analysis": "En Cricket por parejas cada dardo pesa el doble porque tardas cuatro turnos en volver al oche. Los Harrows Supergrip Soft Tip de 18 gramos ofrecen un 90% de tungsteno con un agarre muy definido que evita resbalones cuando te toca cerrar el 15 o el Bull con el marcador empatado.",
+      "queryES": "Harrows Supergrip 90 soft tip dardos",
+      "queryUS": "Harrows Supergrip 90 soft tip darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-cricket-por-parejas-cambia-la-matematica",
+      "heading": "Por qué el Cricket 2 vs 2 cambia por completo la gestión de turnos",
+      "level": 2,
+      "paragraphs": [
+        "En un Cricket individual, si dejas un número a 2 marcas sabes que en el siguiente turno vuelves a subir tú al oche para rematarlo. En Cricket por parejas (A1 – B1 – A2 – B2), entre tu tirada y tu siguiente visita pasan tres turnos completos: los dos rivales y tu compañero. Ese intervalo largo hace que dejar trabajos a medias sea mucho más peligroso.",
+        "Por ejemplo, si el jugador A1 deja solo una marca en el 20 y el rival B1 mete un triple y un sencillo en el 20, cuando vuelva a tirar tu compañero A2 ya vais 40 puntos por detrás y con el 20 rival abierto. Por eso en parejas la comunicación y la lectura del orden de lanzamiento son tan importantes como la puntería."
+      ],
+      "bullets": [
+        "Piensa siempre en bloques de 6 dardos (tu turno + el de tu compañero), no solo en 3.",
+        "Evita abrir dos frentes distintos a la vez entre tú y tu pareja.",
+        "Si un compañero tiene el 19 'caliente' ese día, deja que él explote el 19 mientras tú aseguras los cierres."
+      ],
+      "callout": {
+        "label": "Regla de pareja",
+        "text": "Un equipo de dos jugadores de 2,0 MPR bien coordinado gana con facilidad a dos jugadores de 2,5 MPR que juegan cada uno por su cuenta."
+      }
+    },
+    {
+      "id": "el-orden-de-lanzamiento-anotador-vs-cerrador",
+      "heading": "Cómo elegir el orden: ¿sale primero el jugador fuerte o el regular?",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pareja tiene dos niveles algo distintos —situación habitual en ligas locales—, surge siempre la duda de quién debe lanzar primero. La opción más efectiva en el 80% de los casos es poner al jugador con mayor capacidad de anotación (el de MPR más alto en 20/19) en la primera posición de la pareja.",
+        "¿El motivo? Si tu jugador fuerte abre el 20 y mete 20 o 40 puntos en la primera ronda, marca el territorio y quita presión al segundo compañero. Si en cambio sale primero el jugador más flojo y falla dos dardos, el rival más fuerte suele castigar de inmediato abriendo y puntuando antes de que vuestro mejor jugador haya tocado un solo dardo."
+      ],
+      "bullets": [
+        "Jugador 1 (Anotador): busca abrir rápido el 20/19 y generar colchón de puntos.",
+        "Jugador 2 (Cerrador): lee la respuesta del rival anterior y decide si cerrar o rematar.",
+        "Excepción: si tu jugador 2 es un especialista absoluto bajo presión en el Bull, mantenerlo de cierre final funciona muy bien."
+      ],
+      "callout": {
+        "label": "El turno clave",
+        "text": "El segundo jugador de cada pareja es el cerebro táctico: siempre lanza justo después de ver qué ha conseguido el rival."
+      }
+    },
+    {
+      "id": "la-tactica-del-bloqueo-y-el-sacrificio-de-puntos",
+      "heading": "Cuándo debe cerrar el jugador más flojo para proteger al fuerte",
+      "level": 2,
+      "paragraphs": [
+        "Una de las jugadas más inteligentes en parejas consiste en asumir el rol defensivo de forma asimétrica. Imagina que el rival tiene el 19 abierto y está puntuando fuerte, mientras vosotros tenéis el 20 abierto y vais 40 puntos arriba. Si le toca tirar al compañero menos anotador de tu pareja, su mejor aportación no es intentar meter triples imposibles en el 20, sino dedicar sus tres dardos a cerrar el 19 del rival.",
+        "Con tres sencillos o un doble y un sencillo en el 19, bloquea la vía de escape del equipo contrario. Así, cuando le vuelva a tocar a tu compañero anotador (y a ti), el rival ya no tiene dónde sumar puntos y vuestra ventaja queda blindada."
+      ],
+      "bullets": [
+        "Si vas por delante y te toca tirar siendo el cerrador: cierra las amenazas altas del rival.",
+        "Si vas por detrás: nunca gastes el turno del anotador en cerrar; úsalo para abrir y sumar.",
+        "Aprovecha las marcas sueltas que dejó tu compañero en el turno anterior para rematar sin empezar de cero."
+      ],
+      "callout": {
+        "label": "Trabajo en equipo",
+        "text": "Meter tres 18 sencillos para cerrar un número abierto del rival vale tanto como un 180 en 501 si protege la ventaja de tu pareja."
+      }
+    },
+    {
+      "id": "gestion-del-tercer-dardo-en-parejas",
+      "heading": "Qué hacer con el último dardo cuando ya cerraste o abriste",
+      "level": 2,
+      "paragraphs": [
+        "En parejas, el tercer dardo de tu mano sirve muchas veces para prepararle la mesa al compañero. Supongamos que te tocaba cerrar el 18 y lo consigues con tu segundo dardo. Tienes dos opciones con el tercero: tirar a puntuar en vuestro número abierto (por ejemplo, el 20), o poner una primera marca en el siguiente número libre (el 17).",
+        "La decisión depende del marcador. Si ya tenéis suficiente ventaja de puntos, adelantar una marca en el 17 le ahorra un dardo a tu compañero en su turno. En cambio, si el partido está apretado o igualado, suma puntos en el número abierto con ese tercer dardo: en parejas, 17 o 20 puntos extra obligan al rival a hacer una marca más para empataros."
+      ],
+      "bullets": [
+        "Marcador apretado + 1 dardo sobrante: siempre a sumar puntos en el número abierto.",
+        "Ventaja amplia (> 50 pts) + 1 dardo sobrante: pon una marca en el siguiente número sin abrir.",
+        "No cambies de número en el tercer dardo si llevas dos marcas en el actual: intenta dejarlo cerrado."
+      ],
+      "callout": {
+        "label": "Comunicación sin agobios",
+        "text": "Acordad la jugada antes de que el jugador pise el oche. Hablarle mientras apunta solo genera dudas en la suelta."
+      }
+    },
+    {
+      "id": "errores-de-comunicacion-que-hacen-perder-ligas",
+      "heading": "Errores de comunicación y actitud que destruyen a una pareja",
+      "level": 2,
+      "paragraphs": [
+        "Más partidos de Cricket por parejas se pierden por tensión entre compañeros que por falta de nivel técnico. El error clásico es criticar la elección de tiro de tu pareja tras una mala ronda ('¿por qué no tiraste al 19?'). Si nadie dijo nada antes de que subiera al oche, la responsabilidad es de ambos.",
+        "También conviene evitar las indicaciones contradictorias desde atrás. El compañero que espera su turno debe apoyar en silencio o dar una indicación clara y breve solo cuando el lanzador se gira a preguntar ('20 puntos o cerramos 18'). Mantener la calma cuando el compañero falla un cierre sencillo sostiene la confianza del equipo en la recta final del Bull."
+      ],
+      "bullets": [
+        "Pregunta antes de subir si tienes dudas ('¿cierro 17 o sumo en 20?'), nunca en mitad de la tirada.",
+        "Celebra los cierres limpios de tu pareja igual que un triple: refuerza su seguridad.",
+        "En el Bull final, si el compañero falla 2 veces, no cambies de plan: seguid presionando juntos."
+      ],
+      "callout": {
+        "label": "Mentalidad de equipo",
+        "text": "Cuando tu pareja falla los tres dardos, tu única reacción debe ser chocar el puño y decir 'vamos, ahora lo saco yo'."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En Cricket por parejas puntúan ambos jugadores sobre el mismo marcador?",
+      "answer": "Sí, en el formato estándar de Cricket por parejas (2 vs 2), ambos miembros del equipo comparten la misma columna de marcas y puntos. Las marcas que hace un compañero las aprovecha el otro para abrir, cerrar o puntuar."
+    },
+    {
+      "question": "¿Es mejor que salga primero el jugador más fuerte de la pareja?",
+      "answer": "En la gran mayoría de casos sí. Poner al mejor anotador primero permite abrir el 20 o el 19 en la primera ronda y conseguir ventaja inicial en el marcador, lo que da tranquilidad al segundo jugador para asumir un rol táctico de cierre y apoyo."
+    },
+    {
+      "question": "¿Cómo se juega Cricket por parejas en modo Cut-Throat?",
+      "answer": "En Cut-Throat por parejas (o 2 contra 2 contra 2), los puntos que anotas en un número abierto se suman como penalización a las parejas rivales que aún no lo hayan cerrado, y gana la pareja que termine con menor puntuación total una vez cerrado todo."
+    },
+    {
+      "question": "¿Qué hago si mi compañero dejó 1 marca en el 18 y el rival va ganando?",
+      "answer": "Si el 18 es el número más alto disponible y vais por detrás, aprovecha esa marca para terminar de abrirlo y sumar puntos con tus dos dardos restantes. Solo si tenéis otro número más alto ya abierto (como el 20 o 19) conviene puntuar ahí primero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "cada-cuanto-rotar-diana-sisal-durar-mas"
+  ]
+}

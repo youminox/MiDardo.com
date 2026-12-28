@@ -1,0 +1,252 @@
+{
+  "id": 84,
+  "slug": "como-interpretar-estadisticas-3-dart-average-first-9",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Leer tus Estadísticas: 3-Dart Average, First-9 y Checkout %",
+  "metaDescription": "Entiende qué mide realmente tu nivel de anotación frente a tu eficacia en dobles y cómo usar los datos de apps y marcadores para mejorar.",
+  "primaryKeyword": "que es 3 dart average media 3 dardos first 9",
+  "secondaryKeywords": [
+    "que es 3 dart average media 3 dardos first 9 guia",
+    "que es 3 dart average media 3 dardos first 9 dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que es 3 dart average media 3 dardos first 9 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Omni",
+    "Scolia Home 2"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (métricas de rendimiento en 501)",
+    "tipOrBoardType": "Apps de marcador y sistemas autoscoring",
+    "materialOrTungsten": "Análisis estadístico de juego",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Una media alta sin buen Checkout % suele significar que anotas bien pero pierdes legs por fallar dobles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1597,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 3-Dart Average (media de 3 dardos) mide cuántos puntos anotas de media por cada turno completo de tres dardos hasta cerrar el leg, incluyendo los dardos fallados en dobles. El First-9 Average mide únicamente tus primeros 9 dardos (3 visitas iniciales), reflejando tu capacidad pura de anotación en triples. Por último, el Checkout % indica qué porcentaje de dardos lanzados específicamente a un doble acaban entrando para ganar el leg.",
+  "comparisonTable": {
+    "caption": "Qué mide cada estadística clave en 501 y cómo diagnosticar tu juego",
+    "headers": [
+      "Métrica",
+      "Qué calcula exactamente",
+      "Qué revela de tu juego",
+      "Referencia liga local",
+      "Si está baja, entrena..."
+    ],
+    "rows": [
+      [
+        "3-Dart Average",
+        "(501 - restante) / dardos x 3",
+        "Nivel global real (anotación + cierre)",
+        "50 - 65 puntos",
+        "Equilibrio entre T20 y dobles"
+      ],
+      [
+        "First-9 Average",
+        "Media de los primeros 9 dardos",
+        "Potencia pura de anotación en triples",
+        "58 - 75 puntos",
+        "Agrupación en T20 y Cover Shooting"
+      ],
+      [
+        "Checkout %",
+        "Cierres logrados / intentos a doble",
+        "Sangre fría y precisión en dobles",
+        "15% - 25%",
+        "Bob's 27 y rutinas D16 / D20"
+      ],
+      [
+        "100+ / 140+ / 180",
+        "Conteo de rondas altas",
+        "Picos de forma y consistencia arriba",
+        "1-2 por set",
+        "Repetición mecánica del brazo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Omni",
+      "badge": "Autoscoring de última generación",
+      "bestFor": "Registrar automáticamente 3-Dart Average, First-9 y mapas de calor sin teclear",
+      "weightGrams": "Aro con 4 cámaras integradas",
+      "tipOrBoardType": "Compatible con dianas de sisal estándar",
+      "materialOrTech": "Aro LED + cámaras + app DartCounter",
+      "priceRange": "480€ - 550€",
+      "keySpecs": [
+        "Detección automática del impacto de cada dardo en menos de un segundo",
+        "Integración nativa con DartCounter para historial completo de estadísticas",
+        "Iluminación LED 360 grados sin sombras incluida en el propio aro",
+        "Registro preciso de intentos a doble para calcular Checkout % real"
+      ],
+      "pros": [
+        "Elimina el sesgo de olvidar apuntar dardos fallados a doble",
+        "Permite jugar online contra rivales reales con verificación automática",
+        "Instalación magnética limpia sobre la diana"
+      ],
+      "cons": [
+        "Inversión alta frente a apps manuales gratuitas",
+        "Requiere suscripción opcional para algunas funciones avanzadas"
+      ],
+      "analysis": "El mayor problema de las estadísticas manuales en el móvil es que mucha gente olvida marcar cuántos dardos lanzó exactamente al doble cuando falla, falseando su Checkout % y su media real. Sistemas automáticos como el Target Omni eliminan por completo ese error humano: sus cámaras registran cada impacto al instante dentro de la app, permitiéndote revisar a final de mes si tu problema real está en el First-9 o en el cierre.",
+      "queryES": "Target Omni autoscoring dardos",
+      "queryUS": "Target Omni auto scoring dart system"
+    },
+    {
+      "name": "Scolia Home 2",
+      "badge": "Referencia en analítica",
+      "bestFor": "Jugadores obsesionados con mapas de dispersión y analítica profunda",
+      "weightGrams": "Sistema fijo de 3 cámaras",
+      "tipOrBoardType": "Para dianas de sisal estándar",
+      "materialOrTech": "Cámaras fijas + procesamiento local + plataforma web",
+      "priceRange": "650€ - 750€",
+      "keySpecs": [
+        "Mapas de calor detallados que muestran hacia dónde desvías en T20 y dobles",
+        "Desglose histórico de First-9, Checkout % por cada doble (D16, D20, D8...)",
+        "Cálculo automático de media sin suscripción obligatoria para juego local",
+        "Soporte para aro de luz integrado según versión"
+      ],
+      "pros": [
+        "Analítica visual incomparable para detectar fallos mecánicos",
+        "Precisión altísima en el reconocimiento de alambres y rebotes",
+        "Te dice tu porcentaje real en cada doble por separado"
+      ],
+      "cons": [
+        "Precio elevado pensado para jugadores muy frecuentes",
+        "Requiere espacio fijo en pared y conexión de red estable"
+      ],
+      "analysis": "Si quieres llevar la lectura de estadísticas al terreno casi profesional, Scolia Home 2 destaca por sus mapas de dispersión y por desglosar tu eficacia doble por doble. Descubrir que tienes un 28% en Doble 16 pero apenas un 9% en Doble 20 cambia por completo tus decisiones tácticas en 501 y te dice exactamente qué sector trabajar en tus entrenamientos.",
+      "queryES": "Scolia Home 2 dardos",
+      "queryUS": "Scolia Home 2 dart scoring system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-calcula-3-dart-average",
+      "heading": "Cómo funciona el 3-Dart Average y por qué engaña a veces",
+      "level": 2,
+      "paragraphs": [
+        "El 3-Dart Average es la cifra más famosa de las retransmisiones de dardos, pero también la más malinterpretada. Se calcula dividiendo los puntos anotados (501 en un leg ganado) entre el total de dardos lanzados, y multiplicando el resultado por tres. Si cierras un 501 en 21 dardos exactos, tu media es 501 / 21 x 3 = 71.57 puntos.",
+        "La trampa está en que si ganas un leg en 15 dardos al primer intento de doble, tu media se dispara a 100.2, pero si al leg siguiente fallas nueve dardos en Doble 8 antes de cerrar, tu media cae en picado aunque hayas anotado igual de bien al principio. Por eso nunca debes juzgar tu nivel por un solo leg aislado."
+      ],
+      "bullets": [
+        "En legs ganados: 501 / número total de dardos x 3.",
+        "En legs perdidos: puntos totales restados / dardos lanzados x 3.",
+        "Un Bust cuenta como 3 dardos lanzados sumando 0 puntos, hundiendo la media."
+      ],
+      "callout": {
+        "label": "Referencia rápida",
+        "text": "Cerrar en 18 dardos equivale a 83.5 de media; en 24 dardos a 62.6; y en 30 dardos a 50.1."
+      }
+    },
+    {
+      "id": "que-revela-el-first-9-average",
+      "heading": "First-9 Average: tu termómetro puro de anotación",
+      "level": 2,
+      "paragraphs": [
+        "Para separar tu capacidad de meter triples de tu puntería en dobles nació el First-9 Average. Esta estadística toma únicamente los primeros 9 dardos de cada leg (tus tres primeras rondas desde 501), donde prácticamente nadie está tirando aún a doble.",
+        "Comparar tu First-9 con tu 3-Dart Average general es el diagnóstico más honesto que existe. Lo normal es que el First-9 sea entre 8 y 15 puntos superior a tu media final, porque los cierres siempre consumen dardos de menor puntuación. Si la brecha supera los 20 puntos, el diagnóstico es clarísimo: anotas muy bien, pero estás perdiendo demasiados dardos al llegar abajo."
+      ],
+      "bullets": [
+        "Brecha normal (First-9 vs media final): +8 a +15 puntos.",
+        "Brecha grande (+20 puntos o más): problema claro de preparación de cierres o dobles.",
+        "Brecha mínima (<5 puntos): anotas discreto arriba pero eres muy clínico cerrando."
+      ],
+      "callout": {
+        "label": "Diagnóstico exprés",
+        "text": "Si tienes 75 de First-9 y 52 de media final, deja de entrenar Triple 20 durante dos semanas y dedica ese tiempo a dobles."
+      }
+    },
+    {
+      "id": "checkout-percentage-y-como-medirlo",
+      "heading": "Checkout %: la estadística que decide partidos igualados",
+      "level": 2,
+      "paragraphs": [
+        "El Checkout % mide cuántos cierres consigues dividido entre el total de dardos que lanzas directamente a un doble ganador. Si necesitas 4 dardos a doble para cerrar un leg, tu Checkout % en ese leg es del 25% (1 de 4).",
+        "Ojo a un detalle importante: muchas apps gratuitas solo calculan bien este dato si les indicas en el menú emergente cuántos dardos tiraste al doble al terminar el turno. Si cierras los avisos sin responder, tu porcentaje saldrá inflado artificialmente (por ejemplo 50% o 100%) y no servirá para evaluar tu progreso real."
+      ],
+      "bullets": [
+        "Principiante: 5% - 12% en dobles.",
+        "Jugador habitual de liga: 15% - 25%.",
+        "Nivel élite PDC: 38% - 45% en torneos televisados."
+      ],
+      "callout": {
+        "label": "Verdad de torneo",
+        "text": "Un jugador con 58 de media y 28% de Checkout gana con frecuencia a otro con 66 de media y 12% de Checkout."
+      }
+    },
+    {
+      "id": "otras-metricas-utiles-y-ruido",
+      "heading": "Otras métricas útiles (y cuáles son puro ruido)",
+      "level": 2,
+      "paragraphs": [
+        "Además de los tres grandes pilares, conviene fijarse en dos datos secundarios: el «Mejor leg» (menos dardos usados) y el porcentaje de rondas de 60+ y 100+. El conteo de 180s es espectacular y sube la moral, pero en el nivel amateur es puro ruido estadístico: un solo 180 a la semana no compensa diez rondas de 26.",
+        "En cambio, subir tu porcentaje de rondas de 60 puntos o más (por ejemplo pasando de 20+20+5 a 20+20+20 con regularidad) es lo que construye de verdad una media sólida de 60-65 puntos sin depender de rachas."
+      ],
+      "bullets": [
+        "Útil: % de visitas de 60+ y 100+ puntos.",
+        "Útil: % de acierto desglosado por doble favorito (D16 vs D20 vs D8).",
+        "Ruido: obsesionarse con el récord de un único leg aislado o con el conteo de 180s."
+      ],
+      "callout": {
+        "label": "Enfoque práctico",
+        "text": "Mide tus medias en bloques de al menos 15 o 20 legs; un partido corto al mejor de 3 no es representativo."
+      }
+    },
+    {
+      "id": "como-usar-datos-para-entrenar",
+      "heading": "Cómo convertir tus estadísticas en un plan de entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Los datos no sirven de nada si solo los miras para frustrarte cuando bajas de media. Úsalos cada domingo para decidir qué entrenar la semana siguiente. Si tu First-9 está estancado en 50, dedica el 70% de tu tiempo a consistencia en el sector 20 y Cover Shooting al 19.",
+        "Si por el contrario tu First-9 ya ronda los 68 puntos pero tu Checkout % no pasa del 14%, invierte la proporción: juega Bob's 27, practica salidas de 41 a 80 puntos en dos o tres dardos y anota qué doble te falla menos bajo presión."
+      ],
+      "bullets": [
+        "Revisa tus medias cada 2 semanas, nunca leg a leg.",
+        "Identifica si pierdes más dardos en simples (preparación) o en el aro exterior (dobles).",
+        "Si fallas muchos cierres por un solo dardo, entrena rutinas de 2 dardos desde 61-70."
+      ],
+      "callout": {
+        "label": "Plan equilibrado",
+        "text": "Registra al menos 5 partidos largos al mes con las mismas reglas para ver tu evolución real sin autoengaños."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre 3-Dart Average y First-9 Average?",
+      "answer": "El 3-Dart Average mide tu media de puntos durante todo el leg, incluyendo los turnos donde fallas dobles. El First-9 Average solo cuenta tus primeros 9 dardos de cada leg, por lo que mide tu capacidad pura de anotación en triples y simples sin verse afectado por los cierres."
+    },
+    {
+      "question": "¿Qué se considera un buen Checkout % en dardos aficionados?",
+      "answer": "En jugadores de liga local o aficionados habituales, un Checkout % de entre el 15% y el 25% ya es muy sólido (es decir, cerrar en unos 4 a 6 dardos al doble). Por encima del 30% sostenido en el tiempo ya se considera un nivel muy alto."
+    },
+    {
+      "question": "¿Por qué baja tanto mi media cuando fallo un cierre?",
+      "answer": "Porque cada ronda de tres dardos fallada en el doble suma 0 puntos al marcador y divide tu total acumulado entre 3 dardos más. Por eso, mejorar un 5% en dobles suele subir tu 3-Dart Average general mucho más rápido que meter algún triple extra."
+    },
+    {
+      "question": "¿Qué app o sistema necesito para medir estas estadísticas?",
+      "answer": "Cualquier app popular como DartCounter, MyDartTraining o Russ Bray calcula 3-Dart Average, First-9 y Checkout % gratis si introduces los datos manualmente. Si quieres automatización total sin teclear, sistemas de cámaras como Target Omni o Scolia Home 2 lo hacen al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "cada-cuanto-rotar-diana-sisal-durar-mas"
+  ]
+}

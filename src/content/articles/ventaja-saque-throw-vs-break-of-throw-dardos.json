@@ -1,0 +1,247 @@
+{
+  "id": 194,
+  "slug": "ventaja-saque-throw-vs-break-of-throw-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Ventaja de Salida (Throw) y Break of Throw en Dardos",
+  "metaDescription": "Por qué mantener tu saque equivale al servicio en tenis y cómo cambia tu agresividad al cerrar cuando vas a remolque del rival.",
+  "primaryKeyword": "que es break of throw ventaja saque dardos",
+  "secondaryKeywords": [
+    "que es break of throw ventaja saque dardos guia",
+    "que es break of throw ventaja saque dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que es break of throw ventaja saque dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Triple Core",
+    "Target Omni"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Táctica y formato de partido 501)",
+    "tipOrBoardType": "Aplica a 501 (Sisal PDC/WDF y Electrónica)",
+    "materialOrTungsten": "Gestión de ventaja de salida y cierres bajo presión",
+    "recommendedLevel": "Intermedio a Jugador de competición",
+    "keyAlert": "En partidos a 501 entre jugadores parejos, quien sale primero en el leg tiene estadísticamente cerca de un 65% de probabilidades de ganarlo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1856,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En dardos, tener la ventaja de salida (holding throw) equivale exactamente a sacar con tu servicio en tenis: al lanzar primero en un leg de 501 dispones de tres dardos de ventaja antes de que el rival pueda igualar tu puntuación, permitiéndote llegar antes a zona de cierre. Un Break of Throw ocurre cuando el jugador que lanza en segundo lugar logra cerrar el leg antes que quien tenía el saque, rompiendo el equilibrio del partido y obligando a cambiar la agresividad en los checkouts.",
+  "comparisonTable": {
+    "caption": "Diferencias tácticas entre jugar con ventaja de salida (Throw) o a remolque",
+    "headers": [
+      "Situación en el leg",
+      "Ventaja matemática",
+      "Decisión en cierres altos (ej. 121-170)",
+      "Mentalidad recomendada"
+    ],
+    "rows": [
+      [
+        "Tienes el saque (Con ventaja)",
+        "3 dardos por delante",
+        "Puedes preparar un doble cómodo (Setup)",
+        "Ritmo estable, asegurar anotación limpia"
+      ],
+      [
+        "Vas al resto (Sin saque)",
+        "3 dardos por detrás",
+        "Obligado a atacar Bull o T20-T20-Bull",
+        "Agresividad controlada en cada cierre"
+      ],
+      [
+        "Acabas de hacer un Break",
+        "Iniciativa del marcador",
+        "Consolidar ganando tu propio saque",
+        "No relajarse en el siguiente leg"
+      ],
+      [
+        "Has sufrido un Break",
+        "Desventaja en el set/partido",
+        "Buscar recuperar el break atacando el 20/19",
+        "Resetear inmediato sin lamentar el fallo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Estándar televisado PDC",
+      "bestFor": "Entrenar legs de 501 con la misma superficie oficial donde se decide cada break profesional.",
+      "weightGrams": "5,2 kg aprox.",
+      "tipOrBoardType": "Diana de sisal reglamentaria",
+      "materialOrTech": "Sisal Triple Core con refuerzo de fibra de carbono",
+      "priceRange": "100 € – 120 € / $110 – $130",
+      "keySpecs": [
+        "Sistema Triple Core Carbon de máxima densidad y autorreparación",
+        "Aro numérico moldeado antirreflejos de alta visibilidad",
+        "Alambre ultrafino de 60° sin grapas en dobles y Bullseye",
+        "Anclaje trasero Rota-Lock para nivelación milimétrica"
+      ],
+      "pros": [
+        "La máxima calidad disponible para entrenamientos intensivos de 501",
+        "Mínima tasa de rebotes en cierres decisivos sobre los dobles exteriores",
+        "Estética idéntica a los torneos televisados de la PDC"
+      ],
+      "cons": [
+        "Precio alto frente a la Blade 6 estándar o Dual Core",
+        "No incluye luz ni aro protector"
+      ],
+      "analysis": "Cuando un partido se decide por un único break en el último leg, fallar un doble por un rebote en el alambre resulta devastador. La Winmau Blade 6 Triple Core ofrece la superficie de competición oficial de la PDC, con una compresión calibrada que sujeta el dardo con firmeza tanto en el Triple 20 como en los dobles decisivos del borde exterior.",
+      "queryES": "Winmau Blade 6 Triple Core diana",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    },
+    {
+      "name": "Target Omni",
+      "badge": "Autoscoring de precisión",
+      "bestFor": "Medir con datos reales tu porcentaje de holds y breaks en partidos online de 501.",
+      "weightGrams": "Sistema perimetral con cámaras + luz LED",
+      "tipOrBoardType": "Compatible con dianas de sisal estándar",
+      "materialOrTech": "4 cámaras HD integradas en aro LED con procesador",
+      "priceRange": "480 € – 550 € / $520 – $580",
+      "keySpecs": [
+        "Cálculo automático instantáneo de cada dardo mediante visión artificial",
+        "Iluminación LED 360° integrada sin sombras sobre toda la diana",
+        "Sincronización directa con la app DartCounter para partidas online",
+        "Registro estadístico de promedios, dobles y victorias con/sin saque"
+      ],
+      "pros": [
+        "Elimina errores de resta mental y agiliza muchísimo los partidos de 501",
+        "Te permite competir a distancia con ritmo real de torneo",
+        "Iluminación y cámaras integradas en un montaje limpio"
+      ],
+      "cons": [
+        "Inversión muy elevada orientada a jugadores muy constantes",
+        "Requiere conexión Wi-Fi estable y suscripción/cuenta en la app"
+      ],
+      "analysis": "Entender el concepto de break of throw cambia cómo juegas, pero medirlo en partidos reales contra oponentes de tu nivel es lo que te hace mejorar. El sistema Target Omni automatiza la puntuación en tu diana de sisal y registra tus estadísticas reales en DartCounter, permitiéndote analizar si pierdes demasiados legs con tu propio saque o si te falta agresividad al resto.",
+      "queryES": "Target Omni sistema autoscoring dardos",
+      "queryUS": "Target Omni auto scoring dartboard system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-tanto-el-bull-off-inicial",
+      "heading": "Por qué el Bull-off inicial decide medio partido antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "En el circuito profesional de la PDC y en la mayoría de torneos serios, quién empieza lanzando en el primer leg se decide mediante un Bull-off (lanzar un dardo al centro: gana quien queda más cerca del Bullseye). Muchos aficionados se lo toman a la ligera como un simple trámite, pero estadísticamente ganar el saque en un partido a distancia impar (mejor de 7, 9 u 11 legs) supone tener la ventaja de salida en el posible leg decisivo.",
+        "Al salir primero en un leg de 501, siempre vas una visita por delante en igualdad de acierto. Si ambos jugadores promedian 60 puntos por turno, quien sacó primero llegará a zona de cierre tras 7 u 8 turnos mientras el rival aún está en 100 o 120 puntos. Esa tranquilidad psicológica permite tirar los dobles finales sin la soga al cuello."
+      ],
+      "bullets": [
+        "En un partido al mejor de 11 legs, quien gana el bull inicial saca en 6 legs frente a 5 del rival.",
+        "Si ambos jugadores mantienen siempre su saque (hold), gana inevitablemente quien empezó primero.",
+        "Entrena el Bull-off igual que entrenas el Doble 16: empezar delante cambia el guion del partido."
+      ],
+      "callout": {
+        "label": "Dato estadístico",
+        "text": "Entre jugadores de nivel similar, quien tiene el saque gana alrededor de 2 de cada 3 legs disputados."
+      }
+    },
+    {
+      "id": "que-es-exactamente-un-break-of-throw",
+      "heading": "Qué es un Break of Throw y por qué vale doble en el marcador",
+      "level": 2,
+      "paragraphs": [
+        "Un Break of Throw se produce cuando consigues ganar un leg en el que el primer dardo lo lanzó tu rival. Al igual que en el tenis cuando rompes el servicio del contrario, un break rompe la inercia natural del encuentro: de repente ya no necesitas ganar un leg difícil al resto para llevarte el partido, te basta con mantener tus propios saques.",
+        "Pero igual que en tenis, un break no sirve de nada si no lo consolidas en el leg inmediatamente siguiente. En dardos es muy frecuente ver a un jugador firmar un cierre espectacular de 110 puntos al resto para romper el saque, y acto seguido relajarse inconscientemente y perder su propio saque en el siguiente leg (lo que se conoce como devolver el break o break back)."
+      ],
+      "bullets": [
+        "Hold of throw: ganar el leg en el que tú lanzaste primero.",
+        "Break of throw: ganar el leg en el que lanzó primero tu oponente.",
+        "Consolidar el break: ganar tu propio saque justo después de haber roto al rival."
+      ],
+      "callout": {
+        "label": "El momento más peligroso",
+        "text": "El primer turno tras lograr un break es el más traicionero: concéntrate al máximo en meter al menos 60-100 puntos iniciales para no dar aire al rival."
+      }
+    },
+    {
+      "id": "como-cambia-tu-estrategia-al-cerrar-segun-el-saque",
+      "heading": "Cómo cambia tu agresividad al cerrar: setup vs ataque directo",
+      "level": 2,
+      "paragraphs": [
+        "Comprender si estás jugando con tu saque o al resto transforma por completo tus decisiones entre los 170 y los 80 puntos. Imagina que te quedan 125 puntos y tu rival está aún en 180 porque tú llevas el saque y vas por delante. En esa situación no tienes ninguna necesidad de arriesgar un dardo difícil al Bullseye: puedes jugar seguro por el 25 o el Triple 18 para dejarte un doble cómodo (D16 o D20) en la siguiente ronda.",
+        "Ahora invierte el escenario: tú vas al resto, te quedan 121 puntos y tu rival que sacaba está esperando en 40 (D20). Aquí no hay mañana. Sabes que si no cierras esos 121 en esta visita, el rival cerrará el D20 con sus tres dardos y perderás el leg. Por tanto, estás obligado a ser agresivo, atacar el Triple 20 y el Bullseye sin guardarte nada."
+      ],
+      "bullets": [
+        "Con ventaja y el rival lejos (> 170): prioriza dejarte un doble par cómodo (32, 40, 24).",
+        "Al resto y el rival en cierre (< 100): ataca la ruta directa al Bullseye aunque sea arriesgada.",
+        "Si te quedan 2 dardos en mano desde 90 y el rival está en 32: T18 + D18 directo, nada de preparar."
+      ],
+      "callout": {
+        "label": "Regla de decisión",
+        "text": "Mira siempre primero el marcador del rival antes de decidir tu ruta de cierre entre 80 y 170 puntos."
+      }
+    },
+    {
+      "id": "el-arte-de-presionar-cuando-no-tienes-el-saque",
+      "heading": "Cómo provocar errores en el saque del rival cuando vas por detrás",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no tienes el saque, mucha gente tira el leg por perdido si tras cuatro turnos el rival les saca 80 puntos de ventaja. Es un error grave. En los niveles amateurs y de liga, la presión al cerrar los dobles provoca muchísimos fallos, incluso en jugadores que anotan triples con facilidad.",
+        "Tu objetivo al resto cuando vas por detrás es llegar lo más rápido posible por debajo de los 170 puntos (o al menos por debajo de 100) justo antes de que tu rival tire su primer dardo al doble. Si el oponente sabe que está en 40 pero tú ya estás esperando en 64 o 52, sentirá la presión real en la muñeca; si en cambio tú sigues en 240, tirará su Doble 20 totalmente relajado porque sabe que tendrá otra oportunidad."
+      ],
+      "bullets": [
+        "Mete un 'ton' (100+) a mitad de leg para obligar al rival a mirar tu marcador.",
+        "Si estás en 171-180 y el rival en cierre, baja a un número cerrable en 3 dardos (< 170) aunque tengas que tirar al T19.",
+        "Aprovecha tus visitas aunque parezcan tardías: nunca regales un turno por frustración."
+      ],
+      "callout": {
+        "label": "Psicología de oche",
+        "text": "Un jugador en D20 con el rival en 250 acierta el doble mucho más fácil que con el rival esperando en D16."
+      }
+    },
+    {
+      "id": "formato-sets-vs-formato-legs-donde-pesa-mas-el-break",
+      "heading": "Partidos a Legs vs Partidos a Sets: dónde duele más perder el saque",
+      "level": 2,
+      "paragraphs": [
+        "No pesa lo mismo sufrir un break en un formato largo a legs que en un partido corto a sets (como el Mundial de la PDC, donde cada set se juega al mejor de 5 legs). En un partido al mejor de 19 legs, un break temprano se puede recuperar con paciencia a lo largo de la tarde. En cambio, en un set al mejor de 5 legs, sufrir un break en el primer leg prácticamente te condena a perder el set si no rompes tú de inmediato.",
+        "En ligas locales españolas y latinoamericanas (habitualmente al mejor de 3 o 5 legs de 501 o Cricket), el concepto de break es todavía más determinante: perder tu saque en un partido al mejor de 3 legs significa quedar contra las cuerdas desde el minuto dos."
+      ],
+      "bullets": [
+        "Partidos cortos (mejor de 3 o 5 legs): máxima concentración desde el primer dardo del leg 1.",
+        "Partidos a sets: alterna quién saca primero en cada nuevo set, haciendo cada Bull-off inicial vital.",
+        "Entrena jugando mini-partidos en casa donde tú siempre salgas segundo para curtirte bajo presión."
+      ],
+      "callout": {
+        "label": "Ejercicio en casa",
+        "text": "Cuando juegues contra la máquina o una app, deja que ella salga siempre primero en los legs decisivos para entrenar tu capacidad de hacer breaks."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué significa exactamente 'Hold of Throw' y 'Break of Throw' en dardos?",
+      "answer": "Hold of Throw significa ganar un leg en el que tú lanzaste primero (mantener tu saque). Break of Throw significa ganar un leg en el que empezó lanzando tu rival, rompiendo su ventaja inicial de tres dardos."
+    },
+    {
+      "question": "¿Cómo se decide quién saca primero en un partido oficial de dardos?",
+      "answer": "Se decide mediante un lanzamiento previo llamado Bull-off (o 'middle for diddle'): cada jugador lanza un dardo al centro de la diana y comienza el primer leg quien quede más cerca del Bullseye. En los legs siguientes se va alternando quién sale primero."
+    },
+    {
+      "question": "¿Por qué en dardos se habla tanto de 'consolidar el break'?",
+      "answer": "Porque romper el saque del rival solo te da una ventaja real en el marcador si a continuación ganas el leg en el que sacas tú. Si haces un break pero pierdes tu siguiente saque de inmediato, el partido vuelve a estar exactamente igualado."
+    },
+    {
+      "question": "¿Existe el concepto de break of throw también en Cricket?",
+      "answer": "Sí, aunque es más conocido en 501. En Cricket, quien sale primero tiene la enorme ventaja de poder abrir el 20 y meter puntos antes de que el rival toque la diana. Ganar una partida de Cricket saliendo segundo equivale también a romper el saque."
+    }
+  ],
+  "relatedSlugs": [
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "como-iluminar-diana-dardos-casa-sin-sombras",
+    "como-insonorizar-diana-dardos-piso-vecinos"
+  ]
+}

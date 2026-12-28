@@ -1,0 +1,253 @@
+{
+  "id": 88,
+  "slug": "errores-tacticos-hacen-perder-501",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "7 Errores Tácticos que te Hacen Perder Partidas de 501",
+  "metaDescription": "Por qué muchos jugadores que clavan más 140s pierden legs contra rivales metódicos: preparación descuidada, no contar y forzar triples.",
+  "primaryKeyword": "errores tacticos en 501 dardos",
+  "secondaryKeywords": [
+    "errores tacticos en 501 dardos guia",
+    "errores tacticos en 501 dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver errores tacticos en 501 dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Outshot Dart Mat",
+    "Target Bolide Swiss Point"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (táctica y gestión de partidas 501)",
+    "tipOrBoardType": "501 Double Out (Sisal o Electrónica)",
+    "materialOrTungsten": "Toma de decisiones en oche",
+    "recommendedLevel": "Aficionado a liga competitiva",
+    "keyAlert": "Dejar un número bogey (169, 168, 166, 165, 163, 162, 159) o quedarte en impar bajo regala rondas enteras al rival."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1774,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En 501, la mayoría de derrotas ajustadas no se producen por falta de puntería en el Triple 20, sino por siete errores tácticos evitables: ignorar los números bogey al bajar de 200, preparar dobles impares en lugar de 32 o 40, forzar el T20 cuando está bloqueado, no mirar la puntuación del rival, lanzar el tercer dardo sin plan de cierre, arriesgar el último dardo a doble con rival lejos y cambiar de ruta en mitad del turno.",
+  "comparisonTable": {
+    "caption": "Resumen de los 7 errores tácticos en 501 y su solución inmediata",
+    "headers": [
+      "Error táctico",
+      "Ejemplo típico",
+      "Consecuencia en el leg",
+      "Decisión correcta"
+    ],
+    "rows": [
+      [
+        "1. Caer en números bogey",
+        "Quedarse en 163, 162 o 159",
+        "Imposible cerrar en 3 dardos aunque des todo",
+        "Bajar a 170, 167, 164 o 160 usando T19/T18"
+      ],
+      [
+        "2. Descuidar el doble de llegada",
+        "Dejar 38, 34 o 26",
+        "Un fallo por dentro te deja en impar (19, 17, 13)",
+        "Priorizar 40 (D20), 32 (D16) o 24 (D12)"
+      ],
+      [
+        "3. Forzar T20 bloqueado",
+        "Tirar 3er dardo sobre pluma caída",
+        "Rebote de 0 puntos o desvío al 1/5",
+        "Cover Shooting limpio al Triple 19"
+      ],
+      [
+        "4. No contar antes de lanzar",
+        "Tirar al 20 con 65 puntos sin pensar",
+        "20 deja 45 (sin doble); T20 deja 5",
+        "Con 65 ir al 25 (deja 40) o T19 (deja D4)"
+      ],
+      [
+        "5. Ignorar al rival",
+        "Arriesgar Bull con rival en 240",
+        "Regalas turno o haces Bust innecesario",
+        "Asegurar preparación cómoda si el rival está lejos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Outshot Dart Mat",
+      "badge": "Entrenamiento visual de cierres",
+      "bestFor": "Interiorizar los cierres correctos y evitar errores de preparación en casa",
+      "weightGrams": "Alfombra de suelo con oche",
+      "tipOrBoardType": "Para zona de tiro doméstica",
+      "materialOrTech": "Polipropileno antideslizante con tabla de cierres impresa",
+      "priceRange": "42€ - 55€",
+      "keySpecs": [
+        "Marca la distancia oficial de oche (2.37 m) y protege el suelo de rebotes",
+        "Tabla de cierres Outshot impresa visible desde la zona de juego",
+        "Base de goma antideslizante para uso diario",
+        "Ligera y fácil de enrollar si juegas en el salón"
+      ],
+      "pros": [
+        "Protege el parquet o suelo de puntas de acero",
+        "Te ayuda a recordar rutas limpias durante los entrenamientos en casa",
+        "Delimita siempre la distancia exacta sin medir cada día"
+      ],
+      "cons": [
+        "En competición oficial no puedes mirar tablas impresas en el suelo",
+        "Requiere espacio largo de unos 3 metros"
+      ],
+      "analysis": "Muchos errores tácticos ocurren porque entrenamos en casa tirando sin rigor y sin fijarnos en qué número dejamos. Una alfombra como la Winmau Outshot Dart Mat cumple una doble función práctica: protege el suelo frente a rebotes y te recuerda visualmente las rutas recomendadas entre 170 y 41 mientras automatizas tus partidas de práctica. Con el tiempo dejarás de necesitar mirarla y evitarás caer en trampas clásicas como el 159 o el 65 mal jugado.",
+      "queryES": "Winmau Outshot Dart Mat",
+      "queryUS": "Winmau Outshot dart mat"
+    },
+    {
+      "name": "Target Bolide Swiss Point",
+      "badge": "Consistencia en triples y cierres",
+      "bestFor": "Cambiar de T20 a T19 o D16 con un agarre radial fiable y puntas adaptables",
+      "weightGrams": "22g / 24g",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "materialOrTech": "90% Tungsteno acabado arenado",
+      "priceRange": "52€ - 65€",
+      "keySpecs": [
+        "Tungsteno al 90% con perfil delgado para evitar bloqueos en T20",
+        "Puntas Swiss Point intercambiables en segundos",
+        "Agarre medio-alto uniforme en todo el barril",
+        "Disponible en 5 geometrías distintas (01 a 05)"
+      ],
+      "pros": [
+        "Facilita el Cover Shooting al dejar más hueco visible en la diana",
+        "Cero interrupciones por puntas dobladas o rotas",
+        "Tacto constante para no dudar al bajar a dobles"
+      ],
+      "cons": [
+        "Recambios propietarios de Target",
+        "El baño arenado se suaviza con los meses"
+      ],
+      "analysis": "Cuando tomas buenas decisiones tácticas —como bajar al Triple 19 si el 20 está tapado o buscar el 25 para dejar 40—, necesitas un dardo equilibrado que responda igual en toda la diana. Los Target Bolide Swiss Point al 90% de tungsteno destacan por su perfil compacto y la opción de montar puntas de 30 mm que despejan visualmente el sisal en momentos clave.",
+      "queryES": "Target Bolide Swiss Point",
+      "queryUS": "Target Bolide Swiss Point darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-1-2-bogey-y-dobles-malos",
+      "heading": "Errores 1 y 2: dejar números bogey y dobles incómodos",
+      "level": 2,
+      "paragraphs": [
+        "El primer gran pecado táctico en 501 es bajar de 200 puntos en piloto automático. Si tienes 222 puntos y clavas un Triple 20 en el primer dardo, te quedas en 162: un número bogey sin cierre posible en tres dardos. Si te quedan 219 y vas al 20 simple, bajas a 199; si metes T20, caes en 159, otro callejón sin salida.",
+        "El segundo error ocurre justo debajo, entre 60 y 32 puntos: dejar dobles que se parten en números impares. Dejar 38 (D19) parece igual que 40 (D20), pero si fallas el D19 por dentro te quedas en 19 puntos (impar), mientras que fallar D20 por dentro te deja en 20 (D10) y fallar D16 te deja en 16 (D8)."
+      ],
+      "bullets": [
+        "Números bogey imposibles de cerrar en 3 dardos: 169, 168, 166, 165, 163, 162 y 159.",
+        "Con 222 o 219 puntos, ajusta con el tercer dardo al 19 o 18 para evitar caer en 162/159.",
+        "Protege siempre los cierres divisibles entre 4: 40, 36, 32, 24, 16 y 8."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Un jugador metódico prefiere dejar 32 o 40 antes que 38 o 34, aunque estos últimos parezcan igual de altos."
+      }
+    },
+    {
+      "id": "error-3-4-forzar-t20-y-no-contar",
+      "heading": "Errores 3 y 4: forzar un T20 tapado y tirar sin contar",
+      "level": 2,
+      "paragraphs": [
+        "El tercer error cuesta decenas de puntos por partido: insistir en el Triple 20 con el tercer dardo cuando los dos primeros ya tapan la cama o han dejado una pluma colgando justo delante del alambre. El choque suele acabar en un rebote de cero puntos o en un 1.",
+        "El cuarto error es no contar antes de levantar el brazo en zona de preparación. Con 65 puntos restantes, mucha gente tira el primer dardo al 20 por inercia; si da en el simple, se queda en 45 (necesita dos dardos aún) y si da en el triple, se queda en 5. Ir directo al 25 (deja 40) o al T19 (deja D4) es infinitamente más inteligente."
+      ],
+      "bullets": [
+        "Si no ves limpio el alambre del T20, baja al T19 (57) sin pensarlo.",
+        "Por debajo de 100 puntos, decide tu objetivo antes de poner el pie en el oche.",
+        "Con 61 a 69 puntos, el 25 o el triple inferior suelen dejar doble en un dardo."
+      ],
+      "callout": {
+        "label": "Cuenta rápida",
+        "text": "Con 65 puntos: 25 deja D20 (40). Si fallas al Bull (50), ¡dejas 15, ojo! Mejor T19 (deja D4) si quieres cero riesgo."
+      }
+    },
+    {
+      "id": "error-5-6-ignorar-rival-y-ultimo-dardo",
+      "heading": "Errores 5 y 6: ignorar el marcador del rival y forzar el último dardo",
+      "level": 2,
+      "paragraphs": [
+        "El 501 no es un solitario: es una carrera contra otro jugador. El quinto error es no mirar cuántos puntos le quedan a tu oponente antes de tu visita. Si tú tienes 125 y tu rival está en 280, no tienes ninguna obligación de arriesgar al Bullseye en el primer dardo si no te sientes cómodo; puedes anotar tranquilo en el 20 para dejar un cierre fácil en la siguiente ronda.",
+        "Al revés, el sexto error es jugar conservador cuando el rival está en 40 o 32, o hacer Bust absurdo buscando un doble imposible con el último dardo cuando tu rival aún está en 190."
+      ],
+      "bullets": [
+        "Rival lejos (>170): prioriza dejar tu doble favorito (32 o 40) limpio para el siguiente turno.",
+        "Rival en zona de cierre (≤100): ataca el camino más directo al doble aunque sea agresivo.",
+        "En 50 puntos con rival lejos: 18 + D16 suele ser más seguro que forzar el Bull directo si te cuesta el centro."
+      ],
+      "callout": {
+        "label": "Lectura de partido",
+        "text": "Adapta tu agresividad al marcador del rival: un cierre de 50 o 64 se juega distinto si el otro está en 32 que en 210."
+      }
+    },
+    {
+      "id": "error-7-cambiar-ruta-a-medias",
+      "heading": "Error 7: dudar y cambiar de ruta en mitad de la tirada",
+      "level": 2,
+      "paragraphs": [
+        "El séptimo error es el más destructivo a nivel mental: empezar una salida con una idea y cambiarla sobre la marcha tras fallar el primer dardo, provocando dudas y lanzamientos cortos. Si te quedan 84 puntos y decides ir por T20 + D12, pero el primer dardo entra en el 20 simple dejando 64, no te pares a dudar si ahora quieres T16 + D8 o T14 + D11.",
+        "Elige una tabla de cierres coherente con tus dobles favoritos y respétala siempre. Cuando el plan B tras un fallo en simple ya está decidido de antemano, tu brazo mantiene el mismo ritmo fluido y tu porcentaje de cierre sube de inmediato."
+      ],
+      "bullets": [
+        "Memoriza tu ruta principal y la alternativa tras simple para los números de 41 a 100.",
+        "Si te equivocas de sector (ej. querías 20 y diste 5), baja el brazo un segundo y recalcula antes de tirar.",
+        "No mires al marcador o a tus compañeros buscando aprobación en mitad del turno."
+      ],
+      "callout": {
+        "label": "Disciplina en el oche",
+        "text": "Un plan medio ejecutado con confianza gana más piernas que el plan perfecto ejecutado con dudas."
+      }
+    },
+    {
+      "id": "como-corregir-tactica-en-liga",
+      "heading": "Cómo entrenar la cabeza para no regalar piernas",
+      "level": 2,
+      "paragraphs": [
+        "Corregir estos siete errores no requiere mejorar tu puntería ni un milímetro: puedes aplicarlo desde tu próxima partida y empezar a ganar piernas contra jugadores que meten más triples que tú. El truco es practicar «escenarios de 170 hacia abajo» en lugar de jugar solo al 20.",
+        "Dedica quince minutos dos veces por semana a salir desde números incómodos (como 195, 165, 93 o 65) obligándote a decir en voz alta qué doble quieres dejar con cada dardo."
+      ],
+      "bullets": [
+        "Practica salidas desde 121 en 9 dardos (o 6 dardos cuando cojas nivel).",
+        "Anota en cada partido cuántos legs perdiste por dejar bogey o impar bajo.",
+        "Fija D16 y D20 como tus dos santuarios y dirige tus preparaciones hacia ellos."
+      ],
+      "callout": {
+        "label": "Resultado inmediato",
+        "text": "Un jugador metódico de 55 de media vence a menudo a uno desordenado de 62 de media."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuáles son los números bogey que debo evitar en 501?",
+      "answer": "Los números bogey imposibles de cerrar en tres dardos son: 169, 168, 166, 165, 163, 162 y 159. Si estás por encima de 170, debes vigilar tu último dardo para no caer en ninguno de ellos si tu rival ya está en zona de cierre."
+    },
+    {
+      "question": "¿Por qué es mejor dejar 32 (D16) o 40 (D20) que 38 (D19)?",
+      "answer": "Porque 32 y 40 permiten seguir en un número par si fallas el doble hacia el sector simple: 16 simple deja D8 (16) y 20 simple deja D10 (20). En cambio, en 38 si clavas el 19 simple te quedas en 19 puntos (impar) y pierdes la opción de cerrar con un solo dardo."
+    },
+    {
+      "question": "¿Qué hago si en 50 puntos me cuesta mucho clavar el Bullseye?",
+      "answer": "Si tu rival está lejos de cerrar, tira al 18 simple para dejar Doble 16 (32) o al 10 simple para dejar Doble 20 (40). Solo debes tirar directamente al Bull en 50 puntos cuando sea tu último dardo o cuando el rival esté en un doble esperando."
+    },
+    {
+      "question": "¿Cómo evito quedarme sin tiro al doble cuando tengo entre 61 y 70 puntos?",
+      "answer": "Apunta al triple que, en caso de dar en el simple, deje un cierre de dos dardos o de Bull: por ejemplo, con 65 tira al T19 (deja D4) o al 25 (deja D20); con 64 tira al T16 (deja D8) o al 16 (deja 48 -> 16+D16)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "como-iluminar-diana-dardos-casa-sin-sombras",
+    "como-insonorizar-diana-dardos-piso-vecinos"
+  ]
+}

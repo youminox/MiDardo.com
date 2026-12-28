@@ -1,0 +1,222 @@
+{
+  "id": 39,
+  "slug": "como-insonorizar-diana-dardos-piso-vecinos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-electronicas-smart",
+  "title": "Cómo Insonorizar una Diana de Dardos en un Piso con Vecinos",
+  "metaDescription": "Trucos acústicos efectivos con espuma de alta densidad, desacoplo de tornillos y soportes trípode para reducir los golpes secos en tabiques.",
+  "primaryKeyword": "como insonorizar una diana de dardos en un piso",
+  "secondaryKeywords": [
+    "como insonorizar una diana de dardos en un piso guia",
+    "como insonorizar una diana de dardos en un piso dardos",
+    "como mejorar en dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como insonorizar una diana de dardos en un piso con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Xtreme Stand 2",
+    "Gran Board 3s"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Aislamiento acústico)",
+    "tipOrBoardType": "Sisal (golpe grave) y Electrónica (chasquido plástico)",
+    "materialOrTungsten": "Desacoplo con espuma EVA / Copopren / Trípode",
+    "recommendedLevel": "Jugadores en pisos o apartamentos",
+    "keyAlert": "El ruido que molesta al vecino no viaja por el aire, sino por vibración estructural a través de los tornillos clavados en el tabique."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para insonorizar una diana de dardos en un piso debes cortar la transmisión de vibraciones entre el tablero y la pared. El método más eficaz es retirar la diana del tabique y montarla sobre un soporte trípode independiente (como el Winmau Xtreme Stand 2) con alfombra debajo. Si prefieres colgarla en la pared, intercala una plancha de espuma acústica densa (Copopren o EVA de 2–4 cm) entre la diana y el tabique, y utiliza arandelas de goma en los tornillos para desacoplar el golpe seco.",
+  "comparisonTable": {
+    "caption": "Eficacia real de los métodos para reducir ruido en pisos",
+    "headers": [
+      "Solución acústica",
+      "Reducción de ruido estructural",
+      "Dificultad de montaje",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Soporte trípode de suelo + alfombra",
+        "Muy alta (80–90%)",
+        "Fácil (sin taladros)",
+        "Tabiques finos y paredes medianeras"
+      ],
+      [
+        "Plancha Copopren/EVA + doble tablero",
+        "Alta (65–80%)",
+        "Media (requiere montaje)",
+        "Instalaciones fijas en pared"
+      ],
+      [
+        "Rellenar trasera de diana electrónica",
+        "Media-Alta (en plástico)",
+        "Media (abrir carcasa o trasera)",
+        "Dianas electrónicas huecas y ruidosas"
+      ],
+      [
+        "Pegar solo espuma fina de 5 mm",
+        "Muy baja (10–20%)",
+        "Fácil",
+        "Insuficiente si los tornillos tocan pared"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Xtreme Stand 2",
+      "badge": "Solución más silenciosa",
+      "bestFor": "Eliminar casi por completo la transmisión de golpes a la pared del vecino",
+      "weightGrams": "6,8 kg aprox.",
+      "materialOrTech": "Trípode metálico independiente con patas de goma",
+      "tipOrBoardType": "Compatible con dianas de sisal y muchas electrónicas",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Desacopla totalmente la diana de los tabiques de la vivienda",
+        "Patas de goma que frenan la vibración hacia el suelo",
+        "Altura regulable exacta a 1,73 m",
+        "Plegable para guardar tras la sesión de entrenamiento"
+      ],
+      "pros": [
+        "Corta de raíz el 'pum' grave que viaja por ladrillo y pladur",
+        "No requiere hacer agujeros ni pegar paneles en la pared",
+        "Puedes jugar en la habitación más alejada de los dormitorios vecinos"
+      ],
+      "cons": [
+        "Ocupa espacio en el suelo cuando está desplegado",
+        "Si usas el brazo de apoyo contra la pared, vuelve a transmitir algo de ruido"
+      ],
+      "analysis": "Cuando un dardo de 24 gramos impacta contra una diana atornillada a la pared, el tabique entero actúa como la caja de resonancia de un tambor. Al trasladar la diana al Winmau Xtreme Stand 2 y colocar una alfombra debajo de sus patas, eliminas ese puente rígido con la estructura del edificio. El sonido que queda es un golpe sordo muy suave en tu propia habitación que apenas atraviesa las paredes.",
+      "queryES": "Winmau Xtreme Stand 2 soporte tripode diana",
+      "queryUS": "Winmau Xtreme 2 dartboard stand"
+    },
+    {
+      "name": "Gran Board 3s",
+      "badge": "Electrónica más silenciosa",
+      "bestFor": "Jugar en línea en piso sin el estruendo típico de los tableros de bar",
+      "weightGrams": "3,0 kg aprox.",
+      "materialOrTech": "Carcasa con almohadillas amortiguadoras internas",
+      "tipOrBoardType": "Diana electrónica Bluetooth (Soft Tip)",
+      "priceRange": "240 € – 290 €",
+      "keySpecs": [
+        "Almohadillas de espuma integradas tras la matriz de segmentos",
+        "Chasis rígido con menor efecto de caja hueca",
+        "Compatible con soporte trípode o montaje desacoplado",
+        "App móvil para jugar online desde casa"
+      ],
+      "pros": [
+        "Mucho más silenciosa que las dianas electrónicas baratas de 40 euros",
+        "Buen tacto de impacto en los segmentos",
+        "Se puede silenciar el audio de la app usando auriculares"
+      ],
+      "cons": [
+        "Sigue sonando más que una diana de sisal con dardos de acero",
+        "Inversión elevada frente a tableros convencionales"
+      ],
+      "analysis": "Las dianas electrónicas económicas suenan como golpes de plástico hueco porque tienen aire vacío detrás de los segmentos. La Gran Board 3s incorpora capas amortiguadoras internas que reducen bastante ese chasquido agudo. Aun así, si juegas de noche en un piso, conviene colgarla sobre una base acolchada o en un trípode y usar puntas de plástico algo más blandas para mantener la paz vecinal.",
+      "queryES": "Gran Board 3s diana electronica bluetooth",
+      "queryUS": "Gran Board 3s electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-tanto-diana",
+      "heading": "Por qué se oye tanto en casa del vecino: el ruido estructural",
+      "paragraphs": [
+        "Muchos jugadores pegan espuma piramidal acústica en la pared esperando silenciar la diana, y se sorprenden al ver que el vecino de abajo o de al lado sigue oyendo los golpes igual. Eso ocurre porque la espuma piramidal absorbe ecos aéreos, pero el golpe del dardo es un ruido de impacto estructural.",
+        "La energía cinética del dardo viaja desde la madera trasera de la diana, pasa por el tornillo metálico y se propaga directamente por los ladrillos o los perfiles metálicos del pladur. Si no rompes ese contacto rígido entre tornillo y pared, el sonido seguirá viajando."
+      ],
+      "bullets": [
+        "El mayor enemigo en pisos es el tornillo rígido directo al tabique.",
+        "Las paredes medianeras con el vecino amplifican el golpe seco.",
+        "Las dianas electrónicas añaden además un chasquido agudo por su carcasa hueca."
+      ]
+    },
+    {
+      "id": "tecnica-sandwich-pared",
+      "heading": "Cómo hacer un montaje mural desacoplado paso a paso",
+      "paragraphs": [
+        "Si necesitas colgar la diana en la pared sí o sí, el sistema más efectivo es el montaje en sándwich flotante. Consiste en fijar primero a la pared un panel de espuma acústica de alta densidad (como Copopren de 2 o 4 cm, o planchas gruesas de goma EVA) usando adhesivo de montaje sin tornillos que atraviesen hacia la diana.",
+        "Sobre esa espuma pegas un tablero de madera DM o contrachapado de unos 60x60 cm, y es en esa madera —nunca atravesando hasta la pared— donde atornillas la horquilla metálica de la diana. De este modo, no hay ningún metal conectando la diana con el tabique del vecino."
+      ],
+      "bullets": [
+        "1. Pega Copopren o goma densa (no espuma blanda de colchón) a la pared.",
+        "2. Pega encima un tablero DM de al menos 15 mm de espesor.",
+        "3. Atornilla la diana únicamente al tablero DM con tornillos cortos que no lleguen al ladrillo."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Si usas tornillos largos que atraviesan la espuma y entran en la pared, anulas casi todo el aislamiento porque el metal actúa como puente acústico."
+      }
+    },
+    {
+      "id": "sisal-vs-electronica-ruido",
+      "heading": "Diana de sisal vs electrónica: cuál hace menos ruido",
+      "paragraphs": [
+        "Aunque parezca contraintuitivo por el peso del dardo, una diana de sisal con punta de acero es mucho más silenciosa en decibelios aéreos que una diana electrónica. El sisal comprimido absorbe la punta con un 'toc' sordo y grave, mientras que el plástico contra plástico genera un 'clac' agudo muy molesto.",
+        "Eso sí, el golpe grave del sisal viaja más lejos por la estructura del edificio si está mal colgado. Colocando una diana de pelo sobre un trípode de suelo con alfombra gruesa consigues la combinación más silenciosa posible para jugar por la noche."
+      ],
+      "bullets": [
+        "Sisal + trípode: el sistema más silencioso tanto en aire como en estructura.",
+        "Electrónica sin relleno: genera chasquidos agudos en cada impacto.",
+        "Si juegas con electrónica, apaga los efectos de voz y sonidos de la máquina por la noche."
+      ]
+    },
+    {
+      "id": "silenciar-diana-electronica",
+      "heading": "Trucos extra para callar una diana electrónica hueca",
+      "paragraphs": [
+        "Si juegas en diana electrónica de plástico y quieres bajar el ruido, puedes aplicar dos mejoras sencillas. La primera es rellenar los huecos traseros entre la tapa posterior y la placa de sensores con espuma fina o fieltro (sin presionar ni dañar los cables planos de la matriz) para quitar el efecto tambor.",
+        "La segunda es usar puntas de plástico ligeramente más flexibles (como L-Style Lippoint o Fit Point) y evitar dardos en el límite máximo de 20 gramos si entrenas tarde: con 17 o 18 gramos el impacto es bastante más suave."
+      ],
+      "bullets": [
+        "Coloca tiras de goma EVA o burlete adhesivo en los puntos de apoyo traseros de la diana.",
+        "Reduce el peso del dardo si juegas a última hora de la tarde.",
+        "Desacopla la carcasa de la pared con colgadores acolchados."
+      ]
+    },
+    {
+      "id": "ubicacion-y-horarios",
+      "heading": "Elegir la pared correcta y cuidar el suelo",
+      "paragraphs": [
+        "Antes de taladrar, piensa qué hay al otro lado de esa pared. Nunca cuelgues la diana en el tabique que da directamente al dormitorio o al salón de tu vecino. Elige siempre una pared maestra gruesa, un muro que dé a un pasillo propio, un armario empotrado o la fachada exterior.",
+        "No olvides tampoco el suelo: aunque no parezca ruidoso, cada dardo que rebota y cae sobre tarima flotante o baldosa suena como un martillazo en el techo del vecino de abajo. Una alfombra de dardos gruesa debajo de la zona de caída evita ese susto nocturno."
+      ],
+      "bullets": [
+        "Evita paredes medianeras compartidas con el vecino.",
+        "Aprovecha pasillos internos o paredes de carga de hormigón.",
+        "Pon siempre alfombra gruesa en el suelo para amortiguar rebotes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los paneles de espuma acústica piramidal detrás de la diana?",
+      "answer": "Muy poco. La espuma piramidal ligera sirve para mejorar el eco dentro de una habitación (por ejemplo, al grabar voz), pero no frena las vibraciones graves de un golpe físico. Para aislar impactos necesitas materiales densos y pesados como Copopren o goma EVA gruesa, o usar un trípode."
+    },
+    {
+      "question": "¿Qué hace menos ruido en un piso: una diana de pelo o una electrónica?",
+      "answer": "Si están bien desacopladas de la pared, la diana de pelo (sisal) hace menos ruido molesto porque la fibra amortigua el impacto. Las dianas electrónicas producen un chasquido agudo al golpear el plástico que se escucha mucho dentro de casa y en patios interiores."
+    },
+    {
+      "question": "¿Un soporte trípode para diana quita todo el ruido al vecino?",
+      "answer": "Elimina prácticamente toda la vibración que viaja por las paredes, que es la principal queja vecinal. Si además colocas una alfombra de goma debajo de las patas del trípode, también evitarás que la vibración baje por el suelo hacia el piso inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "target-omni-vs-scolia-home-2",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "espacio-minimo-montar-zona-dardos-casa",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado"
+  ]
+}

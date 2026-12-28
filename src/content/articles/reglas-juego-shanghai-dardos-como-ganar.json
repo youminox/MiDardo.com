@@ -1,0 +1,227 @@
+{
+  "id": 114,
+  "slug": "reglas-juego-shanghai-dardos-como-ganar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Reglas del Juego Shanghai en Dardos y Victoria Instantánea",
+  "metaDescription": "Descubre cómo jugar a las 7 o 20 rondas de Shanghai y cómo ganar al instante clavando simple, doble y triple del mismo número en un turno.",
+  "primaryKeyword": "reglas juego shanghai dardos",
+  "secondaryKeywords": [
+    "reglas juego shanghai dardos guia",
+    "reglas juego shanghai dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas juego shanghai dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6",
+    "Target Checkout Scoreboard"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "16 g - 24 g (según diana)",
+    "tipOrBoardType": "Sisal o Electrónica",
+    "materialOrTungsten": "Indiferente",
+    "recommendedLevel": "Todos los niveles (2 a 8 jugadores)",
+    "keyAlert": "Clavar Simple + Doble + Triple del número de la ronda en un mismo turno gana la partida al instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1515,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El juego Shanghai en dardos consiste en avanzar en orden del número 1 al 7 (versión corta) o del 1 al 20 (versión completa), lanzando 3 dardos por turno al número que toque en esa ronda para sumar la máxima puntuación posible. Solo puntúa el número de la ronda actual, y existe una regla estrella: si un jugador logra un 'Shanghai' (clavar Simple, Doble y Triple de ese número en el mismo turno), gana la partida automáticamente al instante.",
+  "comparisonTable": {
+    "caption": "Modalidades del juego Shanghai y cómo puntúa cada ronda",
+    "headers": [
+      "Modalidad",
+      "Rondas",
+      "Duración estimada (3 jug.)",
+      "Condición de victoria"
+    ],
+    "rows": [
+      [
+        "Shanghai Corto (Clásico)",
+        "Del 1 al 7",
+        "10 - 15 minutos",
+        "Mayor puntuación al acabar el 7 o Shanghai directo"
+      ],
+      [
+        "Shanghai Medio",
+        "Del 1 al 10 o del 10 al 20",
+        "15 - 20 minutos",
+        "Mayor puntuación final o Shanghai directo"
+      ],
+      [
+        "Shanghai Completo",
+        "Del 1 al 20",
+        "25 - 35 minutos",
+        "Mayor puntuación al acabar el 20 o Shanghai directo"
+      ],
+      [
+        "Shanghai Entrenamiento",
+        "Individual (1 al 20)",
+        "15 minutos",
+        "Superar tu récord personal de puntos (meta > 250 pts)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Sisal ideal para Shanghai",
+      "bestFor": "Practicar triples y dobles del 1 al 20 con rebotes mínimos en cada ronda.",
+      "weightGrams": "4.8 kg (tablero)",
+      "tipOrBoardType": "Punta de acero (sisal)",
+      "materialOrTech": "Sisal de África Oriental con alambre fino de 60 grados",
+      "priceRange": "60 € - 80 € / $70 - $90",
+      "keySpecs": [
+        "Alambres radiales finos que maximizan el área útil de dobles y triples",
+        "Anillo numérico antirreflejos para localizar rápido el siguiente número",
+        "Sistema Rota-Lock para nivelación firme contra la pared",
+        "Recuperación rápida del sisal tras agrupar tres dardos en un mismo sector"
+      ],
+      "pros": [
+        "Permite clavar el Shanghai en sectores estrechos sin que el alambre rechace el tercer dardo",
+        "Muy silenciosa para jugar en grupo en casa",
+        "Desgaste repartido al usar todos los números en Shanghai Completo"
+      ],
+      "cons": [
+        "Requiere anotar los puntos aparte (pizarra o app móvil)",
+        "No incluye dardos ni protector de pared"
+      ],
+      "analysis": "El juego Shanghai es uno de los mejores amigos de una diana de sisal como la Winmau Blade 6 porque te obliga a recorrer todos los sectores alrededor del reloj, repartiendo el desgaste de forma natural fuera del 20 y del 19. Al buscar el Shanghai (simple + doble + triple en el mismo turno), el alambre fino de la Blade 6 te da unos milímetros vitales en el anillo exterior del doble y en el interior del triple para que el dardo no rebote cuando estás a punto de cerrar la victoria instantánea.",
+      "queryES": "Winmau Blade 6 diana sisal",
+      "queryUS": "Winmau Blade 6 bristle dartboard"
+    },
+    {
+      "name": "Target Checkout Scoreboard (Pizarra)",
+      "badge": "Control de rondas limpio",
+      "bestFor": "Llevar la suma de puntos de hasta varios jugadores en partidas de Shanghai en sisal.",
+      "weightGrams": "1.2 kg",
+      "tipOrBoardType": "Accesorio de pared para sisal",
+      "materialOrTech": "Superficie borrable de alta calidad con rotulador",
+      "priceRange": "20 € - 30 € / $22 - $35",
+      "keySpecs": [
+        "Superficie blanca limpia fácil de borrar sin dejar manchas",
+        "Incluye rotulador magnético con borrador integrado",
+        "Tabla de cierres rápidos impresa como referencia en 501",
+        "Tamaño compacto para colgar junto al protector de pared"
+      ],
+      "pros": [
+        "Anotar cada ronda lleva dos segundos y todo el grupo ve la diferencia de puntos",
+        "Mucho más limpio que las pizarras tradicionales de tiza",
+        "Útil también para 501, Cricket y Bob's 27"
+      ],
+      "cons": [
+        "Los rotuladores de pizarra blanca se secan si no los tapas bien",
+        "Hay que hacer las sumas mentalmente"
+      ],
+      "analysis": "En Shanghai las puntuaciones suben rápido a partir de la ronda del 10 y del 15 (un triple 18 ya suma 54 puntos de golpe). Contar con una pizarra blanca junto a la diana evita tener que sacar el móvil en cada turno y mantiene la dinámica de grupo viva y divertida.",
+      "queryES": "Target pizarra dardos marcador",
+      "queryUS": "Target darts scoreboard dry erase"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-oficiales-shanghai",
+      "heading": "Cómo se juega al Shanghai paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El orden de lanzamiento se decide tirando un dardo al centro (quien quede más cerca del bull empieza). En la Ronda 1, todos los jugadores lanzan tres dardos exclusivamente al número 1. En la Ronda 2, todos tiran al 2, y así sucesivamente hasta completar las 7 rondas de la versión corta o las 20 de la versión larga.",
+        "Cada impacto en el número activo suma su valor: un simple vale 1x el número, un doble vale 2x y un triple vale 3x. Si estás en la ronda del 6 y clavas dos simples y un doble, sumas 6 + 6 + 12 = 24 puntos. Cualquier dardo que caiga en otro número distinto al de la ronda vale cero puntos."
+      ],
+      "bullets": [
+        "Ronda N = solo puntúa el sector N (simple, doble o triple).",
+        "No hay que cerrar números ni restar puntos: todo se suma hacia arriba.",
+        "Si fallas los tres dardos fuera del número de la ronda, sumas 0 y pasas el turno."
+      ],
+      "callout": {
+        "label": "La jugada que da nombre al juego",
+        "text": "Hacer un 'Shanghai' significa clavar en un solo turno de tres dardos: un Simple, un Doble y un Triple del número de esa ronda (en cualquier orden). Quien lo consigue gana la partida de inmediato, aunque vaya último en puntos."
+      }
+    },
+    {
+      "id": "estrategia-triple-o-seguro",
+      "heading": "Estrategia en Shanghai: cuándo ir al Triple y cuándo asegurar",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece un juego de pura puntería, pero tiene mucha táctica. En la versión corta (1 al 7), las primeras tres rondas reparten muy pocos puntos (un triple 1 solo vale 3 puntos), mientras que las rondas del 5, 6 y 7 deciden el marcador: un triple 7 suma 21 puntos, lo mismo que siete simples del 3.",
+        "Si vas por delante en la última ronda, apunta al centro del sector simple o al triple para engordar la ventaja sin arriesgar ceros en el borde exterior. En cambio, si vas perdiendo por muchos puntos al llegar al 7 (o al 19 y 20 en la versión larga), tu única salida es tirar el primer dardo directo al Triple o al Doble para intentar un Shanghai milagroso."
+      ],
+      "bullets": [
+        "No arriesgues al doble en el primer dardo si vas ganando por margen cómodo.",
+        "Si buscas el Shanghai, empieza por el segmento más difícil para ti (normalmente el Doble o el Triple) y deja el Simple para el último dardo.",
+        "En la versión 1-20, la verdadera partida empieza a partir del número 12."
+      ]
+    },
+    {
+      "id": "shanghai-como-entrenamiento",
+      "heading": "Por qué los jugadores de club usan Shanghai para entrenar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos entrenadores recomiendan jugar Shanghai en solitario (del 1 al 20) una o dos veces por semana porque combate el mayor vicio del jugador aficionado: pasarse la vida tirando solo al 20 y al 19. Al obligarte a cambiar de zona del tablero cada tres dardos, trabajas la adaptación de la muñeca hacia los laterales (11, 6) y la parte baja (3, 19, 17).",
+        "Además, como el objetivo máximo de cada turno es combinar simple, doble y triple, te acostumbras a alternar alturas dentro del mismo sector, una habilidad clave cuando luego tengas que preparar un cierre en 501."
+      ],
+      "bullets": [
+        "Nivel iniciación: superar los 150 puntos en Shanghai 1-20.",
+        "Nivel intermedio: superar los 250 puntos y lograr algún turno de más de 40.",
+        "Nivel avanzado: superar los 350 puntos o conseguir al menos un Shanghai durante la sesión."
+      ]
+    },
+    {
+      "id": "variantes-populares-shanghai",
+      "heading": "Variantes divertidas: Shanghai Inverso y Bull final",
+      "level": 2,
+      "paragraphs": [
+        "Si jugáis en casa con una diana electrónica (casi todas traen el modo Shanghai preprogramado), podéis activar variantes para darle otro ritmo. La más común es empezar directamente en el número 10 o hacer una ronda extra final en el Bullseye (25/50) donde no vale el Shanghai pero puede cambiar el ganador por puntos.",
+        "Otra variante exigente para jugadores con buena puntería es el 'Shanghai con castigo': si en una ronda no metes ni un solo dardo dentro del número activo, pierdes la mitad de tus puntos acumulados."
+      ],
+      "bullets": [
+        "Shanghai 10-20: partidas más rápidas pero con puntuaciones altas desde el primer turno.",
+        "Ronda 21 en el Bull: ideal cuando hay empate técnico antes del final.",
+        "Shanghai con orden aleatorio: la diana electrónica o un sorteo decide el número de cada ronda."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-empezar",
+      "heading": "Errores comunes de principiantes al jugar Shanghai",
+      "level": 2,
+      "paragraphs": [
+        "El despiste más habitual al principio es olvidar cambiar de número al empezar la ronda siguiente y seguir tirando al anterior por inercia. En diana electrónica la máquina te avisa por voz, pero en sisal conviene que alguien cante en voz alta el número de la ronda antes del primer lanzamiento.",
+        "También es frecuente confundir si tres triples iguales cuentan como Shanghai: no cuentan. Tres triples del 7 suman 63 puntos (una puntuación fantástica), pero para ganar al instante necesitas obligatoriamente un simple, un doble y un triple distintos."
+      ],
+      "bullets": [
+        "Tres triples del mismo número = suma máxima (9x), NO es victoria instantánea.",
+        "El orden dentro del turno no importa: vale Triple-Simple-Doble o Doble-Triple-Simple.",
+        "Confirma siempre si jugáis la versión corta (1-7) o larga (1-20) antes de empezar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la puntuación máxima posible en una partida de Shanghai del 1 al 20?",
+      "answer": "Si un jugador clavara tres triples en cada una de las veinte rondas (9 veces el valor de cada número), alcanzaría una puntuación teórica perfecta de 1.890 puntos, aunque en la práctica cualquier partida por encima de 400 puntos ya es de nivel muy alto."
+    },
+    {
+      "question": "¿El orden de simple, doble y triple importa para hacer Shanghai?",
+      "answer": "No, el orden dentro del mismo turno de tres dardos es indiferente. Puedes clavar primero el doble, luego el simple y terminar con el triple; mientras los tres caigan en la misma ronda, ganas al instante."
+    },
+    {
+      "question": "¿Se puede jugar al Shanghai en dianas electrónicas?",
+      "answer": "Sí, prácticamente todas las dianas electrónicas domésticas (como Karella CB-90, Viper 800 o Gran Board 3s) incluyen el juego Shanghai en su menú, normalmente con opción de elegir entre 7 rondas o 20 rondas."
+    }
+  ],
+  "relatedSlugs": [
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "mejores-plumas-integradas-dardos",
+    "mejores-protectores-pared-surround-diana"
+  ]
+}

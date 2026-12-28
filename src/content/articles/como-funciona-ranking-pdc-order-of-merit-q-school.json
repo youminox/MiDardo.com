@@ -1,0 +1,221 @@
+{
+  "id": 240,
+  "slug": "como-funciona-ranking-pdc-order-of-merit-q-school",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo Funciona el Ranking PDC (Order of Merit) y la Q-School",
+  "metaDescription": "Por qué el ranking se mide por premios económicos a dos años y qué debe superar un jugador aficionado para conseguir una Tour Card profesional.",
+  "primaryKeyword": "como funciona ranking pdc order of merit tour card",
+  "secondaryKeywords": [
+    "como funciona ranking pdc order of merit tour card guia",
+    "como funciona ranking pdc order of merit tour card dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como funciona ranking pdc order of merit tour card con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Triple Core",
+    "Target Tor"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento y circuito profesional PDC)",
+    "tipOrBoardType": "Diana de sisal reglamentaria PDC",
+    "materialOrTungsten": "Ranking a 2 años en libras esterlinas (£)",
+    "recommendedLevel": "Aficionados y aspirantes a competición",
+    "keyAlert": "Los torneos invitacionales como la Premier League o las World Series NO suman puntos para el Order of Merit."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1598,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ranking mundial de la PDC (Order of Merit) no funciona por puntos arbitrarios, sino por el dinero total ganado en premios oficiales durante un ciclo móvil de dos años (medido en libras esterlinas). Para acceder a ese circuito profesional hace falta poseer una Tour Card de los 128 mejores jugadores: se conserva manteniéndose en el Top 64 tras dos años o se consigue cada enero superando la exigente Q-School en Reino Unido o Europa.",
+  "comparisonTable": {
+    "caption": "Estructura del sistema profesional PDC: qué torneos cuentan y cómo se entra",
+    "headers": [
+      "Concepto PDC",
+      "Cómo funciona",
+      "Impacto en el Order of Merit",
+      "Frecuencia / Duración"
+    ],
+    "rows": [
+      [
+        "Order of Merit principal",
+        "Suma de premios en metálico (en £)",
+        "Define cabezas de serie del Mundial y Majors",
+        "Ciclo móvil de 24 meses (2 años)"
+      ],
+      [
+        "Tour Card (128 plazas)",
+        "Licencia profesional para jugar Players Championship",
+        "Imprescindible para disputar todo el calendario ProTour",
+        "Validez de 2 años (renovación por Top 64)"
+      ],
+      [
+        "Q-School (UK y Europa)",
+        "Torneo clasificatorio abierto a aficionados",
+        "Reparte ~25-30 Tour Cards cada enero",
+        "Una semana al año (Primera fase + Final)"
+      ],
+      [
+        "Premier League / World Series",
+        "Torneos de exhibición e invitacionales",
+        "Cero libras para el ranking oficial",
+        "Anual (febrero a mayo la Premier)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Diana oficial PDC",
+      "bestFor": "Entrenar en las mismas condiciones exactas que los jugadores del ProTour y Q-School",
+      "weightGrams": "5,2 kg aprox.",
+      "materialOrTech": "Sisal de triple capa con base de fibra de carbono",
+      "tipOrBoardType": "Diana de pelo profesional",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Diana oficial utilizada en los torneos de la PDC y Q-School",
+        "Núcleo de alta densidad con refuerzo de carbono",
+        "Aro numérico cortado por láser sin reflejos",
+        "Araña ultrafina a 60 grados libre de grapas"
+      ],
+      "pros": [
+        "Comportamiento idéntico al del circuito profesional",
+        "Soporta sesiones intensivas de entrenamiento diario",
+        "Nivelación exacta con sistema Rota-Lock"
+      ],
+      "cons": [
+        "Precio superior al de la versión Dual Core",
+        "Enfocada a jugadores frecuentes"
+      ],
+      "analysis": "Tanto en las rondas clasificatorias de la Q-School como en los escenarios televisados de la PDC, los jugadores compiten sobre la Winmau Blade 6 Triple Core. Si aspiras a disputar torneos oficiales o simplemente quieres medir tu nivel real de 501 con el estándar más exigente, entrenar en casa sobre este tablero te garantiza que el grosor de las cuchillas y la respuesta del sisal serán exactamente los mismos que en competición.",
+      "queryES": "Winmau Blade 6 Triple Core diana",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    },
+    {
+      "name": "Target Tor",
+      "badge": "Alternativa entrenamiento Pro",
+      "bestFor": "Jugadores de club que entrenan medias altas a diario y buscan rotación rápida cada 36 grados",
+      "weightGrams": "5,1 kg aprox.",
+      "materialOrTech": "Sisal de Madagascar + sistema Peak-Fix",
+      "tipOrBoardType": "Diana de pelo de competición",
+      "priceRange": "78 € – 92 €",
+      "keySpecs": [
+        "Sisal de Madagascar homogéneo de alta durabilidad",
+        "Anillo numérico con marcas de rotación de 36 grados",
+        "Alambre ultrafino de acero inoxidable",
+        "Pies traseros Peak-Fix para ajuste firme en pared"
+      ],
+      "pros": [
+        "Rotación rapidísima para mantener el T20 siempre fresco",
+        "Superficie muy limpia sin vetas",
+        "Más económica que la Triple Core"
+      ],
+      "cons": [
+        "No es la diana oficial de los eventos televisados PDC",
+        "El aro blanco es algo más ancho visualmente"
+      ],
+      "analysis": "Cuando un jugador se prepara para dar el salto a torneos WDF, Challenge Tour o Q-School, pasa horas acumulando lanzamientos en solitario. La Target Tor es una compañera ideal para esas maratones de entrenamiento por su sisal de Madagascar uniforme y su anillo rotatorio de 36 grados, que permite girar el tablero en segundos para no castigar siempre el mismo sector.",
+      "queryES": "Target Tor diana sisal",
+      "queryUS": "Target Tor dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "order-of-merit-dinero-dos-anos",
+      "heading": "1. Por qué el ranking PDC se mide en libras esterlinas y a dos años",
+      "paragraphs": [
+        "A diferencia del tenis (ATP) o el fútbol, donde los rankings suman puntos según la ronda alcanzada, la PDC mide el Order of Merit directamente en dinero: cada libra esterlina ganada en un torneo oficial de ranking equivale a un punto. Cuanto mayor es el prestigio del torneo (como el Campeonato Mundial con 500.000 £ al ganador), más pesa en la clasificación.",
+        "El sistema funciona con una ventana móvil de exactamente dos años (24 meses). Esto significa que, cuando termina el Mundial de enero de 2027, el dinero que un jugador ganó en el Mundial de enero de 2025 desaparece de su marcador y debe 'defenderlo' con lo que gane en la nueva edición. Por eso un jugador puede ganar un partido y aun así bajar puestos si dos años atrás llegó más lejos."
+      ],
+      "bullets": [
+        "Order of Merit principal: incluye Mundial, Matchplay, Grand Prix, UK Open, European Championship, Players Championship Finals y el ProTour.",
+        "ProTour Order of Merit: ranking paralelo a 1 año que solo cuenta los torneos de suelo (Players Championship y European Tour)."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "La Premier League Darts reparte más de 275.000 £ al campeón, pero al ser un torneo por invitación de 8 jugadores, no suma ni una sola libra al ranking mundial."
+      }
+    },
+    {
+      "id": "que-es-una-tour-card",
+      "heading": "2. Qué es la Tour Card y cómo se conserva cada temporada",
+      "paragraphs": [
+        "La PDC limita el circuito profesional a exactamente 128 jugadores con licencia, llamada Tour Card. Tenerla te da derecho automático a disputar los ~30 torneos anuales de Players Championship (torneos de un día sin público ni TV donde se reparten miles de libras) y los clasificatorios para el European Tour y los grandes Majors.",
+        "Cada Tour Card tiene una vigencia inicial de dos años completos. Al finalizar ese segundo año, tras el Campeonato Mundial de Ally Pally, los jugadores situados dentro del Top 64 del Order of Merit conservan automáticamente su tarjeta. Quienes quedan del puesto 65 hacia abajo pierden la licencia y deben volver a ganársela."
+      ],
+      "bullets": [
+        "Los dos mejores de las giras secundarias (Challenge Tour y Development Tour) también obtienen Tour Card directa sin pasar por Q-School.",
+        "Perder la Tour Card no te impide competir en el Challenge Tour o intentar clasificarte al año siguiente."
+      ]
+    },
+    {
+      "id": "como-funciona-q-school",
+      "heading": "3. La Q-School: la batalla de enero para entrar en la élite",
+      "paragraphs": [
+        "Cada mes de enero, apenas unos días después de la final del Mundial, se celebra la Qualifying School (Q-School) en dos sedes simultáneas: Milton Keynes (Reino Unido, para británicos y resto del mundo) y Kalkar (Alemania, para jugadores de Europa continental, incluidos los españoles).",
+        "Cualquier jugador mayor de 16 años que pague la inscripción (alrededor de 450-500 libras) puede apuntarse. La competición se divide en Primera Fase (tres días de eliminatorias para filtrar a cientos de aspirantes) y Fase Final (cuatro días con los 128 mejores de cada sede). El ganador de cada uno de los cuatro días finales obtiene una Tour Card directa, y el resto de plazas disponibles hasta completar los 128 profesionales se reparten por una tabla de puntos acumulados durante esos cuatro días."
+      ],
+      "bullets": [
+        "Más de 800 jugadores compiten cada enero por apenas unas 25 o 30 Tour Cards libres.",
+        "Para tener opciones reales de superar la Fase Final hace falta sostener medias de 90 a 95+ puntos por visita durante todo el fin de semana."
+      ]
+    },
+    {
+      "id": "challenge-tour-y-development-tour",
+      "heading": "4. Los circuitos puente: Challenge Tour y Development Tour",
+      "paragraphs": [
+        "Quedarse sin Tour Card en la Q-School no significa desaparecer del mapa. Todos los jugadores que participaron en la Q-School obtienen acceso directo al PDC Challenge Tour, una segunda división de unos 24 torneos al año que sirve además como lista de reserva: cuando un profesional con Tour Card falta a un torneo Players Championship, se llama por orden a los líderes del Challenge Tour.",
+        "Paralelamente, para jóvenes de entre 16 y 23 años existe el Development Tour, el auténtico vivero de estrellas donde se forjaron campeones como Luke Humphries, Josh Rock o Luke Littler antes de dar el salto definitivo."
+      ],
+      "bullets": [
+        "Los dos primeros del Challenge Tour anual reciben Tour Card por dos años y plaza en el Mundial.",
+        "En España y Latinoamérica también existen clasificatorios regionales que otorgan billetes puntuales al Mundial o al European Tour."
+      ]
+    },
+    {
+      "id": "importancia-estadisticas-y-dinero-real",
+      "heading": "5. La dura realidad económica detrás del ranking",
+      "paragraphs": [
+        "Aunque en televisión se ven cheques gigantescos, mantener una Tour Card cuesta dinero. Los jugadores situados entre el puesto 60 y el 128 deben costearse vuelos, hoteles, inscripciones y desplazamientos por Reino Unido, Alemania o Países Bajos casi todas las semanas.",
+        "Por eso muchos jugadores de la zona baja del ranking compaginan el circuito con trabajos a tiempo parcial o dependen de patrocinadores de marcas de dardos y locales hasta lograr meterse en el Top 50 y estabilizar sus ingresos."
+      ],
+      "bullets": [
+        "Entrar en el Top 32 asegura ser cabeza de serie en el Mundial de Ally Pally (entrada directa en 2ª ronda y premio mínimo garantizado).",
+        "Alcanzar el Top 16 abre las puertas de casi todos los Majors televisados del año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué algunos jugadores ganan un partido y bajan puestos en el ranking PDC?",
+      "answer": "Porque el Order of Merit suma las ganancias de los últimos 24 meses exactos. Si hace dos años ese jugador llegó a semifinales de un torneo y ganó 50.000 £, y en la edición actual cae en cuartos ganando 25.000 £, su total neto cae 25.000 £ y puede perder posiciones en la tabla."
+    },
+    {
+      "question": "¿Cualquier aficionado puede apuntarse a la Q-School?",
+      "answer": "Sí, es un torneo abierto. Cualquier persona mayor de 16 años que abone la tasa de inscripción (unas 475 £) y cumpla las normas de vestimenta y conducta de la PDC puede competir en la sede europea o británica, aunque el nivel medio exige jugar de forma habitual por encima de 85-90 de media."
+    },
+    {
+      "question": "¿Cuántos jugadores tienen Tour Card en la PDC?",
+      "answer": "El número fijo de profesionales con Tour Card es de 128 jugadores cada temporada. Alrededor de 95-100 suelen conservarla (Top 64 más quienes están en su primer año de contrato de dos años y los ascendidos de Challenge/Development Tour) y el resto se reparten en la Q-School de enero."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Order of Merit y el ProTour Order of Merit?",
+      "answer": "El Order of Merit principal abarca dos años e incluye todos los torneos de ranking (incluidos los Majors televisados como el Mundial). El ProTour Order of Merit solo cuenta los últimos 12 meses de torneos de suelo (Players Championship) y torneos del European Tour, y sirve para repartir plazas en eventos como el World Matchplay o el Grand Prix."
+    }
+  ],
+  "relatedSlugs": [
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "puntas-conversoras-2ba-soft-tip-a-acero",
+    "winmau-dardos-dianas-mejores-modelos"
+  ]
+}

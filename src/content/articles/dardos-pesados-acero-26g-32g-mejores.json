@@ -1,0 +1,281 @@
+{
+  "id": 81,
+  "slug": "dardos-pesados-acero-26g-32g-mejores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "dardos-punta-acero",
+  "title": "Mejores Dardos Pesados de Acero (26g, 28g hasta 32g)",
+  "metaDescription": "Guía de compra para lanzadores pausados que buscan máxima inercia: Harrows Ryan Searle 32g, Red Dragon Razor Edge 28g y Winmau Blackout 26g.",
+  "primaryKeyword": "mejores dardos pesados 26g 28g 30g 32g",
+  "secondaryKeywords": [
+    "mejores dardos pesados 26g 28g 30g 32g amazon",
+    "mejores dardos pesados 26g 28g 30g 32g opiniones",
+    "Harrows Ryan Searle Heavy Metal 32g precio",
+    "comparativa dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores dardos pesados 26g 28g 30g 32g en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Harrows Ryan Searle Heavy Metal 32g",
+    "Red Dragon Razor Edge 28g",
+    "Winmau Blackout 26g"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "26g a 32g (alta inercia de vuelo)",
+    "tipOrBoardType": "Punta de acero (Steel Tip)",
+    "materialOrTungsten": "85% - 90% Tungsteno",
+    "recommendedLevel": "Intermedio a avanzado con brazo pausado",
+    "keyAlert": "Exigen buena condición física en sesiones largas y dianas de sisal densas para aguantar el impacto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "10 min de lectura",
+  "wordCount": 1945,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los dardos pesados de entre 26g y 32g están diseñados para lanzadores pausados que buscan que la propia masa del barril guíe el vuelo hacia la diana sin tener que acelerar con fuerza el brazo. En Amazon destacan los Winmau Blackout 26g como puerta de entrada equilibrada al peso alto, los Red Dragon Razor Edge 28g por su agarre extremo en 85% tungsteno y los Harrows Ryan Searle Heavy Metal 32g para quienes quieren el límite máximo de inercia del circuito profesional.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores dardos pesados de acero (26g a 32g)",
+    "headers": [
+      "Modelo",
+      "Peso analizado",
+      "Tungsteno",
+      "Tipo de agarre",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Winmau Blackout 26g",
+        "26g",
+        "90%",
+        "Anillado medio con PVD negro",
+        "Transición cómoda desde 24g"
+      ],
+      [
+        "Red Dragon Razor Edge 28g",
+        "28g",
+        "85%",
+        "Aleta de tiburón muy agresiva",
+        "Máxima tracción y precio contenido"
+      ],
+      [
+        "Harrows Ryan Searle Heavy Metal 32g",
+        "32g",
+        "90%",
+        "Anillado dual con zona central marcada",
+        "Inercia extrema y lanzamiento muy lento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Ryan Searle Heavy Metal 32g",
+      "badge": "Peso pesado de circuito",
+      "bestFor": "Jugadores con lanzamiento muy pausado que sienten los dardos normales demasiado ligeros",
+      "weightGrams": "32g (match weighed ±0.05g)",
+      "tipOrBoardType": "Punta de acero fija negra",
+      "materialOrTech": "90% Tungsteno con recubrimiento Tough Black",
+      "priceRange": "65€ - 82€",
+      "keySpecs": [
+        "Uno de los barriles más pesados del circuito PDC profesional (32 gramos)",
+        "Longitud de 52 mm x 7.7 mm de diámetro en 90% tungsteno",
+        "Mecanizado dual con anillos anchos delante y corte preciso detrás",
+        "Incluye cañas Carbon ST y plumas Heavy Metal de 100 micras"
+      ],
+      "pros": [
+        "Estabilidad de vuelo incomparable con mínima fuerza de muñeca",
+        "Calidad de mecanizado y calibración ±0.05g de primer nivel",
+        "A pesar de sus 32g, mantiene un largo manejable de 52 mm"
+      ],
+      "cons": [
+        "Diámetro ancho (7.7 mm) que exige cuidado al agrupar en el T20",
+        "Puede fatigar el hombro si juegas más de dos horas seguidas"
+      ],
+      "analysis": "Los Harrows Ryan Searle Heavy Metal de 32 gramos demuestran que un dardo pesadísimo puede competir al máximo nivel si encaja con tu ritmo. Lejos de ser un ladrillo inmanejable, su 90% de tungsteno concentra los 32 gramos en 52 mm de largo, ofreciendo una sensación rotunda en la mano desde el primer instante. Al lanzar, prácticamente solo tienes que apuntar y acompañar la suelta: la enorme inercia del barril corta el aire sin vibraciones y se clava en el sisal con un golpe seco y definitivo. Eso sí, requiere una diana de buena densidad y acostumbrarse a su diámetro de 7.7 mm.",
+      "queryES": "Harrows Ryan Searle Heavy Metal 32g",
+      "queryUS": "Harrows Ryan Searle 32g tungsten darts"
+    },
+    {
+      "name": "Red Dragon Razor Edge 28g",
+      "badge": "Agarre extremo",
+      "bestFor": "Quienes buscan 28g con mordida agresiva y buena relación calidad-precio",
+      "weightGrams": "28g",
+      "tipOrBoardType": "Punta de acero estándar",
+      "materialOrTech": "85% Tungsteno con corte Razor Edge",
+      "priceRange": "38€ - 48€",
+      "keySpecs": [
+        "Ranuras tipo diente de sierra (shark fin) que impiden cualquier deslizamiento",
+        "Barril recto de 50.8 mm x 7.5 mm en 85% tungsteno",
+        "Peso de 28g ideal para estabilizar brazos que tienden a irse de lado",
+        "Incluye cañas Red Dragon TRX y plumas Hardcore"
+      ],
+      "pros": [
+        "Precio muy competitivo para un juego de 28 gramos en tungsteno",
+        "Agarre 5/5 pensado para sujetar un barril pesado sin apretar los dedos",
+        "Penetración contundente incluso en dianas algo desgastadas"
+      ],
+      "cons": [
+        "El corte tipo tiburón puede resultar áspero o desgastar la piel al principio",
+        "Mayor grosor (7.5 mm) frente a un 22g estándar"
+      ],
+      "analysis": "Cuando subes a 28 gramos, el primer miedo suele ser que el dardo se te resbale hacia atrás durante el armado. Los Red Dragon Razor Edge 28g solucionan ese problema con un mecanizado de aleta de tiburón sumamente agresivo: no hace falta apretar el barril con fuerza para que obedezca a tus dedos. Su perfil recto de 50.8 mm reparte bien la masa y resulta muy agradecido para jugadores que lanzan con poca velocidad de brazo y necesitan que el dardo «caiga» con autoridad hacia el Triple 20 o el Doble 16.",
+      "queryES": "Red Dragon Razor Edge 28g",
+      "queryUS": "Red Dragon Razor Edge 28g tungsten darts"
+    },
+    {
+      "name": "Winmau Blackout 26g",
+      "badge": "Equilibrio en 26g",
+      "bestFor": "Dar el salto desde 23g-24g hacia dardos pesados sin perder finura",
+      "weightGrams": "26g (match weighed ±0.05g)",
+      "tipOrBoardType": "Punta de acero negra",
+      "materialOrTech": "90% Tungsteno con anillado PVD",
+      "priceRange": "50€ - 62€",
+      "keySpecs": [
+        "90% de tungsteno que mantiene un diámetro contenido de 7.05 mm en 26g",
+        "Barril recto clásico de 50.8 mm con anillos bien espaciados",
+        "Acabado negro resistente con estética discreta",
+        "Incluye cañas Prism Force y plumas Prism Alpha"
+      ],
+      "pros": [
+        "Solo 7.05 mm de grosor pese a pesar 26 gramos",
+        "Suelta mucho más suave y limpia que un Razor Edge",
+        "Punto dulce ideal entre control pesado y agilidad"
+      ],
+      "cons": [
+        "Las puntas negras pierden el color en la zona de impacto con el uso",
+        "Agarre medio que puede quedarse justo si tienes manos muy secas"
+      ],
+      "analysis": "Los Winmau Blackout de 26 gramos son probablemente la opción más equilibrada de este bloque para quien viene de 24g y busca un extra de peso sin irse a extremos. Gracias al 90% de tungsteno, su diámetro se queda en unos muy razonables 7.05 mm, permitiendo agrupar tres dardos con bastante comodidad en la cama del triple. Su anillado tradicional de agarre medio evita que el dardo se enganche en la yema de los dedos al soltar, haciendo que la transición hacia el peso pesado sea natural y sin sobresaltos.",
+      "queryES": "Winmau Blackout 26g",
+      "queryUS": "Winmau Blackout 26g tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-subir-a-dardos-pesados",
+      "heading": "Cuándo tiene sentido pasar a dardos de 26g a 32g",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que los dardos pesados son solo para principiantes con poca técnica, pero la realidad en las ligas y en el circuito profesional demuestra lo contrario. Subir a 26g, 28g o incluso 32g tiene todo el sentido cuando tu lanzamiento es naturalmente pausado, con poca aceleración explosiva, y sientes que los dardos de 20g o 22g «flotan» demasiado.",
+        "También ayudan muchísimo a quienes sufren pequeños tics nerviosos o tirones en la muñeca justo antes de soltar. La masa extra actúa como un estabilizador natural: exige un movimiento algo más firme del antebrazo y filtra las micro-correcciones involuntarias de última décima."
+      ],
+      "bullets": [
+        "Si tus dardos ligeros se desvían mucho lateralmente hacia el 1 y el 5 por falta de aplomo.",
+        "Si notas que tienes que forzar el hombro para que el dardo llegue plano a la diana.",
+        "Si prefieres un ritmo lento, respirado y mecánico entre dardo y dardo."
+      ],
+      "callout": {
+        "label": "Señal clave",
+        "text": "Si al probar un dardo de 26g o 28g notas que de repente haces menos esfuerzo para clavar el centro del 20, ese es tu rango de peso."
+      }
+    },
+    {
+      "id": "diferencias-26g-28g-32g",
+      "heading": "Diferencias prácticas entre 26g, 28g y 32g",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todos entran en la categoría de pesados, no se comportan igual. Los 26 gramos conservan bastante versatilidad y permiten corregir la trayectoria si lanzas con algo de arco; son el paso lógico desde los 24g.",
+        "En 28g y especialmente en 30g-32g, la gravedad cobra protagonismo inmediato. Tienes que apuntar ligeramente más arriba o lanzar con un ángulo inicial algo más alto en triples superiores como el T20 o el D20, pero a cambio el dardo cae con una precisión casi balística una vez encuentras tu punto de suelta."
+      ],
+      "bullets": [
+        "26g: equilibrio entre peso extra y diámetro contenido (~7.0 mm en 90% tungsteno).",
+        "28g: gran estabilidad para brazos tranquilos, algo más de caída en trayectorias largas.",
+        "32g: máxima inercia posible en competición; pide ritmo lento y buena resistencia física."
+      ],
+      "callout": {
+        "label": "Cuidado con el codo",
+        "text": "Al pasar a 28g o 32g, calienta cinco minutos con lanzamientos suaves antes de empezar a forzar triples; el tendón del codo nota el cambio de masa."
+      }
+    },
+    {
+      "id": "grosor-del-barril-y-agrupacion",
+      "heading": "El reto del grosor del barril al agrupar en el Triple 20",
+      "level": 2,
+      "paragraphs": [
+        "El único peaje inevitable de los dardos pesados es el diámetro del barril. Por pura física, 32 gramos de tungsteno ocupan más espacio que 22 gramos. Mientras un 22g ronda los 6.2 mm, un 28g-32g se mueve entre 7.3 mm y 7.8 mm.",
+        "Para compensar ese grosor extra y no bloquear el Triple 20 con el primer dardo, conviene prestar atención a la configuración de puntas y plumas. Montar puntas ligeramente más largas (30-32 mm si cambias puntas) y plumas estrechas o estándar compactas (No.6) abre espacio visual en la cama."
+      ],
+      "bullets": [
+        "Elige siempre 85% o 90% de tungsteno en pesos altos; evita el latón a toda costa.",
+        "Un barril de latón de 28g puede superar los 9 mm de ancho, casi ocupando media cama.",
+        "Usa cañas medias o intermedias para evitar que la pluma tape demasiado el alambre."
+      ],
+      "callout": {
+        "label": "Dato técnico",
+        "text": "Cada milímetro menos de diámetro en un barril pesado reduce notablemente los choques metal-metal en el T20."
+      }
+    },
+    {
+      "id": "impacto-en-la-diana-de-sisal",
+      "heading": "Cómo cuidar tu diana de sisal con dardos de alto gramaje",
+      "level": 2,
+      "paragraphs": [
+        "Un dardo de 28g o 32g entra mucho más profundo en la diana y somete a las fibras de sisal a un mayor estrés cada vez que tiras de él hacia fuera. Las dianas económicas de sisal blando o de papel prensado duran muy poco bajo este peso.",
+        "Si vas a jugar habitualmente con 26g-32g, invierte en una diana de sisal africano de alta densidad (como Winmau Blade 6 o Target Aspar) y rota el aro cada semana sin falta. Además, extrae los dardos girándolos ligeramente si están muy clavados en lugar de dar tirones bruscos."
+      ],
+      "bullets": [
+        "Rotación semanal obligatoria del aro numérico.",
+        "Puntas limpias y sin rebabas para no arrastrar fibras al sacar el dardo.",
+        "Alfombra o protector de suelo imprescindible: un 32g que rebote puede marcar parquet o baldosa."
+      ],
+      "callout": {
+        "label": "Seguridad doméstica",
+        "text": "Con dardos de 28g a 32g, nunca juegues sin protector de pared (surround) y alfombra bajo el oche."
+      }
+    },
+    {
+      "id": "canas-y-plumas-para-pesos-altos",
+      "heading": "Configuración ideal de cañas y plumas para 26g-32g",
+      "level": 2,
+      "paragraphs": [
+        "Los barriles pesados generan mucha inercia hacia delante y necesitan una pluma con suficiente superficie para enderezar la cola rápidamente en los primeros metros de vuelo. Por eso, plumas estándar No.2 o No.6 de al menos 100 micras suelen funcionar mucho mejor que las plumas ultrafinas tipo Slim.",
+        "Las cañas de policarbonato o sistemas integrados (como Target K-Flex o Condor Axe) también ayudan mucho en pesos altos porque soportan mejor los impactos traseros cuando un dardo de 30 gramos golpea la cola del anterior."
+      ],
+      "bullets": [
+        "Pluma recomendada: Estándar No.2 o No.6 de 100-150 micras.",
+        "Caña recomendada: Corta o intermedia para mantener el vuelo compacto.",
+        "Evita cañas de aluminio finas si agrupas fuerte: se doblan con facilidad ante un 28g."
+      ],
+      "callout": {
+        "label": "Ajuste rápido",
+        "text": "Si tu dardo pesado entra con la cola muy caída, pasa de pluma No.6 a una No.2 más ancha para ganar sustentación trasera."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre 26g, 28g y 32g según tu lanzamiento",
+    "paragraphs": [
+      "Si nunca has probado dardos por encima de los 24 gramos, no saltes directamente a 32 gramos a ciegas. Empieza por los Winmau Blackout 26g o los Red Dragon Razor Edge 28g: ambos mantienen una longitud cómoda de 50.8 mm y te permitirán comprobar en una semana si tu brazo agradece la masa extra sin sobrecargar el codo. El Blackout es ideal si prefieres un agarre limpio; el Razor Edge gana si necesitas tracción agresiva.",
+      "Reserva los Harrows Ryan Searle Heavy Metal 32g para cuando tengas claro que tu ritmo de lanzamiento es muy pausado y buscas la máxima inercia posible. Ten en cuenta también que cualquier dardo de 26g a 32g es exclusivo para diana de sisal con punta de acero; jamás intentes adaptarlo a diana electrónica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el peso máximo permitido en torneos profesionales de dardos?",
+      "answer": "La normativa oficial de la PDC y la WDF establece un límite máximo de 50 gramos por dardo completo y una longitud máxima de 30.5 centímetros. En la práctica, casi ningún profesional supera los 32g-34g (como Ryan Searle con 32g)."
+    },
+    {
+      "question": "¿Los dardos pesados cansan más el brazo?",
+      "answer": "Sí, especialmente en sesiones de más de una hora o en formatos largos si no estás acostumbrado. Sin embargo, como requieren menos fuerza explosiva para llegar a la diana, muchos jugadores con ritmo pausado sienten menos tensión en el hombro que con dardos muy ligeros."
+    },
+    {
+      "question": "¿Son buenos los dardos de 26g o 28g para principiantes?",
+      "answer": "Pueden funcionar muy bien si el principiante tiende a lanzar suave y le cuesta mantener el dardo recto, ya que la masa estabiliza el vuelo. Aun así, lo más habitual para empezar sigue siendo 22g-24g."
+    },
+    {
+      "question": "¿Dañan mucho la diana los dardos de 32 gramos?",
+      "answer": "Desgastan el sisal algo más rápido que un 22g porque penetran más profundo, pero en una diana profesional de alta densidad (como Blade 6) y rotando el aro cada semana, la diana aguantará años sin problemas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-dardos-tungsteno-punta-acero",
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "target-luke-littler-gen-1-dardos-analisis",
+    "altura-y-distancia-oficial-diana-dardos",
+    "cada-cuanto-rotar-diana-sisal-durar-mas"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 37,
+  "slug": "como-elegir-peso-dardos-tabla-16g-30g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Qué Peso de Dardos Elegir: Tabla Completa de 16g a 30g",
+  "metaDescription": "Guía práctica para acertar con tu gramaje ideal según fuerza de brazo, velocidad de suelta y si juegas en diana de sisal o electrónica.",
+  "primaryKeyword": "que peso de dardos elegir tabla recomendacion",
+  "secondaryKeywords": [
+    "que peso de dardos elegir tabla recomendacion guia",
+    "que peso de dardos elegir tabla recomendacion dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que peso de dardos elegir tabla recomendacion con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Javelin",
+    "Harrows Supergrip Soft Tip"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22 g – 24 g (acero) / 18 g (plástico)",
+    "tipOrBoardType": "Sisal (hasta ~30 g) y Electrónica (máx. 18–20 g)",
+    "materialOrTungsten": "85% – 90% Tungsteno recomendado",
+    "recommendedLevel": "Principiantes a avanzados",
+    "keyAlert": "Un dardo más pesado no hace el lanzamiento más difícil: suele perdonar más errores de suelta, mientras que uno muy ligero exige técnica más depurada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peso ideal para empezar en diana de sisal (punta de acero) está entre 22 y 24 gramos, ya que ofrece suficiente inercia para estabilizar el vuelo sin cansar el brazo. En diana electrónica (soft tip), la mayoría de ligas limitan el peso total a 18 o 20 gramos para proteger los sensores. Como regla general: si lanzas suave o con parábola alta, te irá mejor un dardo más pesado (24–26 g); si lanzas rápido y tenso, uno más ligero (20–22 g) responderá mejor.",
+  "comparisonTable": {
+    "caption": "Tabla de pesos de dardos de 16 g a 30 g y perfil de jugador recomendado",
+    "headers": [
+      "Rango de peso",
+      "Modalidad habitual",
+      "Estilo de lanzamiento",
+      "Ventaja / Desventaja principal"
+    ],
+    "rows": [
+      [
+        "16 g – 18 g",
+        "Electrónica (Soft Tip)",
+        "Tiro rápido o jugadores de liga electrónica",
+        "Cuida la diana electrónica / Exige suelta muy limpia en acero"
+      ],
+      [
+        "19 g – 21 g",
+        "Acero ligero / Soft Tip 20 g",
+        "Lanzadores rápidos con brazo explosivo",
+        "Vuelo plano y ágil / Muy sensible a errores de muñeca"
+      ],
+      [
+        "22 g – 24 g",
+        "Punta de acero (Estándar)",
+        "El 70% de jugadores, desde novatos a pros",
+        "Equilibrio perfecto entre control, inercia y grosor"
+      ],
+      [
+        "25 g – 27 g",
+        "Punta de acero medio-pesado",
+        "Tiro pausado con parábola pronunciada",
+        "Perdona fallos de suelta / Algo más grueso de barril"
+      ],
+      [
+        "28 g – 30 g+",
+        "Punta de acero pesado",
+        "Lanzadores muy suaves o manos grandes",
+        "Máxima inercia / Fatiga antes y castiga más el sisal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Estándar 22g–24g",
+      "bestFor": "Empezar en punta de acero con un peso equilibrado y barril fino",
+      "weightGrams": "20 g / 22 g / 24 g",
+      "materialOrTech": "85% Tungsteno con agarre anillado uniforme",
+      "tipOrBoardType": "Punta de acero para sisal",
+      "priceRange": "25 € – 32 €",
+      "keySpecs": [
+        "Disponible en los tres pesos más populares (20, 22 y 24 g)",
+        "Barril recto de 54,6 mm con diámetro estrecho",
+        "Agarre profundo ideal para sentir el peso en los dedos",
+        "Incluye juego completo de cañas y plumas"
+      ],
+      "pros": [
+        "Permite elegir 22 g o 24 g sin gastar una fortuna",
+        "Muy equilibrado en el centro del barril",
+        "Excelente durabilidad del tungsteno"
+      ],
+      "cons": [
+        "Longitud algo superior a la media (54,6 mm)",
+        "Las ranuras profundas pueden notarse algo ásperas al principio"
+      ],
+      "analysis": "Si todavía no sabes si prefieres 22 o 24 gramos, los Red Dragon Javelin son una puerta de entrada impecable porque se fabrican en varios gramajes manteniendo la misma geometría de barril recto. En 22 g ofrecen una respuesta ágil para lanzamientos rápidos, mientras que en 24 g aportan ese plus de aplomo que ayuda a los principiantes a notar el dardo en la mano antes de soltar.",
+      "queryES": "Red Dragon Javelin dardos 22g 24g",
+      "queryUS": "Red Dragon Javelin 22g 24g tungsten darts"
+    },
+    {
+      "name": "Harrows Supergrip Soft Tip",
+      "badge": "Referencia 18g electrónico",
+      "bestFor": "Jugar en diana electrónica respetando el límite de 18 gramos",
+      "weightGrams": "18 g totales",
+      "materialOrTech": "90% Tungsteno con anillado profundo",
+      "tipOrBoardType": "Punta de plástico 2BA (Soft Tip)",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Peso total completo de 18 g (barril ~16,5 g + caña, pluma y punta)",
+        "90% tungsteno para lograr un barril fino pese al bajo peso",
+        "Cañas Harrows Supergrip que sujetan muy bien la pluma",
+        "Apto para todas las máquinas electrónicas de bar y casa"
+      ],
+      "pros": [
+        "Cumple con el límite reglamentario de 18 g en torneos soft tip",
+        "Agarre muy seguro que compensa la ligereza del barril",
+        "Acabado de torneo muy duradero"
+      ],
+      "cons": [
+        "Si vienes de jugar con 24 g en acero te parecerán muy ligeros al inicio",
+        "Las puntas de plástico se gastan o doblan con uso intenso"
+      ],
+      "analysis": "En diana electrónica no puedes lanzar con 26 gramos porque destrozarías los segmentos y la matriz de sensores. Los Harrows Supergrip Soft Tip en 18 gramos demuestran cómo compensar un peso ligero mediante un buen agarre: sus anillos profundos evitan que tengas que apretar de más el barril para sentir control en la suelta.",
+      "queryES": "Harrows Supergrip Soft Tip 18g dardos",
+      "queryUS": "Harrows Supergrip 90% soft tip 18g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-peso-ligero-vs-pesado",
+      "heading": "El mito de los dardos pesados: por qué 24 g suele ser más fácil que 18 g",
+      "paragraphs": [
+        "Mucha gente que empieza piensa que un dardo ligero de 18 gramos será más fácil de lanzar porque requiere menos esfuerzo. En realidad ocurre justo lo contrario: un dardo muy ligero ofrece poca inercia frente al aire y amplifica cualquier mínimo temblor de los dedos al soltarlo.",
+        "Un dardo de 22 a 24 gramos atraviesa el aire con mayor estabilidad y te permite sentir claramente dónde está el peso en tu mano antes de lanzar. Por eso la enorme mayoría de jugadores profesionales de la PDC compiten entre los 21 y los 25 gramos."
+      ],
+      "bullets": [
+        "Dardo ligero (18–20 g): exige una suelta rápida, limpia y muy repetitiva.",
+        "Dardo medio (22–24 g): perdona pequeñas imprecisiones y estabiliza rápido.",
+        "Dardo pesado (26–30 g): requiere menos impulso de brazo, pero cansa antes la muñeca."
+      ]
+    },
+    {
+      "id": "como-influye-tu-tiro",
+      "heading": "Cómo elegir según tu velocidad de brazo y parábola",
+      "paragraphs": [
+        "Observa cómo lanzas de forma natural sin forzar la postura. Si tu movimiento de brazo es veloz, seco y el dardo viaja casi en línea recta hacia la diana, te sentirás más cómodo entre 20 y 22 gramos, ya que un dardo muy pesado podría irse alto con facilidad.",
+        "Si por el contrario tienes un lanzamiento pausado, suave y te gusta dibujar un pequeño arco (parábola) para que el dardo caiga en el triple 20, un gramaje de 24 a 26 gramos te dará el aplomo necesario para mantener la trayectoria."
+      ],
+      "bullets": [
+        "Tiro rápido y tenso → 20 g a 22 g.",
+        "Tiro equilibrado estándar → 22 g a 24 g.",
+        "Tiro suave y con arco → 24 g a 26 g."
+      ]
+    },
+    {
+      "id": "peso-en-diana-electronica",
+      "heading": "Límites de peso en diana electrónica (Soft Tip)",
+      "paragraphs": [
+        "En dardos de punta de plástico el peso no se elige solo por gusto, sino por normativa y cuidado del tablero. Las máquinas electrónicas de bar y modelos domésticos como Gran Board funcionan mediante una lámina de sensores sensibles al impacto.",
+        "Por reglamento internacional de soft tip, el peso máximo total (incluyendo punta, barril, caña y pluma) suele estar fijado en 18 o 20 gramos según la federación. Lanzar dardos de 24 g contra plástico acabará partiendo segmentos y dañando la membrana interna."
+      ],
+      "bullets": [
+        "Peso estándar en soft tip: 18 g completos (barril de ~16 g).",
+        "Máximo tolerable en la mayoría de dianas domésticas: 20 g totales.",
+        "Ojo con las etiquetas: en acero se suele indicar el peso del barril; en plástico, el peso total montado."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Si dudas entre 22 g y 24 g para tu primera compra en punta de acero, elige 23 gramos: es el punto medio exacto de toda la industria."
+      }
+    },
+    {
+      "id": "relacion-peso-y-grosor",
+      "heading": "Peso, porcentaje de tungsteno y grosor del barril",
+      "paragraphs": [
+        "El peso por sí solo no lo es todo: importa cuánto espacio ocupa ese metal en tus dedos. Un dardo de latón de 24 gramos puede medir 9 mm de diámetro —casi como un rotulador grueso—, lo que hace muy difícil meter tres dardos juntos en el mismo triple.",
+        "El mismo peso de 24 gramos fabricado en 90% tungsteno reduce el diámetro a unos 6,4–6,8 mm. Así conservas la masa que estabiliza tu lanzamiento, pero con un cuerpo esbelto que cabe con holgura dentro de los segmentos estrechos."
+      ],
+      "bullets": [
+        "Latón 24 g: barril muy grueso (8,5–9,5 mm).",
+        "80–85% Tungsteno 24 g: barril medio-fino (6,8–7,3 mm).",
+        "90–95% Tungsteno 24 g: barril ultrafino (6,2–6,7 mm)."
+      ]
+    },
+    {
+      "id": "como-saber-si-te-equivocaste",
+      "heading": "Señales de que estás jugando con un peso inadecuado",
+      "paragraphs": [
+        "Tu propia mecánica te avisa cuando el peso no encaja contigo. Si tras lanzar veinte minutos notas sobrecarga en el antebrazo o el hombro, o si los dardos tienden a clavarse por debajo del triple 20 cuando te cansas, probablemente estás tirando con demasiado peso (26–30 g).",
+        "Al revés, si sientes que tienes que apretar muchísimo el barril para notar dónde está y los dardos se desvían hacia los lados (al 5 o al 1) ante la mínima duda al soltar, te falta peso y te conviene subir dos gramos."
+      ],
+      "bullets": [
+        "Cansancio rápido o dardos cortos en altura → baja 2 gramos.",
+        "Falta de tacto, desvíos laterales o sensación de 'lanzar papel' → sube 2 gramos.",
+        "No cambies de peso cada semana: dale al menos 15 días de adaptación a cualquier nuevo juego."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el peso más usado por los jugadores profesionales de dardos?",
+      "answer": "La gran mayoría de jugadores del circuito profesional PDC utiliza dardos de punta de acero entre 21 y 24 gramos. Por ejemplo, muchos campeones juegan entre 22 g y 23 g, aunque hay excepciones ligeras como Stephen Bunting (18 g en su etapa previa) o pesadas como Ryan Searle (32 g)."
+    },
+    {
+      "question": "¿Se nota mucha diferencia entre un dardo de 22 g y uno de 24 g?",
+      "answer": "Sí, dos gramos se notan claramente en la mano tras unas cuantas rondas. Un dardo de 24 g transmite mayor sensación de aplomo y cae un poco antes si no le das impulso, mientras que uno de 22 g se siente más ágil y rápido al salir de los dedos."
+    },
+    {
+      "question": "¿Qué peso de dardos debo comprar para un niño o principiante joven?",
+      "answer": "Para niños o personas con poca fuerza en el brazo conviene empezar entre 18 y 21 gramos (o usar diana electrónica con dardos de 16–18 g por seguridad). Un dardo de 26 o 28 gramos resultará demasiado pesado para su técnica inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "target-luke-littler-gen-1-dardos-analisis",
+    "winmau-mvg-exact-dardos-analisis",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "convertir-dardos-soft-tip-a-acero-sin-perder-balance"
+  ]
+}

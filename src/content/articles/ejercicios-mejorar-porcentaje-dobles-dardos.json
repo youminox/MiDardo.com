@@ -1,0 +1,264 @@
+{
+  "id": 176,
+  "slug": "ejercicios-mejorar-porcentaje-dobles-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "6 Ejercicios Probados para Subir tu % de Dobles sobre el 30%",
+  "metaDescription": "De Bob's 27 y Around the World en dobles al reto de 3 dardos por número: convierte el cierre en tu mayor arma en 501.",
+  "primaryKeyword": "ejercicios para mejorar los dobles en dardos",
+  "secondaryKeywords": [
+    "ejercicios para mejorar los dobles en dardos guia",
+    "ejercicios para mejorar los dobles en dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver ejercicios para mejorar los dobles en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Practice Rings",
+    "Target Checkout Scoreboard"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Tu juego habitual de 501",
+    "tipOrBoardType": "Sisal o electrónica",
+    "materialOrTungsten": "Tabla de cierres y aros de práctica",
+    "recommendedLevel": "Jugadores con media 45+ que fallan el cierre",
+    "keyAlert": "Si fallas por dentro del doble (en el sencillo), evita pasarte en el siguiente dardo: mantén la línea."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1801,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Superar el 30% de acierto en dobles exige dejar de lanzar sin presión al D16 y empezar a entrenar el cambio de altura, el ajuste tras un fallo y la secuencia completa de cierre. Los seis ejercicios más efectivos son Bob's 27, Around the World en dobles, el reto de 3 dardos por doble favorito, los cierres progresivos desde 41, el ejercicio de 'solo un dardo' en D16/D20 y el Catch 40.",
+  "comparisonTable": {
+    "caption": "Los 6 ejercicios de dobles y qué habilidad específica entrena cada uno",
+    "headers": [
+      "Ejercicio",
+      "Nivel recomendado",
+      "Duración",
+      "Objetivo clave"
+    ],
+    "rows": [
+      [
+        "Bob's 27",
+        "Todos los niveles",
+        "10 - 15 min",
+        "Presión acumulativa en los 20 dobles"
+      ],
+      [
+        "Around the World Dobles",
+        "Principiante - Intermedio",
+        "15 min",
+        "Adaptación a todos los ángulos del tablero"
+      ],
+      [
+        "Reto 3 dardos (D16/D20/D8/D10)",
+        "Intermedio - Avanzado",
+        "10 min",
+        "Subir el % en tus dobles titulares"
+      ],
+      [
+        "Escalera desde 41 (2 dardos)",
+        "Intermedio",
+        "15 min",
+        "Transición rápido sencillo -> doble"
+      ],
+      [
+        "Solo un dardo al doble",
+        "Avanzado",
+        "10 min",
+        "Simular cierre con el último dardo en mano"
+      ],
+      [
+        "Catch 40 (61 al 100)",
+        "Intermedio - Avanzado",
+        "15 min",
+        "Cierres reales con 3 o 6 dardos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Practice Rings",
+      "badge": "Foco en el Anillo Exterior",
+      "bestFor": "Aislar visualmente el rectángulo del doble y reducir la dispersión hacia fuera",
+      "weightGrams": "150 g",
+      "tipOrBoardType": "Aros de entrenamiento para sisal",
+      "materialOrTech": "Aros de diámetro progresivo con pines de fijación",
+      "priceRange": "12€ - 20€",
+      "keySpecs": [
+        "Varios tamaños para ir reduciendo el margen de error sobre el doble",
+        "Se fijan fácilmente encima de D16, D20 o D8 en segundos",
+        "Ayudan a entrenar la puntería con el primer dardo en frío",
+        "Compatibles con cualquier diana de sisal"
+      ],
+      "pros": [
+        "Acostumbra al ojo a apuntar exactamente al centro del rectángulo del doble",
+        "Perfecto para combinar con los ejercicios de 3 dardos por número",
+        "Muy económico y duradero"
+      ],
+      "cons": [
+        "No compatible con dianas electrónicas",
+        "Conviene retirarlos al terminar para no tapar el doble en partidas"
+      ],
+      "analysis": "Colocar un aro de los Winmau Practice Rings centrado justo sobre el Doble 16 o el Doble 20 cambia por completo la percepción del blanco. En lugar de mirar todo el segmento exterior y conformarte con rozar el alambre, tu vista se fija en un círculo estrecho en mitad del doble. Tras diez minutos entrenando con el aro, cuando lo retiras para jugar una pierna de 501, el rectángulo real del doble parece enorme y tu seguridad aumenta al instante.",
+      "queryES": "Winmau Practice Rings anillos dardos",
+      "queryUS": "Winmau Practice Rings darts"
+    },
+    {
+      "name": "Target Checkout Scoreboard",
+      "badge": "Pizarra de Cierres",
+      "bestFor": "Memorizar rutas rápidas entre 41 y 170 mientras practicas cierres",
+      "weightGrams": "1.1 kg",
+      "tipOrBoardType": "Pizarra magnética / borrable con tabla de cierres",
+      "materialOrTech": "Superficie borrable con guía visual de checkouts",
+      "priceRange": "25€ - 38€",
+      "keySpecs": [
+        "Tabla de cierres impresa directamente junto a la zona de anotación",
+        "Superficie borrable en seco para registrar puntos y porcentajes",
+        "Lectura clara desde la línea de tiro sin consultar el móvil",
+        "Diseño compacto para colgar junto a la diana"
+      ],
+      "pros": [
+        "Evita dudas mentales en el oche entre 61 y 120 puntos",
+        "Ideal para entrenar los ejercicios de escalera y Catch 40",
+        "Acelera el aprendizaje de los números pares favoritos"
+      ],
+      "cons": [
+        "Las rutas impresas son estándar y a veces preferirás tu variante de D16",
+        "Requiere rotuladores de pizarra blanca"
+      ],
+      "analysis": "Muchos fallos en los dobles no son por mala puntería, sino por dudar medio segundo en el oche sobre qué sencillo tirar para dejarte tu doble favorito. La Target Checkout Scoreboard coloca las rutas óptimas directamente en tu campo de visión junto a la diana. Al entrenar la Escalera desde 41 o Catch 40 mirándola de reojo, automatizas en pocas semanas combinaciones clave como 68 (T20-D4 o T16-D10) sin romper tu ritmo de lanzamiento.",
+      "queryES": "Target Checkout Scoreboard pizarra dardos",
+      "queryUS": "Target Checkout Scoreboard darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bobs-27-y-around-the-world",
+      "heading": "1 y 2. Bob's 27 y Around the World en dobles: la base clásica",
+      "level": 2,
+      "paragraphs": [
+        "Bob's 27 es el rey indiscutible del entrenamiento de dobles porque introduce presión real en cada visita. Empiezas con 27 puntos y lanzas tres dardos a cada doble en orden (D1, D2, D3... hasta D20 y Bull). Cada acierto suma el valor del doble (por ejemplo, dos aciertos en D16 suman +64), pero si fallas los tres dardos de un doble, restas su valor (-32 en D16). Si bajas de cero, la partida termina.",
+        "Por su parte, Around the World en dobles elimina la presión de la resta para centrarse en la adaptación angular: no avanzas al siguiente número hasta clavar al menos un dardo en el doble actual. Anota el total de dardos que necesitas para completar los 20 dobles más el centro; bajar de 75 dardos totales ya indica un nivel de club muy sólido."
+      ],
+      "bullets": [
+        "En Bob's 27, si terminas en positivo ya estás por encima de la media amateur.",
+        "Si te cuesta completar Bob's 27, juega primero una versión inversa del D20 al D1.",
+        "En Around the World, cronometra o cuenta dardos totales para medir tu progreso real.",
+        "Nunca tires los tres dardos rápido por enfado tras fallar el primero."
+      ],
+      "callout": {
+        "label": "Meta realista",
+        "text": "Superar los 200 puntos en Bob's 27 equivale en competición a mantener un porcentaje de dobles cercano al 25-30%."
+      }
+    },
+    {
+      "id": "reto-tres-dardos-y-solo-un-dardo",
+      "heading": "3 y 4. El reto de 3 dardos y la presión de 'solo un dardo'",
+      "level": 2,
+      "paragraphs": [
+        "En un partido real de 501, el 80% de tus cierres ocurrirán en D20, D16, D10, D8 o D4. El reto de 3 dardos consiste en elegir esos cuatro dobles titulares y lanzar 10 visitas (30 dardos) a cada uno anotando exactamente cuántos entran. Con 9 o más aciertos sobre 30 en un mismo doble habrás alcanzado la barrera psicológica del 30%.",
+        "El ejercicio de 'solo un dardo' simula la situación más tensa del 501: cuando te quedan 72 puntos, metes T20 con el primero, S6 o S4... y solo tienes un dardo en la mano para cerrar. Lanza únicamente un dardo al D16, recógelo, vuelve al oche, lanza uno al D20, recógelo y repite 20 veces. Entrenar sin el colchón de tener otros dos dardos en la mano dispara tu concentración."
+      ],
+      "bullets": [
+        "Anota tu porcentaje semanal en D16 y D20 en una tabla sencilla.",
+        "En el ejercicio de 'solo un dardo', camina siempre hasta la diana tras cada tiro para romper la inercia.",
+        "Si fallas por fuera hacia la pared, apunta un milímetro más hacia el alambre interior.",
+        "Si fallas hacia dentro (sencillo), mantén tu postura y respira antes del siguiente tiro."
+      ],
+      "callout": {
+        "label": "El truco del marcador",
+        "text": "Cuando el primer dardo entra en el sencillo justo debajo del D20, úsalo como apoyo visual para el segundo dardo en lugar de cambiar la postura."
+      }
+    },
+    {
+      "id": "escalera-desde-41-y-catch-40",
+      "heading": "5 y 6. Escalera desde 41 y Catch 40: del sencillo al doble",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores aciertan dobles cuando tiran tres dardos seguidos al mismo sitio, pero fallan en partido porque el dardo anterior estaba en el 19 o en el triple 20. La Escalera desde 41 corrige exactamente esa transición: empiezas intentando cerrar 41 con 3 dardos (por ejemplo, 9-D16 o 1-D20). Si lo logras, subes a 42; si fallas, bajas un punto o te quedas en 41.",
+        "Para niveles intermedios y avanzados, Catch 40 es el ejercicio definitivo de cierres altos: debes cerrar cada número desde el 61 hasta el 100 disponiendo de un máximo de 6 dardos (dos visitas). Ganas 1 punto si cierras en 4-6 dardos, 2 puntos si cierras en 3 dardos y 3 puntos si lo haces en el mínimo teórico de 2 dardos."
+      ],
+      "bullets": [
+        "La Escalera desde 41 automatiza el cálculo mental y la transición de altura.",
+        "En Catch 40, aprende a buscar el sencillo correcto si fallas el primer triple.",
+        "Dedica 15 minutos dos veces por semana a estos dos ejercicios combinados.",
+        "Lleva registro de hasta qué número llegas en la escalera en 10 minutos."
+      ],
+      "callout": {
+        "label": "Transición fluida",
+        "text": "No hagas pausas eternas entre el sencillo de preparación y el doble: mantén el mismo ritmo de brazo de tus tres dardos."
+      }
+    },
+    {
+      "id": "por-que-fallamos-los-dobles-en-partido",
+      "heading": "Los 3 errores técnicos que hunden tu porcentaje en partido",
+      "level": 2,
+      "paragraphs": [
+        "Casi siempre que un jugador baja del 30% en entrenamiento al 10% en liga, el culpable no es la falta de puntería sino tres errores inconscientes: frenar el brazo al soltar por miedo a pasarse, bajar la vista antes de que el dardo llegue al tablero y no apuntar a un punto concreto dentro del rectángulo.",
+        "El doble es más estrecho verticalmente que horizontalmente en el D20 y D3, y más estrecho horizontalmente en D11 y D6. Por eso debes lanzar con la misma aceleración fluida de siempre, dejando que la mano termine su recorrido natural hacia delante."
+      ],
+      "bullets": [
+        "Nunca frenes el lanzamiento: un brazo lento deja el dardo corto en el sencillo.",
+        "Elige un punto microscópico (como el centro del rectángulo o el alambre interior) en lugar de mirar 'toda la zona roja'.",
+        "En dobles laterales (D11, D16, D6), comprueba que no inclinas el cuerpo hacia el lado contrario.",
+        "Usa la regla de los pares (32 -> 16 -> 8 -> 4 -> 2) para evitar dobles impares incómodos."
+      ],
+      "callout": {
+        "label": "Confianza en el cierre",
+        "text": "Prefiere siempre fallar un milímetro hacia dentro (y seguir teniendo opción de cierre) que lanzar fuera al surround y perder el dardo."
+      }
+    },
+    {
+      "id": "como-integrar-estos-ejercicios-en-tu-semana",
+      "heading": "Cómo organizar estos 6 ejercicios en tu rutina semanal",
+      "level": 2,
+      "paragraphs": [
+        "No intentes hacer los seis ejercicios el mismo día o terminarás mentalmente saturado. Basta con elegir dos por sesión de entrenamiento de dobles: uno de volumen/presión general como Bob's 27 o Around the World, y otro específico de situación real como Escalera desde 41 o Solo un Dardo.",
+        "En apenas cuatro semanas midiendo tus resultados reales en una libreta o app, verás cómo tu porcentaje en liga sube de forma natural y desaparece el miedo escénico cuando te queda 32 o 40 para ganar el leg."
+      ],
+      "bullets": [
+        "Día 1 de dobles: Bob's 27 + Reto de 3 dardos en D16 y D20.",
+        "Día 2 de dobles: Escalera desde 41 + Solo un dardo (20 repeticiones).",
+        "Fin de semana: Catch 40 (del 61 al 80 para empezar, luego hasta 100).",
+        "Evalúa tu media mensual comparando semanas pares e impares."
+      ],
+      "callout": {
+        "label": "Constancia medible",
+        "text": "Lo que no se mide no mejora: apunta siempre el número de aciertos sobre 30 dardos al final de cada sesión."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es un buen porcentaje de dobles para un jugador amateur de club?",
+      "answer": "Entre un 15% y un 22% ya es un porcentaje competitivo en ligas locales. Superar el 25-30% de forma sostenida te coloca en el nivel más alto de liga amateur y te permite ganar muchos legs frente a jugadores con mayor media de puntuación."
+    },
+    {
+      "question": "¿Qué doble es mejor entrenar primero: D16 o D20?",
+      "answer": "El Doble 16 suele ser el favorito de muchos entrenadores porque si fallas dentro (16 sencillo) te queda D8, y si vuelves a fallar dentro te queda D4 y luego D2, manteniéndote siempre en números pares cómodos sin cambiar de zona."
+    },
+    {
+      "question": "¿Sirve tirar 100 dardos seguidos al D16 para mejorar?",
+      "answer": "Ayuda a memorizar la altura, pero tiene un límite: en un partido real nunca tiras 100 dardos seguidos al mismo doble. Es mucho más efectivo hacer series cortas de 3 dardos alternando con sencillos previos, como en la Escalera desde 41."
+    },
+    {
+      "question": "¿Por qué meto el primer dardo en el doble entrenando pero fallo en liga?",
+      "answer": "Por el exceso de precaución y el cambio de ritmo respiratorio. En liga solemos frenar ligeramente el último tramo del brazo para 'asegurar'; mantener el follow-through completo es la solución."
+    }
+  ],
+  "relatedSlugs": [
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "target-tor-diana-analisis",
+    "winmau-blade-6-dual-core-analisis"
+  ]
+}

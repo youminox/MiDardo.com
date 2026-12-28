@@ -1,0 +1,247 @@
+{
+  "id": 101,
+  "slug": "target-nathan-aspinall-gen-2-dardos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "dardos-punta-acero",
+  "title": "Target Nathan Aspinall Gen 2 / Echo: Análisis y Barril",
+  "metaDescription": "Evaluamos el perfil ligeramente cónico con peso delantero y grip trasero CNC de los dardos oficiales de Nathan Aspinall.",
+  "primaryKeyword": "target nathan aspinall dardos analisis",
+  "secondaryKeywords": [
+    "target nathan aspinall dardos analisis amazon",
+    "target nathan aspinall dardos analisis opiniones",
+    "Target Nathan Aspinall Gen 2 precio",
+    "comparativa dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir target nathan aspinall dardos analisis en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Target Nathan Aspinall Gen 2",
+    "Target Bolide 03",
+    "Winmau Sniper"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g, 24g, 26g",
+    "tipOrBoardType": "Target Swiss Point 26mm",
+    "materialOrTungsten": "95% Tungsteno (Gen 2) / 90% (Echo)",
+    "recommendedLevel": "Intermedio a Profesional",
+    "keyAlert": "Perfil ligeramente cónico con masa delantera y zona trasera CNC ideal para agarre medio-trasero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Target Nathan Aspinall Gen 2 (95% tungsteno) y su versión más económica Aspinall Echo (90% tungsteno) combinan un barril ligeramente cónico con peso adelantado y un fresado CNC trasero pensado para guiar los dedos hacia un agarre medio-trasero repetible. Al incorporar el sistema Target Swiss Point, permiten ajustar la longitud de la punta en segundos. Frente a rivales como el Target Bolide 03 o el Winmau Sniper, el Gen 2 destaca por su mayor densidad (95%) y una transición trasera extremadamente cómoda.",
+  "comparisonTable": {
+    "caption": "Target Nathan Aspinall Gen 2 frente a Bolide 03 y Winmau Sniper",
+    "headers": [
+      "Modelo",
+      "Tungsteno",
+      "Perfil Barril",
+      "Balance",
+      "Tipo de Punta",
+      "Agarre"
+    ],
+    "rows": [
+      [
+        "Target Nathan Aspinall Gen 2",
+        "95%",
+        "Ligero torpedo cónico",
+        "Delantero",
+        "Swiss Point 26mm",
+        "CNC trasero + anillado frontal (4/5)"
+      ],
+      [
+        "Target Bolide 03",
+        "90%",
+        "Torpedo pronunciado",
+        "Delantero",
+        "Swiss Point 26mm",
+        "Arenado + anillado (3.5/5)"
+      ],
+      [
+        "Winmau Sniper 90%",
+        "90%",
+        "Festoneado ergonómico",
+        "Centrado-delantero",
+        "Punta fija acero",
+        "Anillado + hendidura (4/5)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Nathan Aspinall Gen 2",
+      "badge": "95% Tungsteno Pro",
+      "bestFor": "Jugadores de agarre medio o trasero que quieren empuje frontal y Swiss Point",
+      "weightGrams": "22g, 24g, 26g",
+      "tipOrBoardType": "Target Swiss Point 26mm plata",
+      "materialOrTech": "95% Tungsteno con fresado CNC trasero y PVD rojo",
+      "priceRange": "85 € - 105 € / $92 - $115",
+      "keySpecs": [
+        "95% tungsteno de altísima densidad para perfil compacto",
+        "Longitud de 50.0 mm y diámetro máximo de 7.0 mm (en 24g)",
+        "Fresado CNC en el tercio trasero para referencia de pulgar",
+        "Sistema Swiss Point con cañas Pro Grip y plumas No.6"
+      ],
+      "pros": [
+        "La combinación de 95% tungsteno y perfil cónico ofrece un vuelo muy estable",
+        "El fresado CNC trasero da tracción firme sin ser cortante",
+        "Fácil cambio de puntas Swiss Point de 26mm a 30mm o 35mm"
+      ],
+      "cons": [
+        "Precio de gama alta por su 95% de tungsteno y firma profesional",
+        "Quienes sujetan muy cerca de la punta pueden notar menos grip delante"
+      ],
+      "analysis": "Los Nathan Aspinall Gen 2 refinan la fórmula del modelo original elevando la pureza hasta el 95% de tungsteno y manteniendo ese perfil ligeramente cónico que tanto gusta a los jugadores que empujan desde atrás. La mitad delantera es algo más ancha para concentrar la masa cerca de la punta, mientras que la mitad trasera se estrecha progresivamente y recibe un mecanizado CNC con pequeños cortes transversales y detalles en rojo. Al coger el dardo, el pulgar cae de forma natural en esa transición cónica trasera, eliminando cualquier duda sobre dónde sujetarlo. En el aire, el centro de gravedad adelantado mantiene la punta firme hacia el objetivo incluso si tu lanzamiento es pausado o parabólico.",
+      "queryES": "Target Nathan Aspinall Gen 2 Swiss Point dardos",
+      "queryUS": "Target Nathan Aspinall Gen 2 Swiss Point darts"
+    },
+    {
+      "name": "Target Bolide 03",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan un perfil torpedo con Swiss Point por casi la mitad de precio",
+      "weightGrams": "22g, 24g, 26g",
+      "tipOrBoardType": "Target Swiss Point 26mm",
+      "materialOrTech": "90% Tungsteno arenado",
+      "priceRange": "50 € - 62 € / $55 - $68",
+      "keySpecs": [
+        "90% tungsteno con perfil torpedo de 48 mm",
+        "Acabado arenado mate en todo el cuerpo",
+        "Sistema Swiss Point incluido",
+        "Cañas Pro Grip y plumas Bolide"
+      ],
+      "pros": [
+        "Ahorro de más de 35 euros respecto al Aspinall Gen 2",
+        "Textura arenada muy consistente en condiciones húmedas",
+        "Excelente equilibrio frontal para tiros directos"
+      ],
+      "cons": [
+        "Diámetro ligeramente mayor en la zona delantera (7.3 mm)",
+        "No tiene el fresado CNC trasero específico del Aspinall"
+      ],
+      "analysis": "Si te atrae la geometría con peso delantero y puntas Swiss Point pero quieres ajustar el presupuesto, el Target Bolide 03 ofrece una filosofía similar por unos 55 euros. Es algo más corto y ancho delante que el Gen 2, pero comparte esa facilidad para estabilizar la trayectoria hacia el Triple 20.",
+      "queryES": "Target Bolide 03 Swiss Point dardos",
+      "queryUS": "Target Bolide 03 Swiss Point darts"
+    },
+    {
+      "name": "Winmau Sniper",
+      "badge": "Alternativa Ergonómica",
+      "bestFor": "Jugadores que prefieren una hendidura física marcada para el dedo y punta fija",
+      "weightGrams": "21g - 25g",
+      "tipOrBoardType": "Punta de acero fija",
+      "materialOrTech": "90% Tungsteno festoneado",
+      "priceRange": "50 € - 60 € / $55 - $65",
+      "keySpecs": [
+        "90% tungsteno con rebaje ergonómico central",
+        "Anillado de agarre medio-alto en zonas de contacto",
+        "Punta fija tradicional de acero",
+        "Incluye cañas Prism Force"
+      ],
+      "pros": [
+        "Referencia táctil inconfundible en el centro del barril",
+        "Muy estable para agarres de 3 dedos",
+        "Precio competitivo en 90% tungsteno"
+      ],
+      "cons": [
+        "Menos versátil si agarras muy atrás como en el Aspinall",
+        "No admite cambio rápido de puntas Swiss Point"
+      ],
+      "analysis": "Para quienes buscan una referencia física aún más marcada que la caída cónica del Aspinall Gen 2, el Winmau Sniper aporta un rebaje festoneado en el cuerpo que fija el pulgar siempre en el mismo milímetro, aunque renuncia al sistema de puntas intercambiables.",
+      "queryES": "Winmau Sniper 90 dardos punta acero",
+      "queryUS": "Winmau Sniper 90 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-conica-95-tungsteno",
+      "heading": "Por qué el perfil ligeramente cónico y el 95% de tungsteno marcan la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un barril cilíndrico recto tradicional, los Target Nathan Aspinall Gen 2 concentran un mayor volumen de metal en el tercio delantero y se afinan suavemente hacia la caña. Gracias al 95% de tungsteno, Target logra mantener un diámetro máximo muy contenido (7.0 mm en 24g) dentro de una longitud manejable de 50 milímetros.",
+        "Este reparto de masas hace que el dardo trabaje a favor de la gravedad en vuelo: la parte delantera tira sutilmente hacia la diana, reduciendo la tendencia a flotar o entrar con la cola excesivamente caída."
+      ],
+      "bullets": [
+        "22g: 50.0 mm de largo x 6.75 mm de diámetro máximo.",
+        "24g: 50.0 mm de largo x 7.00 mm de diámetro máximo.",
+        "26g: 50.0 mm de largo x 7.25 mm de diámetro máximo."
+      ]
+    },
+    {
+      "id": "aspinall-gen-2-vs-echo",
+      "heading": "Diferencias entre Aspinall Gen 2 (95%) y Aspinall Echo (90%)",
+      "level": 2,
+      "paragraphs": [
+        "Target comercializa paralelamente la serie Nathan Aspinall Echo, una variante más económica fabricada al 90% de tungsteno con recubrimiento PVD negro y acabado arenado gris. Aunque comparten el mismo perfil cónico y la compatibilidad con Swiss Point, el Echo ofrece un tacto mate más suave y uniforme.",
+        "El Gen 2, en cambio, apuesta por el 95% de tungsteno en acabado metálico natural y un fresado CNC trasero más marcado y agresivo, pensado para quienes buscan una sensación táctil más nítida y algo más de compacidad en diana."
+      ],
+      "callout": {
+        "label": "Dato de compra",
+        "text": "Si prefieres tacto mate negro y quieres ahorrar unos 20-25 euros, el Aspinall Echo 90% mantiene prácticamente la misma geometría."
+      }
+    },
+    {
+      "id": "grip-trasero-cnc-y-zona-delantera",
+      "heading": "El grip trasero CNC: diseñado para empujar sin enganches",
+      "level": 2,
+      "paragraphs": [
+        "El tercio posterior del Gen 2 presenta cortes transversales y anillos mecanizados que elevan el agarre a un sólido 4 sobre 5 justo donde apoyan el pulgar y el índice de los jugadores de agarre medio-trasero. La parte delantera, donde suele descansar únicamente el dedo corazón para estabilizar la punta, tiene anillos radiales más suaves.",
+        "Esta transición progresiva evita que el dedo delantero se enganche al abrir la mano, logrando una salida muy limpia."
+      ]
+    },
+    {
+      "id": "configuracion-optima-swiss-point-canas",
+      "heading": "Configuración recomendada de puntas y plumas para este barril",
+      "level": 2,
+      "paragraphs": [
+        "Al tener una longitud de 50 mm y una nariz algo más ancha que un cilindro recto fino, los Aspinall Gen 2 agradecen especialmente cambiar las puntas de 26 mm de serie por unas Swiss Point de 30 mm (como las Storm o Fire). Ese extra de longitud compensa el diámetro frontal y deja más espacio en el Triple 20."
+      ]
+    },
+    {
+      "id": "para-quien-funciona-mejor",
+      "heading": "¿Para qué estilo de lanzamiento funciona mejor el Aspinall Gen 2?",
+      "level": 2,
+      "paragraphs": [
+        "Rinde de maravilla en jugadores con lanzamiento pausado o cadencia media que sujetan el dardo del centro hacia atrás y buscan que el barril entre clavado en un ángulo ligeramente ascendente. Si por el contrario eres un jugador que agarra completamente pegado a la punta, un perfil recto como el Bolide 01 te ofrecerá más textura delante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el peso de los Target Nathan Aspinall Gen 2",
+    "paragraphs": [
+      "Al ser un barril de perfil cónico con 95% de tungsteno, la versión de 24 gramos (con 7.0 mm de ancho máximo) se siente muy compacta y manejable en la mano, siendo la elección preferida de la mayoría de compradores. Si tienes un lanzamiento muy rápido o vienes de dardos finos de 20-21g, baja a la versión de 22 gramos para no sobrecargar la muñeca.",
+      "Por otro lado, si vienes de barriles rectos económicos y te preocupa el precio del Gen 2, compara primero con el Target Aspinall Echo 90% o el Target Bolide 03; ambos mantienen la esencia del peso adelantado y la versatilidad del sistema Swiss Point."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Target Nathan Aspinall Gen 2 incluyen puntas Swiss Point?",
+      "answer": "Sí, toda la gama Gen 2 y la serie Echo vienen equipadas de fábrica con el sistema Target Swiss Point (habitualmente puntas de 26 mm instaladas) e incluyen la llave de cambio rápido."
+    },
+    {
+      "question": "¿Sirve el Aspinall Gen 2 para jugadores que agarran el dardo por delante?",
+      "answer": "Funciona bien si apoyas un dedo en el centro-delante gracias al anillado radial frontal, pero su zona de agarre más trabajada (el fresado CNC) está en la mitad trasera. Si agarras exclusivamente en los primeros milímetros junto a la punta, hay opciones más especializadas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los Gen 1 y los Gen 2 de Nathan Aspinall?",
+      "answer": "Los Gen 1 eran 90% tungsteno con anillado radial clásico y sin Swiss Point en su edición inicial. Los Gen 2 suben al 95% de tungsteno, incorporan fresado CNC trasero con detalles rojos e integran el sistema Swiss Point."
+    },
+    {
+      "question": "¿Con qué peso juega Nathan Aspinall habitualmente?",
+      "answer": "Nathan Aspinall utiliza habitualmente la versión de 26 gramos en competición, aunque en el mercado doméstico los pesos más vendidos por equilibrio son 22g y 24g."
+    }
+  ],
+  "relatedSlugs": [
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "como-elegir-peso-dardos-tabla-16g-30g",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion"
+  ]
+}

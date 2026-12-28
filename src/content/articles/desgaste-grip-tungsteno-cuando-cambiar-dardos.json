@@ -1,0 +1,231 @@
+{
+  "id": 264,
+  "slug": "desgaste-grip-tungsteno-cuando-cambiar-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Cuánto Duran unos Dardos de Tungsteno y Cuándo Renovarlo",
+  "metaDescription": "Realidad sobre la vida útil del tungsteno frente al desgaste del moleteado fino por choques entre barriles tras miles de tiradas.",
+  "primaryKeyword": "cuanto duran unos dardos de tungsteno cuando cambiar",
+  "secondaryKeywords": [
+    "cuanto duran unos dardos de tungsteno cuando cambiar guia",
+    "cuanto duran unos dardos de tungsteno cuando cambiar dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver cuanto duran unos dardos de tungsteno cuando cambiar con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Razor Edge Original",
+    "Target Bolide Swiss Point"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "20g – 26g (Acero) / 18g (Soft Tip)",
+    "tipOrBoardType": "Barriles de 80% a 95% tungsteno",
+    "materialOrTungsten": "Desgaste de mecanizado, PVD y roscas",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Un barril de tungsteno no se parte ni se dobla con uso normal, pero su agarre afilado sí pierde mordida tras miles de impactos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un juego de dardos de tungsteno de calidad puede durar entre 3 y 10 años o más sin perder peso ni rectitud estructural, pero el desgaste del agarre (grip) determina cuándo conviene renovarlos. Los barriles con anillado ancho clásico mantienen su tacto durante muchos años, mientras que los fresados muy afilados (tipo tiburón o micro-grip) se redondean tras 1 o 2 años de agrupaciones intensas por los choques entre dardos en el Triple 20.",
+  "comparisonTable": {
+    "caption": "Vida útil estimada según el tipo de agarre y acabado del barril",
+    "headers": [
+      "Tipo de agarre / acabado",
+      "Resistencia al desgaste",
+      "Síntoma de fatiga",
+      "Vida útil óptima (uso diario)"
+    ],
+    "rows": [
+      [
+        "Anillado clásico ancho",
+        "Muy alta",
+        "Pequeñas muescas estéticas sin pérdida de grip",
+        "5 a 10+ años"
+      ],
+      [
+        "Razor / Tiburón afilado",
+        "Media",
+        "Los cantos vivos se redondean y suavizan",
+        "1,5 a 3 años"
+      ],
+      [
+        "Micro-moleteado (Knurled)",
+        "Media-Baja",
+        "Se aplana y acumula suciedad fácilmente",
+        "1 a 2 años"
+      ],
+      [
+        "Recubrimiento PVD / Titanio",
+        "Estética media",
+        "Desconchados de color en las aristas",
+        "6 a 18 meses (visual)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Razor Edge Original",
+      "badge": "Agarre vivo clásico",
+      "bestFor": "Sentir un agarre marcado y predecible con excelente relación calidad-precio",
+      "weightGrams": "20g – 26g (según versión)",
+      "materialOrTech": "85% Tungsteno con mecanizado Razor Edge",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Perfil recto atemporal con ranuras tipo sierra continua",
+        "85% tungsteno con equilibrio central muy noble",
+        "Incluye cañas y plumas Red Dragon de serie",
+        "Disponible en amplio rango de pesos"
+      ],
+      "pros": [
+        "Mordida inicial muy firme sin resultar incómoda",
+        "Precio contenido si decides renovar el juego cada par de años",
+        "Fácil de limpiar con cepillo suave"
+      ],
+      "cons": [
+        "Las crestas afiladas se suavizan un poco tras meses de choques en el T20",
+        "Acabado natural sin recubrimiento protector"
+      ],
+      "analysis": "El Red Dragon Razor Edge Original es un ejemplo perfecto para entender cómo envejece un barril con aristas vivas. Nuevo, ofrece un agarre seco y muy seguro; tras miles de visitas al Triple 20 chocando metal contra metal, los bordes de las sierras pierden parte de ese filo inicial y se vuelven algo más suaves, un punto que muchos jugadores incluso agradecen. Al costar alrededor de 35 euros, renovarlo tras un par de temporadas intensas resulta muy asumible.",
+      "queryES": "Red Dragon Razor Edge Original dardos tungsteno",
+      "queryUS": "Red Dragon Razor Edge Original tungsten darts"
+    },
+    {
+      "name": "Target Bolide Swiss Point",
+      "badge": "Puntas intercambiables",
+      "bestFor": "Cambiar puntas gastadas o rotas en 10 segundos sin cambiar el barril",
+      "weightGrams": "21g – 25g",
+      "materialOrTech": "90% Tungsteno con sistema Swiss Point y micro-fresado",
+      "tipOrBoardType": "Punta de acero intercambiable Swiss Point",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Sistema patentado Swiss Point para sustituir puntas rotas con una llave",
+        "Barril de 90% tungsteno con acabado arenado de tacto fino",
+        "Variedad de formas (recto, torpedo, bomba) en la gama Bolide",
+        "Cañas Pro Grip y plumas Pro.Ultra incluidas"
+      ],
+      "pros": [
+        "Una punta rota no jubila el juego de barriles",
+        "Puedes probar longitudes de 26 mm, 30 mm o 35 mm al instante",
+        "Agarre equilibrado con buena durabilidad general"
+      ],
+      "cons": [
+        "El acabado arenado pierde algo de textura en las zonas de mayor roce",
+        "Solo acepta puntas propietarias Swiss Point"
+      ],
+      "analysis": "Uno de los motivos más frustrantes para cambiar de dardos solía ser partir una punta a ras del barril tras caer contra un suelo duro. Los Target Bolide Swiss Point eliminan ese problema permitiendo desenroscar y montar puntas nuevas en segundos. Su barril de 90% tungsteno aguanta años de juego, aunque como cualquier acabado arenado fino, irá puliéndose ligeramente con el roce de los dedos y los choques entre dardos.",
+      "queryES": "Target Bolide Swiss Point dardos",
+      "queryUS": "Target Bolide Swiss Point darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-tungsteno-indestructible-vs-grip",
+      "heading": "El metal es eterno, pero el fresado del agarre no",
+      "level": 2,
+      "paragraphs": [
+        "El tungsteno sinterizado (aleado con níquel o cobre en proporciones del 80% al 95%) es un metal extraordinariamente duro y denso. Salvo un defecto grave de fabricación o que pises el barril con algo muy pesado, un dardo de tungsteno no se dobla ni pierde gramos con el paso del tiempo.",
+        "Lo que sí se desgasta inevitablemente es el mecanizado superficial. Cada vez que lanzas tres dardos agrupados al Triple 20 o al Bull, las puntas y los barriles chocan entre sí produciendo micro-golpes metálicos. Con el paso de miles de partidas, esos golpes aplastan las aristas finas y suavizan el agarre."
+      ],
+      "bullets": [
+        "Un dardo de latón barato puede doblarse o perder peso por oxidación mucho antes.",
+        "El tungsteno puro mantiene su rectitud durante décadas.",
+        "La pérdida de grip se nota primero en los 2 centímetros cercanos a la punta."
+      ],
+      "callout": {
+        "label": "Señal clara",
+        "text": "Si notas que el dardo nuevo de tu compañero 'muerde' mucho más que el tuyo del mismo modelo, tu fresado ya se ha pulido por uso y suciedad."
+      }
+    },
+    {
+      "id": "limpieza-antes-de-comprar-nuevos",
+      "heading": "Antes de cambiar de dardos: limpia las ranuras a fondo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces creemos que un juego de dardos ha perdido su agarre para siempre cuando en realidad las ranuras están simplemente rellenas de grasa natural de la piel, polvo de tiza o suciedad acumulada. Ese residuo alisa las hendiduras y hace que el barril resbale.",
+        "Antes de gastar dinero en un juego nuevo, quita las cañas y plumas y sumerge los barriles diez minutos en agua tibia con unas gotas de lavavajillas. Cepilla las ranuras con un cepillo de dientes viejo, aclara y seca al instante con papel absorbente. Te sorprenderá cuánto agarre original recuperan."
+      ],
+      "bullets": [
+        "Para recubrimientos PVD negros o dorados, usa jabón suave y nunca estropajos.",
+        "Un baño ultrasónico (como los de gafas o joyería) deja el tungsteno como nuevo.",
+        "Nunca mojes las cañas de aluminio o plumas dentro del limpiador."
+      ]
+    },
+    {
+      "id": "senales-reales-de-que-toca-renovar",
+      "heading": "Cuatro señales reales de que ha llegado el momento de renovarlos",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del capricho de probar modelos nuevos, existen síntomas objetivos que justifican jubilar un juego de barriles. El primero es que, incluso recién limpios, el barril se te gire o deslice entre los dedos durante la aceleración porque el micro-grip ha quedado completamente liso.",
+        "El segundo síntoma crítico son las roscas internas dañadas (2BA en la cola o en la punta soft tip): si las cañas bailan, se desenroscan tras cada tiro o quedan ligeramente torcidas, la precisión en vuelo se arruina. También conviene renovar si una punta de acero fija se ha partido dentro y no es viable extraerla."
+      ],
+      "bullets": [
+        "Desgaste asimétrico severo entre los tres dardos del juego (si usas siempre uno como favorito).",
+        "Rosca trasera pasada que no sujeta ni con arandelas O-ring.",
+        "Punta de acero estándar partida a ras tras caída en baldosa."
+      ]
+    },
+    {
+      "id": "por-que-los-profesionales-cambian-cada-temporada",
+      "heading": "Por qué muchos profesionales estrenan juego cada pocos meses",
+      "level": 2,
+      "paragraphs": [
+        "Si ves torneos de la PDC notarás que jugadores con agarres agresivos o micro-fresados estrenan un juego idéntico de sus propios dardos cada pocos meses. No es porque el metal se rompa, sino porque entrenan entre cuatro y seis horas al día agrupando en el Triple 20.",
+        "A ese volumen de impactos, un barril con agarre muy afilado pierde su tacto exacto de fábrica en unos meses. Para un jugador amateur que entrena 30 minutos al día, ese mismo desgaste tarda entre tres y cinco años en hacerse notar."
+      ],
+      "bullets": [
+        "Muchos pros guardan el juego viejo para entrenar y el nuevo para torneo.",
+        "Los recubrimientos de colores (negro, oro, azul) se marcan estéticamente en semanas.",
+        "El agarre anillado clásico es el que menos cambia con los años."
+      ]
+    },
+    {
+      "id": "como-alargar-la-vida-de-tus-barriles",
+      "heading": "Hábitos sencillos para que tus dardos duren el doble",
+      "level": 2,
+      "paragraphs": [
+        "Para proteger tu inversión, el primer paso es guardar los dardos en un estuche rígido con separadores individuales para cada barril; llevarlos sueltos en un bolsillo o chocando dentro de una funda blanda acelera el desgaste del mecanizado.",
+        "En punta de acero, revisa las puntas con una piedra de afilar para quitar rebabas metálicas (no las afiles como agujas, solo suaviza la punta redondeada) y usa una alfombra debajo de la diana para evitar caídas directas sobre cerámica."
+      ],
+      "bullets": [
+        "Rota el orden en que lanzas tus tres dardos si sueles castigar siempre el primero.",
+        "Usa protector de suelo para salvar las puntas y las roscas de caña.",
+        "Limpia los barriles cada 1 o 2 meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los dardos de tungsteno pierden peso con el desgaste?",
+      "answer": "No de forma perceptible. Aunque aparezcan pequeñas muescas por los choques entre barriles, la pérdida de masa es de apenas unas centésimas de gramo tras años de uso, algo totalmente inapreciable en el vuelo."
+    },
+    {
+      "question": "¿Cuánto suele durar un dardo con recubrimiento negro PVD?",
+      "answer": "El tungsteno por debajo seguirá intacto durante años, pero la capa estética negra o dorada empieza a mostrar pequeñas marcas plateadas en las aristas desde las primeras semanas de agrupaciones cerradas. Es un desgaste puramente visual."
+    },
+    {
+      "question": "¿Se puede reparar una punta de acero partida a ras del barril?",
+      "answer": "Sí, en algunos casos con un kit extractor de puntas rotas o sumergiendo el barril en alumbre (proceso químico lento que disuelve el acero sin dañar el tungsteno). Sin embargo, en dardos económicos muchas veces resulta más práctico renovar el juego o pasar a sistemas intercambiables como Swiss Point."
+    },
+    {
+      "question": "¿Es normal que mis dardos nuevos me gusten menos cuando se suaviza el agarre?",
+      "answer": "Es muy habitual, aunque también ocurre lo contrario: muchos jugadores sienten que su barril alcanza su 'punto dulce' tras un par de semanas de uso cuando desaparece la aspereza inicial de fábrica."
+    }
+  ],
+  "relatedSlugs": [
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "mejores-dardos-tungsteno-punta-acero",
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "mejores-dianas-electronicas-casa",
+    "mejores-dianas-sisal-profesionales"
+  ]
+}

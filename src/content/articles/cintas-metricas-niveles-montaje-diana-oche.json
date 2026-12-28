@@ -1,0 +1,313 @@
+{
+  "id": 24,
+  "slug": "cintas-metricas-niveles-montaje-diana-oche",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cintas Métricas Oficiales y Niveles para Colgar la Diana",
+  "metaDescription": "Herramientas exactas para clavar la altura de 1,73 m y la diagonal de 2,93 m en menos de dos minutos sin errores de medición.",
+  "primaryKeyword": "cinta metrica oficial y nivel montaje diana",
+  "secondaryKeywords": [
+    "cinta metrica oficial y nivel montaje diana amazon",
+    "cinta metrica oficial y nivel montaje diana opiniones",
+    "Winmau Dartboard Measure Tape precio",
+    "comparativa reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir cinta metrica oficial y nivel montaje diana en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Winmau Dartboard Measure Tape",
+    "Harrows Oche Tape Measure",
+    "Bull's Oche Measure"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "60 - 150 g",
+    "tipOrBoardType": "Cintas con marca de 1,73m / 2,37m / 2,93m",
+    "materialOrTungsten": "Acero / Fibra / Nivel burbuja magnético",
+    "recommendedLevel": "Todos los niveles (instalación en casa y clubes)",
+    "keyAlert": "La diagonal de 2,93m solo es exacta si el centro del bull está a 1,73m"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 2090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cintas métricas específicas para dardos y los niveles de montaje te permiten colocar tu diana y marcar la línea de tiro (oche) con medidas oficiales exactas en dos minutos, sin andar haciendo cuentas de memoria ni doblando metros de obra. La Winmau Dartboard Measure Tape y la Harrows Oche Tape ya traen impresas de fábrica las marcas de 1,73 m (altura), 2,37 m (suelo) y 2,93 m (diagonal al bull), además de incluir un extremo perforado para engancharlo al centro de la diana.",
+  "comparisonTable": {
+    "caption": "Comparativa de cintas métricas oficiales y herramientas de montaje en Amazon",
+    "headers": [
+      "Modelo",
+      "Medidas marcadas",
+      "Enganche al bull",
+      "Extra incluido",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Winmau Dartboard Measure Tape",
+        "1,73 m / 2,37 m / 2,93 m (y pies)",
+        "Ojal metálico para dardo",
+        "Caja compacta retráctil",
+        "7 € - 10 €"
+      ],
+      [
+        "Harrows Oche Tape Measure",
+        "Altura + diagonal acero y soft tip",
+        "Anilla central para clavar",
+        "Marcas para 2,44 m (soft tip)",
+        "7 € - 10 €"
+      ],
+      [
+        "Bull's Oche Measure",
+        "Steel tip y Soft tip oficiales",
+        "Orificio de sujeción al centro",
+        "Cinta flexible de bolsillo",
+        "6 € - 9 €"
+      ],
+      [
+        "Target Pro Tour Oche Mate",
+        "Láser / Cinta + nivelación",
+        "Según versión (cinta o láser)",
+        "Tope de oche / guía",
+        "12 € - 18 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Dartboard Measure Tape",
+      "badge": "Más Práctica",
+      "bestFor": "Colgar cualquier diana de sisal en casa y comprobar la distancia del oche en bares o casas de amigos",
+      "weightGrams": "85 g",
+      "tipOrBoardType": "Cinta métrica retráctil oficial",
+      "materialOrTech": "Cinta metálica flexible con marcas impresas WDF",
+      "priceRange": "7 € - 10 €",
+      "keySpecs": [
+        "Marcas destacadas para 1,73 m (5'8\") y diagonal de 2,93 m (9'7½\")",
+        "Ojal en el extremo para sujetarla al centro del bullseye con un dardo",
+        "Incluye también la referencia horizontal de 2,37 m (7'9¼\")",
+        "Carcasa compacta retráctil con freno de bloqueo"
+      ],
+      "pros": [
+        "Se maneja perfectamente por una sola persona sin ayuda",
+        "Cuesta menos de diez euros y evita errores de montaje muy comunes",
+        "Útil para verificar si la diana de un torneo local está bien puesta"
+      ],
+      "cons": [
+        "No incluye marcador físico adhesivo para pegar en el suelo",
+        "La carcasa es de plástico sencillo"
+      ],
+      "analysis": "La Winmau Dartboard Measure Tape es uno de esos accesorios baratos que agradeces cada vez que cambias la diana de sitio o visitas un local nuevo. Su mayor acierto es el pequeño ojal metálico en la punta de la cinta: clavas un dardo en el centro del bullseye rojo a través del agujero, estiras la cinta en diagonal hasta el suelo y justo donde marca la línea roja oficial (2,93 metros) trazas la línea de tiro. Sin tener que sujetar el cero con una mano mientras intentas leer milímetros en el suelo. Además, incluye tanto las medidas en sistema métrico como en pies y pulgadas, por lo que sirve igual en España que en Latinoamérica o Estados Unidos, y su carcasa retráctil cabe en cualquier bolsillo lateral de tu estuche.",
+      "queryES": "Winmau Dartboard Measure Tape",
+      "queryUS": "Winmau dartboard measure tape"
+    },
+    {
+      "name": "Harrows Oche Tape Measure",
+      "badge": "Acero y Soft Tip",
+      "bestFor": "Jugadores que alternan entre diana de sisal (2,37 m) y diana electrónica (2,44 m)",
+      "weightGrams": "80 g",
+      "tipOrBoardType": "Cinta métrica dual Steel / Soft Tip",
+      "materialOrTech": "Cinta flexible con doble escala de torneo",
+      "priceRange": "7 € - 10 €",
+      "keySpecs": [
+        "Incluye marcas tanto para punta de acero (2,37 m) como para electrónica (2,44 m)",
+        "Orificio de enganche rápido para fijar al bullseye",
+        "Lectura rápida con códigos de color según modalidad",
+        "Tamaño de bolsillo ideal para llevar en la funda de los dardos"
+      ],
+      "pros": [
+        "Cubre las dos distancias oficiales más habituales en España y Latam",
+        "Muy ligera y fácil de enrollar",
+        "Ahorra confusiones al montar dianas electrónicas en casa"
+      ],
+      "cons": [
+        "Algunas tiradas vienen con texto en inglés aunque los números son universales",
+        "Sin imán en la punta"
+      ],
+      "analysis": "Si en casa tienes una diana electrónica de plástico y una de sisal —o juegas campeonatos de ambas modalidades—, la Harrows Oche Tape Measure resulta especialmente práctica porque señala ambas distancias oficiales con claridad. Mucha gente desconoce que en soft tip la línea de tiro oficial se retrasa siete centímetros (2,44 metros frente a los 2,37 metros del acero), y esta cinta te lo recuerda de un vistazo.",
+      "queryES": "Harrows Oche Tape Measure dardos",
+      "queryUS": "Harrows oche tape measure"
+    },
+    {
+      "name": "Bull's Oche Measure",
+      "badge": "Opción Económica",
+      "bestFor": "Presupuestos ajustados que quieren una cinta sencilla y precisa para llevar encima",
+      "weightGrams": "65 g",
+      "tipOrBoardType": "Cinta flexible de medición",
+      "materialOrTech": "Fibra sintética resistente al estiramiento",
+      "priceRange": "6 € - 9 €",
+      "keySpecs": [
+        "Cinta de fibra no elástica que no se dobla ni corta",
+        "Marcas de altura y diagonal oficial preimpresas",
+        "Formato compacto sin aristas pesadas",
+        "Agujero reforzado para enganchar en el centro de la diana"
+      ],
+      "pros": [
+        "No pesa nada dentro del estuche de dardos",
+        "No se oxida ni se queda atascado el muelle de retorno"
+      ],
+      "cons": [
+        "Al ser de fibra blanda se mueve un poco si hay corriente de aire",
+        "Hay que enrollarla manualmente según versión"
+      ],
+      "analysis": "La Bull's Oche Measure apuesta por una cinta de fibra similar a la de sastrería pero reforzada para que no ceda con los tirones. Es comodísima para llevar siempre en un bolsillo pequeño del estuche y pesa menos que una caja de plumas. Incluye el ojal superior para fijar en el centro de la diana y señala claramente tanto la altura de 1,73 m como las diagonales de acero y electrónica para montar tu zona de juego sin errores.",
+      "queryES": "Bulls Oche Measure cinta dardos",
+      "queryUS": "Bulls dartboard measuring tape"
+    },
+    {
+      "name": "Target Pro Tour Oche Mate",
+      "badge": "Todo en Uno",
+      "bestFor": "Quienes quieren medir la diagonal y además fijar un nivel o tope de oche en el suelo",
+      "weightGrams": "120 g",
+      "tipOrBoardType": "Herramienta de medición + montaje",
+      "materialOrTech": "Cinta + sistema de alineado / oche adhesivo según pack",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Diseñada con la precisión de montaje del circuito profesional",
+        "Facilita el centrado vertical del 20 respecto al 3",
+        "Acabado robusto en negro y detalles Target",
+        "Ideal junto a soportes de pared y surrounds"
+      ],
+      "pros": [
+        "Excelente calidad constructiva y durabilidad",
+        "Muy útil si montas y desmontas dianas con frecuencia"
+      ],
+      "cons": [
+        "Precio algo superior a las cintas básicas de Winmau o Harrows",
+        "Disponibilidad variable según el distribuidor"
+      ],
+      "analysis": "La propuesta de Target destaca por su acabado sólido y por resolver en un solo accesorio tanto la distancia de tiro como la comprobación rápida de montaje. Si eres meticuloso con la geometría exacta de tu zona de juego, es una compra muy agradecida que te permite verificar la altura del bullseye y la distancia exacta del oche en cuestión de segundos cada vez que cambias de tablero o ayudas a un amigo a colgar el suyo.",
+      "queryES": "Target Pro Tour Oche Mate dardos",
+      "queryUS": "Target darts oche measure tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-oficiales-diana",
+      "heading": "Las tres medidas oficiales que nunca debes confundir",
+      "level": 2,
+      "paragraphs": [
+        "Antes de hacer un solo agujero en la pared conviene tener grabadas las tres cotas reglamentarias de la World Darts Federation (WDF) y la PDC. La altura desde el suelo hasta el centro exacto del bullseye rojo es siempre de 1,73 metros (5 pies y 8 pulgadas), tanto en punta de acero como en diana electrónica.",
+        "La distancia horizontal desde la cara frontal de la diana hasta el borde trasero del oche es de 2,37 metros en acero y de 2,44 metros en soft tip. Como medir en el aire por debajo de una diana colgada es incómodo, la diagonal desde el bullseye hasta la línea del suelo —2,93 metros en acero— es el método más exacto."
+      ],
+      "bullets": [
+        "Altura al centro del Bull: 1,73 m (173 cm).",
+        "Distancia horizontal Steel Tip: 2,37 m | Diagonal al Bull: 2,93 m.",
+        "Distancia horizontal Soft Tip: 2,44 m | Diagonal al Bull: 2,98 m."
+      ],
+      "callout": {
+        "label": "Error clásico",
+        "text": "Mide los 2,37 metros desde la CARA delantera del sisal donde clava el dardo, nunca desde la pared trasera."
+      }
+    },
+    {
+      "id": "por-que-usar-diagonal-293",
+      "heading": "Por qué medir la diagonal de 2,93 m es más fiable que el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo intenta medir la distancia de tiro pegando el metro al rodapié de la pared y avanzando por el suelo. El problema de hacerlo así es que olvidas sumar los cuatro o cinco centímetros de grosor de la propia diana más el espacio del soporte trasero.",
+        "Al enganchar la cinta métrica oficial directamente en el centro del bullseye con un dardo y tirar en diagonal hasta el suelo (2,93 metros), el grosor del tablero y los topes traseros ya quedan descontados automáticamente por pura trigonometría."
+      ],
+      "bullets": [
+        "Descuenta de forma automática el grosor del tablero y del soporte.",
+        "Permite que una sola persona marque el oche sin ayuda.",
+        "Solo funciona si la altura de 1,73 m se ha respetado antes."
+      ],
+      "callout": {
+        "label": "Comprueba el suelo",
+        "text": "Si tienes una alfombra gruesa donde te pones a tirar, mide desde la parte superior de la alfombra, no desde la tarima debajo."
+      }
+    },
+    {
+      "id": "nivelado-vertical-20-3",
+      "heading": "Cómo nivelar el eje 20-3 para que la diana no quede torcida",
+      "level": 2,
+      "paragraphs": [
+        "Pocas cosas distraen tanto al ojo como una diana ligeramente girada donde el 20 apunta hacia la una menos cinco. Para clavar la verticalidad, utiliza un pequeño nivel de burbuja magnético (como el que incluye la Blade 6 Triple Core o cualquier nivel de ferretería de 15 cm) apoyado en los alambres laterales del segmento 20 o sobre la línea horizontal del 11 al 6.",
+        "Si no tienes nivel magnético, cuelga un cordel con una llave o plomada desde el centro superior del 20 y comprueba que el hilo pasa exactamente por el centro del bullseye y por el centro del segmento del 3."
+      ],
+      "bullets": [
+        "Verifica siempre el eje vertical 20-Bull-3 y el eje horizontal 11-Bull-6.",
+        "Aprieta las ruedas traseras (Rota-Lock o Peak-Fix) poco a poco en cruz.",
+        "Vuelve a comprobar el nivel después de colocar el anillo numérico."
+      ],
+      "callout": {
+        "label": "Truco visual",
+        "text": "Un milímetro de desvío en el centro apenas se nota, pero medio centímetro torcido arriba arruina tus referencias al lanzar al T20."
+      }
+    },
+    {
+      "id": "marcar-el-oche-en-casa",
+      "heading": "Cómo marcar la línea de tiro (oche) sin estropear el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez encontrada la marca exacta de 2,93 metros en diagonal, necesitas plasmar esa línea en el suelo. Si no quieres atornillar un listón de madera permanente en el salón, una cinta de carrocero ancha o un oche adhesivo de goma fina cumplen muy bien la función.",
+        "La mejor alternativa doméstica sigue siendo una alfombra específica para dardos con tope elevado o una línea impresa a 2,37 metros, porque además protege el suelo de parqué o cerámica frente a los rebotes inevitables."
+      ],
+      "bullets": [
+        "Cinta adhesiva de vinilo o oche adhesivo: barata y fácil de quitar.",
+        "Listón elevado (raised oche): te permite apoyar la punta del pie sin mirar abajo.",
+        "Alfombra de dardos: protege el suelo y marca la distancia de una vez."
+      ],
+      "callout": {
+        "label": "Posición del pie",
+        "text": "Recuerda que la punta de tu zapatilla puede tocar la cara trasera del oche, pero nunca pisar o rebasar su borde delantero."
+      }
+    },
+    {
+      "id": "comprobacion-en-bares-y-clubes",
+      "heading": "Llevar la cinta en el estuche para revisar dianas ajenas",
+      "level": 2,
+      "paragraphs": [
+        "Quien compite en ligas de bares o torneos amateurs sabe lo habitual que es encontrarse dianas colgadas cinco centímetros más bajas o líneas de tiro pintadas veinte centímetros demasiado cerca. Tirar toda la noche en una diana mal medida desajusta tu memoria muscular para el resto de la semana.",
+        "Llevar una cinta compacta como la Winmau o la Harrows en el bolsillo lateral de tu estuche no pesa ni noventa gramos y te permite comprobar en diez segundos antes de empezar a calentar si las medidas cumplen el reglamento."
+      ],
+      "bullets": [
+        "Comprueba primero los 1,73 m al bullseye antes de medir la diagonal.",
+        "Verifica si el local usa medida de acero (2,37 m) o electrónica (2,44 m).",
+        "Evita discusiones mostrando la marca oficial impresa en la cinta."
+      ],
+      "callout": {
+        "label": "Calentamiento inteligente",
+        "text": "Si descubres que la diana está ligeramente más baja, ajusta tu mirada al centro del bull antes de empezar a forzar el tiro al 20."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cinta métrica de dardos comprar para casa o torneo",
+    "paragraphs": [
+      "Con precios entre seis y diez euros, no hace falta complicarse demasiado: si juegas exclusivamente con diana de sisal y puntas de acero, la Winmau Dartboard Measure Tape es robusta, retráctil y trae el ojal metálico perfecto para enganchar un dardo al bullseye.",
+      "Si alternas en casa o con amigos entre diana electrónica y diana de sisal, elige la Harrows Oche Tape Measure para tener marcadas de fábrica tanto la cota de 2,37 metros como la de 2,44 metros. Acompáñala de un nivel de burbuja pequeño y clavarás el montaje a la primera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura oficial exacta para colgar una diana de dardos?",
+      "answer": "La altura oficial es de 1,73 metros (173 cm) medidos verticalmente desde el suelo hasta el centro exacto del bullseye rojo interior. Esta altura es idéntica para dianas de sisal y electrónicas."
+    },
+    {
+      "question": "¿Por qué la distancia es distinta en diana electrónica y en sisal?",
+      "answer": "En dianas de sisal (steel tip) la distancia horizontal oficial es de 2,37 metros (diagonal de 2,93 m). En dianas electrónicas (soft tip) la mayoría de federaciones y ligas fijan la línea en 2,44 metros (diagonal de 2,98 m)."
+    },
+    {
+      "question": "¿Sirve una cinta métrica normal de ferretería para colgar la diana?",
+      "answer": "Sí sirve, pero es más incómodo porque necesitas a otra persona que sujete el extremo en el centro del bull mientras tú lees los 2,93 metros en el suelo. Las cintas específicas traen ojal para un dardo y marcas directas."
+    },
+    {
+      "question": "¿Cómo se usa el ojal de la punta de la cinta métrica?",
+      "answer": "Atraviesas el pequeño agujero del extremo de la cinta con la punta de un dardo, clavas ese dardo justo en el centro del bullseye y estiras la cinta en diagonal hasta tocar el suelo para marcar la línea de tiro."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "dardos-soft-tip-18-gramos-tungsteno",
+    "mejores-plumas-profesionales-dardos"
+  ]
+}

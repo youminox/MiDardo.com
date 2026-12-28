@@ -1,0 +1,225 @@
+{
+  "id": 53,
+  "slug": "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "D16 (32) vs D20 (40): Cuál es el Mejor Doble para Cerrar",
+  "metaDescription": "La magia matemática de dividir entre dos (32→16→8→4→2) y cómo elegir tu doble favorito según tu trayectoria natural de tiro.",
+  "primaryKeyword": "mejor doble para cerrar dardos d16 vs d20",
+  "secondaryKeywords": [
+    "mejor doble para cerrar dardos d16 vs d20 guia",
+    "mejor doble para cerrar dardos d16 vs d20 dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver mejor doble para cerrar dardos d16 vs d20 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Practice Rings",
+    "Target K-Flex"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Estrategia 501 Double Out)",
+    "tipOrBoardType": "Dianas de sisal y electrónicas",
+    "materialOrTungsten": "Entrenamiento de precisión en dobles",
+    "recommendedLevel": "Iniciación a competición",
+    "keyAlert": "D16 (32) puede dividirse entre dos cuatro veces seguidas sin dejar nunca un número impar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "D16 (32 puntos) es matemáticamente el mejor doble para cerrar en 501 Double Out porque si fallas dentro del sector sencillo bajas a 16 (D8), luego a 8 (D4), a 4 (D2) y a 2 (D1) sin quedar nunca en un número impar. D20 (40 puntos), conocido como Tops, es la alternativa favorita de quienes dominan la vertical del 20 y permite una cascada limpia hasta 5 (D10 → D5), pero exige un tiro de corrección si te quedas en 5.",
+  "comparisonTable": {
+    "caption": "Comparación estratégica entre cerrar a D16 (32) y D20 (40)",
+    "headers": [
+      "Criterio táctico",
+      "D16 (32 puntos)",
+      "D20 / Tops (40 puntos)"
+    ],
+    "rows": [
+      [
+        "Cascada al fallar al sencillo",
+        "32 → 16 (D8) → 8 (D4) → 4 (D2) → 2 (D1)",
+        "40 → 20 (D10) → 10 (D5) → 5 (impar)"
+      ],
+      [
+        "Sectores vecinos si desvías",
+        "D8 (muy útil) y D7 (14)",
+        "D5 (10) y D1 (2, peligroso si buscas D20)"
+      ],
+      [
+        "Posición en la diana",
+        "Zona inferior izquierda (tiro algo oblicuo)",
+        "Arriba centrado (misma línea vertical que T20)"
+      ],
+      [
+        "Ventaja clave",
+        "Nunca necesitas gastar un dardo para arreglar un impar",
+        "Transición natural de altura tras tirar al 20"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Practice Rings (Anillos de Entrenamiento)",
+      "badge": "Entreno Dobles",
+      "bestFor": "Automatizar la puntería sobre D16, D20, D10 y D8 mediante objetivos progresivos",
+      "weightGrams": "150 g (kit completo)",
+      "tipOrBoardType": "Compatible con dianas de sisal de acero",
+      "materialOrTech": "Aros flexibles de polímero y pines de sujeción",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Cinco diámetros progresivos para reducir el margen de error",
+        "Se fijan directamente sobre D16, D20 o cualquier sector con pines",
+        "Incluye guía de ejercicios de agrupación y cierres",
+        "Material ligero que no daña las puntas ni las fibras de sisal"
+      ],
+      "pros": [
+        "Convierte el entrenamiento aburrido de dobles en un reto visual medible",
+        "Ayuda a visualizar el margen real de 8 mm del doble exterior",
+        "Muy barato y rápido de colocar o quitar"
+      ],
+      "cons": [
+        "Solo apto para dianas de sisal (no se pincha en electrónica)",
+        "Si golpeas el aro de lleno puede provocar algún rebote puntual"
+      ],
+      "analysis": "Para decidir si cierras mejor por D16 o por D20 necesitas datos reales, no sensaciones. Los Winmau Practice Rings permiten colocar un anillo de objetivo justo sobre el doble 16 o el doble 20 y medir cuántos dardos metes dentro en diez rondas. Ese feedback visual inmediato entrena el ojo para apuntar ligeramente por dentro del alambre exterior en lugar de quedarte corto en el sencillo o irte fuera al tablero.",
+      "queryES": "Winmau Practice Rings dardos",
+      "queryUS": "Winmau Practice Rings darts"
+    },
+    {
+      "name": "Target K-Flex No.6",
+      "badge": "Estabilidad Cierres",
+      "bestFor": "Mantener un ángulo de entrada constante al bajar del T20 al D16 o D20",
+      "weightGrams": "1,4 g",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "materialOrTech": "Polímero integrado moldeado a 90 grados exactos",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Ángulo inalterable de 90° entre las cuatro aletas",
+        "Forma No.6 con equilibrio ideal entre sustentación y velocidad",
+        "Cuerpo flexible que reduce desvíos al colocar dos dardos cerca del alambre",
+        "Disponible en tres longitudes para ajustar la caída del dardo"
+      ],
+      "pros": [
+        "Asegura que el tercer dardo vuele igual que el primero bajo presión",
+        "Perfil No.6 que deja buena visibilidad sobre el alambre del doble",
+        "Evita que una pluma se suelte justo en el dardo de cierre"
+      ],
+      "cons": [
+        "Algo más pesada atrás que una pluma de 100 micras con caña fina",
+        "No permite girar la pluma en el aire si no es versión flexible"
+      ],
+      "analysis": "Cuando te juegas un partido a un solo dardo en D16 o D20, lo último que quieres es que una pluma doblada o medio salida desvíe tu tiro por dos milímetros. Las Target K-Flex No.6 garantizan que los tres dardos mantengan exactamente la misma aerodinámica en la zona baja o alta de la diana, ayudándote a usar el primer dardo fallado como referencia real para clavar el segundo.",
+      "queryES": "Target K-Flex No.6 dardos",
+      "queryUS": "Target K-Flex No.6 flights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-magia-matematica-del-32",
+      "heading": "La regla de los pares: por qué 32 es el rey matemático",
+      "level": 2,
+      "paragraphs": [
+        "En 501 Double Out, fallar un doble por dentro (clavando en el sencillo) te obliga a dividir tu puntuación restante. Si estás en 32 puntos y fallas el D16 metiendo un 16 sencillo, automáticamente te quedan 16 puntos, es decir, D8 justo debajo.",
+        "Si vuelves a fallar dentro del 8 sencillo, te quedas en 8 (D4); si fallas dentro del 4, te quedas en 4 (D2); y si fallas dentro del 2, aún tienes D1. Con 32 puntos tienes hasta cuatro oportunidades consecutivas de división perfecta sin tener que parar nunca a arreglar un número impar."
+      ],
+      "bullets": [
+        "32 (D16) → fallo al 16 → 16 (D8).",
+        "16 (D8) → fallo al 8 → 8 (D4).",
+        "8 (D4) → fallo al 4 → 4 (D2) → fallo al 2 → 2 (D1)."
+      ],
+      "callout": {
+        "label": "Ventaja extra",
+        "text": "Fíjate en la diana: D16 y D8 están pegados uno debajo del otro en la zona inferior izquierda. Si te quedas ligeramente corto al D16 y metes 16, apenas tienes que mover el brazo para tirar al D8."
+      }
+    },
+    {
+      "id": "por-que-muchos-prefieren-d20",
+      "heading": "Por qué tantos pros siguen eligiendo D20 (Tops)",
+      "level": 2,
+      "paragraphs": [
+        "Si D16 es matemáticamente perfecto, ¿por qué figuras como Luke Humphries o Michael van Gerwen buscan tantas veces el 40? La respuesta está en la alineación vertical: pasas el 80% de la partida mirando y lanzando sobre el eje central del 20.",
+        "Para cerrar a D20 solo tienes que subir unos centímetros la trayectoria manteniendo exactamente la misma línea lateral. Además, si lanzas con el dardo clavado hacia arriba, apuntar a la parte alta de la diana permite usar el alambre superior como referencia visual limpia."
+      ],
+      "bullets": [
+        "Misma alineación horizontal que el Triple 20.",
+        "40 (D20) → fallo al 20 → 20 (D10) en línea diagonal limpia.",
+        "El primer fallo en D20 rara vez cae fuera si controlas bien la caída del dardo."
+      ]
+    },
+    {
+      "id": "el-punto-debil-del-40",
+      "heading": "El punto débil del 40: la trampa del 5",
+      "level": 2,
+      "paragraphs": [
+        "El problema del 40 aparece cuando fallas dos veces por dentro. De 40 pasas a 20 (D10); si vuelves a meter un 10 sencillo, te quedas en 10 (D5). Y si fallas el D5 entrando en el 5 sencillo, te quedas en 5 puntos, un número impar imposible de cerrar en un tiro.",
+        "En ese momento debes gastar un dardo valioso en el 1 para quedarte en 4 (D2), o en el 3 para quedarte en 2 (D1). En partidos igualados, perder ese turno de arreglo suele costar la manga."
+      ],
+      "bullets": [
+        "Con 40 puntos y dos dardos en mano, un fallo en D20 y otro en D10 te deja sin cierre en D5 si no aciertas.",
+        "Los sectores vecinos del D20 son el 5 y el 1: un desvío lateral hacia el 1 o el 5 rompe la cuenta si estabas preparando 40."
+      ]
+    },
+    {
+      "id": "angulo-tiro-y-comodidad-fisica",
+      "heading": "Cómo influye tu trayectoria natural de lanzamiento",
+      "level": 2,
+      "paragraphs": [
+        "No todos los brazos se sienten igual en la parte alta y en la zona baja izquierda de la diana. Los jugadores con un tiro muy parabólico o que tiran desde arriba suelen encontrar muy cómodo el D20 porque ven caer el dardo dentro del anillo.",
+        "En cambio, quienes tienen un tiro tenso o sienten tensión en el hombro al apuntar tan arriba suelen lograr un porcentaje mucho más alto en D16 o D18, donde el brazo trabaja de forma más relajada."
+      ],
+      "bullets": [
+        "Si tus fallos en D20 suelen irse por encima hacia la madera, prueba a priorizar D16.",
+        "Si en D16 sueles desviarte lateralmente al 7 o al 8, trabaja la verticalidad en D20 y D10.",
+        "Domina al menos dos dobles (por ejemplo D16 y D20) para no perder dardos arreglando cierres altos."
+      ]
+    },
+    {
+      "id": "rutina-practica-para-decidir",
+      "heading": "Rutina de 15 minutos para descubrir tu doble ganador",
+      "level": 2,
+      "paragraphs": [
+        "Haz esta prueba durante una semana antes de fijar tu estrategia de cierres: lanza 30 dardos seguidos al D16 anotando tus aciertos, y justo después otros 30 dardos al D20. Repite el ejercicio simulando presión (por ejemplo intentando cerrar 32 y 40 en máximo 3 dardos).",
+        "Verás enseguida no solo en cuál metes más dardos directos, sino con cuál terminas cerrando más veces la manga cuando fallas el primer dardo dentro del sencillo."
+      ],
+      "bullets": [
+        "Registra el porcentaje de cierre en 3 dardos desde 32 y desde 40.",
+        "Practica también los dobles de cascada obligatorios: D8, D4 y D10.",
+        "Recuerda que en cierres de dos dardos como 68 o 72, elegir dejar 32 o 40 marca tu estilo de juego."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a D20 se le llama 'Tops' en el mundo de los dardos?",
+      "answer": "Se le llama 'Tops' (arriba del todo) porque el sector del 20 y su doble ocupan la posición más alta de la esfera de la diana, a las doce en punto. En las retransmisiones y clubes también es habitual escuchar 'Double Top'."
+    },
+    {
+      "question": "¿Qué otros dobles cumplen la regla de dividirse bien entre dos además de D16?",
+      "answer": "El otro gran doble par es el 24 (D12), que si lo fallas al sencillo te deja 12 (D6) y luego 6 (D3), aunque al llegar a 3 ya es impar. También el 16 (D8) ofrece una gran cascada hacia 8 (D4) y 4 (D2). Por eso D16 y D8 son los favoritos absolutos de muchos cerradores."
+    },
+    {
+      "question": "¿Si me quedan 64 puntos, es mejor tirar a T16 para dejar D8 o a T16/16 para dejar D16?",
+      "answer": "Con 64 puntos la ruta clásica es T16 (48) para dejar D8 (16), porque si fallas el triple y metes 16 sencillo te quedan 48, desde donde con un 16 sencillo dejas exactamente D16 (32) para el tercer dardo. Es una ruta segurísima."
+    },
+    {
+      "question": "¿Es malo tener un doble favorito y evitar todos los demás?",
+      "answer": "Tener un doble favorito como D16 o D20 es muy útil para preparar tus cierres desde 100 o 120 puntos, pero depender de un solo doble te hará perder muchos turnos arreglando números. Conviene dominar al menos D16, D20, D10, D8 y D12."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "tungsteno-vs-laton-vs-niquel-plata-dardos",
+    "gran-board-3s-diana-bluetooth-analisis"
+  ]
+}

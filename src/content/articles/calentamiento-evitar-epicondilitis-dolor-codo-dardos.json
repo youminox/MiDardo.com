@@ -1,0 +1,233 @@
+{
+  "id": 136,
+  "slug": "calentamiento-evitar-epicondilitis-dolor-codo-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Evitar el Dolor de Codo y Hombro Jugando a Dardos",
+  "metaDescription": "Estiramientos de 5 minutos antes de sesiones largas, señales de sobrecarga por barriles demasiado pesados y ajustes de postura.",
+  "primaryKeyword": "dolor codo hombro jugando dardos epicondilitis",
+  "secondaryKeywords": [
+    "dolor codo hombro jugando dardos epicondilitis guia",
+    "dolor codo hombro jugando dardos epicondilitis dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver dolor codo hombro jugando dardos epicondilitis con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Red Dragon Featherlite",
+    "Harrows Assassin 20g"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18 g – 22 g (carga articular baja)",
+    "tipOrBoardType": "Punta de acero o electrónica",
+    "materialOrTungsten": "80% – 90% tungsteno ligero",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Un seguimiento forzado con bloqueo brusco del codo multiplica la tensión en el tendón extensor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1657,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dolor de codo y hombro al jugar a dardos suele originarse por una combinación de hiperextensión brusca al soltar el dardo, sesiones largas sin calentamiento previo y barriles excesivamente pesados para tu musculatura del antebrazo. Para prevenir la epicondilitis lateral (codo de tenista) o la tendinitis del manguito rotador, dedica cinco minutos a movilizar muñeca, codo y escápula antes de lanzar, suaviza el freno final del brazo en el follow-through y baja a pesos de entre 18 y 22 gramos si notas fatiga tras treinta minutos.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de molestias articulares frecuentes en jugadores de dardos",
+    "headers": [
+      "Zona afectada",
+      "Causa mecánica habitual",
+      "Ajuste técnico inmediato",
+      "Peso de dardo recomendado"
+    ],
+    "rows": [
+      [
+        "Cara externa del codo (epicondilitis)",
+        "Extensión violenta y latigazo de muñeca al soltar",
+        "Relajar el agarre y acompañar el movimiento sin bloquear",
+        "18 g – 21 g"
+      ],
+      [
+        "Cara interna del codo (epitrocleítis)",
+        "Apretar el barril con demasiada fuerza durante el armado",
+        "Reducir presión de los dedos y usar grip más definido",
+        "20 g – 22 g"
+      ],
+      [
+        "Parte anterior del hombro",
+        "Elevar el codo en exceso o lanzar con todo el brazo",
+        "Fijar el húmero estable y mover solo el antebrazo",
+        "18 g – 22 g"
+      ],
+      [
+        "Trapecio y cuello",
+        "Postura rígida o inclinación forzada sobre el oche",
+        "Abrir ligeramente el ángulo del torso y relajar hombros",
+        "Indiferente (revisar postura)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Featherlite",
+      "badge": "Carga articular mínima",
+      "bestFor": "Jugadores con molestias en codo o muñeca que necesitan reducir peso",
+      "weightGrams": "16 g – 18 g (punta de acero)",
+      "materialOrTech": "80% tungsteno ultrafino con anillado clásico",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Pesos ultraligeros de 16 g y 18 g en punta de acero",
+        "Aleación de 80% tungsteno con perfil recto estrecho",
+        "Incluye cañas y plumas Red Dragon de repuesto",
+        "Menor inercia de frenado en cada lanzamiento"
+      ],
+      "pros": [
+        "Reduce drásticamente la fatiga del antebrazo en sesiones largas",
+        "Permite entrenar una mecánica fluida sin forzar el tendón",
+        "Precio muy contenido para probar pesos bajos"
+      ],
+      "cons": [
+        "Exige un lanzamiento limpio porque perdona menos el viento o tirones",
+        "Menos sensación de masa para quienes vienen de 26 g"
+      ],
+      "analysis": "Cuando aparece dolor en la inserción del codo, insistir con barriles de 26 o 28 gramos suele agravar la inflamación porque el brazo debe acelerar y frenar más masa en cada serie de tres dardos. Los Red Dragon Featherlite ofrecen una salida práctica en punta de acero: bajan a 16 o 18 gramos manteniendo un diámetro contenido gracias al 80% de tungsteno. Al pesar menos, requieren menos tensión de agarre para sostener el dardo en el armado y reducen el impacto seco al extender el codo.",
+      "queryES": "Red Dragon Featherlite dardos 18g tungsteno",
+      "queryUS": "Red Dragon Featherlite darts 18g"
+    },
+    {
+      "name": "Harrows Assassin 20g",
+      "badge": "Equilibrio versátil",
+      "bestFor": "Bajar de pesos pesados a un estándar intermedio cómodo",
+      "weightGrams": "20 g",
+      "materialOrTech": "80% tungsteno con anillado profundo uniforme",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Peso intermedio de 20 gramos muy equilibrado",
+        "Barril recto con anillado de agarre constante sin aristas cortantes",
+        "Cañas Alamo y plumas Prime incluidas",
+        "Compatible con cualquier tipo de agarre delantero o trasero"
+      ],
+      "pros": [
+        "Transición amable desde barriles de 24-26 gramos",
+        "El agarre medio evita que tengas que apretar los dedos",
+        "Muy duraderos para entrenamiento diario"
+      ],
+      "cons": [
+        "Las cañas de serie conviene cambiarlas por nylon o integradas",
+        "Diseño sobrio sin acabados llamativos"
+      ],
+      "analysis": "Si notas que 18 gramos se te quedan demasiado ligeros y pierdes referencia del dardo en la mano, los Harrows Assassin de 20 gramos marcan un punto intermedio muy saludable para las articulaciones. Su anillado regular aporta tracción suficiente para sujetar el barril con suavidad, evitando la contracción excesiva de los flexores del antebrazo que suele desencadenar sobrecargas en sesiones de más de una hora.",
+      "queryES": "Harrows Assassin 20g dardos tungsteno",
+      "queryUS": "Harrows Assassin 20g tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duele-codo-hombro-dardos",
+      "heading": "Por qué aparece el dolor de codo y hombro al lanzar dardos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los dardos parecen un deporte de bajo impacto, un jugador habitual realiza entre 300 y 600 lanzamientos en una sola tarde de entrenamiento o torneo. Ese gesto repetitivo concentra la carga mecánica en dos puntos concretos: los tendones que rodean el codo y la musculatura estabilizadora del hombro.",
+        "La lesión más frecuente es la epicondilitis lateral, causada por extender el codo con un golpe seco al final del lanzamiento o por dar un latigazo brusco de muñeca. En lugar de dejar que el brazo desacelere de forma natural tras soltar el dardo, muchos jugadores frenan en seco o fuerzan el bloqueo articular, transmitiendo esa vibración directamente al tendón."
+      ],
+      "bullets": [
+        "Apretar el barril con demasiada fuerza mantiene en tensión continua los músculos del antebrazo.",
+        "Entrenar en frío, nada más llegar a casa o al local, reduce la elasticidad tendinosa.",
+        "Lanzar barriles de 26 a 30 gramos sin buena técnica acelera la fatiga muscular."
+      ],
+      "callout": {
+        "label": "Señal de alerta",
+        "text": "Si notas un pinchazo agudo al recoger los dardos de la diana o al girar un pomo después de jugar, detén la sesión. Seguir lanzando con dolor agudo cronifica la tendinopatía."
+      }
+    },
+    {
+      "id": "rutina-calentamiento-5-minutos",
+      "heading": "Rutina de calentamiento de 5 minutos antes de tirar el primer dardo",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas equipamiento ni colchonetas para preparar el brazo antes de acercarte al oche. Cinco minutos de movilidad articular aumentan el riego sanguíneo en muñeca, codo y hombro, y mejoran además la sensibilidad de los dedos desde la primera ronda de 501.",
+        "Ejecuta cada movimiento de forma controlada, sin rebotes ni dolor. El objetivo es lubricar las articulaciones y activar los músculos estabilizadores de la escápula para que el brazo de lanzamiento trabaje sobre una base firme."
+      ],
+      "bullets": [
+        "Círculos amplios de hombros: 10 repeticiones hacia delante y 10 hacia atrás durante 45 segundos.",
+        "Flexo-extensión suave de codo: abre y cierra ambos brazos sin peso 15 veces para activar el bíceps y el tríceps.",
+        "Estiramiento de extensores de muñeca: brazo estirado al frente, palma hacia abajo y tira suavemente de los dedos hacia ti 20 segundos por lado.",
+        "Estiramiento de flexores: palma hacia arriba y lleva los dedos hacia atrás otros 20 segundos por brazo.",
+        "Primeras 3 rondas al 60% de potencia: lanza al centro de la diana buscando ritmo fluido antes de apuntar al T20."
+      ]
+    },
+    {
+      "id": "ajustes-tecnica-postura",
+      "heading": "Ajustes de técnica y postura para descargar las articulaciones",
+      "level": 2,
+      "paragraphs": [
+        "Muchos dolores de hombro no vienen del brazo que lanza, sino de una postura mal alineada en la línea de tiro. Si colocas el pie delantero demasiado cerrado o te inclinas hacia delante en exceso, el trapecio y el deltoides anterior trabajan en tensión constante para sostener el peso del brazo elevado.",
+        "Revisa la altura del codo en el punto de partida. El húmero debe mantenerse cómodo, aproximadamente paralelo al suelo o ligeramente por debajo de la línea del hombro, sin subirlo de golpe durante la fase de aceleración. Cuanto más estable permanezca el codo como bisagra, menor será el desgaste articular."
+      ],
+      "bullets": [
+        "Suaviza el grip: sujeta el dardo con la firmeza justa para que no se caiga al retroceder.",
+        "Completa el follow-through: deja que los dedos apunten hacia la diana de manera relajada tras la suelta.",
+        "Evita girar el torso a mitad del tiro para ganar fuerza; la velocidad nace del antebrazo y la muñeca."
+      ]
+    },
+    {
+      "id": "como-influye-peso-barril",
+      "heading": "Cuándo bajar el peso del barril y qué señales vigilar",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que un dardo de 25 o 26 gramos siempre da más estabilidad. En realidad, un barril pesado exige mayor esfuerzo de frenado en cada tiro. Si al cabo de cuarenta minutos notas el antebrazo cargado, los dardos empiezan a quedarse cortos en el 20 simple o pierdes control en la suelta, estás moviendo más peso del que te conviene.",
+        "Probar un juego de entre 18 y 21 gramos durante dos o tres semanas permite comprobar si la molestia remite. Además, un barril con agarre bien definido evita que compenses la falta de fricción apretando con fuerza."
+      ],
+      "bullets": [
+        "Sensación de pesadez en el antebrazo antes de completar tres partidas al mejor de cinco legs.",
+        "Tendencia a dejar caer la mano antes de tiempo por fatiga en el tríceps.",
+        "Necesidad de sacudir el brazo entre rondas para aliviar la rigidez."
+      ]
+    },
+    {
+      "id": "recuperacion-despues-sesiones-largas",
+      "heading": "Recuperación tras torneos o sesiones largas de entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Después de un torneo de fin de semana o una tarde intensa practicando cierres y dobles, el tendón necesita descanso activo y descarga. Alternar días de entrenamiento técnico corto (25 o 30 minutos de calidad) con pausas reales protege mucho más que acumular dos horas seguidas tirando por inercia.",
+        "Al terminar la sesión, repite los estiramientos suaves de antebrazo y evita aplicar calor si notas la zona caliente o inflamada; en caso de molestia persistente durante más de dos semanas, consulta con un fisioterapeuta deportivo antes de volver a competir."
+      ],
+      "bullets": [
+        "Limita los bloques de práctica continua a 30 o 40 minutos y descansa cinco minutos entre bloques.",
+        "Hidrátate y relaja la mano dominante entre partidas sin sujetar los dardos mientras esperas turno.",
+        "Si sientes dolor al dormir apoyado sobre el hombro lanzador, reduce el volumen de tiros de inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal tener agujetas en el codo al empezar a jugar a dardos?",
+      "answer": "Una ligera fatiga muscular en el antebrazo o el tríceps durante los primeros días es habitual si no estás acostumbrado al gesto repetitivo. Sin embargo, un dolor punzante en el hueso del codo o al extender el brazo no es una agujeta normal, sino un aviso de sobrecarga tendinosa por mala técnica o exceso de volumen."
+    },
+    {
+      "question": "¿Sirve usar una codera de epicondilitis mientras juego?",
+      "answer": "Una cincha o codera de descarga puede aliviar puntualmente la tracción sobre el tendón durante un torneo, pero no resuelve la causa del problema. Si la utilizas, colócala dos dedos por debajo del punto doloroso sin cortar la circulación, y úsala solo como apoyo temporal mientras corriges el agarre y reduces peso."
+    },
+    {
+      "question": "¿Los dardos de punta blanda producen menos dolor de codo que los de acero?",
+      "answer": "En general sí, porque los dardos de soft tip suelen pesar entre 16 y 20 gramos, frente a los 22 a 26 gramos habituales en punta de acero. Esa diferencia de masa reduce la tensión en el antebrazo y el codo, aunque un lanzamiento con latigazo brusco puede provocar lesión con cualquier peso."
+    },
+    {
+      "question": "¿Cuánto tiempo debo descansar si ya tengo dolor al lanzar?",
+      "answer": "Si el dolor aparece en cada tiro o persiste en actividades cotidianas como levantar una taza, conviene parar entre 7 y 14 días de lanzamiento completo. Cuando vuelvas a la diana, hazlo con sesiones cortas de 15 minutos, calentamiento previo obligatorio y sin forzar la potencia ni la distancia."
+    }
+  ],
+  "relatedSlugs": [
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "altura-y-distancia-oficial-diana-dardos",
+    "anatomia-dardo-partes-punta-barril-cana-pluma"
+  ]
+}

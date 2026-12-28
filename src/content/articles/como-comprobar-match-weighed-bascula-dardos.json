@@ -1,0 +1,211 @@
+{
+  "id": 252,
+  "slug": "como-comprobar-match-weighed-bascula-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dardos-punta-acero",
+  "title": "Qué es Match Weighed (0.05g) y Cómo Pesar tus 3 Dardos",
+  "metaDescription": "Por qué los fabricantes de élite emparejan barriles a la centésima de gramo y cómo igualar un juego económico con báscula y anillos.",
+  "primaryKeyword": "que significa match weighed en dardos",
+  "secondaryKeywords": [
+    "que significa match weighed en dardos guia",
+    "que significa match weighed en dardos dardos",
+    "como mejorar en dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que significa match weighed en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Báscula Digital 0.01g",
+    "Harrows Supergrip 90%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Tolerancia de ±0,05 g (élite) vs ±0,20 g (económicos)",
+    "tipOrBoardType": "Acero y Soft Tip",
+    "materialOrTungsten": "Control de masa por barril en tungsteno 80%–95%",
+    "recommendedLevel": "Intermedio a competición",
+    "keyAlert": "Pesa siempre los barriles desnudos y limpios; las diferencias entre cañas o plumas distintas superan muchas veces la tolerancia del metal."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1391,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sello Match Weighed (emparejado por peso) garantiza que los tres barriles de un mismo juego de dardos han sido seleccionados en fábrica para que la diferencia máxima entre el más ligero y el más pesado no supere los 0,05 gramos (e incluso 0,02 g en gamas premium). En juegos económicos sin este control, dos dardos de la misma caja pueden variar hasta 0,30 g, provocando que uno entre más bajo o más alto que los demás. Puedes comprobarlo en casa con una báscula digital de 0,01 g e igualarlos fácilmente con arandelas de latón o anillos O-ring.",
+  "comparisonTable": {
+    "caption": "Niveles de tolerancia de peso entre los 3 barriles de un juego",
+    "headers": [
+      "Categoría del juego",
+      "Tolerancia habitual",
+      "Impacto en el vuelo",
+      "Ejemplo típico"
+    ],
+    "rows": [
+      [
+        "Match Weighed Premium",
+        "±0,02 g a ±0,05 g",
+        "Imperceptible; vuelo idéntico en los 3 dardos",
+        "Winmau, Target, Harrows 90%"
+      ],
+      [
+        "Gama media sin certificar",
+        "±0,10 g a ±0,15 g",
+        "Mínimo para aficionados, detectable en dobles",
+        "Sets 80% tungsteno básicos"
+      ],
+      [
+        "Dardos económicos / latón",
+        "±0,25 g a ±0,50 g",
+        "Desviación vertical apreciable a 2,37 m",
+        "Dardos de iniciación o barra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Báscula Digital de Precisión 0.01g (tipo joyería)",
+      "badge": "Herramienta esencial",
+      "bestFor": "Comprobar el peso real de tus barriles, cañas, plumas y puntas en casa",
+      "weightGrams": "110 g aprox.",
+      "materialOrTech": "Sensor digital con resolución de 0,01 gramos y función Tara",
+      "tipOrBoardType": "Accesorio de ajuste",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Resolución mínima de 0,01 g (imprescindible para medir ±0,05 g)",
+        "Plataforma de acero inoxidable con tapa protectora",
+        "Función de tara para pesar conjuntos o piezas sueltas",
+        "Tamaño de bolsillo para llevar en el maletín de dardos"
+      ],
+      "pros": [
+        "Muy barata y precisa para detectar dardos descompensados",
+        "Sirve también para verificar que tus soft tip no superan los 18 g en liga",
+        "Permite emparejar lotes baratos de cañas y plumas"
+      ],
+      "cons": [
+        "Sensible a corrientes de aire o mesas inclinadas durante la medición",
+        "Las pilas AAA suelen agotarse si se olvida encendida sin autoapagado"
+      ],
+      "analysis": "Cualquier jugador que empiece a tomarse en serio la consistencia de su material acaba agradeciendo tener una báscula digital de 0,01 gramos en el cajón. Por apenas 12 euros te permite comprobar si los tres barriles que acabas de comprar cumplen realmente la tolerancia Match Weighed, además de verificar el peso total exacto de tus dardos soft tip antes de acudir a un torneo con límite estricto de 18 gramos.",
+      "queryES": "bascula digital precision 0.01g dardos",
+      "queryUS": "digital pocket scale 0.01g darts"
+    },
+    {
+      "name": "Harrows Supergrip 90% (Match Weighed ±0.05g)",
+      "badge": "Ejemplo de precisión",
+      "bestFor": "Jugadores que buscan un juego certificado a 0,05 g de fábrica sin gastar una fortuna",
+      "weightGrams": "21 g – 26 g (acero) / 18 g (soft tip)",
+      "materialOrTech": "Tungsteno 90% emparejado manualmente a ±0,05 g",
+      "tipOrBoardType": "Punta de acero / Soft Tip",
+      "priceRange": "45 € – 58 €",
+      "keySpecs": [
+        "Certificado Match Weighed a 0,05 g en el propio blíster",
+        "Anillado profundo constante de alta precisión CNC",
+        "Disponible en amplio rango de pesos de 21 g a 26 g",
+        "Incluye cañas Supergrip y plumas Marathon"
+      ],
+      "pros": [
+        "Excelente control de calidad de peso por menos de 60 €",
+        "Sensación idéntica entre los tres dardos desde el primer día",
+        "Mecanizado muy uniforme sin rebabas"
+      ],
+      "cons": [
+        "El anillado profundo requiere limpieza periódica para mantener el tacto",
+        "No incluye estuche rígido"
+      ],
+      "analysis": "Los Harrows Supergrip 90% demuestran que no hace falta gastar más de 100 euros para tener unos barriles perfectamente emparejados. Harrows pesa y agrupa cada lote en fábrica dentro de un margen de ±0,05 gramos, asegurando que si un dardo entra por debajo del alambre del triple 20 sea por tu suelta y no por un defecto de masa en el barril.",
+      "queryES": "Harrows Supergrip 90 dardos tungsteno",
+      "queryUS": "Harrows Supergrip 90 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-match-weighed",
+      "heading": "Qué significa exactamente Match Weighed en la caja de tus dardos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tornos CNC modernos mecanizan el tungsteno con tolerancias milimétricas, las barras sinterizadas de aleación de tungsteno-níquel pueden presentar ligerísimas variaciones internas de densidad. Además, el fresado de ranuras y los baños superficiales introducen diferencias de décimas de gramo entre una pieza y otra.",
+        "Cuando una marca como Winmau, Target o Harrows estampa el sello Match Weighed (0.05g) en el paquete, significa que tras fabricar cientos de barriles, un operario o máquina los pesa uno a uno y los agrupa en tríos cuya desviación máxima no supera cinco centésimas de gramo."
+      ],
+      "bullets": [
+        "Un dardo etiquetado como 23 g Match Weighed ±0,05 g pesará entre 22,95 g y 23,05 g.",
+        "Ojo: el peso oficial en punta de acero corresponde solo al barril con su punta fija, sin caña ni pluma.",
+        "En gama alta (como Winmau Exact o Target 975), la tolerancia baja incluso a ±0,02 g."
+      ]
+    },
+    {
+      "id": "como-pesar-dardos-paso-a-paso",
+      "heading": "Cómo pesar correctamente tus 3 dardos en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si tus dardos están realmente emparejados, necesitas una báscula digital con resolución de 0,01 gramos (las de cocina de 1 g no sirven para nada en este caso). Colócala sobre una mesa completamente horizontal, lejos de ventanas abiertas o ventiladores, y deja que se estabilice a cero.",
+        "Primero pesa los tres barriles desnudos (sin cañas ni plumas, y en soft tip también sin puntas de plástico) previamente limpios de grasa y polvo de sisal. Apunta cada cifra dos veces para descartar errores de lectura. Después, pesa por separado las tres cañas, las tres plumas y las puntas de plástico, y finalmente el dardo completo montado."
+      ],
+      "bullets": [
+        "Pesa primero los barriles solos para saber si el metal viene parejo de fábrica.",
+        "Muchas veces el barril es perfecto (±0,03 g), pero una caña de aluminio o una pluma barata varía 0,15 g.",
+        "En dardos con puntas intercambiables (Swiss Point o 2BA), pesa siempre con las puntas puestas o todas quitadas."
+      ],
+      "callout": {
+        "label": "Curiosidad real",
+        "text": "Es muy frecuente descubrir que tres barriles carísimos están emparejados a 0,02 g, pero al montar anillos protectores y cañas económicas el conjunto completo varía hasta 0,25 g entre un dardo y otro."
+      }
+    },
+    {
+      "id": "como-igualar-juego-descompensado",
+      "heading": "Cómo igualar un juego económico usando anillos y pesas",
+      "level": 2,
+      "paragraphs": [
+        "Si al pesar tus dardos económicos descubres que uno pesa 21,80 g, otro 21,95 g y el tercero 22,10 g, no hace falta tirarlos. Puedes igualar los dos más ligeros hasta acercarlos al más pesado usando pequeños accesorios internos o de rosca.",
+        "La técnica más sencilla para diferencias pequeñas (0,05 g a 0,15 g) consiste en introducir un pequeño trozo de hilo de estaño, cinta de plomo o un anillo metálico fino dentro de la rosca trasera antes de enroscar la caña, o combinar cañas y plumas de distinto lote hasta que la suma total de cada dardo completo coincida en la báscula."
+      ],
+      "bullets": [
+        "Un anillo O-ring de goma suma ~0,02 g; un anillo metálico de sujeción de pluma suma ~0,08 g.",
+        "Para diferencias mayores de 0,5 g existen pesas roscadas 2BA de latón o tungsteno (add-a-gram).",
+        "Asegúrate de que cualquier añadido quede bien sujeto en la rosca para que no vibre dentro del barril."
+      ]
+    },
+    {
+      "id": "influye-realmente-en-punteria",
+      "heading": "¿Cuánto afecta realmente una diferencia de 0,20 gramos en la diana?",
+      "level": 2,
+      "paragraphs": [
+        "Para alguien que lleva dos semanas jugando y todavía busca consistencia en el brazo, 0,15 gramos de diferencia pasan totalmente desapercibidos frente a la variación natural de su propio lanzamiento. Sin embargo, a partir de medias de 60–70 puntos, cuando tu memoria muscular automatiza la fuerza exacta para llegar al triple 20 a 2,37 metros, un dardo medio gramo más pesado cae unos milímetros más bajo o exige más impulso.",
+        "Además del efecto físico, existe un factor psicológico enorme: saber con certeza que tus tres dardos son idénticos al 99,9 % elimina cualquier excusa mental cuando fallas un doble decisivo."
+      ]
+    },
+    {
+      "id": "consejos-para-mantener-el-emparejado",
+      "heading": "Hábitos sencillos para mantener tus tres dardos idénticos",
+      "level": 2,
+      "paragraphs": [
+        "No mezcles nunca cañas de distintos lotes ni combines una pluma nueva de 100 micras con otra desgastada de 75 micras en el mismo juego. Si cambias una caña partida en mitad de un partido, procura cambiar las tres si pertenecen a otra marca o modelo para conservar el mismo peso y centro de gravedad en la mano.",
+        "En dardos de punta de acero, revisa de vez en cuando que las tres puntas sobresalgan exactamente los mismos milímetros del barril tras cambiarlas o afilarlas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El peso Match Weighed incluye la caña y la pluma?",
+      "answer": "En dardos de punta de acero, el peso Match Weighed anunciado por el fabricante corresponde únicamente al barril más la punta de acero fija. En cambio, en dardos de punta de plástico (soft tip), muchas marcas anuncian el peso total aproximado del dardo montado."
+    },
+    {
+      "question": "¿Qué diferencia máxima es aceptable para competir?",
+      "answer": "Hasta ±0,05 gramos entre los tres dardos es el estándar profesional de competición y resulta totalmente imperceptible para el brazo humano. Diferencias de hasta 0,10 g siguen siendo muy buenas para jugadores de liga."
+    },
+    {
+      "question": "¿Por qué mis dardos pesan distinto después de unos meses de uso?",
+      "answer": "Normalmente no ha cambiado el tungsteno, sino que se ha acumulado suciedad en el grip, has cambiado una punta por otro modelo más largo o llevas una caña con un anillo metálico diferente."
+    }
+  ],
+  "relatedSlugs": [
+    "winmau-mvg-exact-dardos-analisis",
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "como-elegir-peso-dardos-tabla-16g-30g",
+    "limite-peso-diana-electronica-18g-vs-20g",
+    "longitud-cana-dardos-short-intermediate-medium"
+  ]
+}

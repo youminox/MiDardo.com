@@ -1,0 +1,298 @@
+{
+  "id": 213,
+  "slug": "afiladores-puntas-acero-herramientas-repointing",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "plumas-canas-puntas",
+  "title": "Mejores Afiladores de Piedra y Prensas Repointing de Dardos",
+  "metaDescription": "Cómo mantener tus puntas de acero con acabado redondeado sin rebabas y qué prensas permiten cambiar puntas fijas en casa.",
+  "primaryKeyword": "afilador de puntas de dardos y repointing tool",
+  "secondaryKeywords": [
+    "afilador de puntas de dardos y repointing tool amazon",
+    "afilador de puntas de dardos y repointing tool opiniones",
+    "Harrows Sharpener precio",
+    "comparativa plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir afilador de puntas de dardos y repointing tool en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Harrows Sharpener",
+    "Winmau Dart Sharpener",
+    "Mission R-Point Expert Repointing Tool"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Piedras de 25 g / Prensas de 350-550 g",
+    "tipOrBoardType": "Puntas de acero estándar (steel tip)",
+    "materialOrTungsten": "Piedra abrasiva V-groove / Acero mecanizado",
+    "recommendedLevel": "Todos los niveles (piedra) / Avanzado (prensa)",
+    "keyAlert": "Nunca afiles la punta como una aguja: déjala redondeada tipo bala para no romper el sisal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "11 min de lectura",
+  "wordCount": 2153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener tus dardos de punta de acero sin rebotes ni daños en la diana necesitas dos herramientas distintas según el problema: una piedra afiladora económica como la Harrows Sharpener o la Winmau Dart Sharpener para quitar rebabas metálicas en segundos, y una prensa repointing como la Mission R-Point Expert cuando quieras sustituir puntas gastadas, partidas o demasiado cortas por modelos de 32-40 mm. Recuerda siempre redondear la punta en forma de bala y nunca afilarla como un alfiler.",
+  "comparisonTable": {
+    "caption": "Comparativa de afiladores de piedra y prensas repointing en Amazon",
+    "headers": [
+      "Herramienta",
+      "Tipo",
+      "Uso principal",
+      "Compatibilidad",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Harrows Sharpener",
+        "Piedra cilíndrica / V-groove",
+        "Eliminar rebabas y redondear puntas",
+        "Cualquier punta de acero",
+        "4 € - 6 €"
+      ],
+      [
+        "Winmau Dart Sharpener",
+        "Piedra compacta con llavero",
+        "Mantenimiento rápido en funda",
+        "Cualquier punta de acero",
+        "5 € - 7 €"
+      ],
+      [
+        "Mission R-Point Expert Repointing Tool",
+        "Prensa mecánica de husillo",
+        "Extraer e insertar puntas fijas",
+        "Barriles steel tip de latón o tungsteno",
+        "48 € - 62 €"
+      ],
+      [
+        "Winmau Multi-Function Repointing Tool",
+        "Prensa profesional con topes",
+        "Cambio de puntas + ajuste de longitud",
+        "Puntas estándar 2,35 mm",
+        "55 € - 70 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Sharpener",
+      "badge": "Básico Imprescindible",
+      "bestFor": "Quitar rebabas causadas por impactos contra el alambre o contra el suelo sin gastar casi dinero",
+      "weightGrams": "25 g aprox.",
+      "tipOrBoardType": "Puntas de acero (steel tip)",
+      "materialOrTech": "Piedra abrasiva de grano medio",
+      "priceRange": "4 € - 6 €",
+      "keySpecs": [
+        "Tamaño diminuto que cabe en cualquier estuche de dardos",
+        "Grano equilibrado para pulir sin comer acero en exceso",
+        "Permite dar acabado redondeado girando el dardo en ángulo",
+        "Válido también para raspar ligeramente puntas cromadas resbaladizas"
+      ],
+      "pros": [
+        "Precio mínimo que alarga la vida de tu diana de sisal",
+        "Fácil de usar en 10 segundos antes de empezar una partida",
+        "No requiere fuerza ni conocimientos mecánicos"
+      ],
+      "cons": [
+        "Si se cae al suelo duro puede partirse la piedra",
+        "No sirve para cambiar puntas dobladas o rotas"
+      ],
+      "analysis": "La piedra Harrows Sharpener es el típico accesorio de cinco euros que debería vivir en el fondo de todo estuche de punta de acero. Cuando un dardo rebota contra un alambre o cae sobre baldosa, la punta desarrolla pequeñas rebabas microscópicas (como diminutos anzuelos). Si sigues lanzando así, cada vez que sacas el dardo arrancas fibras de sisal de tu diana y aceleras el desgaste del Triple 20. Con tres o cuatro giros suaves de muñeca sobre la piedra Harrows eliminas esa rebaba al instante. Además, si compras dardos con puntas cromadas muy lisas que se resbalan y caen de la diana, pasar ligeramente la piedra en transversal crea el micro-agarre justo para que muerdan el sisal sin dañar el tablero.",
+      "queryES": "Harrows afilador puntas dardos",
+      "queryUS": "Harrows dart sharpener stone"
+    },
+    {
+      "name": "Winmau Dart Sharpener",
+      "badge": "Formato Llavero",
+      "bestFor": "Jugadores de liga que quieren llevar siempre un afilador protegido y fácil de localizar en la bolsa",
+      "weightGrams": "30 g aprox.",
+      "tipOrBoardType": "Puntas de acero estándar",
+      "materialOrTech": "Piedra abrasiva encapsulada / V-groove",
+      "priceRange": "5 € - 7 €",
+      "keySpecs": [
+        "Diseño ergonómico con ranura en V para guiar el ángulo",
+        "Formato compacto con anilla para estuche o llavero",
+        "Grano fino para mantener puntas en forma de bala",
+        "Acabado resistente al uso frecuente"
+      ],
+      "pros": [
+        "Más cómodo de sujetar que una piedra suelta sin funda",
+        "La ranura en V ayuda a principiantes a no afilar demasiado en pico",
+        "Muy duradero incluso tras decenas de sesiones"
+      ],
+      "cons": [
+        "Ocupa un pelín más que un cilindro suelto",
+        "No sirve para puntas con recubrimientos especiales muy gruesos si quieres conservar el color"
+      ],
+      "analysis": "El afilador de Winmau cumple exactamente la misma función que el de Harrows, pero añade un plus de comodidad ergonómica gracias a su carcasa y ranura guía. Muchos jugadores novatos cometen el error de afilar sus puntas intentando dejarlas como un lápiz recién sacado de punta, cuando en realidad una punta demasiado aguda rebota más al chocar contra el alambre de la diana porque se clava en el metal en vez de resbalar hacia el sisal. La forma y el grano del Winmau Dart Sharpener facilitan girar el dardo en círculo para mantener esa clásica cúpula redondeada tipo bolígrafo que desliza por la araña metálica y protege la vida útil del sisal.",
+      "queryES": "Winmau afilador dardos",
+      "queryUS": "Winmau dart sharpener"
+    },
+    {
+      "name": "Mission R-Point Expert Repointing Tool",
+      "badge": "Mejor Prensa Casera",
+      "bestFor": "Cambiar puntas estándar por puntas más largas (35-40 mm), con agarre de dedos o sustituir una punta rota",
+      "weightGrams": "420 g aprox.",
+      "tipOrBoardType": "Barriles de acero con punta fija a presión",
+      "materialOrTech": "Cuerpo metálico mecanizado con mordaza y tornillo de fuerza",
+      "priceRange": "48 € - 62 €",
+      "keySpecs": [
+        "Mecanismo de husillo suave para extraer e insertar puntas sin dañar el barril",
+        "Compatible con la gran mayoría de barriles de tungsteno del mercado",
+        "Incluye adaptadores y llave Allen para sujeción firme",
+        "Acabado compacto que cabe en una caja de herramientas pequeña"
+      ],
+      "pros": [
+        "Se amortiza en 3 o 4 cambios frente a enviar dardos a tienda",
+        "Permite experimentar con puntas de 32, 35 o 40 mm en tus barriles favoritos",
+        "Extracción recta sin doblar la punta vieja si quieres reutilizarla"
+      ],
+      "cons": [
+        "Requiere atención en el primer uso para apretar bien la mordaza",
+        "No sirve para barriles Target Swiss Point (que usan llave propia roscada)"
+      ],
+      "analysis": "Hasta hace pocos años, si se te partía una punta de acero a ras de barril o querías probar las famosas puntas largas de 38 mm que usan los profesionales, tenías que buscar una tienda especializada con prensa hidráulica. La Mission R-Point Expert Repointing Tool lleva ese taller a tu mesa en menos de diez minutos. Su diseño de husillo roscado ejerce presión axial completamente recta: primero enroscas el adaptador al barril, sujetas la punta vieja en la mordaza y giras la manivela para extraerla con suavidad. Luego colocas la punta nueva —por ejemplo una Mission Sniper o una Harrows Apex— y haces el recorrido inverso hasta notar el tope firme. Es una compra redonda si tienes varios juegos de dardos o juegas en equipo.",
+      "queryES": "Mission R-Point Expert repointing tool",
+      "queryUS": "Mission R-Point Expert dart repointing tool"
+    },
+    {
+      "name": "Winmau Multi-Function Repointing Tool",
+      "badge": "Precisión de Taller",
+      "bestFor": "Clubes o jugadores muy meticulosos que buscan medir exactamente cuántos milímetros sobresale cada punta",
+      "weightGrams": "490 g aprox.",
+      "tipOrBoardType": "Barriles de punta fija de 2,35 mm",
+      "materialOrTech": "Acero endurecido con guías de profundidad",
+      "priceRange": "55 € - 70 €",
+      "keySpecs": [
+        "Construcción pesada en acero para uso intensivo en clubes",
+        "Permite controlar la profundidad de inserción con gran repetibilidad",
+        "Mordaza de alta tracción para puntas muy clavadas de fábrica",
+        "Compatible con puntas lisas, estriadas y con cono integrado"
+      ],
+      "pros": [
+        "Sensación de solidez superior cuando una punta de fábrica viene durísima",
+        "Excelente alineación para evitar puntas torcidas al entrar",
+        "Ideal para compartir entre varios compañeros de liga"
+      ],
+      "cons": [
+        "Algo más cara y pesada que la prensa de Mission",
+        "Innecesaria si solo vas a cambiar puntas una vez cada dos años"
+      ],
+      "analysis": "La prensa multifunción de Winmau apunta a quienes cambian puntas con frecuencia o ayudan a todo su equipo local. Cuando compras unos dardos de marca antigua con puntas muy apretadas de fábrica, una prensa endeble puede resbalar sobre la punta o hacer demasiada fuerza lateral. Aquí la mordaza agarra con firmeza y el chasis pesado mantiene el barril alineado en todo momento. Si además eres maniático de que tus tres dardos midan exactamente lo mismo al milímetro tras cambiar puntas, su sistema de tope te da una consistencia envidiable.",
+      "queryES": "Winmau repointing tool dardos",
+      "queryUS": "Winmau dart repointing tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-afilar-punta-aguja",
+      "heading": "El error clásico: por qué nunca debes afilar la punta como una aguja",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los jugadores que empiezan con dardos de punta de acero cometen el mismo fallo: cogen la piedra afiladora e intentan dejar la punta tan fina y punzante como un alfiler. El resultado suele ser el contrario al esperado: más rebotes y más agujeros feos en la diana.",
+        "Una punta muy afilada se clava en el metal de los alambres divisores en lugar de resbalar hacia el sisal, y además tiende a pinchar y cortar las fibras de agave. La geometría ideal es redondeada, parecida a la punta de un bolígrafo."
+      ],
+      "bullets": [
+        "Acabado en cúpula redondeada: desliza sobre la araña y separa las fibras sin cortarlas.",
+        "Elimina solo las rebabas laterales que enganchan sisal al extraer el dardo.",
+        "Gira el dardo mientras pasas la piedra en ángulo de 45 grados."
+      ],
+      "callout": {
+        "label": "Prueba del dedo",
+        "text": "Pasa la yema del pulgar suavemente desde el barril hacia la punta: si notas un pequeño escalón o aspereza en la punta, toca darle tres pasadas de piedra."
+      }
+    },
+    {
+      "id": "cuando-usar-piedra-y-cuando-prensa",
+      "heading": "Cuándo basta con una piedra de 5 € y cuándo necesitas prensa repointing",
+      "level": 2,
+      "paragraphs": [
+        "La piedra afiladora es mantenimiento preventivo semanal: quita óxido superficial, elimina rebabas tras un rebote contra el suelo y da algo de textura a puntas demasiado pulidas que no agarran en dianas duras.",
+        "La prensa repointing, en cambio, es cirugía mecánica. La necesitas cuando una punta se parte, se dobla de forma irrecuperable o cuando decides cambiar la longitud estándar de 26 mm por puntas de 35 mm o 40 mm para ganar espacio en el Triple 20."
+      ],
+      "bullets": [
+        "Usa piedra si hay rebaba, óxido ligero o falta de agarre en el sisal.",
+        "Usa prensa si la punta está rota, torcida o quieres cambiar longitud y diseño.",
+        "Si usas Target Swiss Point, no necesitas prensa: solo su pequeña llave de bolsillo."
+      ]
+    },
+    {
+      "id": "como-cambiar-puntas-en-casa-paso-a-paso",
+      "heading": "Cómo usar una prensa repointing sin dañar tus barriles de tungsteno",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar puntas en casa parece intimidante la primera vez, pero siguiendo un orden limpio resulta muy sencillo. Lo primero es retirar las cañas y plumas para trabajar cómodo y enroscar el adaptador protector en la rosca trasera o usar el tope adecuado según el modelo de prensa.",
+        "Asegúrate de apretar bien los tornillos Allen de la mordaza sobre la punta vieja antes de girar el husillo principal. Al insertar la punta nueva, hazlo despacio hasta notar resistencia firme y comprueba la longitud de los tres dardos poniéndolos de pie sobre una mesa plana."
+      ],
+      "bullets": [
+        "Alinea siempre el eje del barril con la mordaza antes de aplicar fuerza.",
+        "Si una punta entra algo floja en un barril antiguo, basta una gota mínima de fijatornillos suave o pegamento específico.",
+        "Limpia el orificio del barril con un bastoncillo seco si tenía restos de óxido."
+      ]
+    },
+    {
+      "id": "puntas-negras-vs-cromadas",
+      "heading": "Puntas negras, doradas o cromadas: cómo influye el acabado en el agarre",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la estética, el recubrimiento de la punta cambia muchísimo cómo se sujeta el dardo al sisal. Las puntas plateadas cromadas de fábrica suelen ser muy resbaladizas en dianas nuevas y firmes como la One80 Gladiator III+, provocando caídas tontas.",
+        "Las puntas negras con recubrimiento PVD o pintado ofrecen mucha más fricción natural en el sisal. Si tienes puntas plateadas que se caen, pasa suavemente la piedra afiladora por los últimos 8 milímetros en sentido transversal para crear microsurcos."
+      ],
+      "bullets": [
+        "Puntas negras: máximo agarre natural sin apenas tocar la piedra.",
+        "Puntas cromadas: muy duraderas, pero conviene matizarlas ligeramente con piedra.",
+        "Puntas con anillos o grip en la punta: desgastan algo más el sisal si no se cuidan."
+      ]
+    },
+    {
+      "id": "alternativas-swiss-point-frente-a-prensa",
+      "heading": "¿Prensa tradicional o sistema Target Swiss Point?",
+      "level": 2,
+      "paragraphs": [
+        "Target popularizó el sistema Swiss Point con puntas roscadas intercambiables mediante una llave pequeña en 30 segundos. Es comodísimo si juegas con barriles Target compatibles, aunque te limita a comprar repuestos Swiss Point.",
+        "La prensa repointing universal sigue siendo la mejor inversión si juegas con Winmau, Harrows, Red Dragon, Mission o Unicorn, porque te abre la puerta a cientos de modelos de puntas económicas de cualquier fabricante."
+      ],
+      "bullets": [
+        "Swiss Point: velocidad total en cambio, pero ecosistema cerrado de barriles y puntas.",
+        "Prensa repointing: inversión única compatible con el 90% de los barriles del mercado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta elegir según tu frecuencia de juego",
+    "paragraphs": [
+      "Si juegas por diversión en casa dos o tres veces por semana y tus dardos todavía tienen puntas estándar en buen estado, no necesitas gastar cincuenta euros en una prensa: compra una piedra afiladora de Harrows o Winmau por unos cinco euros y acostúmbrate a revisar las puntas cada vez que un dardo rebote contra el suelo o contra el aro metálico. Ese pequeño hábito te ahorrará muchos disgustos y protegerá tu diana de sisal durante años.",
+      "Da el salto a una prensa como la Mission R-Point Expert cuando empieces a competir en liga, cuando notes que las puntas cortas de fábrica chocan demasiado al agrupar en el Triple 20 o si compartes gastos con un par de amigos del club. En cuanto cambies tres juegos de puntas y pruebes medidas de 32 o 35 mm adaptadas a tu agarre, la herramienta habrá quedado más que amortizada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que pasar la piedra afiladora a los dardos?",
+      "answer": "No hace falta hacerlo todos los días. Basta con revisar las puntas cada par de semanas o inmediatamente después de que un dardo rebote y golpee un suelo duro de baldosa o cerámica, que es cuando aparecen rebabas metálicas."
+    },
+    {
+      "question": "¿Puedo dañar la diana si uso puntas con agarre estriado o tipo sierra?",
+      "answer": "Las puntas con muescas muy agresivas en la zona que entra al tablero sí sacan más fibras de sisal con el tiempo. Si buscas mejor agarre sin castigar la diana, es preferible optar por puntas negras lisas o puntas ligeramente matizadas con piedra fina."
+    },
+    {
+      "question": "¿Todas las puntas de acero sirven para cualquier barril en una prensa repointing?",
+      "answer": "Casi todas las puntas estándar tienen un diámetro de inserción cercano a 2,35 mm, aunque existen mínimas tolerancias entre marcas. A veces una punta concreta entra muy justa o algo holgada en un barril de otra marca, algo que se soluciona con una gota mínima de fijatornillos."
+    },
+    {
+      "question": "¿Qué hago si se me parte una punta justo a ras del barril y la mordaza no puede agarrarla?",
+      "answer": "Si no queda ni un milímetro para sujetar con la prensa, no fuerces con alicates. La solución segura en casa es disolver el trozo de acero sumergiendo la punta del barril en alumbre potásico caliente (un proceso lento que no ataca al tungsteno) o acudir a un taller especializado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-profesionales-dardos",
+    "mejores-puntas-repuesto-soft-tip-steel-tip",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "gran-board-3s-diana-bluetooth-analisis",
+    "karella-cb-90-diana-electronica-armario"
+  ]
+}

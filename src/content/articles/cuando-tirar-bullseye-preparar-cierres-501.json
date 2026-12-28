@@ -1,0 +1,267 @@
+{
+  "id": 80,
+  "slug": "cuando-tirar-bullseye-preparar-cierres-501",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cuándo Usar el Bullseye (25/50) en Cierres de 81 a 95 y 125",
+  "metaDescription": "Análisis probabilístico de tirar al centro para dejar doble con 2 dardos en mano (81, 82, 85, 90, 95 y 125) frente a buscar triples.",
+  "primaryKeyword": "cuando usar el bullseye para cerrar en dardos",
+  "secondaryKeywords": [
+    "cuando usar el bullseye para cerrar en dardos guia",
+    "cuando usar el bullseye para cerrar en dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver cuando usar el bullseye para cerrar en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Luke Littler Loadout",
+    "Winmau Blade 6"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g - 24g (equilibrio en el centro de la diana)",
+    "tipOrBoardType": "Punta de acero / Diana electrónica",
+    "materialOrTungsten": "85% - 90% Tungsteno",
+    "recommendedLevel": "Intermedio a avanzado (cierres de 2 dardos)",
+    "keyAlert": "Con 2 dardos en la mano, fallar un triple fuera de sector te deja sin tiro a doble; el Bull tiene doble premio (25 y 50)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "10 min de lectura",
+  "wordCount": 1993,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tirar al Bullseye (25 o 50) es matemáticamente superior a buscar un triple cuando te quedan exactamente dos dardos en la mano en números entre 81 y 95 (como 81, 82, 85, 90 o 95) o con tres dardos en 125, siempre que tu rival esté en zona de cierre. El motivo es que el centro ofrece dos dianas útiles a la vez: el aro verde de 25 te deja un doble directo y el rojo de 50 también te deja cierre limpio (o cierra el leg en 50).",
+  "comparisonTable": {
+    "caption": "Rutas por el Bullseye vs rutas tradicionales por triple con 2 dardos en mano",
+    "headers": [
+      "Restante",
+      "Ruta por Bullseye (2 dardos)",
+      "Qué pasa si das 25",
+      "Qué pasa si das 50",
+      "Riesgo de la ruta por triple"
+    ],
+    "rows": [
+      [
+        "81 puntos",
+        "Bull -> D16 (si 25) / D16 (no, 31) -> ver T19",
+        "25 deja 56 (sin doble en 1)",
+        "50 deja 31 (sin doble)",
+        "81 con 2 dardos: T19 (deja D12), 19 deja 62"
+      ],
+      [
+        "82 puntos",
+        "Bull -> D16",
+        "25 deja 57 (sin doble)",
+        "50 deja D16",
+        "82 con 2 dardos: Bull es el único camino si fallas 25? No: 25+57 no cierra; 50+D16 sí"
+      ],
+      [
+        "85 puntos",
+        "Bull (si 50 -> 35; mejor T15)",
+        "Con 3 dardos: T15+D20",
+        "Con 2 dardos en 90: Bull deja D20",
+        "T15 deja D20, 15 deja 70"
+      ],
+      [
+        "90 puntos",
+        "Bull -> D20 (si 50)",
+        "25 deja 65",
+        "50 deja D20",
+        "T18 deja D18, 18 deja 72"
+      ],
+      [
+        "95 puntos",
+        "Bull -> D20? No: 50 deja 45",
+        "25 deja 70 (para 3 dardos)",
+        "50 deja 45 (para 3 dardos)",
+        "Con 3 dardos: T19+D19 o 25+T20+D5"
+      ],
+      [
+        "125 puntos",
+        "25 -> T20 -> D20 (o 50 -> T15 -> D15)",
+        "25 deja 100 (T20+D20)",
+        "50 deja 75 (T15+D15 / 25+Bull)",
+        "T20 deja 65; 20 deja 105 (imposible en 2)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Luke Littler Loadout",
+      "badge": "Equilibrio para el centro",
+      "bestFor": "Jugadores que atacan el Bullseye con frecuencia para cuadrar cierres",
+      "weightGrams": "22g / 23g / 24g",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "materialOrTech": "90% Tungsteno con agarre radial",
+      "priceRange": "60€ - 75€",
+      "keySpecs": [
+        "Barril recto equilibrado que vuela plano hacia el centro de la diana",
+        "Sistema Swiss Point para montar puntas finas que agrupan bien en el 25",
+        "Anillado uniforme para cambiar rápido entre el Bull y el D16/D20",
+        "Tungsteno al 90% de diámetro contenido"
+      ],
+      "pros": [
+        "Excelente visibilidad de la anilla verde del 25 al tener perfil recto",
+        "Puntas intercambiables en caso de rebotar contra el alambre del Bull",
+        "Transición muy fluida hacia dobles altos"
+      ],
+      "cons": [
+        "Precio superior al de gamas básicas de 80% tungsteno",
+        "Cañas cortas de serie no gustan a todos los estilos"
+      ],
+      "analysis": "Tirar al Bullseye exige un dardo que no tape el centro con una cola demasiado levantada, porque el aro de 25 y el de 50 son objetivos circulares pequeños donde cada milímetro de visión cuenta. Los Target Luke Littler Loadout al 90% de tungsteno mantienen una trayectoria estable hacia el centro y permiten ajustar la longitud de punta con Swiss Point para que el segundo dardo entre sin estorbar cuando necesitas repetir centro o bajar a un doble.",
+      "queryES": "Target Luke Littler Loadout",
+      "queryUS": "Target Luke Littler Loadout darts"
+    },
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Alambre fino en el Bull",
+      "bestFor": "Evitar rebotes en el anillo metálico del Bullseye",
+      "weightGrams": "Estándar torneo 451 mm",
+      "tipOrBoardType": "Sisal africano de alta densidad",
+      "materialOrTech": "Alambre Density Control sin grapas",
+      "priceRange": "65€ - 80€",
+      "keySpecs": [
+        "Anillo del Bullseye y del 25 fabricados con alambre ultrafino en ángulo",
+        "Cero grapas en toda la diana, reduciendo los bounce-outs en el centro",
+        "Sisal de recuperación rápida tras impactos repetidos en el Bull",
+        "Sistema de fijación estable Rota-Lock"
+      ],
+      "pros": [
+        "El alambre del 50 apenas ocupa superficie útil",
+        "Muy duradera para practicar cierres de 125 y 170",
+        "Excelente relación calidad-precio dentro de la gama Blade 6"
+      ],
+      "cons": [
+        "El centro es la única zona que no se puede rotar",
+        "No incluye aro protector de pared"
+      ],
+      "analysis": "El Bullseye es la parte de la diana que más sufre los rebotes porque concentra dos anillos circulares muy próximos en un diámetro diminuto. Una diana con alambre grueso convierte los intentos de 125 o 90 en frustración constante. La Winmau Blade 6 estándar ya incorpora el alambre biselado en el Bull y en el 25, maximizando el porcentaje de dardos que entran limpios en el sisal.",
+      "queryES": "Winmau Blade 6",
+      "queryUS": "Winmau Blade 6 dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "logica-probabilistica-del-bullseye",
+      "heading": "La lógica matemática detrás de atacar el Bullseye",
+      "level": 2,
+      "paragraphs": [
+        "En 501, la regla de oro de los cierres dice que nunca debes quedarte sin tiro a doble en tu último dardo cuando el rival está esperando en 40 o 32. Si te quedan 125 puntos con tres dardos en la mano y tiras el primero al Triple 20, el 20 simple te deja en 105 puntos: necesitas obligatoriamente un triple y un doble perfecto, y si fallas el 20 hacia el 1 o el 5 quedas muerto.",
+        "En cambio, si abres el 125 tirando al Bullseye, tanto el 25 como el 50 mantienen vivo el cierre en esa misma ronda. Con 25 pasas a 100 (T20 + D20); con 50 pasas a 75 (T15 + D15 o 25 + Bull). Estás apostando por un objetivo circular grande (25 + 50 juntos) en lugar de una cama rectangular estrecha."
+      ],
+      "bullets": [
+        "El círculo completo del 25 + 50 mide 31.8 mm de diámetro, más alto que los 8 mm de un triple.",
+        "En 125, tirar al Bull elimina el castigo por fallar por arriba o por abajo en el primer dardo.",
+        "En 82 con dos dardos, el Bull (50) es la única vía hacia Doble 16 si buscas cerrar sin triple."
+      ],
+      "callout": {
+        "label": "Regla de los dos dardos",
+        "text": "Con dos dardos en mano, el Bullseye brilla en números como 82 (Bull -> D16), 90 (Bull -> D20) o 75 (25 -> Bull)."
+      }
+    },
+    {
+      "id": "analisis-81-al-95",
+      "heading": "Cierres del 81 al 95: cuándo ir al centro y cuándo al triple",
+      "level": 2,
+      "paragraphs": [
+        "No todos los números entre 81 y 95 se juegan igual por el Bullseye. Con tres dardos en mano, casi todos tienen una ruta clásica por triple muy sólida (por ejemplo, 81 con T19 + D12, o 85 con T15 + D20). La magia del centro aparece sobre todo cuando ya gastaste tu primer dardo o cuando buscas una red de seguridad en 95.",
+        "Con 95 puntos y tres dardos, muchos jugadores profesionales abren por T19 (deja 38 -> D19), porque 19 simple deja 76 (T20 + D8). Sin embargo, si tienes 95 con un rival apretando y te cuesta el 19, tirar al 25 deja 70 (T18 + D8 o 20 + Bull), mientras que un 50 deja 45 (13 + D16 o 5 + D20)."
+      ],
+      "bullets": [
+        "81 con 2 dardos: T19 -> D12 es mejor que Bull (porque 25 deja 56 y 50 deja 31, ninguno tiene doble en 1 dardo).",
+        "82 con 2 dardos: Bull -> D16 si clavas el 50; alternativa clásica T14 -> D20.",
+        "85 con 3 dardos: T15 -> D20 (15 deja 70 para T18+D8); con 2 dardos T15 -> D20 es obligatorio.",
+        "90 con 2 dardos: T18 -> D18 es la vía estándar, pero si tienes más confianza en el centro, 50 -> D20 es un clásico."
+      ],
+      "callout": {
+        "label": "Matiz clave",
+        "text": "Diferencia siempre si tienes 3 dardos o 2 dardos en la mano: el 25 en 81 o 85 con 2 dardos no deja cierre directo, mientras que con 3 dardos sí."
+      }
+    },
+    {
+      "id": "el-caso-especial-del-125",
+      "heading": "El caso de libro: por qué el 125 se abre siempre por el Bull",
+      "level": 2,
+      "paragraphs": [
+        "El 125 es el ejemplo más didáctico de la estrategia moderna en 501. Con tres dardos en la mano, mucha gente empieza mecánicamente en el Triple 20 porque «es donde más puntos hay». El problema es que, si clavas el 20 simple, te quedas en 105 puntos, un número que no tiene cierre posible en dos dardos si fallas el siguiente triple.",
+        "Al empezar el 125 en el Bullseye, el porcentaje de éxito para tener al menos un dardo a doble al final del turno se dispara. Si das en el 25 (el resultado más común), te quedan 100 puntos exactos: Triple 20 + Doble 20. Y si aciertas el 50 rojo, bajas a 75 puntos y puedes cerrar con Triple 15 + Doble 15 o con otro 25 + Bull."
+      ],
+      "bullets": [
+        "Ruta A (25): 125 -> 100 -> T20 + D20.",
+        "Ruta B (50): 125 -> 75 -> T15 + D15 (o 25 + Bull si tu rival está lejos).",
+        "Incluso un fallo leve fuera del 25 hacia el 18 o 14 te permite recolocar para la siguiente visita."
+      ],
+      "callout": {
+        "label": "Consejo de torneo",
+        "text": "En 125, nunca empieces en el 20 si tu rival ya está en 40 o menos. El Bull es tu mejor seguro de vida."
+      }
+    },
+    {
+      "id": "errores-al-tirar-al-bull",
+      "heading": "Errores técnicos al pasar de triples altos al centro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores fallan al usar el Bullseye en partido porque lo tratan como un objetivo extraño al que casi nunca entrenan. El error más común es bajar la vista pero mantener la tensión muscular del Triple 20, provocando que el dardo salga ligeramente alto y se clave en el 20 o en el 1 en lugar del 25.",
+        "Otro fallo habitual es cambiar el ritmo de lanzamiento al ver la pastilla verde y roja. El Bull está exactamente a la altura de tus ojos (1.73 metros desde el suelo): es el punto más natural y ergonómico de toda la diana, no requiere forzar el hombro."
+      ],
+      "bullets": [
+        "No frenes el brazo al llegar a la zona de cierre.",
+        "Si el primer dardo entra en el 25 y necesitas repetir (por ejemplo en 75 -> 25 + Bull), ajusta solo un milímetro arriba.",
+        "Entrena el salto vertical inverso: del 25 al D20 y del 25 al D16."
+      ],
+      "callout": {
+        "label": "Referencia visual",
+        "text": "El Bull está a 1.73 m del suelo; si mides alrededor de 1.75 m, es el único punto de la diana completamente horizontal a tu vista."
+      }
+    },
+    {
+      "id": "como-entrenar-cierres-con-bull",
+      "heading": "Cómo entrenar el 25/50 para dominar estos cierres",
+      "level": 2,
+      "paragraphs": [
+        "Para que tirar al centro deje de dar respeto, dedica los últimos diez minutos de cada sesión a practicar cierres reales empezando desde 125, 95 y 82. No te limites a tirar al Bull sin objetivo: obliga a tu mente a hacer la transición inmediata hacia el D20, D16 o D15 en el mismo turno.",
+        "Un juego rápido muy útil es «125 en 3 visitas»: intenta cerrar 125 empezando siempre por el Bull en un máximo de 6 dardos. Así automatizarás tanto el primer dardo al centro como el cálculo instantáneo de si quedaste en 100 o en 75."
+      ],
+      "bullets": [
+        "Practica 10 rondas de 25 -> D20 y 25 -> D16 para memorizar la subida o bajada lateral.",
+        "Simula 75 puntos con 2 dardos: 25 + Bull.",
+        "Anota tu porcentaje de acierto en el círculo completo (25 + 50); si superas el 50%, úsalo sin miedo."
+      ],
+      "callout": {
+        "label": "Meta práctica",
+        "text": "No necesitas clavar el 50 rojo cada vez: acertar el anillo del 25 de forma consistente ya hace rentable esta táctica."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con 81 puntos conviene tirar al Bullseye?",
+      "answer": "Con dos dardos en la mano, no: el 25 te deja 56 y el 50 te deja 31, ninguno con cierre directo en un dardo. Con 81 es mejor ir al Triple 19 para dejar Doble 12 (o 19 simple para dejar 62). El Bull sí brilla en 82 con dos dardos (50 + D16) y en 90 (50 + D20)."
+    },
+    {
+      "question": "¿Por qué se dice que 125 es el mejor ejemplo para empezar por el Bull?",
+      "answer": "Porque tanto si das en el 25 como en el 50 sigues teniendo cierre posible en esa misma ronda: 25 deja 100 (T20 + D20) y 50 deja 75 (T15 + D15 o 25 + Bull). Si empezaras en T20 y fallaras al 20 simple, quedarías en 105, sin salida posible si fallas el siguiente triple."
+    },
+    {
+      "question": "¿Qué porcentaje de acierto necesito en el Bull para usar estas rutas?",
+      "answer": "Basta con que aciertes el círculo completo del 25 y el 50 alrededor de la mitad de las veces. Como el área combinada de 25 + 50 es mucho más alta que la cama de un triple, en ligas locales suele ser más rentable que arriesgar a quedarse sin tiro."
+    },
+    {
+      "question": "¿Puedo usar el Bullseye en cierres de 95 con tres dardos?",
+      "answer": "Sí, aunque el Triple 19 (deja D19) suele ser la primera opción estándar. Tirar al centro en 95 es útil si no te sientes cómodo en el 19: el 25 deja 70 (T18 + D8 o 20 + Bull) y el 50 deja 45 (13 + D16)."
+    }
+  ],
+  "relatedSlugs": [
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "puntas-conversoras-2ba-soft-tip-a-acero"
+  ]
+}

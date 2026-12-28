@@ -1,0 +1,216 @@
+{
+  "id": 33,
+  "slug": "altura-y-distancia-oficial-diana-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-sisal-profesionales",
+  "title": "Altura y Distancia Oficial de una Diana de Dardos (Medidas)",
+  "metaDescription": "Medidas exactas WDF y PDC: altura del Bullseye a 1,73 m, línea de tiro a 2,37 m, diagonal de 2,93 m y cómo comprobarlo sin errores.",
+  "primaryKeyword": "altura y distancia oficial de una diana de dardos",
+  "secondaryKeywords": [
+    "altura y distancia oficial de una diana de dardos guia",
+    "altura y distancia oficial de una diana de dardos dardos",
+    "como mejorar en dianas sisal profesionales"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver altura y distancia oficial de una diana de dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Dartboard Measure Tape",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Normativa de instalación)",
+    "tipOrBoardType": "Diana de sisal (punta de acero)",
+    "materialOrTungsten": "Reglamento WDF / PDC",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La distancia de 2,37 m se mide desde el plano vertical de la cara de la diana, NO desde la pared."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el reglamento oficial de la WDF y la PDC, el centro exacto de una diana de dardos (Bullseye) debe colocarse a 1,73 metros (5 pies y 8 pulgadas) del suelo. La línea de lanzamiento (oche) en punta de acero se sitúa a 2,37 metros (7 pies y 9,25 pulgadas) en horizontal desde la cara frontal de la diana, no desde la pared. Para comprobar que todo está cuadrado sin errores de nivel en el suelo, la distancia diagonal desde el centro del Bullseye hasta el borde trasero del oche debe medir exactamente 2,93 metros.",
+  "comparisonTable": {
+    "caption": "Resumen de medidas oficiales para diana de sisal (acero) vs electrónica",
+    "headers": [
+      "Parámetro",
+      "Diana de Sisal (WDF / PDC)",
+      "Diana Electrónica (Soft Tip)",
+      "Referencia de medición"
+    ],
+    "rows": [
+      [
+        "Altura del Bullseye",
+        "1,73 m (173 cm)",
+        "1,73 m (173 cm)",
+        "Desde el suelo hasta el centro del bull"
+      ],
+      [
+        "Distancia horizontal (oche)",
+        "2,37 m (237 cm)",
+        "2,44 m (244 cm)",
+        "Desde el plano frontal de la diana"
+      ],
+      [
+        "Diagonal de comprobación",
+        "2,93 m (293,4 cm)",
+        "2,98 m (298,4 cm)",
+        "Desde el centro del bull al borde del oche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Dartboard Measure Tape",
+      "badge": "Herramienta práctica",
+      "bestFor": "Verificar altura, distancia y diagonal en segundos sin cálculos",
+      "weightGrams": "85 g aprox.",
+      "materialOrTech": "Cinta métrica metálica con marcas de acero y soft tip",
+      "tipOrBoardType": "Accesorio de montaje",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Marcas impresas a 1,73 m, 2,37 m, 2,44 m y diagonales",
+        "Gancho especial para sujetar en el centro del Bullseye",
+        "Permite medir en solitario sin ayuda de otra persona",
+        "Cuerpo compacto con freno de bloqueo"
+      ],
+      "pros": [
+        "Elimina confusiones entre sistema imperial y métrico",
+        "Facilita comprobar la diagonal exacta de 2,93 m",
+        "Muy económica y duradera"
+      ],
+      "cons": [
+        "Si ya tienes un flexómetro de obra normal puedes hacer lo mismo",
+        "El gancho central requiere cuidado para no rayar el bull"
+      ],
+      "analysis": "Aunque cualquier cinta métrica de ferretería sirve para medir 1,73 m y 2,37 m, la Winmau Dartboard Measure Tape simplifica el proceso porque lleva señaladas las cotas oficiales de acero y de diana electrónica, además de la diagonal de verificación. Su pequeño ojal permite engancharla con un dardo clavado en el Bullseye y tensar en diagonal hacia el suelo para marcar exactamente dónde empieza la línea de tiro. Es una compra barata que evita errores tontos de montaje, especialmente cuando el suelo de la habitación tiene algo de caída.",
+      "queryES": "Winmau Dartboard Measure Tape cinta medir diana",
+      "queryUS": "Winmau Dartboard Measure Tape"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana recomendada",
+      "bestFor": "Entrenar en casa con dimensiones oficiales de torneo",
+      "weightGrams": "5,0 kg aprox.",
+      "materialOrTech": "Sisal de doble densidad y soporte Rota-Lock",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "Diámetro oficial de 451 mm y área de juego de 340 mm",
+        "Tres ruedas traseras Rota-Lock para nivelar a 1,73 m exactos",
+        "Alambre ultrafino de 60 grados sin grapas",
+        "Plantilla de montaje incluida en la caja"
+      ],
+      "pros": [
+        "Trae instrucciones claras con las cotas oficiales",
+        "Las ruedas de nivelación compensan paredes irregulares",
+        "Gran durabilidad del sisal"
+      ],
+      "cons": [
+        "No incluye cinta métrica ni alfombra de suelo",
+        "Pesa unos 5 kg, requiere taco adecuado en pladur"
+      ],
+      "analysis": "Instalar una diana reglamentaria como la Winmau Blade 6 Dual Core solo tiene sentido si respetas las medidas oficiales. Esta diana facilita la tarea porque incorpora el sistema Rota-Lock: una vez atornillado el soporte central a 1,73 m del suelo, las tres ruedas traseras permiten ajustarla para que quede completamente plana y perpendicular al suelo, garantizando que la cara frontal mantenga los 2,37 m exactos respecto al oche.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-oficial-bullseye",
+      "heading": "La altura oficial del centro de la diana: 1,73 metros",
+      "paragraphs": [
+        "La medida vertical es idéntica tanto en competiciones profesionales de punta de acero (WDF y PDC) como en campeonatos de diana electrónica: el centro exacto del Bullseye debe quedar a 1,73 metros del suelo (concretamente 172,7 cm, equivalente a 5 pies y 8 pulgadas).",
+        "Este detalle es importante al colgarla: no midas 1,73 m hasta el borde inferior ni hasta la parte superior del tablero. Mide desde el suelo hasta el punto donde irá el tornillo central del soporte, que en las dianas de sisal coincide exactamente con el centro del Bullseye."
+      ],
+      "bullets": [
+        "Altura estándar en adultos: 1,73 m al centro del Bullseye.",
+        "Medición válida para sisal y electrónica.",
+        "En niños muy pequeños se puede bajar temporalmente, pero para entrenar en serio usa 1,73 m."
+      ]
+    },
+    {
+      "id": "distancia-horizontal-oche",
+      "heading": "Distancia de lanzamiento: por qué no se mide desde la pared",
+      "paragraphs": [
+        "El fallo más repetido en instalaciones caseras es apoyar la cinta métrica en el rodapié de la pared y marcar 2,37 metros en el suelo. Una diana de sisal tiene unos 4 centímetros de grosor más otros 1 o 1,5 centímetros del soporte trasero, por lo que su cara frontal sobresale unos 5 centímetros de la pared.",
+        "La distancia reglamentaria de 2,37 metros (7 pies y 9,25 pulgadas) se mide en horizontal desde la proyección vertical de la cara frontal de la diana hasta el borde trasero del oche (la parte de la línea o tope donde apoya la puntera del pie). Si mides desde la pared, estarás tirando cinco centímetros más cerca de lo legal."
+      ],
+      "bullets": [
+        "Cuelga primero la diana antes de marcar el suelo.",
+        "Usa una plomada o un peso colgado de un hilo desde la cara frontal de la diana hasta el suelo.",
+        "Marca ese punto en el suelo y mide 2,37 m desde ahí hacia atrás."
+      ],
+      "callout": {
+        "label": "Error típico",
+        "text": "Si colocas un mueble o soporte de pie, mide siempre desde la cara frontal donde impactan los dardos, nunca desde la pared del fondo."
+      }
+    },
+    {
+      "id": "regla-diagonal-293",
+      "heading": "La prueba definitiva de la diagonal: 2,93 metros",
+      "paragraphs": [
+        "En muchas casas los suelos tienen ligeras pendientes o rodapiés gruesos que falsean la medición horizontal. Para evitar errores, el reglamento oficial utiliza el teorema de Pitágoras como comprobación rápida: la distancia en línea recta desde el centro del Bullseye hasta la línea de tiro debe ser exactamente de 2,93 metros (293,4 cm).",
+        "Clava un dardo suavemente en el centro de la diana, engancha la cinta métrica o un cordel inextensible y llévalo tenso hasta el suelo. El punto donde la cinta marca 2,93 m es el límite exacto donde debes colocar tu línea o tope de pie."
+      ],
+      "bullets": [
+        "Diagonal oficial acero: 2,93 m (293,4 cm).",
+        "Diagonal oficial electrónica: 2,98 m (298,4 cm).",
+        "Verifica altura y diagonal juntas para asegurar una instalación perfecta."
+      ]
+    },
+    {
+      "id": "donde-pisar-regla-oche",
+      "heading": "Dónde se colocan los pies y cómo funciona el oche",
+      "paragraphs": [
+        "En torneos oficiales no hay una simple cinta adhesiva, sino un listón físico elevado llamado oche (pronunciado 'oki') de al menos 38 mm de alto. La regla es clara: no puedes pisar por encima ni por delante de esa línea con el pie adelantado mientras el dardo está en tu mano.",
+        "Sin embargo, sí está permitido inclinar el torso y extender el brazo todo lo que te permita tu equilibrio por delante de la línea vertical, siempre que tus zapatillas permanezcan detrás del borde delantero del oche. En casa, una alfombra con tope elevado o una cinta de carrocero bien pegada cumplen esa función."
+      ],
+      "bullets": [
+        "El pie delantero puede tocar la parte trasera del oche, nunca rebasarlo.",
+        "Puedes inclinar el cuerpo hacia adelante sin levantar los pies ilegalmente.",
+        "Ancho mínimo recomendado del oche: 61 cm para poder desplazarte lateralmente."
+      ]
+    },
+    {
+      "id": "diferencia-acero-vs-electronica",
+      "heading": "Por qué la diana electrónica está 7 cm más lejos",
+      "paragraphs": [
+        "Si vienes de jugar en bares con máquina electrónica, notarás que la distancia oficial allí es de 2,44 metros (8 pies exactos), es decir, siete centímetros más atrás que los 2,37 metros de la diana de pelo. La altura del Bullseye, en cambio, se mantiene igual en 1,73 metros.",
+        "Aunque siete centímetros parecen poco, en un lanzamiento repetitivo cambian ligeramente la caída del dardo. Si vas a alternar ambas modalidades, conviene ser consciente de esa diferencia y no instalar tu diana de sisal a 2,44 m por costumbre."
+      ],
+      "bullets": [
+        "Sisal / Acero: 2,37 m.",
+        "Electrónica / Plástico: 2,44 m.",
+        "Si usas la misma habitación para ambas, marca dos líneas distintas con cinta de diferente color."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura oficial de una diana de dardos?",
+      "answer": "La altura reglamentaria es de 1,73 metros (173 cm) medidos desde el suelo hasta el centro exacto del Bullseye (el círculo rojo central). Esta medida vertical es exactamente la misma tanto en dianas profesionales de sisal como en dianas electrónicas de plástico."
+    },
+    {
+      "question": "¿A qué distancia se tira en una diana de dardos de pelo?",
+      "answer": "En dianas de sisal para dardos con punta de acero, la distancia horizontal oficial es de 2,37 metros desde el plano vertical de la cara frontal de la diana hasta el borde trasero de la línea de lanzamiento (oche)."
+    },
+    {
+      "question": "¿Cómo puedo comprobar si he medido bien la altura y la distancia?",
+      "answer": "Utiliza la medición diagonal: coloca la cinta métrica justo en el centro del Bullseye y extiéndela en línea recta hasta la línea de tiro en el suelo. Si todo está correcto, la distancia diagonal debe medir exactamente 2,93 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "winmau-dardos-dianas-mejores-modelos",
+    "cada-cuanto-rotar-diana-sisal-durar-mas",
+    "como-colgar-y-nivelar-diana-sisal-pared",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "como-se-juega-al-301-dardos-reglas-double-in"
+  ]
+}

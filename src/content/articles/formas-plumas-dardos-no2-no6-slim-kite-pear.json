@@ -1,0 +1,237 @@
+{
+  "id": 49,
+  "slug": "formas-plumas-dardos-no2-no6-slim-kite-pear",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Formas de Plumas de Dardos (No.2, No.6, Slim, Kite, Pear)",
+  "metaDescription": "Cómo la superficie aerodinámica de cada forma de pluma modifica la velocidad, la elevación y el ángulo con el que se clava tu dardo.",
+  "primaryKeyword": "formas de plumas de dardos no2 no6 slim kite",
+  "secondaryKeywords": [
+    "formas de plumas de dardos no2 no6 slim kite guia",
+    "formas de plumas de dardos no2 no6 slim kite dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver formas de plumas de dardos no2 no6 slim kite con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target K-Flex",
+    "L-Style L-Flight PRO"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "0,6 g – 1,5 g (pluma o integrada)",
+    "tipOrBoardType": "Universal para acero y soft tip",
+    "materialOrTungsten": "Poliéster, polímero moldeado o integrado",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Más superficie frena más el dardo pero corrige errores de suelta; menos superficie acelera el vuelo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma de la pluma regula la resistencia al aire en la cola del dardo. Las No.2 (estándar grande) ofrecen máxima sustentación y estabilidad para tiros suaves; las No.6 (estándar pequeña) aportan un punto extra de velocidad sin perder control; las Kite y Pear equilibran rapidez y menor desvío al agrupar; y las Slim están pensadas para lanzamientos muy rápidos y barriles ligeros de soft tip.",
+  "comparisonTable": {
+    "caption": "Guía rápida de formas de plumas según velocidad y ángulo de entrada",
+    "headers": [
+      "Forma de pluma",
+      "Superficie / Sustento",
+      "Velocidad de vuelo",
+      "Tipo de lanzamiento ideal"
+    ],
+    "rows": [
+      [
+        "No.2 (Standard Grande)",
+        "Máxima",
+        "Lenta / controlada",
+        "Tiro suave, parabólico o barriles pesados"
+      ],
+      [
+        "No.6 (Small Standard)",
+        "Media-Alta",
+        "Media",
+        "El equilibrio más popular en steel tip moderno"
+      ],
+      [
+        "Kite (Cometa)",
+        "Media",
+        "Media-Rápida",
+        "Quienes buscan menos choque en el triple 20"
+      ],
+      [
+        "Pear (Pera)",
+        "Media-Baja",
+        "Rápida",
+        "Lanzamiento firme y ángulo plano"
+      ],
+      [
+        "Slim (Estrecha)",
+        "Baja",
+        "Muy rápida",
+        "Tiro tenso y rápido o dardos soft tip ligeros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target K-Flex (Sistema Integrado No.2 / No.6)",
+      "badge": "Integrada 90°",
+      "bestFor": "Jugadores que quieren olvidarse de plumas sueltas y mantener un ángulo perfecto de 90 grados",
+      "weightGrams": "1,4 g – 1,6 g (conjunto caña + pluma)",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "materialOrTech": "Polímero flexible moldeado en una sola pieza",
+      "priceRange": "10 € – 14 € (juego de 3)",
+      "keySpecs": [
+        "Ángulo fijo exacto de 90 grados entre las cuatro aletas",
+        "Disponible en formas No.2 y No.6 y tres longitudes (Short, Intermediate, Medium)",
+        "Sección trasera flexible que absorbe impactos y reduce rebotes",
+        "Sin anillas ni riesgo de que la pluma salga volando tras un impacto"
+      ],
+      "pros": [
+        "Durabilidad muy superior a la de una pluma plegable tradicional",
+        "Aerodinámica idéntica en los tres dardos durante meses",
+        "Elimina los robin hood (clavar un dardo dentro de la caña de otro)"
+      ],
+      "cons": [
+        "Solo disponible en formas No.2 y No.6",
+        "Al ser semirrígida puede desviar ligeramente el siguiente dardo si choca de lleno"
+      ],
+      "analysis": "Las Target K-Flex han cambiado la forma de probar tamaños de pluma porque eliminan una variable crítica: la deformación. En las plumas plegables convencionales, si una aleta se abre a 80 grados y otra a 100 grados, el dardo vuela distinto aunque sea No.2 o No.6. Con K-Flex tienes exactamente 90 grados constantes y un tacto ligeramente flexible que cede al choque con otro dardo. La versión No.6 es la más polivalente para steel tip, mientras que la No.2 da un extra de sustentación si sientes que tus dardos caen demasiado rápido.",
+      "queryES": "Target K-Flex plumas dardos",
+      "queryUS": "Target K-Flex dart flights"
+    },
+    {
+      "name": "L-Style L-Flight PRO (Variedad de Formas)",
+      "badge": "Moldeada Pro",
+      "bestFor": "Jugadores que buscan formas específicas como Kite, Pear o Slim con rigidez de competición",
+      "weightGrams": "0,7 g por pluma",
+      "tipOrBoardType": "Compatible con cañas estándar y L-Shaft mediante Champagne Ring",
+      "materialOrTech": "Polímero moldeado japonés de alta resistencia con borde reforzado",
+      "priceRange": "8 € – 12 € (juego de 3)",
+      "keySpecs": [
+        "Disponible en No.2, No.6 (L3 Shape), Kite, Pear y Slim",
+        "Aletas premoldeadas a 90 grados sin necesidad de desplegarlas",
+        "Sistema Champagne Ring que bloquea la pluma y evita robin hood",
+        "Bordes reforzados contra desgarros por impacto"
+      ],
+      "pros": [
+        "Permite probar formas rápidas como Kite o Slim manteniendo 90 grados reales",
+        "Más ligera en la cola que los sistemas integrados de una pieza",
+        "Compatible con múltiples longitudes y materiales de caña"
+      ],
+      "cons": [
+        "Requiere comprar los anillos Champagne Ring por separado si no vienen incluidos",
+        "Coste superior al de las plumas plegables de 100 micras"
+      ],
+      "analysis": "Si quieres explorar formas menos convencionales como Kite, Pear o Slim sin sufrir los pliegues irregulares del poliéster barato, las L-Style L-Flight PRO son la referencia del mercado. Al venir moldeadas de fábrica a 90 grados exactos, te permiten notar con precisión milimétrica la diferencia aerodinámica al pasar de una L3 (equivalente a No.6) a una Kite o Pear. Además, su peso contenido mantiene el centro de gravedad en el barril y el tapón Champagne Ring evita que la punta del segundo dardo destroce la caña.",
+      "queryES": "L-Style L-Flight PRO plumas",
+      "queryUS": "L-Style L-Flight PRO flights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "no2-vs-no6-diferencia",
+      "heading": "No.2 frente a No.6: las dos reinas del circuito",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista parecen casi iguales, pero esos milímetros extra de anchura de la No.2 generan mucha más resistencia al aire. La No.2 (Standard clásica) estabiliza el dardo casi al instante tras salir de tu mano y ayuda a que se clave con la cola ligeramente levantada.",
+        "La No.6 (a menudo llamada Shape o Small Standard) recorta ligeramente el perfil lateral. Mantiene gran parte de la estabilidad de la No.2, pero acelera un poco el vuelo, reduce la parábola y deja algo más de visibilidad en el triple 20 cuando ya tienes dos dardos clavados."
+      ],
+      "bullets": [
+        "Elige No.2 si lanzas suave, usas dardos pesados (24-28 g) o notas que el dardo colea.",
+        "Elige No.6 si buscas un vuelo algo más tenso y menos estorbo visual al agrupar.",
+        "Si dudas al empezar, la No.6 es hoy la forma de partida más equilibrada."
+      ],
+      "callout": {
+        "label": "Regla aerodinámica",
+        "text": "Cuanto mayor es la superficie de la pluma, más rápido corrige las imperfecciones de tu suelta y mayor es el ángulo hacia arriba con el que entra el dardo."
+      }
+    },
+    {
+      "id": "kite-y-pear-equilibrio",
+      "heading": "Kite y Pear: velocidad controlada y menos choques",
+      "level": 2,
+      "paragraphs": [
+        "Las plumas Kite (cometa) y Pear (pera) recortan las esquinas inferiores y superiores de la silueta estándar. Esto reduce el área total sin llegar al extremo de una Slim, logrando un dardo notablemente más rápido.",
+        "Al tener bordes redondeados o en diagonal, cuando un segundo dardo roza la pluma de otro ya clavado tiende a deslizarse hacia el sisal en lugar de engancharse en seco y caer al suelo."
+      ],
+      "bullets": [
+        "Kite: mantiene buena anchura arriba para estabilizar, pero despeja la base.",
+        "Pear: perfil ovalado muy limpio para tiros tensos en los que el dardo entra casi plano.",
+        "Funcionan muy bien combinadas con barriles de tipo torpedo o peso adelantado."
+      ]
+    },
+    {
+      "id": "slim-cuando-usarla",
+      "heading": "Slim: cuándo tiene sentido usar plumas estrechas",
+      "level": 2,
+      "paragraphs": [
+        "La pluma Slim apenas ofrece resistencia al aire. Fue muy popular en la época de los dardos ligeros de soft tip de 16-18 gramos y entre jugadores con un lanzamiento extremadamente rápido y recto, como si dispararan un dardo plano.",
+        "Si lanzas suave y pones una pluma Slim, el dardo perderá sustentación atrás y probablemente entrará inclinado hacia abajo o cabeceando. Por eso no es recomendable para principiantes que aún están puliendo la limpieza de su suelta."
+      ],
+      "bullets": [
+        "Recomendada para tiros muy rápidos y lineales.",
+        "Útil en soft tip ligero cuando buscas que el dardo llegue sin caer en exceso.",
+        "Permite agrupaciones muy cerradas porque casi no ocupa espacio visual."
+      ]
+    },
+    {
+      "id": "relacion-pluma-cana-angulo",
+      "heading": "Cómo interactúa la forma de la pluma con la longitud de caña",
+      "level": 2,
+      "paragraphs": [
+        "Nunca cambies de forma de pluma y de longitud de caña a la vez, o no sabrás qué provocó el cambio de vuelo. Una pluma grande (No.2) combinada con una caña larga genera muchísima palanca y eleva la cola del dardo en la diana.",
+        "Por el contrario, una pluma pequeña (Pear o Slim) con una caña corta hace que el dardo vuele más rápido y entre mucho más plano o incluso ligeramente caído."
+      ],
+      "bullets": [
+        "Dardo entra caído: sube a pluma No.2 o alarga la caña un paso.",
+        "Dardo entra demasiado vertical hacia arriba: baja a No.6/Kite o acorta la caña.",
+        "Prueba cada combinación nueva durante al menos 3 sesiones de 20 minutos antes de descartarla."
+      ]
+    },
+    {
+      "id": "impacto-en-agrupacion",
+      "heading": "Cómo afecta cada forma a la agrupación y los rebotes",
+      "level": 2,
+      "paragraphs": [
+        "En steel tip, el tamaño de la pluma del primer dardo influye directamente en el segundo y el tercero. Si tus plumas No.2 tapan por completo el segmento del triple 20 desde tu ángulo de visión, te costará encontrar el hueco limpio.",
+        "Pasar a No.6 o Kite despeja unos milímetros críticos de visibilidad alrededor del centro del triple, manteniendo suficiente estabilidad para no perder precisión en los dobles."
+      ],
+      "bullets": [
+        "Las plumas traslúcidas o claras reducen la sensación de bloqueo visual en triples cerrados.",
+        "Usa cañas giratorias (spinning) solo si chocas constantemente contra plumas rígidas.",
+        "Lleva siempre un juego de repuesto en el estuche: una aleta doblada arruina la simetría."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor forma de pluma para empezar a jugar a los dardos?",
+      "answer": "La forma No.2 o la No.6 son las mejores opciones para empezar. Su mayor superficie perdona pequeños errores al soltar el dardo con los dedos y estabiliza rápidamente la trayectoria antes de llegar a la diana, ayudándote a leer mejor qué haces bien y qué falla."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre una pluma No.2 y una No.6?",
+      "answer": "La No.2 es ligeramente más ancha y tiene unos 2 milímetros más de envergadura, ofreciendo mayor sustentación y un vuelo algo más lento. La No.6 es un poco más compacta, hace que el dardo viaje más rápido y ocupa menos espacio visual cuando buscas agrupar tres dardos."
+    },
+    {
+      "question": "¿Por qué mis dardos entran con la cola caída al cambiar a plumas Slim?",
+      "answer": "Porque una pluma Slim tiene mucha menos superficie para empujar el aire y sostener la parte trasera del dardo durante el vuelo. Si tu lanzamiento no es lo bastante rápido o tu barril tiene el peso atrás, la cola caerá antes de clavarse en el sisal."
+    },
+    {
+      "question": "¿Las plumas Kite o Pear sirven tanto para punta de acero como para electrónica?",
+      "answer": "Sí, todas las formas de plumas son compatibles con dardos de punta de acero y de punta de plástico, porque el encaje en la caña (ya sea estándar de ranura o moldeado) es universal. Solo debes elegir la que mejor acompañe la velocidad de tu lanzamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plumas-integradas-dardos",
+    "target-k-flex-vs-condor-axe",
+    "mejores-plumas-profesionales-dardos",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "reglas-oficiales-dardos-principiantes-puntuacion"
+  ]
+}

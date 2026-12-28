@@ -1,0 +1,227 @@
+{
+  "id": 228,
+  "slug": "puntas-acero-lisas-vs-estriadas-desgaste-sisal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Puntas Lisas vs Estriadas/Nano-Grip: Retención vs Desgaste",
+  "metaDescription": "Cómo evitar que las puntas agresivas arranquen mechones de sisal de tu diana cara y el truco del lijado suave para retención segura.",
+  "primaryKeyword": "puntas dardos lisas vs estriadas desgaste diana",
+  "secondaryKeywords": [
+    "puntas dardos lisas vs estriadas desgaste diana guia",
+    "puntas dardos lisas vs estriadas desgaste diana dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver puntas dardos lisas vs estriadas desgaste diana con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Swiss Point Storm",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "1,0 g – 1,5 g (punta integrada)",
+    "tipOrBoardType": "Puntas de acero (26 mm a 40 mm)",
+    "materialOrTungsten": "Acero endurecido liso, estriado o PVD",
+    "recommendedLevel": "Intermedio y avanzado",
+    "keyAlert": "Las puntas con estrías tipo sierra o anillos muy profundos acortan a la mitad la vida útil de una diana de sisal doméstica."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1587,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las puntas de acero lisas ofrecen la mayor durabilidad para tu diana de sisal porque separan las fibras al entrar y salen sin arrastrarlas. Por el contrario, las puntas estriadas o con nano-grip ofrecen una retención superior en dianas muy gastadas y mejor agarre para apoyar un dedo, pero arrancan micro-fibras de sisal al extraer el dardo. La mejor solución para casa es usar puntas lisas (o Storm) ligeramente matizadas con lija fina de grano 400-600.",
+  "comparisonTable": {
+    "caption": "Comparativa real entre puntas de acero lisas, lijadas y estriadas/nano-grip",
+    "headers": [
+      "Tipo de punta",
+      "Retención en sisal",
+      "Desgaste de la diana",
+      "Agarre para dedo frontal",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Lisa cromada de fábrica",
+        "Baja-media (puede resbalar nueva)",
+        "Mínimo",
+        "Muy bajo",
+        "Poca retención hasta que se raya un poco"
+      ],
+      [
+        "Lisa con lijado suave (grano 400)",
+        "Alta y progresiva",
+        "Muy bajo",
+        "Bajo-medio",
+        "Uso diario en diana propia de alta gama"
+      ],
+      [
+        "Estriada o con anillos (Ringed)",
+        "Muy alta",
+        "Alto (arrastra fibras al sacar)",
+        "Alto",
+        "Dianas de pub muy duras o apoyo frontal"
+      ],
+      [
+        "Nano-grip / Diamond / Quartz",
+        "Máxima",
+        "Moderado-alto según grano",
+        "Muy alto",
+        "Torneos y jugadores con dedo en la punta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Swiss Point Storm",
+      "badge": "Acabado sin escalón",
+      "bestFor": "Proteger las plumas y lograr una transición lisa o con micro-grip según versión",
+      "weightGrams": "1,2 g aprox.",
+      "materialOrTech": "Acero endurecido con perfil cónico integrado (flush)",
+      "tipOrBoardType": "Puntas Swiss Point roscadas",
+      "priceRange": "12 € – 18 € (pack de 3)",
+      "keySpecs": [
+        "Diseño sin escalón que une punta y barril de forma continua",
+        "Disponibles en versión lisa (Smooth), Nano y Diamond",
+        "Longitudes de 26 mm, 30 mm y 35 mm",
+        "Cambio en segundos con la herramienta Swiss Point"
+      ],
+      "pros": [
+        "Reduce drásticamente los cortes y desgaste de las plumas",
+        "Permite elegir versión lisa para cuidar tu diana en casa",
+        "Evita desviaciones bruscas cuando un dardo roza a otro"
+      ],
+      "cons": [
+        "Solo compatible con barriles Target con rosca Swiss Point",
+        "Las versiones Nano o Diamond siguen castigando más el sisal que la lisa"
+      ],
+      "analysis": "Las Target Swiss Point Storm demuestran por qué no hace falta sacrificar la salud de tu diana para mejorar el rendimiento. Su versión Smooth (lisa) elimina el escalón metálico entre la punta y la nariz del barril, lo que protege tus plumas de cortes prematuros y mejora el deslizamiento al agrupar en el triple 20. Si en algún torneo te encuentras con una diana vieja y dura donde las puntas lisas resbalan, puedes desenroscarlas y montar las versiones Nano o Diamond en treinta segundos sin dañar tu tablero doméstico.",
+      "queryES": "Target Swiss Point Storm puntas acero",
+      "queryUS": "Target Swiss Point Storm dart points"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana de referencia",
+      "bestFor": "Comprobar cómo responde el sisal de doble densidad frente a puntas lisas y lijadas",
+      "weightGrams": "5,0 kg aprox.",
+      "materialOrTech": "Sisal keniano de doble densidad",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "Capa exterior de menor densidad para retener puntas lisas sin esfuerzo",
+        "Núcleo interior comprimido que frena el exceso de penetración",
+        "Araña ultrafina sin grapas",
+        "Excelente autoreparación de las fibras tras sacar el dardo"
+      ],
+      "pros": [
+        "No necesita puntas agresivas para sujetar el dardo",
+        "Las fibras se cierran limpiamente si usas puntas lisas",
+        "Gran longevidad con rotación semanal"
+      ],
+      "cons": [
+        "Si usas puntas tipo sierra o muy estriadas, el sisal se deshilacha antes",
+        "Precio medio-alto que conviene proteger cuidando el tipo de punta"
+      ],
+      "analysis": "Invertir en una buena diana como la Winmau Blade 6 Dual Core cambia por completo la ecuación entre retención y desgaste. Su capa superficial menos comprimida está diseñada precisamente para que una punta lisa convencional entre con suavidad y quede sujeta sin necesidad de estrías agresivas. Si acompañas esta diana con puntas lisas ligeramente matizadas, conservarás el triple 20 limpio durante meses, mientras que el uso diario de puntas estriadas profundas acabará arrancando mechones visibles en pocas semanas.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actua-punta-en-sisal",
+      "heading": "1. Qué ocurre dentro del sisal cuando entra y sale cada tipo de punta",
+      "paragraphs": [
+        "Una diana profesional no es un bloque sólido, sino millones de fibras de sisal prensadas en paralelo formando un cilindro compacto. Cuando una punta lisa penetra en el tablero, simplemente separa esas fibras hacia los lados; al extraer el dardo, la presión lateral devuelve las fibras a su sitio cerrando el orificio.",
+        "En cambio, una punta con estrías profundas o ranuras transversales actúa como un pequeño arpón. Al entrar separa las fibras, pero al tirar del dardo hacia fuera, cada escalón metálico engancha y arrastra hebras de sisal hacia la superficie. Con el tiempo, ese efecto produce pelusa, pérdida de densidad en el sector y agujeros que ya no cierran."
+      ],
+      "bullets": [
+        "Las puntas lisas preservan la densidad original del T20 durante mucho más tiempo.",
+        "Las puntas estriadas suelen obligar a girar el dardo al sacarlo para no arrancar fibras."
+      ],
+      "callout": {
+        "label": "Regla práctica en casa",
+        "text": "Si pagas 70-100 € por una diana de sisal premium, evita las puntas con anillos profundos o dientes de sierra para entrenar a diario."
+      }
+    },
+    {
+      "id": "cuando-tienen-sentido-estriadas",
+      "heading": "2. Cuándo tienen sentido real las puntas estriadas o nano-grip",
+      "paragraphs": [
+        "No todo es negativo en las puntas con relieve. Existen dos situaciones concretas donde aportan una ventaja real: primero, si apoyas el dedo índice o corazón directamente sobre la punta al sujetar el dardo y necesitas fricción para que no resbale con el sudor.",
+        "Segundo, cuando compites en ligas de bares o locales con dianas de sisal muy antiguas, resecas o castigadas donde los dardos ligeros tienden a caerse solos. En esos tableros endurecidos, un acabado nano-grip o un micro-anillado fino marca la diferencia entre sumar un triple o verlo caer al suelo."
+      ],
+      "bullets": [
+        "Apoyo frontal del dedo: busca anillos solo en la base cercana al barril, dejando lisa la zona que entra en la diana.",
+        "Dianas duras de torneo: el nano-grip arenado agarra bien sin ser tan destructivo como las estrías anchas."
+      ]
+    },
+    {
+      "id": "truco-lijado-suave",
+      "heading": "3. El truco del lijado suave para retención segura sin destrozar la diana",
+      "paragraphs": [
+        "Muchos jugadores profesionales utilizan puntas completamente lisas a simple vista, pero nunca las juegan con el brillo espejo de fábrica. El secreto está en crear una micro-textura uniforme en la zona de penetración mediante un lijado ligero.",
+        "Solo necesitas un trozo de papel de lija fino (grano 400 o 600) o el lateral de una piedra abrasiva. Sujeta la lija alrededor de los primeros 10 milímetros de la punta y gira el dardo diez o doce veces haciendo una presión moderada. El resultado es un acabado satinado mate que frena el retroceso en el sisal sin arrancar ni una sola fibra al sacar el dardo."
+      ],
+      "bullets": [
+        "Lija siempre en sentido circular alrededor de la punta, nunca solo longitudinalmente.",
+        "No toques los últimos 2 mm de la nariz con lija gruesa para no deformar la redondez.",
+        "Repite el proceso cada dos o tres meses si notas que la punta vuelve a pulirse por el uso."
+      ]
+    },
+    {
+      "id": "puntas-negras-vs-plateadas",
+      "heading": "4. Puntas negras PVD frente a puntas plateadas cromadas",
+      "paragraphs": [
+        "Si no quieres usar lija, la elección del acabado de fábrica también influye. Las puntas plateadas cromadas son las más resbaladizas cuando están nuevas, mientras que las puntas negras con recubrimiento PVD o fosfatado ofrecen de serie un coeficiente de fricción ligeramente superior.",
+        "Por eso muchos fabricantes montan puntas negras en sus barriles de gama media y alta: se clavan mejor desde el primer día y respetan el sisal casi igual que una punta lisa plateada. El único inconveniente es puramente estético, ya que la pintura negra se desgasta en la punta tras unas semanas de juego."
+      ],
+      "bullets": [
+        "Punta negra lisa: el mejor equilibrio directo de caja para jugar en casa.",
+        "Punta plateada lisa: más longeva visualmente, pero casi siempre pide un lijado suave inicial."
+      ]
+    },
+    {
+      "id": "como-sacar-dardos-cuidando-tablero",
+      "heading": "5. Cómo extraer los dardos para alargar la vida del sisal",
+      "paragraphs": [
+        "Incluso usando puntas estriadas o nano-grip, la forma en que retiras los dardos del tablero influye enormemente en el desgaste. Tirar de golpe en ángulo torcido abre el canal de fibras y acelera la aparición de bultos en los sectores más castigados.",
+        "Sujeta el barril con firmeza, aplica un ligero giro de un cuarto de vuelta si llevas puntas con relieve y tira hacia atrás siguiendo exactamente el mismo ángulo con el que entró el dardo. Si tienes una diana de gama alta y las fibras empiezan a asomar ligeramente, nunca las cortes con tijeras: presiónalas hacia dentro con el pulgar tras rotar la diana."
+      ],
+      "bullets": [
+        "Extrae los dardos de uno en uno si están muy juntos en el T20.",
+        "Evita tirar de la caña o la pluma para no aflojar la rosca ni doblar el eje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las puntas Target Swiss Point Nano rompen mucho la diana?",
+      "answer": "Desgastan más que una punta lisa convencional, pero bastante menos que las puntas con estrías anchas o tipo sierra. Al ser un micro-grabado superficial muy fino, retienen bien el dardo en el sisal sin arrancar grandes mechones, aunque si entrenas dos horas al día en casa notarás antes el desgaste en el triple 20 que con una Storm lisa."
+    },
+    {
+      "question": "¿Puedo lijar unas puntas negras de fábrica?",
+      "answer": "Sí, aunque al pasar la lija eliminarás el recubrimiento negro de los milímetros lijados y quedará a la vista el acero gris mate debajo. Si quieres conservar el color negro de la punta, pruébalas primero tal como vienen de serie, porque el acabado oscuro ya ofrece algo más de agarre que el cromado brillante."
+    },
+    {
+      "question": "¿Qué longitud de punta es mejor para no dañar el sisal?",
+      "answer": "La longitud estándar visible de 26 mm a 30 mm es la más equilibrada. Las puntas más largas (35 mm o 40 mm) no dañan más el sisal por sí mismas, pero ofrecen más espacio para agrupar barriles en el mismo sector y requieren que el núcleo interno de la diana esté en buen estado para frenarlas sin tocar la madera trasera."
+    },
+    {
+      "question": "¿Por qué se me quedan pegadas algunas puntas en dianas nuevas?",
+      "answer": "Las dianas nuevas de alta densidad como la Blade 6 Triple Core o la Target Tor presionan con mucha fuerza las puntas, especialmente si son puntas negras o con recubrimiento texturizado. Es completamente normal durante las primeras semanas; gira ligeramente el barril al extraerlo hasta que el sisal se asiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-puntas-repuesto-soft-tip-steel-tip",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "grosor-plumas-dardos-75-100-150-micras",
+    "winmau-blade-6-dual-core-analisis",
+    "winmau-blade-6-triple-core-analisis"
+  ]
+}

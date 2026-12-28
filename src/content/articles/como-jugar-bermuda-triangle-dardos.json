@@ -1,0 +1,246 @@
+{
+  "id": 130,
+  "slug": "como-jugar-bermuda-triangle-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo Jugar a Bermuda Triangle en Dardos Paso a Paso",
+  "metaDescription": "Variante avanzada del Halve-It con rondas de cualquier doble, cualquier triple y el Bullseye para entrenamientos completos de 13 turnos.",
+  "primaryKeyword": "reglas juego bermuda triangle dardos",
+  "secondaryKeywords": [
+    "reglas juego bermuda triangle dardos guia",
+    "reglas juego bermuda triangle dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas juego bermuda triangle dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Dartsmate Elite",
+    "Winmau Blade 6"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18g – 25g (acero o electrónica)",
+    "tipOrBoardType": "Diana de sisal o electrónica",
+    "materialOrTungsten": "Cualquier material",
+    "recommendedLevel": "Intermedio a avanzado",
+    "keyAlert": "Sus 13 rondas consecutivas (incluyendo dobles, triples y Bullseye) castigan cualquier fallo total dividiendo tu puntuación a la mitad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1489,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Bermuda Triangle es la versión extendida y más exigente del clásico juego Halve-It, diseñada en 13 rondas consecutivas (12, 13, 14, Cualquier Doble, 15, 16, 17, Cualquier Triple, 18, 19, 20, Bullseye y el Triple Bullseye o Doble Bull final según variante). En cada turno lanzas tres dardos para sumar todos los puntos posibles dentro del objetivo marcado. Si terminas una ronda sin acertar ni un solo dardo en el objetivo asignado, tu puntuación acumulada se divide a la mitad.",
+  "comparisonTable": {
+    "caption": "Tabla oficial de las 13 rondas de Bermuda Triangle en dardos",
+    "headers": [
+      "Ronda",
+      "Objetivo",
+      "Puntuación válida",
+      "Si fallas los 3 dardos"
+    ],
+    "rows": [
+      [
+        "1 a 3",
+        "Números 12, 13 y 14",
+        "Sencillo, doble o triple del número",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "4",
+        "Cualquier Doble (D)",
+        "Valor del doble acertado (ej. D16 = 32)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "5 a 7",
+        "Números 15, 16 y 17",
+        "Sencillo, doble o triple del número",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "8",
+        "Cualquier Triple (T)",
+        "Valor del triple acertado (ej. T20 = 60)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "9 a 11",
+        "Números 18, 19 y 20",
+        "Sencillo, doble o triple del número",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "12",
+        "Bullseye (25 o 50)",
+        "Verde (25) y Rojo (50)",
+        "Marcador total ÷ 2"
+      ],
+      [
+        "13",
+        "Double Bull (50) o Cualquier 3x20/Bull",
+        "50 pts por cada centro rojo (varía por sala)",
+        "Marcador total ÷ 2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartsmate Elite Marcador Electrónico",
+      "badge": "Para diana de sisal",
+      "bestFor": "Llevar cuentas, divisiones y medias automáticamente junto a tu diana de pelo",
+      "weightGrams": "950 g aprox.",
+      "materialOrTech": "Consola digital táctil con pantalla LED de alto contraste",
+      "tipOrBoardType": "Accesorio marcador para sisal",
+      "priceRange": "85 € – 110 € / $95 – $120",
+      "keySpecs": [
+        "Calcula medias de 3 dardos y porcentajes de cierre al instante",
+        "Evita errores aritméticos en entrenamientos largos de 13 rondas",
+        "Admite juego contra la máquina (Solo Practice) y partidas en pareja",
+        "Pantalla muy brillante visible desde los 2,37 metros del oche"
+      ],
+      "pros": [
+        "Ahorra tiempo y discusiones al sumar puntos",
+        "Diseño compacto que se atornilla junto a la diana",
+        "Teclas grandes pensadas para pulsar rápido"
+      ],
+      "cons": [
+        "Precio superior al de una pizarra de tiza o rotulador",
+        "No registra automáticamente dónde cae el dardo (tú introduces el valor)"
+      ],
+      "analysis": "Cuando entrenas juegos largos de 13 turnos como Bermuda Triangle sobre una diana de sisal, andar sumando y dividiendo entre dos con tiza después de cada visita corta bastante el ritmo. Un marcador digital de pared como el Dartsmate Elite convierte tu zona de tiro en un puesto de entrenamiento mucho más ágil. Aunque nació enfocado principalmente al 501 y al seguimiento de medias, su teclado rápido y pantalla LED clara facilitan enormemente llevar tus sesiones diarias y medir si tu promedio sube con los meses.",
+      "queryES": "Dartsmate Elite marcador dardos",
+      "queryUS": "Dartsmate Elite electronic dart scorer"
+    },
+    {
+      "name": "Winmau Blade 6 Diana de Sisal",
+      "badge": "Superficie recomendada",
+      "bestFor": "Afrontar las 13 rondas de Bermuda Triangle sin rebotes en alambres",
+      "weightGrams": "4,8 kg aprox.",
+      "materialOrTech": "Sisal de África Oriental y alambre ultrafino 60°",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "55 € – 68 € / $62 – $75",
+      "keySpecs": [
+        "Cobertura completa del 12 al 20 con alambres sin grapas",
+        "Anillo numérico giratorio de bajo reflejo",
+        "Bullseye sin grapas para no rebotar en las rondas 12 y 13",
+        "Montaje estable Rota-Lock"
+      ],
+      "pros": [
+        "El centro rojo sin grapas aumenta tus aciertos en las rondas finales",
+        "Excelente retención de dardos de todo peso",
+        "Gran durabilidad para entrenamientos diarios"
+      ],
+      "cons": [
+        "No incluye surround ni marcador",
+        "Requiere rotación periódica"
+      ],
+      "analysis": "Lo más cruel de Bermuda Triangle llega en sus dos últimas rondas, cuando te juegas todo lo acumulado en el Bullseye y un rebote contra una grapa metálica del centro te parte la puntuación por la mitad. La Winmau Blade 6 elimina por completo las grapas en toda la diana —incluido el anillo del Bullseye— gracias a su alambre triangular de 60 grados. Además, como en este juego disparas sistemáticamente desde el 12 hasta el 20, repartes el desgaste por toda la parte superior e izquierda del sisal de forma muy equilibrada.",
+      "queryES": "Winmau Blade 6 diana sisal",
+      "queryUS": "Winmau Blade 6 bristle dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-bermuda-vs-halve-it",
+      "heading": "En qué se diferencia Bermuda Triangle de Halve-It",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten la misma regla de penalización (dividir el marcador a la mitad si terminas una ronda sin acertar el objetivo), Bermuda Triangle es una versión mucho más larga y completa pensada para entrenar todos los números altos del tablero.",
+        "Mientras Halve-It suele durar 7 rondas saltando números, Bermuda Triangle recorre de forma ordenada todos los sectores del 12 al 20 e intercala rondas de dobles, triples y doble remate en el centro. En total son 13 rondas donde recorres prácticamente todo el mapa del Cricket y del 501."
+      ],
+      "bullets": [
+        "Duración aproximada: 15-20 minutos para 2 jugadores; 10 minutos en solitario.",
+        "Mayor exigencia mental: las dos últimas rondas consecutivas en el Bullseye suelen decidir al ganador."
+      ]
+    },
+    {
+      "id": "desarrollo-paso-a-paso",
+      "heading": "Desarrollo paso a paso de las 13 rondas",
+      "level": 2,
+      "paragraphs": [
+        "Todos los jugadores arrancan con 0 puntos (o con 40 puntos base si pactáis que la primera ronda ya tenga riesgo). En cada turno lanzas tus tres dardos hacia el objetivo correspondiente en orden estricto del 1 al 13.",
+        "En las rondas de números sencillos (12, 13, 14, 15, 16, 17, 18, 19 y 20) suma cualquier impacto dentro de ese sector: un sencillo vale su número, un doble vale el doble y un triple vale el triple."
+      ],
+      "bullets": [
+        "Ronda 4 (Cualquier Doble): solo puntúan los dardos clavados en el anillo exterior de dobles.",
+        "Ronda 8 (Cualquier Triple): solo puntúan los dardos clavados en el anillo interior de triples.",
+        "Ronda 12 (Bullseye): valen tanto el anillo verde (25) como el centro rojo (50).",
+        "Ronda 13 (Remate final): en la regla más dura solo vale el Bullseye rojo (50); en la variante estándar americana basta con repetir Bullseye (25/50) o sumar todos los puntos en un sector elegido."
+      ],
+      "callout": {
+        "label": "Nota sobre la Ronda 13",
+        "text": "Antes de empezar, acordad cómo jugar la ronda 13: exigir solo centro rojo (50) es brutal y emocionante, pero si jugáis con principiantes conviene permitir también el 25 verde."
+      }
+    },
+    {
+      "id": "tactica-supervivencia-13-turnos",
+      "heading": "Táctica de supervivencia: cómo no hundir tu marcador en la ronda 8 y 12",
+      "level": 2,
+      "paragraphs": [
+        "En Bermuda Triangle la regularidad vale más que una ronda aislada de 180 puntos. De poco sirve sumar 140 en el número 20 si luego fallas el Bullseye y pierdes la mitad de tu ventaja.",
+        "La regla táctica fundamental es dividir mentalmente tu turno: intenta sumar grande con el primer y segundo dardo, pero si llegas al tercer dardo con cero aciertos en esa ronda, olvida el triple y apunta al centro del sector sencillo para salvar tu marcador."
+      ],
+      "bullets": [
+        "En la ronda 4 (Cualquier Doble), elige tu doble más fiable (D16, D20 o D18) y no cambies de objetivo entre dardos salvo que bloquees el hueco.",
+        "En la ronda 8 (Cualquier Triple), el Triple 19 suele estar más despejado visualmente que el Triple 20 si ya llevas muchos puntos acumulados."
+      ]
+    },
+    {
+      "id": "bares-y-dianas-electronicas",
+      "heading": "Por qué es un clásico en ligas de soft tip y entrenamientos de club",
+      "level": 2,
+      "paragraphs": [
+        "Quienes juegan en dianas electrónicas conocen este formato porque muchas máquinas recreativas americanas y europeas lo incluyen de serie bajo el nombre 'Bermuda' o 'Bermuda Triangle'.",
+        "Su éxito como rutina de club se debe a que obliga a calentar todos los sectores que luego usarás en Cricket (15 al 20 + Bull) añadiendo además el 12, el 13 y el 14, números muy habituales para preparar cierres impares en 501."
+      ],
+      "bullets": [
+        "Excelente prueba de nivel semanal: anota tu total tras las 13 rondas.",
+        "Principiante: 150-250 puntos | Intermedio: 300-450 puntos | Avanzado: +550 puntos."
+      ]
+    },
+    {
+      "id": "variante-bermuda-inversa",
+      "heading": "Variante rápida: Bermuda en parejas o por equipos",
+      "level": 2,
+      "paragraphs": [
+        "Si sois cuatro personas en casa, Bermuda Triangle funciona de maravilla jugando por parejas alternas (2 contra 2) compartiendo un mismo marcador por equipo.",
+        "En este formato, un miembro de la pareja lanza la ronda completa y su compañero asume la siguiente. La presión cuando tu compañero te deja 450 puntos antes de la ronda de 'Cualquier Triple' convierte una tarde tranquila en una auténtica final."
+      ],
+      "callout": {
+        "label": "Consejo de grupo",
+        "text": "Si jugáis por parejas, redondead siempre los decimales hacia arriba al dividir entre dos (ej. 225 ÷ 2 = 113) para mantener números limpios."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia exacta entre Halve-It y Bermuda Triangle?",
+      "answer": "Ambos comparten la regla de dividir tu puntuación a la mitad cuando fallas los tres dardos de una ronda. La diferencia es que Halve-It suele tener 7 rondas cortas, mientras que Bermuda Triangle tiene 13 rondas fijas recorriendo todos los números del 12 al 20 más dobles, triples y doble ronda de Bull."
+    },
+    {
+      "question": "¿En la ronda 4 de Bermuda Triangle cuenta el Bullseye rojo como doble?",
+      "answer": "Depende de la casa o de la máquina electrónica. En muchas dianas electrónicas el centro rojo (50) sí cuenta como doble válido en la ronda 4; sin embargo, en partidas de sisal entre amigos suele pactarse que solo valen los dobles exteriores del 1 al 20."
+    },
+    {
+      "question": "¿Qué puntuación se considera buena en Bermuda Triangle jugando solo?",
+      "answer": "Superar los 300 puntos al final de las 13 rondas indica un nivel intermedio sólido, ya que implica haber superado las rondas de dobles, triples y Bullseye sin sufrir demasiadas divisiones. Pasar de 500 puntos requiere conectar varios triples y acertar en el centro rojo."
+    },
+    {
+      "question": "¿Puedo jugar a Bermuda Triangle en una diana de sisal normal?",
+      "answer": "Sí, solo necesitas una pizarra o una hoja con las 13 filas escritas en el margen izquierdo (12, 13, 14, D, 15, 16, 17, T, 18, 19, 20, Bull, Double Bull) e ir anotando tu total acumulado tras cada turno."
+    }
+  ],
+  "relatedSlugs": [
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "reglas-cricket-dardos-como-jugar-cerrar",
+    "dardos-soft-tip-18-gramos-tungsteno",
+    "mejores-plumas-profesionales-dardos"
+  ]
+}

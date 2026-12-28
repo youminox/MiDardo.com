@@ -1,0 +1,222 @@
+{
+  "id": 236,
+  "slug": "como-limpiar-reparar-matriz-diana-electronica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-electronicas-smart",
+  "title": "Cómo Limpiar y Desatascar Segmentos de una Diana Electrónica",
+  "metaDescription": "Solución paso a paso cuando un sector deja de marcar o marca solo: limpieza de puntas atascadas en la matriz y ajuste de tornillos traseros.",
+  "primaryKeyword": "como limpiar y reparar segmentos diana electronica",
+  "secondaryKeywords": [
+    "como limpiar y reparar segmentos diana electronica guia",
+    "como limpiar y reparar segmentos diana electronica dardos",
+    "como mejorar en dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como limpiar y reparar segmentos diana electronica con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Viper Dart Point Remover",
+    "Karella CB-50"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Mantenimiento electrónico)",
+    "tipOrBoardType": "Dianas electrónicas domésticas y Smart (Gran Board, Karella, etc.)",
+    "materialOrTungsten": "Segmentos ABS + membrana de matriz conductiva",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Nunca uses alcohol fuerte ni líquidos limpiadores directamente sobre las pistas de carbono de la membrana."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1535,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una diana electrónica deja de marcar un sector o marca puntos fantasma sin que nadie lance, la causa suele ser una punta de plástico partida atascada entre el segmento y la membrana, suciedad acumulada o tornillos traseros demasiado apretados. Desenchufa la diana, extrae las puntas rotas empujándolas desde fuera o abriendo la tapa trasera con destornillador, limpia el polvo con brocha seca y vuelve a cerrar sin apretar en exceso.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de fallos en dianas electrónicas y su reparación",
+    "headers": [
+      "Fallo detectado",
+      "Causa más frecuente",
+      "Acción de reparación",
+      "Herramienta necesaria"
+    ],
+    "rows": [
+      [
+        "Segmento hundido que marca solo",
+        "Punta partida atrapada o tornillo trasero pasado",
+        "Abrir tapa trasera, sacar restos y aflojar ¼ de vuelta",
+        "Destornillador de estrella"
+      ],
+      [
+        "Un segmento no responde al impacto",
+        "Polvo en la goma amortiguadora o pista suelta",
+        "Limpiar contactos secos y revisar cable plano (ribbon)",
+        "Brocha suave y paño de microfibra"
+      ],
+      [
+        "Punta partida a ras del agujero",
+        "Fatiga del plástico 2BA al entrar torcido",
+        "Empujar hacia atrás con extractor (nunca taladrar)",
+        "Viper Dart Point Remover"
+      ],
+      [
+        "Fallos aleatorios en toda una fila",
+        "Conector de la membrana flojo o humedad",
+        "Desconectar, limpiar pin y reinsertar cinta plana",
+        "Aire comprimido suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Viper Dart Point Remover",
+      "badge": "Herramienta imprescindible",
+      "bestFor": "Empujar hacia dentro puntas de plástico rotas sin abrir toda la diana cada semana",
+      "weightGrams": "60 g aprox.",
+      "materialOrTech": "Cuerpo ergonómico con punzón metálico calibrado",
+      "tipOrBoardType": "Accesorio para dianas soft tip",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Punta metálica del diámetro exacto de los orificios soft tip",
+        "Empuja los restos partidos hacia la cámara trasera en segundos",
+        "Evita dañar los bordes cónicos del segmento plástico",
+        "Tamaño compacto para guardar junto a la diana"
+      ],
+      "pros": [
+        "Soluciona el 80% de atascos sin desmontar la carcasa",
+        "Mucho más seguro que usar clavos o destornilladores improvisados",
+        "Dura toda la vida"
+      ],
+      "cons": [
+        "Si se acumulan muchas puntas dentro tendrás que abrir igualmente para vaciarlas",
+        "No repara fallos eléctricos de la membrana"
+      ],
+      "analysis": "Tener un extractor como el Viper Dart Point Remover colgado al lado de tu diana electrónica evita que un atasco tonto arruine una partida con amigos. Cuando una punta 2BA se parte al ras dentro del triple 20, intentar sacarla con unas pinzas suele hundirla más o arañar el plástico. Con esta herramienta simplemente alineas el punzón con el orificio y das un golpe seco suave para que el trozo caiga a la bandeja interna, dejando el agujero despejado al instante.",
+      "queryES": "Viper Dart Point Remover extractor puntas",
+      "queryUS": "Viper Dart Point Remover tool"
+    },
+    {
+      "name": "Karella CB-50",
+      "badge": "Diana de fácil mantenimiento",
+      "bestFor": "Disfrutar de una diana electrónica doméstica con segmentos y matriz fácilmente accesibles",
+      "weightGrams": "3,8 kg aprox.",
+      "materialOrTech": "Segmentos de dos agujeros (torneo) con matriz desmontable",
+      "tipOrBoardType": "Diana electrónica reglamentaria",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Diseño modular que facilita abrir el panel trasero para limpieza",
+        "Repuestos de segmentos y membrana disponibles en Europa",
+        "Orificios de 2 puntos estándar de competición",
+        "Modos de juego completos hasta 16 jugadores"
+      ],
+      "pros": [
+        "Mantenimiento sencillo con un simple destornillador",
+        "Buena disponibilidad de recambios frente a marcas genéricas",
+        "Marcado fiable tras miles de lanzamientos"
+      ],
+      "cons": [
+        "No tiene conectividad Bluetooth avanzada tipo Gran Board",
+        "Requiere revisar periódicamente la bandeja interna si rompes muchas puntas"
+      ],
+      "analysis": "A la hora de comprar una diana electrónica, la facilidad de mantenimiento marca la diferencia entre un aparato que dura cinco años y uno que acaba en el trastero. La Karella CB-50 destaca precisamente porque su carcasa trasera se desmonta de forma limpia y ordenada, permitiendo limpiar residuos de puntas rotas, sustituir un segmento rajado o cambiar la lámina de matriz en cuestión de minutos sin tener que despegar cables soldados.",
+      "queryES": "Karella CB-50 diana electronica",
+      "queryUS": "Karella CB-50 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sintomas-segmento-atascado",
+      "heading": "1. Cómo detectar si el fallo es mecánico o de la matriz",
+      "paragraphs": [
+        "Antes de abrir nada, observa cómo se comporta el fallo. Si un segmento concreto (por ejemplo, el triple 20 o el 19 simple) marca puntos él solo de forma continua o nada más encender la diana pita sin haber tirado ningún dardo, casi siempre hay un segmento presionado contra la matriz.",
+        "Esto ocurre por dos motivos: o bien se ha quedado un trozo de punta partida atrapado detrás del segmento empujando la membrana, o el segmento se ha encajado de lado tras un impacto fuerte. Si en cambio el segmento está suelto al tacto pero no registra ningún punto al presionarlo con el dedo, el problema suele estar en polvo acumulado o en la cinta de conexión."
+      ],
+      "bullets": [
+        "Presiona suavemente con el dedo cada sector problemático: debes notar un clic elástico y retorno inmediato.",
+        "Si un sector queda hundido y no vuelve hacia fuera, está atascado mecánicamente."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica",
+        "text": "Desconecta siempre el adaptador de corriente o retira las pilas antes de abrir la tapa trasera de cualquier diana electrónica."
+      }
+    },
+    {
+      "id": "abrir-limpiar-interior-paso-a-paso",
+      "heading": "2. Paso a paso para abrir la diana y limpiar el interior",
+      "paragraphs": [
+        "Coloca la diana boca abajo sobre una mesa cubierta con una toalla o manta para no rayar los segmentos frontales ni romper la pantalla LED. Retira todos los tornillos del perímetro trasero agrupándolos en un cuenco, ya que algunos modelos usan tornillos de distinta longitud en las esquinas.",
+        "Al levantar la tapa trasera verás la placa electrónica principal y una cinta plana flexible (ribbon cable) que la conecta con la matriz de láminas. Desconéctala con mucha suavidad si necesitas retirar la tapa del todo, y levanta la lámina de goma amortiguadora para sacudir todos los trozos de puntas rotas acumulados entre los segmentos."
+      ],
+      "bullets": [
+        "Usa una brocha limpia y seca o aire comprimido suave para retirar el polvo plástico.",
+        "Comprueba que no haya ningún segmento rajado o con las patillas laterales rotas.",
+        "Si un segmento está muy castigado (como el T20), puedes intercambiarlo por otro idéntico menos usado (como el T12 o T4) si tienen el mismo molde."
+      ]
+    },
+    {
+      "id": "limpiar-matriz-conductiva",
+      "heading": "3. Cómo limpiar la matriz de membrana sin estropear las pistas",
+      "paragraphs": [
+        "La matriz es un sándwich de dos láminas de plástico transparente con pistas impresas de carbono o plata separadas por una lámina espaciadora perforada. Con el tiempo, el polvo fino de plástico o la humedad ambiental se cuelan entre las hojas y provocan falsos contactos o sectores muertos.",
+        "Pasa un paño de microfibra completamente seco (o ligeramente humedecido solo con agua destilada y bien escurrido, dejando secar al aire 30 minutos antes de montar). Nunca apliques acetona, alcohol fuerte ni limpiacristales abrasivos sobre las pistas oscuras de carbono, porque disuelven la tinta conductora."
+      ],
+      "bullets": [
+        "Revisa la zona donde la cinta plana entra en el conector de la placa por si hay sulfatación o dobleces.",
+        "Asegúrate de que las tres capas de la matriz queden perfectamente alineadas con los pines guía antes de cerrar."
+      ]
+    },
+    {
+      "id": "ajuste-tornillos-traseros",
+      "heading": "4. El truco de los tornillos traseros: por qué no apretar a tope",
+      "paragraphs": [
+        "Uno de los errores más frecuentes tras limpiar una diana electrónica es volver a atornillar la carcasa trasera aplicando toda la fuerza posible con un atornillador eléctrico. Si comprimes en exceso las dos mitades de la diana, la goma amortiguadora presiona permanentemente los segmentos contra la matriz.",
+        "El resultado es que la diana empieza a marcar puntos fantasma en cuanto la cuelgas en la pared. Aprieta los tornillos a mano hasta notar el primer tope firme y, si algún sector queda demasiado sensible, afloja un cuarto de vuelta los tornillos más cercanos a esa zona."
+      ],
+      "bullets": [
+        "Utiliza siempre destornillador manual al cerrar carcasas de plástico ABS.",
+        "Prueba todos los sectores con la mano antes de volver a colgarla en la pared."
+      ]
+    },
+    {
+      "id": "como-prevenir-roturas-y-atascos",
+      "heading": "5. Cómo reducir roturas de puntas y alargar la vida de la matriz",
+      "paragraphs": [
+        "La mayoría de atascos se producen por usar puntas de plástico viejas, demasiado largas o de mala calidad que se quiebran justo en el borde del agujero. Además, las puntas que han pasado meses en un cajón al sol o cerca de un radiador se resecan y se vuelven quebradizas.",
+        "Cambia las puntas en cuanto empiecen a blanquearse en la base o a doblarse, utiliza puntas cortas rígidas si lanzas con fuerza y respeta el límite de 18-20 gramos de peso total del dardo para no machacar la membrana de sensores."
+      ],
+      "bullets": [
+        "Empuja los trozos rotos hacia dentro con un extractor calibrado en lugar de forzarlos con alicates.",
+        "Guarda las puntas de repuesto en una bolsa cerrada lejos del calor directo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar spray limpiacontactos en la matriz de mi diana electrónica?",
+      "answer": "Ten mucho cuidado. Los limpiacontactos electrónicos de residuo cero están pensados para conectores metálicos y placas PCB, pero algunos disolventes agresivos pueden atacar las tintas de carbono de las membranas flexibles o deformar el plástico fino. Úsalo únicamente en el conector de la placa si está oxidado, y limpia la membrana en seco con microfibra."
+    },
+    {
+      "question": "¿Qué hago si se ha partido una punta y no tengo herramienta extractora?",
+      "answer": "Puedes usar un clip metálico grueso enderezado o una llave Allen muy fina (de 1,5 mm) que entre holgada por el agujero del segmento. Empuja el resto de plástico suavemente hacia el interior hasta que caiga detrás, evitando hacer fuerza lateral para no ensanchar el cono del segmento."
+    },
+    {
+      "question": "¿Se venden matrices y segmentos de repuesto si alguno se rompe?",
+      "answer": "Sí, en marcas conocidas como Gran Board, Karella, Bull's o Arachnid es fácil encontrar tanto juegos de segmentos individuales como matrices completas de recambio por entre 15 y 35 euros. En dianas económicas sin marca de supermercado suele ser casi imposible conseguir repuestos compatibles."
+    },
+    {
+      "question": "¿Por qué mi diana marca el triple 20 cuando doy en el 20 simple?",
+      "answer": "Esto suele ocurrir cuando un trozo de punta o suciedad presiona de lado la matriz o cuando la lámina espaciadora se ha desplazado unos milímetros tras un golpe fuerte. Abrir la tapa, vaciar los restos y realinear la matriz con sus guías plásticas suele resolver el cruce de lecturas de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "target-omni-vs-scolia-home-2",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "altura-y-distancia-oficial-diana-dardos",
+    "anatomia-dardo-partes-punta-barril-cana-pluma"
+  ]
+}

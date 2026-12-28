@@ -1,0 +1,254 @@
+{
+  "id": 162,
+  "slug": "regla-desempate-bull-up-sudden-death-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Regla del Tiro al Bull (Bull-Up) y Sudden Death en Dardos",
+  "metaDescription": "Cómo se decide quién saca primero en una partida oficial, cuándo se repite el tiro y qué ocurre en el leg decisivo de muerte súbita.",
+  "primaryKeyword": "como funciona el tiro al bull para salir dardos",
+  "secondaryKeywords": [
+    "como funciona el tiro al bull para salir dardos guia",
+    "como funciona el tiro al bull para salir dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como funciona el tiro al bull para salir dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Dual Core",
+    "Red Dragon Javelin"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento oficial)",
+    "tipOrBoardType": "Sisal (PDC/WDF) y Electrónica",
+    "materialOrTungsten": "Normativa de saque y desempate",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Si el primer jugador clava en el Bull rojo (50) o el verde (25), en reglamento oficial el dardo SE DEJA clavado o se retira según pida el segundo lanzador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "9 min de lectura",
+  "wordCount": 1752,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tiro al Bull (Bull-Up o «closest to the bull») es el método oficial para decidir quién lanza primero en una partida de dardos. Cada jugador tira un único dardo al centro de la diana; quien quede más cerca del centro exacto gana el derecho a salir primero en el primer leg (y en el decisivo si hay empate). Si ambos aciertan en el mismo anillo del Bull (los dos en el 50 o los dos en el 25) o quedan exactamente a la misma distancia, se repite el tiro en orden inverso.",
+  "comparisonTable": {
+    "caption": "Casuística oficial del Bull-Up en torneos PDC, WDF y partidas de club",
+    "headers": [
+      "Resultado del tiro al Bull",
+      "Decisión reglamentaria",
+      "Qué pasa con el dardo clavado",
+      "Siguiente paso"
+    ],
+    "rows": [
+      [
+        "Jugador A en 50, Jugador B en 25",
+        "Gana Jugador A",
+        "Se retira si B lo pide tras A",
+        "Jugador A abre el leg 1"
+      ],
+      [
+        "Ambos en 50 (Inner Bull)",
+        "Empate automático",
+        "Se retira el primer dardo para dejar espacio",
+        "Se repite tirando primero Jugador B"
+      ],
+      [
+        "Ambos en 25 (Outer Bull)",
+        "Empate automático",
+        "Se retira si estorba al segundo",
+        "Se repite tirando primero Jugador B"
+      ],
+      [
+        "Ninguno toca el Bull (fuera)",
+        "Gana el más cercano al centro",
+        "Permanece clavado para medir visualmente",
+        "Si hay duda real, se repite"
+      ],
+      [
+        "Rebote o caída al suelo",
+        "Tiro nulo / debe repetirse",
+        "Debe clavarse y quedarse sujeto",
+        "El jugador repite su dardo al Bull"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Centro sin grapas",
+      "bestFor": "Practicar el tiro al Bull sin rebotes en el anillo metálico del 25/50",
+      "weightGrams": "5,0 kg aprox.",
+      "materialOrTech": "Sisal de doble densidad con aro de Bull ultrafino",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "70 € – 85 €",
+      "keySpecs": [
+        "Bullseye libre de grapas con alambre angular de 60°",
+        "Capa exterior más suave para que el dardo clave firme en el 50",
+        "Sistema Rota-Lock para mantener la diana nivelada",
+        "Diámetro oficial de torneo"
+      ],
+      "pros": [
+        "Casi cero rebotes en el anillo del 25 y el 50",
+        "El sisal cierra bien tras impactos repetidos en el centro",
+        "Gran contraste rojo y verde para apuntar con precisión"
+      ],
+      "cons": [
+        "El centro no se puede rotar al girar la diana",
+        "Solo apta para punta de acero"
+      ],
+      "analysis": "En una diana barata con alambres gruesos o grapas, el Bull-Up se convierte en una lotería llena de rebotes. La Winmau Blade 6 Dual Core monta un anillo de 25 y 50 completamente libre de grapas y con perfil afilado de 60 grados que guía la punta hacia dentro del sisal, premiando la precisión real tanto en el saque inicial como en cierres de 170 o 50.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    },
+    {
+      "name": "Red Dragon Javelin",
+      "badge": "Agrupación en centro",
+      "bestFor": "Jugadores que buscan un barril fino al 85% tungsteno a precio contenido",
+      "weightGrams": "20 g / 22 g / 24 g",
+      "materialOrTech": "85% tungsteno con anillado profundo de bordes vivos",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Diámetro estrecho de 6,15-6,40 mm ideal para el Bullseye",
+        "Agarre firme (4,5/5) para tiros tensos al centro",
+        "Longitud de 54,0 mm muy estable en vuelo",
+        "Excelente relación calidad-precio"
+      ],
+      "pros": [
+        "Perfil fino que facilita meter el dardo en el 50 junto a otro",
+        "Agarre muy seguro bajo presión de desempate",
+        "Coste muy accesible para entrenar en casa"
+      ],
+      "cons": [
+        "Longitud larga que no gusta a todo el mundo",
+        "Agarre agresivo si prefieres barriles suaves"
+      ],
+      "analysis": "Cuando te juegas el saque en un Bull-Up y tu rival ya ha dejado un dardo clavado en el 25, necesitas un barril delgado que quepa en el hueco restante sin rebotar. El Red Dragon Javelin, gracias a su 85% de tungsteno y perfil estilizado, ofrece ese extra de espacio físico por unos treinta euros.",
+      "queryES": "Red Dragon Javelin dardos tungsteno",
+      "queryUS": "Red Dragon Javelin tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-tanto-salir-primero",
+      "heading": "Por qué ganar el Bull-Up vale medio partido en dardos",
+      "level": 2,
+      "paragraphs": [
+        "En dardos, lanzar primero en el primer leg equivale a tener el saque en tenis. En partidos igualados al mejor de 5 o 7 legs, ambos jugadores suelen ganar los juegos en los que salen por delante porque disponen de una entrada de ventaja (3 dardos más) para llegar al doble.",
+        "Además, en la inmensa mayoría de torneos el ganador del Bull-Up abre el leg 1, el 3, el 5 y el decisivo leg final. Es decir, si la partida llega empatada al último juego, quien ganó aquel primer dardo al centro antes de empezar vuelve a tener la iniciativa para cerrar."
+      ],
+      "bullets": [
+        "El ganador del Bull abre todos los legs impares (1, 3, 5, 7...).",
+        "En una partida corta al mejor de 3 legs, salir primero da dos saques de tres.",
+        "Psicológicamente, empezar con 100 o 140 mete presión inmediata al rival."
+      ],
+      "callout": {
+        "label": "Dato estadístico",
+        "text": "En el circuito profesional de la PDC, el jugador que mantiene la ventaja del saque en el leg decisivo gana más del 65% de los partidos igualados."
+      }
+    },
+    {
+      "id": "reglas-exactas-del-bull-up",
+      "heading": "Reglas paso a paso del Bull-Up oficial (WDF y PDC)",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento empieza decidiendo mediante moneda o sorteo quién tira primero al Bull. El Jugador A lanza un único dardo. Si el dardo rebota o cae al suelo antes de ser recogido, debe repetir el tiro hasta que quede clavado en la diana (incluso fuera de los alambres exteriores).",
+        "A continuación lanza el Jugador B. Aquí entra una regla clave que mucha gente desconoce: si el dardo del Jugador A está en el Bull rojo (50) o verde (25), el Jugador B puede pedir que lo retiren antes de tirar (aunque si A clavó un 50 perfecto, normalmente ya da igual y se repite si B también mete 50). Si A no acertó en el Bull, su dardo debe permanecer clavado para que el árbitro pueda comparar distancias."
+      ],
+      "bullets": [
+        "El dardo debe quedar clavado en la diana; si cae, se vuelve a tirar.",
+        "Si ambos entran en el 50 (Inner Bull), es empate automático aunque uno esté más centrado.",
+        "Si ambos entran en el 25 (Outer Bull), también es empate y se repite.",
+        "En caso de repetición, se invierte el orden de lanzamiento."
+      ],
+      "callout": {
+        "label": "Aclaración importante",
+        "text": "En reglamento oficial no se mide con regla milimétrica dentro del círculo rojo del 50 ni dentro del anillo verde del 25: todo 50 empata con cualquier 50, y todo 25 empata con cualquier 25."
+      }
+    },
+    {
+      "id": "que-pasa-en-dianas-electronicas",
+      "heading": "Cómo funciona el saque en dianas electrónicas (Soft Tip)",
+      "level": 2,
+      "paragraphs": [
+        "En las máquinas electrónicas de bar y ligas como Radikal o FEDE, el sistema de Bull-Up suele estar automatizado antes de empezar el primer leg mediante la función «Didle» o «Throw for Bull».",
+        "A diferencia del sisal, donde se compara físicamente la distancia si ninguno acierta el centro, muchas máquinas electrónicas asignan puntuación por proximidad o exigen repetir hasta que uno saque mayor puntuación (50 > 25 > sector simple), o bien sortean aleatoriamente si tras un par de rondas sigue el empate. Además, en modo electrónico el dardo no suele estorbar al segundo jugador si se retira tras registrarse el impacto."
+      ],
+      "bullets": [
+        "Muchas máquinas tienen botón específico de Bull-Up automático.",
+        "El primer jugador tira, la máquina registra y se saca el dardo.",
+        "Si la máquina juega a Full Bull, el 25 y el 50 pueden valer igual: revisa la pantalla."
+      ],
+      "callout": {
+        "label": "Consejo de liga",
+        "text": "Antes de tirar al Bull en una máquina desconocida, comprueba si el Bull-Up distingue entre centro rojo y aro exterior."
+      }
+    },
+    {
+      "id": "que-es-el-sudden-death",
+      "heading": "Qué es el Sudden Death (Muerte Súbita) y cuándo se aplica",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de partidos al mejor de un número impar de legs (por ejemplo, al mejor de 5), el quinto leg ya es el decisivo y sale quien ganó el Bull inicial. Sin embargo, en torneos por sets con regla de diferencia de dos legs —como el Mundial de la PDC— o en ligas con empate límite, puede llegarse a una situación de bloqueo como un 5-5 en el set final.",
+        "Es entonces cuando se activa el leg de Sudden Death (muerte súbita). Antes de jugarlo, todo lo anterior queda en tablas y ambos jugadores realizan un nuevo tiro al Bull en directo para decidir quién saca en ese único leg definitivo que dará la victoria."
+      ],
+      "bullets": [
+        "En el Mundial PDC ocurre si un set decisivo llega empatado a 5-5 en legs.",
+        "Se repite un nuevo Bull-Up justo antes de empezar ese leg 11.",
+        "En algunas ligas amateurs también se usa muerte súbita tras 20 rondas empatadas."
+      ],
+      "callout": {
+        "label": "Presión máxima",
+        "text": "Un solo dardo al Bull en Sudden Death puede valer decenas de miles de euros en un torneo profesional; entrenar el centro en frío es vital."
+      }
+    },
+    {
+      "id": "como-entrenar-el-bull-up",
+      "heading": "Cómo preparar un buen tiro al Bull antes de empezar un partido",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al tirar el Bull-Up es hacerlo demasiado rápido, casi sin apuntar, como si fuera un trámite antes de empezar a jugar de verdad. Recuerda que durante el calentamiento tienes apenas unos minutos y rara vez practicas específicamente el Bullseye.",
+        "Reserva tus últimos 6 o 9 dardos de calentamiento antes de cada partida para tirar al centro rojo. Al ser un objetivo circular rodeado de alambres y con una altura intermedia respecto al 20, requiere una parábola ligeramente más tensa. Si llegas al Bull-Up con la referencia del centro fresca en la memoria muscular, ganarás muchísimos más saques iniciales."
+      ],
+      "bullets": [
+        "Calienta siempre 3 rondas al Bull justo antes del Bull-Up.",
+        "Tira con exactamente la misma rutina de respiración que en un cierre.",
+        "Si el rival ya metió 25 o 50, no cambies tu mecánica: apunta limpio al centro rojo."
+      ],
+      "callout": {
+        "label": "Mentalidad correcta",
+        "text": "Tómate el primer dardo al Bull como si fuera un dardo para cerrar 50 en un leg decisivo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi rival clava en el 25 verde y yo clavo en el 25 verde más cerca del centro, gano yo?",
+      "answer": "No según el reglamento oficial de la WDF y la PDC. Tanto el Bull interior (50) como el Bull exterior (25) se consideran zonas de empate por anillo completo: dos dardos en el 25 empatan automáticamente sin importar cuál esté más pegado al alambre rojo, por lo que hay que repetir el tiro."
+    },
+    {
+      "question": "¿Qué pasa si mi dardo rebota en el alambre del Bull y cae al suelo?",
+      "answer": "En punta de acero, un dardo que no permanece clavado en la diana no cuenta para el Bull-Up y el jugador debe volver a lanzarlo hasta que quede sujeto en algún punto del tablero. Lo mismo ocurre si se parte la punta o rebota en el dardo del rival."
+    },
+    {
+      "question": "¿Puedo pedir que quiten el dardo del rival si está en el 25 y me tapa el 50?",
+      "answer": "Sí. Si tu rival ha tirado primero y su dardo ha entrado en el 25 o el 50, tienes derecho a pedirle (o al árbitro) que lo retire antes de tu lanzamiento para tener el centro despejado, sabiendo que si tú también aciertas en ese mismo anillo habrá que repetir."
+    },
+    {
+      "question": "¿Quién tira primero en el Bull-Up?",
+      "answer": "En torneos oficiales se decide mediante lanzamiento de moneda, sorteo previo del cuadro o por orden de cabeza de serie/localía según las bases de la competición. En partidas amistosas o de club lo habitual es echarlo a cara o cruz o piedra, papel o tijera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "mejores-dardos-punta-plastico-soft-tip",
+    "mejores-dardos-tungsteno-punta-acero"
+  ]
+}

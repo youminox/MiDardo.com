@@ -1,0 +1,223 @@
+{
+  "id": 246,
+  "slug": "master-out-vs-double-out-diferencia-estrategia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-electronicas-smart",
+  "title": "Master Out vs Double Out: Cómo Cambian los Cierres",
+  "metaDescription": "Por qué en máquinas electrónicas con Master Out puedes cerrar en triple y cómo cambian las rutas óptimas entre 40 y 180 puntos.",
+  "primaryKeyword": "diferencia master out y double out dardos",
+  "secondaryKeywords": [
+    "diferencia master out y double out dardos guia",
+    "diferencia master out y double out dardos dardos",
+    "como mejorar en dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver diferencia master out y double out dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Gran Board 3s",
+    "Karella CB-90"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento de cierre en 301/501)",
+    "tipOrBoardType": "Diana electrónica (Master Out) vs Sisal/Electrónica (Double Out)",
+    "materialOrTungsten": "Normativa de cierres oficiales y ligas soft tip",
+    "recommendedLevel": "Principiante a competición",
+    "keyAlert": "En Master Out el máximo cierre posible de tres dardos sube de 170 a 180 puntos (T20-T20-T20), pero los triples son más pequeños que los dobles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1592,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre Double Out y Master Out está en qué segmentos permiten rematar exactamente a cero una partida de 301 o 501. En Double Out (el estándar mundial de punta de acero y muchas ligas), el último dardo debe entrar obligatoriamente en un doble exterior o en el Bullseye rojo (50 puntos). En Master Out —muy habitual en ligas de diana electrónica—, además de cualquier doble o el bull, también es válido cerrar con cualquier triple, lo que abre rutas nuevas, elimina casi todos los números bogey y eleva el cierre máximo de 170 a 180 puntos.",
+  "comparisonTable": {
+    "caption": "Comparativa directa de reglas y estrategia: Double Out vs Master Out",
+    "headers": [
+      "Aspecto clave",
+      "Double Out (Estándar PDC/WDF)",
+      "Master Out (Ligas Soft Tip)",
+      "Efecto en la partida"
+    ],
+    "rows": [
+      [
+        "Segmentos válidos para cerrar",
+        "Solo Dobles (D1–D20) y Bull rojo (50)",
+        "Dobles, Triples (T1–T20) y Bull (25/50 según liga)",
+        "Más opciones de remate directo"
+      ],
+      [
+        "Cierre máximo con 3 dardos",
+        "170 (T20 + T20 + Bull)",
+        "180 (T20 + T20 + T20)",
+        "Desaparecen varios bogey numbers"
+      ],
+      [
+        "Rutas entre 41 y 60",
+        "Requiere preparar doble (ej. 57 = 17 + D20)",
+        "Permite cierre en 1 dardo (ej. 57 = T19, 54 = T18)",
+        "Ahorra dardos en zonas medias"
+      ],
+      [
+        "Tamaño del objetivo final",
+        "Anillo exterior más ancho",
+        "Triple más estrecho pero más centrado",
+        "Cambia según tu puntería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gran Board 3s",
+      "badge": "Estándar smart online",
+      "bestFor": "Practicar Master Out y Double Out online con puntuación automática y ligas globales",
+      "weightGrams": "2,8 kg aprox.",
+      "materialOrTech": "Diana electrónica Bluetooth con sensores silenciosos y LEDs",
+      "tipOrBoardType": "Diana electrónica soft tip (15,5 pulgadas)",
+      "priceRange": "250 € – 310 €",
+      "keySpecs": [
+        "Configuración instantánea de 501/701 en Open Out, Double Out o Master Out",
+        "Anillo LED perimetral que ilumina los objetivos de cierre",
+        "App GranBoard con juego online mundial y estadísticas de checkout",
+        "Segmentos de alta durabilidad compatibles con puntas 2BA"
+      ],
+      "pros": [
+        "Permite entrenar exactamente el formato de tu liga electrónica local",
+        "Muy silenciosa comparada con máquinas recreativas antiguas",
+        "Calcula automáticamente las rutas recomendadas en pantalla"
+      ],
+      "cons": [
+        "Precio elevado frente a dianas electrónicas sin conectividad",
+        "Requiere tablet o móvil cercano para visualizar el marcador"
+      ],
+      "analysis": "La Gran Board 3s es la herramienta más cómoda en casa para interiorizar la diferencia entre Master Out y Double Out. Su aplicación te deja alternar entre ambos modos con un clic y muestra en pantalla las rutas sugeridas según el reglamento elegido, además de registrar tu porcentaje real de cierres en triples frente a dobles. Para jugadores de ligas de bar que compiten en 501 o 701 Master Out, entrenar sobre sus segmentos de 15,5 pulgadas reproduce fielmente la geometría de las máquinas recreativas.",
+      "queryES": "Gran Board 3s diana electronica bluetooth",
+      "queryUS": "Gran Board 3s electronic dartboard"
+    },
+    {
+      "name": "Karella CB-90",
+      "badge": "Alternativa de club doméstico",
+      "bestFor": "Partidas en casa con marcador integrado en puerta y modos Master Out y Double Out",
+      "weightGrams": "5,5 kg aprox.",
+      "materialOrTech": "Mueble electrónico con 4 pantallas LED y selección de salidas",
+      "tipOrBoardType": "Diana electrónica con mueble",
+      "priceRange": "130 € – 170 €",
+      "keySpecs": [
+        "Incluye modos Double In, Double Out y Master Out",
+        "Mueble con puertas abatibles y soportes para 12 dardos",
+        "Marcador LED visible sin necesidad de teléfono móvil",
+        "Más de 30 juegos y variantes para hasta 16 jugadores"
+      ],
+      "pros": [
+        "Funciona de forma autónoma sin apps ni Wi-Fi",
+        "Buen tamaño de diana de torneo europeo/recreativo",
+        "Protege la pared cuando las puertas están abiertas"
+      ],
+      "cons": [
+        "Más ruidosa al impacto que una Gran Board 3s",
+        "No tiene juego online contra rivales remotos"
+      ],
+      "analysis": "Si prefieres encender la diana y jugar directamente sin emparejar el móvil, la Karella CB-90 incluye de serie tanto la opción Double Out como Master Out en sus programas de 301 y 501. Su mueble de puertas integradas la hace muy práctica para salones o salas de ocio donde buscan partidas rápidas entre amigos con reglas oficiales de máquina electrónica.",
+      "queryES": "Karella CB-90 diana electronica",
+      "queryUS": "Karella CB-90 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-double-out-vs-master-out",
+      "heading": "Reglas exactas: qué vale en Double Out y qué vale en Master Out",
+      "level": 2,
+      "paragraphs": [
+        "En el formato Double Out —obligatorio en la PDC, la WDF y todas las competiciones oficiales de punta de acero— solo puedes cerrar un leg cuando tu último dardo impacta en el anillo exterior del doble (1 al 20) o en el centro rojo de 50 puntos (Inner Bull). Si te quedan 36 puntos y clavas un triple 12, te pasas o no cierra según la puntuación, pero nunca ganas la pierna con un triple.",
+        "El Master Out nació ligado a las máquinas electrónicas de bar y a las ligas soft tip internacionales (como Bullshooter o Radikal). Bajo esta regla, cualquier segmento multiplicador sirve para rematar a cero: todos los dobles, todos los triples y el Bull. Dependiendo de la máquina o reglamento de liga, el Bull entero cuenta 50 puntos (Single y Double Bull valen igual en modo torneo americano) o mantiene la división 25/50."
+      ],
+      "bullets": [
+        "Double Out: válido D1–D20 y Bull rojo (50).",
+        "Master Out: válido D1–D20, T1–T20 y Bull.",
+        "En ambos modos, si superas la puntuación restante o quedas en 1 punto, haces Bust (te pasas) y vuelves al marcador anterior."
+      ]
+    },
+    {
+      "id": "cierres-1-dardo-hasta-60",
+      "heading": "La revolución entre 42 y 60 puntos: cierres de un solo dardo",
+      "level": 2,
+      "paragraphs": [
+        "Donde más cambia la estrategia es en el rango de 42 a 60 puntos. En Double Out, cualquier número impar o superior a 40 (salvo el 50) exige obligatoriamente dos dardos: uno para cuadrar y otro para el doble. Por ejemplo, con 57 en Double Out tiras 17 para dejar D20, o con 54 tiras 14 para dejar D20.",
+        "En Master Out puedes liquidar muchos de esos números con un único dardo al triple: 60 (T20), 57 (T19), 54 (T18), 51 (T17), 48 (T16), 45 (T15) o 42 (T14). Además, si fallas el triple y entras en el sencillo del mismo número, automáticamente te queda un doble limpio o una resta sencilla para el segundo dardo de la mano."
+      ],
+      "bullets": [
+        "60 en Master Out: T20 cierra al instante; si entra S20, te quedan 40 (D20).",
+        "54 en Master Out: T18 cierra al instante; si entra S18, te quedan 36 (D18).",
+        "48 en Master Out: T16 cierra al instante; si entra S16, te quedan 32 (D16)."
+      ],
+      "callout": {
+        "label": "Ventaja matemática",
+        "text": "Fíjate en la magia de 60, 54 y 48 en Master Out: apuntando al triple, incluso si fallas y das al sencillo, el propio segmento te deja un doble par perfecto (D20, D18 o D16) con los dardos que te quedan en la mano."
+      }
+    },
+    {
+      "id": "desaparicion-numeros-bogey",
+      "heading": "Adiós a los números bogey: de 170 a 180 de cierre máximo",
+      "level": 2,
+      "paragraphs": [
+        "En Double Out clásico existen siete números imposibles de cerrar con tres dardos por debajo de 170: 169, 168, 166, 165, 163, 162 y 159. Si te quedas en 162 tras una visita al 20, sabes matemáticamente que necesitas al menos dos turnos más para ganar.",
+        "En Master Out esa lista prácticamente desaparece porque el último dardo puede ser un triple. El máximo teórico pasa a ser 180 (T20 + T20 + T20), y números antes malditos como 162 (T20-T18-T16 o T18-T18-T18) o 159 (T20-T19-T14 o T19-T19-T17) se vuelven completamente cerrables en una sola visita."
+      ],
+      "bullets": [
+        "180: T20 + T20 + T20.",
+        "177: T20 + T19 + T20.",
+        "165: T20 + T15 + T20 o T19 + T18 + T18.",
+        "159: T20 + T19 + T14 (también T19 + T17 + T16 si buscas ruta alternativa)."
+      ]
+    },
+    {
+      "id": "cuando-preferir-doble-frente-triple",
+      "heading": "¿Conviene siempre buscar el triple en Master Out?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque poder cerrar en triple suena tentador, muchos jugadores novatos cometen el error de empeñarse en buscar triples incómodos cuando tienen un doble cómodo en la mano. En una diana electrónica de 15,5 pulgadas el anillo de doble y el de triple tienen el mismo ancho en centímetros, pero el doble está en el borde exterior con mayor longitud de arco.",
+        "Si te quedan 40 puntos, tirar a D20 sigue siendo estadísticamente más seguro que intentar 10 + T10 o complicarte la vida. Igualmente, con 32 puntos no tiene sentido inventar rutas raras: D16 es el objetivo natural. Reserva la carta del triple para números entre 42 y 60 o para rematar cierres altos por encima de 100."
+      ],
+      "bullets": [
+        "Por debajo de 40 puntos, juega casi siempre como si estuvieras en Double Out clásico (D20, D16, D12, D8).",
+        "Con 36 puntos, T12 es una opción válida solo si tu primer dardo ya iba hacia esa zona o si sueles fallar el doble exterior.",
+        "En 51 (T17) o 57 (T19), el fallo al sencillo deja 34 (D17) o 38 (D19), menos cómodos que D16/D20, pero igual de cerrables."
+      ]
+    },
+    {
+      "id": "como-adaptar-tu-entrenamiento",
+      "heading": "Cómo entrenar si compites en ambos sistemas",
+      "level": 2,
+      "paragraphs": [
+        "Si alternas ligas de punta de acero en Double Out con campeonatos de diana electrónica en Master Out, el mayor peligro es la duda en el oche. Dudar dos segundos pensando si puedes cerrar en triple rompe el ritmo del brazo.",
+        "Dedica sesiones separadas a cada reglamento. En semanas de torneo soft tip, practica específicamente los cierres de un dardo en T20 (60), T19 (57), T18 (54), T17 (51) y T16 (48), y acostúmbrate a dejar 60 o 54 cuando bajes de 100 puntos en lugar de buscar siempre el 40 o el 32."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En Master Out se puede cerrar con un número sencillo?",
+      "answer": "No. Cerrar con un número sencillo se llama Open Out o Straight Out. En Master Out necesitas obligatoriamente un doble, un triple o el Bull (25 o 50 según la configuración de la liga) en el último dardo."
+    },
+    {
+      "question": "¿Cuenta el Bull exterior (25 puntos) para cerrar en Master Out?",
+      "answer": "Depende de la máquina y del reglamento del torneo. En muchas ligas electrónicas con Bull 50/50 (donde todo el centro vale 50 puntos), cualquier dardo en el bull cierra 50. Si juegas con Bull separado 25/50 en modo estándar, normalmente el 25 también cuenta como cierre válido en Master Out si te quedan exactamente 25."
+    },
+    {
+      "question": "¿Cuál es la puntuación más alta imposible de cerrar en Master Out con 3 dardos?",
+      "answer": "El cierre máximo es 180 (tres triples de 20). Por debajo de 180, el único número imposible de cerrar con tres dardos en Master Out puro es el 179, junto con 178, 176, 175, 173, 172 y 169 si el Bull vale 50."
+    }
+  ],
+  "relatedSlugs": [
+    "como-insonorizar-diana-dardos-piso-vecinos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "diferencias-aerodinamica-dardos-soft-tip-vs-steel-tip",
+    "espacio-minimo-montar-zona-dardos-casa"
+  ]
+}

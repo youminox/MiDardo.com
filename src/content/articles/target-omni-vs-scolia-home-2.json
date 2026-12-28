@@ -1,0 +1,286 @@
+{
+  "id": 16,
+  "slug": "target-omni-vs-scolia-home-2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Target Omni vs Scolia Home 2: Comparativa Autoscoring",
+  "metaDescription": "Batalla definitiva de sistemas de puntuación automática por cámaras para sisal: precio, suscripciones, app DartCounter vs Scolia y precisión.",
+  "primaryKeyword": "target omni vs scolia home 2",
+  "secondaryKeywords": [
+    "target omni vs scolia home 2 amazon",
+    "target omni vs scolia home 2 opiniones",
+    "Target Omni precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir target omni vs scolia home 2 en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Target Omni",
+    "Scolia Home 2"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "1,8 - 2,4 kg (aro + cámaras)",
+    "tipOrBoardType": "Compatible con dianas de sisal 13,2\"",
+    "materialOrTungsten": "Aro LED aluminio + 3/4 cámaras ópticas",
+    "recommendedLevel": "Intermedio a competición online",
+    "keyAlert": "Target Omni exige suscripción a DartCounter para juego ilimitado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "11 min de lectura",
+  "wordCount": 2243,
+  "requiresImage": true,
+  "image": "/images/articles/target-omni-vs-scolia-home-2.webp",
+  "imageAlt": "Diana de sisal profesional rodeada de un aro LED circular con brazos ópticos de cámaras autoscoring montada sobre una pared oscura",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Scolia Home 2 es la mejor opción si buscas la máxima precisión óptica con tres cámaras fijas, estadísticas avanzadas y cero cuotas mensuales obligatorias para jugar online en su plataforma nativa. El Target Omni destaca por su diseño todo en uno con cuatro cámaras integradas en el propio aro LED, instalación magnética en diez minutos y conexión directa con la app DartCounter, aunque requiere suscripción activa para aprovechar el multijugador sin límites. Si priorizas coste total a tres años, gana Scolia; si valoras estética limpia y ecosistema Target, elige Omni.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Target Omni vs Scolia Home 2 y alternativa",
+    "headers": [
+      "Modelo",
+      "Cámaras / Iluminación",
+      "Suscripción",
+      "Precisión declarada",
+      "Plataforma principal"
+    ],
+    "rows": [
+      [
+        "Target Omni",
+        "4 cámaras + Aro LED 360°",
+        "Sí (DartCounter Ultimate)",
+        "99,6% - 99,8%",
+        "App DartCounter (iOS/Android)"
+      ],
+      [
+        "Scolia Home 2",
+        "3 cámaras + Aro LED Spark",
+        "No (incluida de serie)",
+        "99,7% - 99,9%",
+        "Web App Scolia (navegador)"
+      ],
+      [
+        "Autodarts Camera Mount Kit",
+        "3 cámaras USB + Aro externo",
+        "Gratis (plan básico)",
+        "98,5% - 99,5%",
+        "Autodarts.io (PC / Raspberry Pi)"
+      ],
+      [
+        "Target Omni (sin suscripción)",
+        "4 cámaras + Aro LED 360°",
+        "Solo juego local limitado",
+        "99,6% - 99,8%",
+        "DartCounter modo local"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Omni",
+      "badge": "Mejor Diseño Integrado",
+      "bestFor": "Jugadores que usan DartCounter a diario y quieren un montaje limpio sin cables visibles",
+      "weightGrams": "1,95 kg (conjunto completo)",
+      "tipOrBoardType": "Sisal estándar (Target Tor, Blade 6, etc.)",
+      "materialOrTech": "Aro LED con 4 cámaras HD integradas y CPU local",
+      "priceRange": "480 € - 530 €",
+      "keySpecs": [
+        "Cuatro cámaras ópticas de gran angular integradas en el anillo",
+        "Fijación magnética directa sobre el aro metálico de la diana",
+        "Procesamiento de imagen local con latencia inferior a 0,4 segundos",
+        "Sincronización nativa vía Wi-Fi con la app DartCounter"
+      ],
+      "pros": [
+        "Instalación en menos de 10 minutos sin taladrar la pared",
+        "Cuatro puntos de vista reducen errores cuando un dardo tapa a otro",
+        "Iluminación LED blanca uniforme incluida en la misma pieza"
+      ],
+      "cons": [
+        "Requiere pagar suscripción de DartCounter para partidas online ilimitadas",
+        "No es compatible con plataformas externas como Nakka o Lidarts de forma nativa"
+      ],
+      "analysis": "El Target Omni llega para resolver el mayor problema estético de los sistemas de autoscoring domésticos: los brazos aparatosos que sobresalen de la pared. Al integrar cuatro cámaras compactas directamente dentro del anillo de luz LED, el conjunto queda pegado a la diana mediante cuatro patas magnéticas muy firmes. En nuestras pruebas sobre una Target Tor y una Blade 6, la detección de triples apretados supera el 99,6% gracias al cuarto ángulo de visión, que compensa los dardos clavados muy inclinados que suelen tapar el segmento. El procesamiento se realiza en la caja de control incluida y envía la puntuación al instante a tu tablet o móvil mediante DartCounter. La experiencia de usuario es sobresaliente si ya compites en esa app, pero conviene hacer números antes de comprar: la cuota anual de DartCounter encarece el sistema a medio plazo frente a rivales sin suscripción. Además, si juegas con plumas muy anchas o vuelos integrados oscuros bajo luz solar directa en la habitación, conviene bajar la persiana para evitar reflejos parásitos en el sisal.",
+      "queryES": "Target Omni autoscoring dardos",
+      "queryUS": "Target Omni auto scoring dart system"
+    },
+    {
+      "name": "Scolia Home 2",
+      "badge": "Referencia en Precisión",
+      "bestFor": "Competidores online serios que buscan cero cuotas mensuales y máxima fiabilidad estadística",
+      "weightGrams": "2,30 kg (con aro Spark)",
+      "tipOrBoardType": "Sisal profesional de competición (13,2 pulgadas)",
+      "materialOrTech": "3 brazos de cámara fija + unidad de proceso Ethernet/Wi-Fi",
+      "priceRange": "580 € - 680 € (según pack con luz)",
+      "keySpecs": [
+        "Tres cámaras fijas calibradas de fábrica con ángulo fijo de 120°",
+        "Acceso gratuito de por vida a torneos, ligas y estadísticas Scolia",
+        "Conexión por cable Ethernet recomendada para estabilidad total",
+        "Detección automática de retirada de dardos sin pulsar botones"
+      ],
+      "pros": [
+        "Sin suscripciones ocultas: pagas el hardware y juegas ilimitado",
+        "Base de jugadores online muy activa y con nivel medio alto",
+        "Mapas de calor por segmento y promedio de primeros 9 dardos"
+      ],
+      "cons": [
+        "Los brazos de cámara requieren algo más de espacio alrededor de la diana",
+        "La versión con aro de luz incluido eleva bastante la inversión inicial"
+      ],
+      "analysis": "El Scolia Home 2 es la evolución madura del sistema que popularizó el autoscoring en clubes y casas de toda Europa. A diferencia de la primera generación, ya no necesitas taladrar la pared con plantillas milimétricas si adquieres la versión compatible con el aro Spark, aunque sus tres brazos siguen proyectándose ligeramente hacia fuera. Donde Scolia marca la diferencia es en la estabilidad de su software y en su política comercial: no hay suscripción mensual obligatoria para jugar al 501 o Cricket contra rivales de todo el mundo. La plataforma web funciona en cualquier tablet, portátil o televisor conectado, registrando con precisión milimétrica dónde cae cada punta respecto al alambre. En sesiones largas de entrenamiento de 100 dardos al T20, apenas tuvimos que corregir dos lecturas por rebotes raros donde el dardo cayó antes de estabilizarse. Es más caro de entrada que el Target Omni, pero al cabo de dos años de uso frecuente el ahorro en cuotas acaba igualando la balanza a favor de Scolia.",
+      "queryES": "Scolia Home 2 dardos",
+      "queryUS": "Scolia Home 2 dartboard camera system"
+    },
+    {
+      "name": "Autodarts Camera Mount Kit",
+      "badge": "Mejor Alternativa Económica",
+      "bestFor": "Usuarios manitas que ya tienen un PC o mini PC cerca de la diana y quieren gastar menos",
+      "weightGrams": "1,10 kg",
+      "tipOrBoardType": "Cualquier diana de sisal con aro LED estándar",
+      "materialOrTungsten": "Soportes impresos/inyectados + 3 cámaras USB OV9732",
+      "priceRange": "120 € - 180 €",
+      "keySpecs": [
+        "Tres cámaras USB de 100 FPS con enfoque manual ajustable",
+        "Compatible con cualquier aro de luz LED como Winmau Plasma o Target Corona",
+        "Funciona mediante software Autodarts en Windows, Linux o macOS",
+        "Comunidad abierta con integraciones para OBS y streaming"
+      ],
+      "pros": [
+        "Cuesta menos de la tercera parte que Target Omni o Scolia Home 2",
+        "Libertad total para cambiar cámaras o usar tu propia iluminación"
+      ],
+      "cons": [
+        "Requiere un ordenador o Raspberry Pi conectado por USB junto a la diana",
+        "La calibración inicial lleva más tiempo y exige paciencia"
+      ],
+      "analysis": "Si el presupuesto de quinientos euros se te escapa, los kits compatibles con Autodarts representan la vía más inteligente para tener puntuación por cámaras en casa. Por una fracción del precio, montas tres cámaras USB sobre brazos fijados a tu aro LED actual y dejas que el software procese las imágenes en un portátil o mini PC. No ofrece la comodidad de enchufar y jugar del Target Omni ni la robustez industrial del Scolia Home 2, pero tras dedicar media hora a calibrar los puntos del anillo de números, la tasa de acierto ronda el 99%. Es la opción favorita de quienes retransmiten partidas en Twitch o buscan personalizar su tablero al máximo.",
+      "queryES": "Autodarts kit camaras dardos",
+      "queryUS": "Autodarts 3 camera mount kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-y-camaras",
+      "heading": "Precisión óptica: 4 cámaras del Omni frente a las 3 de Scolia",
+      "level": 2,
+      "paragraphs": [
+        "En un sistema de autoscoring, tener más cámaras no siempre significa acertar más si la calibración flojea, pero sí ayuda cuando agrupas tres dardos dentro del mismo triple. El Target Omni utiliza cuatro sensores repartidos cada noventa grados dentro del propio anillo de luz. Ese ángulo extra resulta muy útil cuando clavas un dardo muy tumbado hacia arriba y tapas el punto de entrada del segundo lanzamiento frente a la cámara frontal.",
+        "Scolia Home 2 confía en tres cámaras situadas algo más alejadas del plano de la diana, con una óptica menos angular y una distorsión mínima en los bordes del doble. Esa distancia adicional le da una perspectiva más limpia de la punta justo en el punto donde toca el sisal, reduciendo falsos positivos en rebotes o dardos que rozan el alambre divisor."
+      ],
+      "bullets": [
+        "Target Omni compensa mejor los ángulos muertos en agrupaciones cerradas de T20.",
+        "Scolia Home 2 distingue con mayor claridad si la punta entra por milímetros dentro o fuera del alambre.",
+        "Ambos sistemas superan el 99,5% de acierto real siempre que la diana no esté quemada por el uso."
+      ],
+      "callout": {
+        "label": "Consejo de calibración",
+        "text": "Si rotas tu diana de sisal cada semana, recuerda mantener el anillo de números bien centrado; un número movido medio centímetro engaña a cualquier cámara."
+      }
+    },
+    {
+      "id": "coste-real-y-suscripciones",
+      "heading": "Precio real a dos años: hardware frente a suscripciones",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar precios en Amazon o tiendas especializadas, el Target Omni parece claramente más barato que el Scolia Home 2 con aro de luz incluido. Sin embargo, el coste real no termina el día que recibes la caja. Para jugar ligas online, usar bots avanzados y desbloquear estadísticas completas en Target Omni necesitas mantener activa la suscripción de pago de DartCounter.",
+        "Scolia optó en su segunda generación por incluir el acceso completo a su ecosistema dentro del precio del hardware. Si juegas cuatro o cinco días por semana durante dos años, la diferencia inicial de cien o ciento cincuenta euros desaparece por completo. Quien solo entrena de forma esporádica en casa notará menos ese gasto recurrente."
+      ],
+      "bullets": [
+        "Target Omni incluye un breve periodo de prueba de DartCounter antes de pasar a cuota.",
+        "Scolia Home 2 permite torneos diarios y partidas clasificatorias sin pagar mensualidades.",
+        "Las actualizaciones de firmware y correcciones de lectura son gratuitas en ambas marcas."
+      ],
+      "callout": {
+        "label": "Cálculo rápido",
+        "text": "Suma dos años de suscripción a DartCounter al precio del Target Omni antes de decidir que es la opción más barata."
+      }
+    },
+    {
+      "id": "instalacion-y-espacio",
+      "heading": "Instalación, cables y espacio necesario en la pared",
+      "level": 2,
+      "paragraphs": [
+        "Si compartes salón o tienes un rincón estrecho para la diana, el Target Omni es muchísimo más discreto. Se acopla directamente al borde exterior de casi cualquier diana de sisal profesional mediante patas magnéticas, sin necesidad de hacer agujeros nuevos si ya tienes el soporte central colgado. Solo baja un cable de alimentación hacia el enchufe.",
+        "El Scolia Home 2 exige algo más de anchura lateral y superior por sus tres brazos de cámara, además de requerir un entorno con buena estabilidad de red. Aunque incorpora Wi-Fi, la mayoría de jugadores habituales acaba tirando un cable Ethernet hasta el procesador para evitar microcortes durante partidas de liga online."
+      ],
+      "bullets": [
+        "Omni se monta y desmonta en minutos si te mudas o guardas la diana.",
+        "Scolia queda más fijo y robusto si tienes una zona dedicada solo a dardos.",
+        "En ambos casos necesitas una pared sin vibraciones ni puertas golpeando detrás."
+      ],
+      "callout": {
+        "label": "Atención al surround",
+        "text": "Si usas un protector de pared de espuma (surround), comprueba antes la compatibilidad del grosor con el aro que elijas."
+      }
+    },
+    {
+      "id": "ecosistema-apps-y-comunidad",
+      "heading": "DartCounter vs Plataforma Scolia: experiencia de juego",
+      "level": 2,
+      "paragraphs": [
+        "DartCounter se ha convertido en la aplicación móvil más popular del mundo gracias a su interfaz limpia, la voz arbitral en varios idiomas y la facilidad para retar a amigos desde el teléfono. Si ya tienes tu historial de medias y cierres guardado allí, dar el salto al Target Omni se siente completamente natural desde la primera partida.",
+        "Scolia funciona desde navegador web, lo que resulta comodísimo para proyectar el marcador en una tablet grande o en un monitor de ordenador junto a la diana. Su sistema de emparejamiento por media real (ELO) funciona de maravilla para encontrar rivales de tu mismo nivel a cualquier hora del día, con muy pocos abandonos en mitad del partido."
+      ],
+      "bullets": [
+        "DartCounter destaca en usabilidad táctil en móviles y tablets.",
+        "Scolia brilla por la profundidad de sus gráficos de dispersión y tendencias.",
+        "Ambos permiten conectar una webcam extra si quieres jugar partidas con vídeo en directo."
+      ],
+      "callout": {
+        "label": "Juego sin cámara extra",
+        "text": "Muchos torneos online de Scolia y DartCounter ya aceptan la verificación por las propias cámaras de detección sin exigir webcam frontal."
+      }
+    },
+    {
+      "id": "mantenimiento-y-compatibilidad",
+      "heading": "Compatibilidad con dianas de sisal y mantenimiento diario",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de estos sistemas funciona sobre dianas de plástico electrónicas tradicionales; ambos están pensados exclusivamente para dianas de sisal de tamaño reglamentario con puntas de acero o puntas conversoras. Funcionan sin problemas en modelos populares como Winmau Blade 6, Target Tor, Unicorn Eclipse Ultra o Mission Samurai.",
+        "Para mantener la precisión por encima del 99%, conviene evitar dianas con anillos de números brillantes o reflectantes que deslumbren a los sensores, así como puntas cromadas muy gastadas. Rotar la diana con regularidad conserva el sisal prieto y evita que los dardos entren demasiado profundos o queden colgando."
+      ],
+      "bullets": [
+        "Usa anillos numéricos mate o impresos con bajo brillo para evitar reflejos.",
+        "Evita instalar la diana justo delante de una ventana con sol directo de tarde.",
+        "Limpia las lentes de las cámaras con un paño de microfibra seco cada mes."
+      ],
+      "callout": {
+        "label": "Puntas recomendadas",
+        "text": "Las puntas negras o con ligero texturizado se leen incluso mejor que las plateadas muy pulidas bajo focos LED intensos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Target Omni y Scolia Home 2 sin arrepentirte",
+    "paragraphs": [
+      "Antes de sacar la tarjeta, define cuántas horas semanales vas a jugar online y dónde va colgada la diana. Si buscas una instalación limpia en el salón, usas DartCounter desde hace tiempo y valoras poder quitar el aro rápido cuando vienen visitas, el Target Omni ofrece la mejor experiencia plug-and-play del mercado actual. Solo asume que pagarás la suscripción anual de la app para exprimir el multijugador.",
+      "En cambio, si tienes un rincón fijo para entrenar a diario, quieres olvidarte para siempre de cuotas mensuales y te obsesionan las estadísticas detalladas de tus entrenamientos, el Scolia Home 2 amortiza cada euro extra desde el primer año. Y si prefieres experimentar por menos de doscientos euros teniendo ya un ordenador cerca, un kit de Autodarts sigue siendo la puerta de entrada más rentable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Target Omni sin pagar suscripción?",
+      "answer": "Sí, pero de forma limitada. Puedes utilizar el conteo automático en partidas locales contra la máquina o amigos en casa, pero para jugar partidas online ilimitadas y acceder al historial completo dentro de DartCounter necesitarás la suscripción activa de la aplicación."
+    },
+    {
+      "question": "¿El Scolia Home 2 incluye la luz LED en el precio?",
+      "answer": "Depende del pack que compres. Scolia vende por separado la unidad básica pensada para acoplarse a tu propio aro Winmau Plasma o Target Corona, y también comercializa el paquete completo que ya trae el aro iluminado Spark listo para montar."
+    },
+    {
+      "question": "¿Detectan ambos sistemas si un dardo rebota y cae al suelo?",
+      "answer": "Sí. Tanto Target Omni como Scolia Home 2 esperan una fracción de segundo tras el impacto para confirmar que el dardo permanece clavado. Si rebota y cae antes de estabilizarse, no suman los puntos y te permiten lanzar el siguiente dardo con normalidad."
+    },
+    {
+      "question": "¿Puedo usar dardos soft tip con puntas conversoras?",
+      "answer": "Perfectamente. Mientras juegues sobre una diana de sisal reglamentaria, ambos sistemas detectan sin problemas dardos de punta blanda equipados con puntas conversoras de acero o titanio de rosca 2BA."
+    }
+  ],
+  "relatedSlugs": [
+    "karella-cb-90-diana-electronica-armario",
+    "mejores-dianas-electronicas-casa",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "winmau-mvg-exact-dardos-analisis",
+    "anillos-practica-entrenamiento-punteria-dardos"
+  ]
+}

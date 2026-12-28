@@ -1,0 +1,259 @@
+{
+  "id": 86,
+  "slug": "media-dardos-principiante-liga-semipro-pdc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Qué Media (3-Dart Average) Tiene Cada Nivel de Jugador",
+  "metaDescription": "Tabla realista de referencias desde principiante (35-45) y liga local (55-68) hasta semiprofesional (75-85) y élite PDC (95-105+).",
+  "primaryKeyword": "que media de puntos es buena en dardos 501",
+  "secondaryKeywords": [
+    "que media de puntos es buena en dardos 501 guia",
+    "que media de puntos es buena en dardos 501 dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que media de puntos es buena en dardos 501 con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Dartsmate Elite",
+    "Winmau Blade 6 Dual Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (referencia de rendimiento 501 Double Out)",
+    "tipOrBoardType": "Sisal estándar / Reglas 501 Double Out",
+    "materialOrTungsten": "Evaluación de nivel competitivo",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La media de 501 Double Out no se compara con 501 Straight Out: fallar dobles al final baja entre 8 y 15 puntos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1692,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En 501 Double Out, una media de 35 a 45 puntos corresponde a un nivel principiante, de 50 a 65 puntos es el estándar sólido de liga local o club, entre 70 y 85 puntos se sitúan los jugadores semiprofesionales y campeones regionales, y por encima de 95-100 puntos empieza la élite del circuito PDC. Superar los 60 de media sostenida en partidos reales ya te sitúa por encima de la mayoría de jugadores recreativos.",
+  "comparisonTable": {
+    "caption": "Tabla realista de medias (3-Dart Average) en 501 Double Out por categoría",
+    "headers": [
+      "Nivel de jugador",
+      "Media 3 dardos",
+      "Dardos por leg típico",
+      "Checkout % habitual",
+      "Qué define este escalón"
+    ],
+    "rows": [
+      [
+        "Principiante",
+        "32 - 44",
+        "35 - 48 dardos",
+        "5% - 10%",
+        "Aún consolida postura y pasa turnos en dobles"
+      ],
+      [
+        "Aficionado habitual",
+        "45 - 54",
+        "28 - 33 dardos",
+        "12% - 16%",
+        "Mete triples sueltos y cierra sin atascarse tanto"
+      ],
+      [
+        "Liga local / Club",
+        "55 - 68",
+        "22 - 27 dardos",
+        "17% - 25%",
+        "Anota 60+ constante y cierra en 2-3 visitas"
+      ],
+      [
+        "Semipro / Q-School / Superliga",
+        "72 - 86",
+        "17 - 21 dardos",
+        "28% - 35%",
+        "Frecuentes rondas de 100/140 y cierres de 70-100"
+      ],
+      [
+        "Élite PDC (TV / Tour Card)",
+        "95 - 106+",
+        "12 - 16 dardos",
+        "38% - 45%",
+        "Cierres en 15 dardos como norma y 180s constantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartsmate Elite",
+      "badge": "Seguimiento preciso",
+      "bestFor": "Medir tu media real en casa sin distracciones ni errores de cálculo",
+      "weightGrams": "Marcador de pared",
+      "tipOrBoardType": "Para cualquier diana de sisal",
+      "materialOrTech": "Consola LED con cálculo automático de media y cierres",
+      "priceRange": "85€ - 110€",
+      "keySpecs": [
+        "Calcula 3-Dart Average al instante en partidas 501 y 301",
+        "Muestra rutas recomendadas de cierre desde 170",
+        "Pantalla brillante legible desde la línea de tiro",
+        "Modo práctica contra CPU por niveles de dificultad"
+      ],
+      "pros": [
+        "Te acostumbra a medir tu nivel real con reglas Double Out",
+        "Permite competir contra un rival virtual ajustado a tu media objetivo",
+        "Muy robusto y sin depender de la pantalla del teléfono"
+      ],
+      "cons": [
+        "Precio más alto que las apps móviles",
+        "No guarda gráficas de meses en la nube como un sistema autoscoring"
+      ],
+      "analysis": "Saber exactamente en qué escalón te encuentras exige jugar partidos completos de 501 Double Out registrando cada dardo, incluidos los fallos en el doble. El Dartsmate Elite te ofrece un entorno de competición limpio en casa: puedes fijar un bot con media de 55 o 65 puntos y ver cuántos legs eres capaz de ganarle al mejor de 9. Medir tu progreso frente a un objetivo numérico concreto evita la falsa sensación de mejora que da tirar solo a simples.",
+      "queryES": "Dartsmate Elite marcador",
+      "queryUS": "Dartsmate Elite dart scorer"
+    },
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana de entrenamiento serio",
+      "bestFor": "Subir tu media reduciendo rebotes en el alambre del T20 y los dobles",
+      "weightGrams": "Estándar torneo 451 mm",
+      "tipOrBoardType": "Sisal africano Dual Core",
+      "materialOrTech": "Alambre ultrafino Density Control",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Alambre en ángulo de 60 grados que minimiza los bounce-outs",
+        "Capa exterior de menor compresión para acoger dardos suaves y firmes",
+        "Núcleo interior de alta densidad para larga vida útil",
+        "Homologada para torneos oficiales WDF"
+      ],
+      "pros": [
+        "Menos dardos en el suelo = mejora directa de 2 a 4 puntos de media",
+        "Visibilidad excelente en el aro de dobles",
+        "Instalación firme y nivelada con Rota-Lock"
+      ],
+      "cons": [
+        "Inversión superior a dianas recreativas",
+        "Exige rotación semanal si entrenas a diario"
+      ],
+      "analysis": "Aunque la media depende ante todo de tu brazo y tu cabeza, jugar sobre una diana de alambre grueso y grapas metálicas penaliza artificialmente tu promedio cada vez que un dardo bien tirado rebota al suelo. La Winmau Blade 6 Dual Core elimina prácticamente las grapas y reduce los rebotes en el Triple 20 y en los dobles, permitiéndote medir tu verdadero techo competitivo en las mismas condiciones que un torneo oficial.",
+      "queryES": "Winmau Blade 6 Dual Core",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-comparar-con-tv-distorsiona",
+      "heading": "Por qué ver dardos por televisión distorsiona la realidad",
+      "level": 2,
+      "paragraphs": [
+        "Quien empieza a seguir la Premier League o el Mundial de la PDC puede pensar que hacer 85 de media es «normal» y que 60 es un nivel flojo. Nada más lejos de la realidad: en televisión vemos al 0.1% superior del planeta jugando en condiciones ideales de escenario, después de miles de horas de entrenamiento.",
+        "En los clubes, bares y ligas locales de España, Reino Unido o Latinoamérica, la gran mayoría de jugadores competitivos se mueve entre 50 y 68 de media en 501 Double Out. Mantener un promedio real de 65 puntos durante una temporada entera significa ganar la mayoría de tus partidos en ligas amateur de buen nivel."
+      ],
+      "bullets": [
+        "Media de 50: cierras normalmente en 30 dardos (10 visitas).",
+        "Media de 60: cierras en 25 dardos (poco más de 8 visitas).",
+        "Media de 75: cierras en 20 dardos (menos de 7 visitas, nivel muy alto)."
+      ],
+      "callout": {
+        "label": "Perspectiva real",
+        "text": "Pasar de 45 a 60 de media requiere meses de constancia; pasar de 65 a 80 suele llevar años de entrenamiento estructurado."
+      }
+    },
+    {
+      "id": "que-diferencia-un-nivel-de-otro",
+      "heading": "Qué separa técnicamente a un jugador de 45, 60 y 80 de media",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un jugador de 45 y uno de 60 rara vez es cuántas veces clavan un 180. Lo que cambia de verdad es la limpieza de las rondas malas y la eficacia en simples. Un jugador de 45 alterna un 85 con dos rondas de 26 (20+5+1) y pierde 10 dardos en el doble.",
+        "El jugador de 60-65 mete sus tres dardos casi siempre dentro del sector 20 (60 puntos) o en 45, anota algún 100 o 140 por leg y suele cerrar en una o dos visitas. Por encima de 75 puntos, el jugador ya castiga el Triple 20 de manera sistemática en las tres primeras rondas y resuelve salidas de 60 a 100 puntos en dos o tres dardos con frecuencia."
+      ],
+      "bullets": [
+        "De 35 a 50: eliminar los dardos sueltos al 12, 18 o 4 y dejar de hacer Bust.",
+        "De 50 a 65: agrupar en el 20 grande, bajar al 19 si tapa y cerrar en 3-5 dardos al doble.",
+        "De 65 a 80+: consistencia en triples + cierres clínicos de 2 dardos (61-100)."
+      ],
+      "callout": {
+        "label": "Verdad incómoda",
+        "text": "No subes a 65 de media metiendo más 180s; subes convirtiendo tus rondas de 26 y 41 en rondas de 60 y 85."
+      }
+    },
+    {
+      "id": "diferencia-media-entrenamiento-vs-partido",
+      "heading": "Media en casa frente a media real en partido",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo jugador experimenta el fenómeno de promediar 68 puntos entrenando solo en casa y bajar a 54 en su primer partido de liga. No es un misterio: en casa lanzas relajado, sin pausas largas entre turnos y sin la presión de ver al rival esperando en 32 puntos.",
+        "Además, en entrenamientos solitarios mucha gente reinicia el leg si empieza mal o redondea mentalmente. Tu nivel real es siempre tu media acumulada en partidos oficiales o contra rivales donde cada dardo cuenta y no puedes repetir un turno malo."
+      ],
+      "bullets": [
+        "Es normal perder entre 5 y 10 puntos de media al competir bajo presión.",
+        "Esperar tu turno sentado o de pie enfría el brazo frente a tirar seguido en casa.",
+        "Simula el ritmo real en casa jugando contra bots con pausa entre visitas."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si quieres conocer tu media real de competición, registra 10 partidos completos seguidos sin borrar ninguno."
+      }
+    },
+    {
+      "id": "diferencia-acero-vs-electronica",
+      "heading": "Por qué no debes comparar medias de sisal con diana electrónica",
+      "level": 2,
+      "paragraphs": [
+        "En España y Latinoamérica muchos jugadores compiten en diana electrónica (soft-tip) y se sorprenden al ver diferencias enormes respecto al sisal. En diana electrónica los segmentos triples y dobles de las máquinas estándar americanas suelen ser más anchos (15 pulgadas frente a 13.2 del sisal en el aro útil, o camas de triple más generosas), y además muchas ligas se juegan a 501 Straight Out o Master Out.",
+        "Si juegas 501 sin obligación de cerrar en doble, o en diana de triple ancho, tu media será fácilmente entre 12 y 20 puntos más alta que en 501 Double Out sobre sisal oficial. Compara siempre peras con peras."
+      ],
+      "bullets": [
+        "501 Straight Out (sin doble): suma +10 a +15 puntos artificiales a tu media.",
+        "Triple ancho en electrónica: facilita rondas de 100+ con menos precisión.",
+        "Bull único de 50 puntos en algunas modalidades soft-tip también altera las cifras."
+      ],
+      "callout": {
+        "label": "Atención",
+        "text": "Cuando digas tu media en un foro o club, especifica siempre si es en 501 Double Out sobre sisal o en electrónica."
+      }
+    },
+    {
+      "id": "objetivos-realistas-para-subir-media",
+      "heading": "Objetivos realistas para subir 10 puntos de media en 3 meses",
+      "level": 2,
+      "paragraphs": [
+        "Si actualmente estás en 45 de media y quieres llegar a 55-58, el camino más rápido no es cambiar de dardos cada mes ni imitar el lanzamiento de un profesional. Concéntrate en dos palancas medibles: mantener el 75% de tus dardos dentro de la cuña del 20 (o 19) y reducir a la mitad tus visitas falladas en D16, D20 y D8.",
+        "Dedica la mitad de tu tiempo a juegos de dobles (como Bob's 27 o cierres desde 61 puntos) y la otra mitad a ritmo constante en el 20. Ganar un solo turno de ahorro en el cierre cada leg ya dispara tu promedio final."
+      ],
+      "bullets": [
+        "Semana 1-4: elimina los «26» manteniendo la alineación vertical hacia el 20.",
+        "Semana 5-8: memoriza los cierres de 41 a 80 para no dudar ni hacer Bust.",
+        "Semana 9-12: entrena D16 y D20 bajo presión con temporizador o marcador contra bot."
+      ],
+      "callout": {
+        "label": "Regla matemática",
+        "text": "Cerrar un 501 en 24 dardos (media 62.6) en lugar de 30 dardos (media 50.1) supone ahorrar solo dos rondas en el doble."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué media de puntos se considera buena para jugar una liga local de dardos?",
+      "answer": "En la mayoría de ligas locales de 501 Double Out sobre sisal, una media sostenida de entre 55 y 65 puntos ya te convierte en un jugador muy competitivo capaz de ganar la mayoría de enfrentamientos."
+    },
+    {
+      "question": "¿Cuántos dardos necesito para hacer una media de 100 puntos?",
+      "answer": "Para promediar exactamente 100.2 puntos en un leg de 501 necesitas cerrarlo en 15 dardos (5 rondas completas de 3 dardos). Hacerlo de forma puntual en un leg brillante es posible para amateurs avanzados, pero sostenerlo en todo un partido es nivel élite PDC."
+    },
+    {
+      "question": "¿Por qué mi media es mucho más baja cuando empiezo a jugar 501 Double Out?",
+      "answer": "Porque los últimos puntos en el doble consumen muchos dardos sin sumar casi nada al marcador. Si llegas a 40 puntos en 18 dardos (media de ~77) pero necesitas 9 dardos más para clavar el D20, tu media final del leg cae a 55.7."
+    },
+    {
+      "question": "¿Es normal tener 40 de media tras llevar unos meses jugando?",
+      "answer": "Totalmente normal. Entre 35 y 45 puntos es el rango habitual de cualquier principiante que ya conoce las reglas y empieza a agrupar en el 20, pero todavía necesita varias rondas para cerrar en el doble."
+    }
+  ],
+  "relatedSlugs": [
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "como-colgar-y-nivelar-diana-sisal-pared",
+    "como-elegir-peso-dardos-tabla-16g-30g"
+  ]
+}

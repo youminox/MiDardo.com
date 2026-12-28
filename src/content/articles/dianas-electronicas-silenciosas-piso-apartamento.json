@@ -1,0 +1,272 @@
+{
+  "id": 119,
+  "slug": "dianas-electronicas-silenciosas-piso-apartamento",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "dianas-electronicas-smart",
+  "title": "Mejores Dianas Electrónicas Silenciosas para Piso",
+  "metaDescription": "Selección de dianas soft tip con espuma absorbente y materiales amortiguados para jugar de noche en apartamento sin molestar a los vecinos.",
+  "primaryKeyword": "dianas electronicas silenciosas para piso",
+  "secondaryKeywords": [
+    "dianas electronicas silenciosas para piso amazon",
+    "dianas electronicas silenciosas para piso opiniones",
+    "Gran Board 3s precio",
+    "comparativa dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir dianas electronicas silenciosas para piso en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gran Board 3s",
+    "Dartslive Home",
+    "Karella CB-50"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "16 g - 18 g (punta plástico 2BA)",
+    "tipOrBoardType": "Electrónica silenciosa / Bluetooth",
+    "materialOrTungsten": "Polímeros amortiguados con espuma acústica interna",
+    "recommendedLevel": "Ocio nocturno a Competición online",
+    "keyAlert": "La espuma interna reduce el golpe aéreo, pero montar la diana en un trípode elimina el ruido estructural al vecino."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1819,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las dianas electrónicas tradicionales suenan como un tambor hueco en paredes finas, pero los modelos con amortiguación interna permiten jugar en pisos sin problemas. La mejor opción silenciosa es la Gran Board 3s (especialmente con sus kits de espuma absorbente y sensores sin botón), seguida de la Dartslive Home, la más silenciosa de fábrica gracias a su cámara trasera rellena de goma espuma. Como opción económica sin app destaca la Karella CB-50 montada sobre trípode.",
+  "comparisonTable": {
+    "caption": "Comparativa de ruido y prestaciones en dianas electrónicas para apartamento",
+    "headers": [
+      "Modelo",
+      "Nivel de ruido",
+      "Aislamiento interno",
+      "Conectividad",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Dartslive Home",
+        "Muy bajo (la más silenciosa)",
+        "Espuma amortiguadora de serie",
+        "Bluetooth (App Dartslive)",
+        "240 € - 290 € / $250 - $300"
+      ],
+      [
+        "Gran Board 3s",
+        "Bajo (excelente con mod)",
+        "Carcasa tratada + matriz suave",
+        "Bluetooth + LEDs + Online",
+        "260 € - 310 € / $270 - $320"
+      ],
+      [
+        "Gran Board Dash",
+        "Medio-Bajo",
+        "Más ligera, menos resonancia",
+        "Bluetooth (App GranBoard)",
+        "130 € - 165 € / $140 - $175"
+      ],
+      [
+        "Karella CB-50 (en trípode)",
+        "Medio (silenciosa en pared si va en trípode)",
+        "Plástico estándar 2 agujeros",
+        "Autónoma (sin app)",
+        "85 € - 115 € / $95 - $125"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gran Board 3s",
+      "badge": "La más completa y silenciosa con app",
+      "bestFor": "Jugadores de piso que quieren competir online de noche con la mejor app del mercado.",
+      "weightGrams": "Máximo 18 g (soft tip)",
+      "tipOrBoardType": "Electrónica 15.5\" (2 agujeros) Bluetooth",
+      "materialOrTech": "Polímero amortiguado con sensores exteriores sin botones + aro LED",
+      "priceRange": "260 € - 310 € / $270 - $320",
+      "keySpecs": [
+        "Conexión Bluetooth 4.0 estable con Android, iOS y Smart TV/tablets",
+        "Iluminación LED perimetral que reacciona a triples, cierres y fallos",
+        "Sensores en el anillo exterior para detectar dardos fallidos automáticamente",
+        "Piezas internas y segmentos individuales reemplazables al 100%"
+      ],
+      "pros": [
+        "Golpe mucho más sordo y grave que las dianas de plástico hueco baratas",
+        "Puedes jugar con sonido en auriculares o tablet bajita mientras todos duermen",
+        "Comunidad online gigantesca las 24 horas del día"
+      ],
+      "cons": [
+        "Requiere obligatoriamente móvil o tablet para ver el marcador",
+        "Precio elevado respecto a dianas autónomas como Karella"
+      ],
+      "analysis": "La Gran Board 3s se ha convertido en el estándar de oro para jugar soft tip en apartamentos modernos. A diferencia de las cabinas clásicas con altavoces estridentes y carcasas vacías que amplifican cada impacto, la 3s está diseñada con un chasis compacto y una matriz muy bien ajustada que produce un 'toc' seco y contenido. Si además le añades la espuma acústica trasera oficial (o una plancha de goma EVA de 10 mm) y la cuelgas con su soporte en U acolchado o en un trípode, puedes lanzar dardos a las once de la noche sin despertar a nadie en la habitación contigua.",
+      "queryES": "Gran Board 3s diana electronica bluetooth",
+      "queryUS": "Gran Board 3s electronic dartboard"
+    },
+    {
+      "name": "Dartslive Home",
+      "badge": "La más silenciosa de fábrica",
+      "bestFor": "Quienes buscan el mínimo nivel de decibelios nada más sacarla de la caja.",
+      "weightGrams": "Máximo 18 g (soft tip)",
+      "tipOrBoardType": "Electrónica 15.5\" (2 agujeros) Bluetooth",
+      "materialOrTech": "Segmentos Dartslive oficiales con relleno acústico de serie",
+      "priceRange": "240 € - 290 € / $250 - $300",
+      "keySpecs": [
+        "Misma sensación y dureza de segmentos que las máquinas recreativas Dartslive2/3",
+        "Espuma fonoabsorbente preinstalada en el interior de la carcasa",
+        "App oficial Dartslive Home con juego online, estadísticas y efectos visuales",
+        "Alimentación por cable USB-C o 2 pilas AAA"
+      ],
+      "pros": [
+        "El impacto más amortiguado y discreto de toda la categoría electrónica",
+        "No requiere comprar kits de insonorización extra para sonar bien",
+        "Calidad de fabricación japonesa impecable"
+      ],
+      "cons": [
+        "Menos opciones de repuestos sueltos que Gran Board en Europa",
+        "Algunas funciones avanzadas de la app requieren suscripción mensual"
+      ],
+      "analysis": "Si tu única prioridad es el silencio absoluto dentro de una diana electrónica, la Dartslive Home (evolución directa de la Dartslive-200S) gana por un margen claro. Su carcasa viene optimizada de fábrica con espuma amortiguadora tras los segmentos, logrando un sonido suave y sin vibración metálica. Además, para jugadores que compiten en ligas Dartslive en bares, entrenar en exactamente el mismo tipo de segmento y respuesta de plástico es una ventaja enorme.",
+      "queryES": "Dartslive Home diana electronica",
+      "queryUS": "Dartslive Home electronic dartboard"
+    },
+    {
+      "name": "Karella CB-50",
+      "badge": "Opción económica (con truco de trípode)",
+      "bestFor": "Presupuestos por debajo de 120 € que quieren jugar sin depender del móvil.",
+      "weightGrams": "Máximo 18 g",
+      "tipOrBoardType": "Electrónica 2 agujeros autónoma",
+      "materialOrTech": "Carcasa compacta sin puertas con 2 displays LED",
+      "priceRange": "85 € - 115 € / $95 - $125",
+      "keySpecs": [
+        "27 juegos con 159 variantes y sectores reglamentarios de 2 agujeros",
+        "Volumen regulable con modo silencio total para jugar de noche",
+        "Peso contenido (menos de 3 kg) ideal para colgar en trípode portátil",
+        "Pantallas LED integradas sin necesidad de tablet"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una Gran Board 3s o Dartslive Home",
+        "Al no tener puertas abatibles no vibra ni golpea contra la pared",
+        "Botón de silencio rápido para quitar efectos de sonido y voces"
+      ],
+      "cons": [
+        "En pared maciza suena más seca y fuerte que una Dartslive Home",
+        "Sin juego online ni aplicación Bluetooth"
+      ],
+      "analysis": "La Karella CB-50 no es una diana 'silenciosa de fábrica' por espuma interna, pero entra en esta lista por dos razones prácticas: permite silenciar por completo los altavoces y, al ser ligera y compacta, es la candidata perfecta para montarla sobre un trípode independiente (como el Karella Dartständer). Al separar la diana de la pared del vecino mediante un trípode con patas de goma, eliminas el 80% de la transmisión de ruido estructural por mucho menos dinero que una diana japonesa.",
+      "queryES": "Karella CB-50 diana electronica",
+      "queryUS": "Karella CB-50 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dos-tipos-de-ruido-en-piso",
+      "heading": "Por qué suenan tanto las dianas electrónicas: ruido aéreo vs estructural",
+      "level": 2,
+      "paragraphs": [
+        "Para elegir bien y no tener problemas con la comunidad de vecinos, hay que distinguir dos tipos de ruido. El primero es el ruido aéreo: el chasquido del dardo golpeando el plástico y las voces electrónicas de la máquina. Eso molesta dentro de tu propia casa (a tu pareja o hijos durmiendo en otra habitación).",
+        "El segundo, mucho más conflictivo en edificios, es el ruido estructural: la vibración seca del impacto viaja por el tornillo, entra en el ladrillo o el pladur del tabique y resuena como golpes de martillo en el piso de al lado o en el de abajo."
+      ],
+      "bullets": [
+        "Ruido aéreo: se reduce con Dartslive Home, Gran Board 3s y bajando el volumen de la app.",
+        "Ruido estructural: se elimina casi al 100% usando un soporte trípode o tacos de goma entre diana y pared.",
+        "Nunca cuelgues una diana electrónica en una pared compartida con el dormitorio del vecino."
+      ],
+      "callout": {
+        "label": "La verdad sobre el silencio",
+        "text": "Ninguna diana electrónica es muda al 100%, pero una Dartslive Home o Gran Board 3s sobre trípode suena menos que alguien caminando con zapatillas por el pasillo."
+      }
+    },
+    {
+      "id": "como-insonorizar-cualquier-diana",
+      "heading": "Cómo insonorizar una diana electrónica en casa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si compras una Gran Board 3s como si ya tienes una diana electrónica ruidosa en casa, puedes rebajar drásticamente los decibelios en quince minutos. El truco más eficaz es cortar el contacto directo de plástico contra yeso colocando una plancha de goma EVA, corcho de alta densidad o espuma acústica de 10-15 mm detrás del tablero.",
+        "Si además montas el tablero sobre un soporte trípode independiente o sobre una tabla de madera pesada apoyada en tacos de goma sobre una alfombra gruesa, la vibración desaparece por completo."
+      ],
+      "bullets": [
+        "Usa puntas flexibles (como Lippoint o Condor Tip) en lugar de puntas rígidas baratas: absorben parte del golpe.",
+        "Juega con dardos de 16 g a 18 g máximo; un dardo de 20 g suena bastante más fuerte.",
+        "Pon una alfombra gruesa en el suelo para amortiguar los rebotes que caen al parqué."
+      ]
+    },
+    {
+      "id": "electronica-silenciosa-vs-sisal",
+      "heading": "¿Es más silenciosa una diana electrónica o una diana de sisal?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu única motivación para comprar electrónica es el ruido, conviene saber una verdad de experto: una buena diana de sisal (punta de acero, como la Winmau Blade 6) es notablemente más silenciosa que cualquier diana electrónica del mercado. El sisal comprimido absorbe la punta con un 'fump' muy apagado.",
+        "Sin embargo, si prefieres soft tip por seguridad con niños, por no marcar el suelo de madera o porque compites en ligas electrónicas y quieres marcador automático, la Dartslive Home y la Gran Board 3s son lo más cercano a ese nivel de discreción."
+      ],
+      "bullets": [
+        "Más silenciosa en absoluto: Diana de sisal (acero) sobre trípode o soporte aislado.",
+        "Más silenciosa en electrónica: Dartslive Home / Gran Board 3s con espuma.",
+        "Más ruidosa: dianas electrónicas baratas de plástico hueco con altavoz sin control de volumen."
+      ]
+    },
+    {
+      "id": "gran-board-3s-vs-dartslive-home",
+      "heading": "Gran Board 3s vs Dartslive Home: cuál elegir para un apartamento",
+      "level": 2,
+      "paragraphs": [
+        "Ambas cuestan alrededor de 250-300 euros y funcionan por Bluetooth con tu tablet o móvil, pero tienen matices distintos. La Dartslive Home viene mejor insonorizada de serie nada más sacarla de la caja y replica el tacto exacto de los salones Dartslive.",
+        "La Gran Board 3s, aunque suena un pelín más viva de serie (fácil de igualar con una lámina de goma detrás), ofrece luces LED espectaculares, sensores en el aro exterior que detectan fallos automáticamente y recambios individuales mucho más fáciles de comprar en Amazon Europa."
+      ],
+      "bullets": [
+        "Elige Dartslive Home si buscas silencio inmediato sin bricolaje.",
+        "Elige Gran Board 3s si quieres la mayor comunidad online y repuestos fáciles.",
+        "En ambas puedes conectar auriculares Bluetooth al móvil para jugar de madrugada en silencio total de audio."
+      ]
+    },
+    {
+      "id": "accesorios-para-no-despertar-vecinos",
+      "heading": "Tres accesorios baratos que completan un montaje silencioso",
+      "level": 2,
+      "paragraphs": [
+        "El mejor tablero del mundo sirve de poco si un dardo rebota y golpea la tarima flotante a medianoche. Combinar tu diana con una alfombra de dardos gruesa (de goma o moqueta densa) amortigua cualquier caída.",
+        "Completa el montaje con un soporte trípode si tienes pared de pladur compartida y un paquete de puntas de nylon blandas que entran suavemente en los agujeros de 2BA."
+      ],
+      "bullets": [
+        "Trípode Karella Dartständer o Gran Board Tripod: cero transmisión al tabique.",
+        "Alfombra protectora de goma: protege el suelo y silencia rebotes.",
+        "Puntas L-Style Lippoint: tacto suave y menos chasquido al entrar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la diana electrónica silenciosa ideal para tu piso",
+    "paragraphs": [
+      "Antes de decidirte, evalúa cómo es la pared donde irá la diana y cuánto quieres gastar. Si es una pared maestra de hormigón o da al exterior del edificio y tienes presupuesto de unos 260-290 euros, tanto la Dartslive Home como la Gran Board 3s te permitirán jugar de noche con total tranquilidad y disfrutar de partidas online con auriculares en tu tablet.",
+      "Si en cambio tu pared es un tabique fino de pladur que da al salón o dormitorio del vecino, no gastes todo el presupuesto solo en la diana: es mucho más inteligente comprar una Karella CB-50 (o Gran Board Dash) junto con un soporte trípode independiente. Al eliminar el contacto físico con la pared, el trípode garantiza mucha más paz vecinal que cualquier espuma pegada al yeso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diana electrónica más silenciosa del mercado?",
+      "answer": "La Dartslive Home es actualmente la diana electrónica más silenciosa de fábrica gracias a su relleno interno fonoabsorbente, seguida muy de cerca por la Gran Board 3s (especialmente si se le añade una lámina de goma EVA trasera)."
+    },
+    {
+      "question": "¿Se puede jugar a una diana electrónica sin hacer ruido a los vecinos de abajo?",
+      "answer": "Sí, montando la diana en un soporte trípode independiente con tacos de goma y colocando una alfombra de dardos debajo para que los rebotes que caigan al suelo no golpeen directamente sobre el parqué o la baldosa."
+    },
+    {
+      "question": "¿La Gran Board 3s funciona sin internet?",
+      "answer": "Necesitas un smartphone o tablet con Bluetooth para ejecutar la app de Gran Board y ver la puntuación, pero puedes jugar partidas locales contra amigos o contra la CPU sin necesidad de tener conexión a internet."
+    },
+    {
+      "question": "¿Qué peso de dardos hace menos ruido en una diana electrónica?",
+      "answer": "Los dardos de 16 a 17 gramos con puntas de nylon flexibles producen un impacto notablemente más suave y silencioso que los dardos pesados de 19 o 20 gramos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "diferencia-distancia-diana-acero-vs-electronica",
+    "gran-board-3s-diana-bluetooth-analisis",
+    "winmau-blade-6-triple-core-analisis",
+    "winmau-mvg-exact-dardos-analisis"
+  ]
+}

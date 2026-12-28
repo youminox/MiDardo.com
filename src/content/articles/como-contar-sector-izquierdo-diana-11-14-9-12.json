@@ -1,0 +1,252 @@
+{
+  "id": 90,
+  "slug": "como-contar-sector-izquierdo-diana-11-14-9-12",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Dominar el Conteo del Sector Izquierdo (11, 14, 9, 12)",
+  "metaDescription": "Guía para usar los sectores menos transitados de la diana al cuadrar números complicados sin dudar en mitad de la tirada.",
+  "primaryKeyword": "como contar rapido sector izquierdo diana dardos",
+  "secondaryKeywords": [
+    "como contar rapido sector izquierdo diana dardos guia",
+    "como contar rapido sector izquierdo diana dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como contar rapido sector izquierdo diana dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6",
+    "Target Checkout Scoreboard"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (conteo y rutas de cierre en sector izquierdo)",
+    "tipOrBoardType": "Sisal o Diana electrónica",
+    "materialOrTungsten": "Estrategia de outshots",
+    "recommendedLevel": "Intermedio a avanzado",
+    "keyAlert": "El sector izquierdo (11, 14, 9, 12, 8, 16) es la llave maestra para cuadrar cierres de 61 a 130 sin depender solo del 20 y 19."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1649,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sector izquierdo de la diana —formado de abajo arriba por el 16, 8, 11, 14, 9 y 12— es la zona más infravalorada para cuadrar cierres en 501. Dominar sus triples (33, 42, 27, 36) y dobles (D16, D8, D11, D12) te permite resolver números incómodos como 68, 74, 82, 91 o 102 sin dudar. El truco para contar al instante es asociar cada sector con su vecino par/impar y recordar qué doble deja su simple en los cierres de 51 a 59.",
+  "comparisonTable": {
+    "caption": "Mapa rápido del sector izquierdo: valores y cierres clave en 501",
+    "headers": [
+      "Sector",
+      "Triple",
+      "Doble",
+      "Cierres donde brilla este sector",
+      "Ventaja táctica de sus vecinos"
+    ],
+    "rows": [
+      [
+        "11 (centro izq.)",
+        "33",
+        "D11 (22)",
+        "73 (T19+D8), 51 (11+D20), 61 (T11+D14? o 25+D18)",
+        "Pegado al 14 arriba y al 8 abajo (muy seguro)"
+      ],
+      [
+        "14",
+        "42",
+        "D14 (28)",
+        "82 (T14+D20), 74 (T14+D16), 54 (14+D20)",
+        "14 simple o 11 simple siguen dejando cierre en 54"
+      ],
+      [
+        "9",
+        "27",
+        "D9 (18)",
+        "69 (T19+D6), 79 (T19+D11), 49 (9+D20)",
+        "Entre 14 y 12: ideal para bajar números impares"
+      ],
+      [
+        "12",
+        "36",
+        "D12 (24)",
+        "72 (T16+D12), 52 (12+D20 / T12+D8), 84 (T20+D12)",
+        "D12 es de los dobles más cómodos arriba a la izquierda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6",
+      "badge": "Diana de referencia",
+      "bestFor": "Entrenar rutas del sector izquierdo con camas limpias y alambre fino",
+      "weightGrams": "Estándar torneo 451 mm",
+      "tipOrBoardType": "Sisal africano de alta densidad",
+      "materialOrTech": "Alambre Density Control sin grapas",
+      "priceRange": "65€ - 80€",
+      "keySpecs": [
+        "Alambre ultrafino biselado que reduce rebotes en triples laterales",
+        "Aro numérico rotatorio para desgastar por igual todos los sectores",
+        "Contraste de color nítido entre los sectores 11, 14, 9 y 12",
+        "Sistema de nivelación Rota-Lock"
+      ],
+      "pros": [
+        "Fácil lectura visual de los sectores laterales",
+        "Sisal resistente para entrenar series de triples fuera del 20",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "No incluye aro protector de pared",
+        "Versión de una sola densidad frente a la Dual Core"
+      ],
+      "analysis": "Cuando empiezas a tirar con frecuencia a los triples del lado izquierdo (T14, T11, T12), descubres que los alambres radiales tienen una inclinación distinta a la vertical del 20. Una diana con grapas o alambre grueso provoca más desvíos en las cuñas horizontales como el 11 y el 14. La Winmau Blade 6 elimina las grapas por completo y ofrece camas limpias para que entrenar el lado izquierdo sea igual de fiable que el sector 20.",
+      "queryES": "Winmau Blade 6 diana",
+      "queryUS": "Winmau Blade 6 sisal dartboard"
+    },
+    {
+      "name": "Target Checkout Scoreboard",
+      "badge": "Apoyo para memorizar rutas",
+      "bestFor": "Aprender de un vistazo las salidas por el lado izquierdo mientras juegas en casa",
+      "weightGrams": "Pizarra de pared",
+      "tipOrBoardType": "Complemento para diana de sisal",
+      "materialOrTech": "Superficie borrable con guía de cierres",
+      "priceRange": "22€ - 32€",
+      "keySpecs": [
+        "Diseño compacto para colgar junto a la diana",
+        "Incluye referencias rápidas de cierres desde 170",
+        "Superficie de borrado en seco resistente",
+        "Facilita anotar partidas sin depender del móvil"
+      ],
+      "pros": [
+        "Ayuda a fijar en la memoria rutas como 74 = T14+D16 o 82 = T14+D20",
+        "Te obliga a contar mentalmente en cada visita",
+        "Muy económica y práctica"
+      ],
+      "cons": [
+        "No registra estadísticas automáticas",
+        "Rotuladores se gastan con el uso diario"
+      ],
+      "analysis": "La mejor manera de no dudar cuando te quedan 74, 82 o 54 puntos es haber visto esas rutas decenas de veces en tu zona de juego. Un marcador de pared con guía de cierres como el Target Checkout Scoreboard refuerza la memoria visual del sector izquierdo hasta que tirar al 14 o al 12 salga de forma automática.",
+      "queryES": "Target Checkout Scoreboard",
+      "queryUS": "Target checkout dart scoreboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sector-izquierdo-es-clave",
+      "heading": "Por qué el sector izquierdo desbloquea los cierres de 51 a 90",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de jugadores aficionados solo conoce bien el 20, el 19, el 16 y el 18. En cuanto les queda un número como 74, 82, 54 o 51, se quedan mirando la diana intentando hacer cuentas lentas porque no están acostumbrados a mirar hacia la izquierda.",
+        "Sin embargo, los sectores 11, 14, 9 y 12 están agrupados uno junto al otro en el cuadrante superior izquierdo, justo en la ruta natural hacia el Doble 16 y el Doble 20. Dominarlos convierte cierres aparentemente feos en combinaciones de dos dardos sumamente cómodas."
+      ],
+      "bullets": [
+        "14 simple desde 54 deja 40 (D20); T14 desde 74 deja D16 (32); T14 desde 82 deja D20 (40).",
+        "12 simple desde 52 deja 40 (D20); T12 (36) desde 52 deja D8 (16).",
+        "11 simple desde 51 deja 40 (D20); 9 simple desde 49 deja 40 (D20)."
+      ],
+      "callout": {
+        "label": "Patrón mágico",
+        "text": "Entre 49 y 54 puntos, la regla es idéntica: tira al simple que sobra por encima de 40 (9, 10, 11, 12, 13, 14) para dejar D20, ¡y su triple te deja vivo!"
+      }
+    },
+    {
+      "id": "orden-y-trucos-de-conteo-11-14-9-12",
+      "heading": "Cómo memorizar el orden 16-8-11-14-9-12 sin dudar",
+      "level": 2,
+      "paragraphs": [
+        "Para contar rápido en el lado izquierdo, primero debes fijar el mapa mental de abajo hacia arriba: empiezas en el 16, subes al 8, pasas el ecuador horizontal por el 11, y subes por 14, 9 y 12 hasta llegar al 5 y al 20. Fíjate en que hay una alternancia muy útil entre pares e impares.",
+        "En cuanto a los triples, memoriza cuatro cifras clave como si fueran la tabla del 3: T11 = 33, T14 = 42, T9 = 27 y T12 = 36. Saber al instante que un dardo en T14 vale 42 te evita frenar el brazo para multiplicar 14x3 en mitad de un cierre de 74 o 82."
+      ],
+      "bullets": [
+        "De abajo a arriba: 16 (D16) -> 8 (D8) -> 11 (horizontal) -> 14 -> 9 -> 12 -> 5 -> 20.",
+        "Valores triples de memoria: T11 = 33 | T14 = 42 | T9 = 27 | T12 = 36.",
+        "Vecinos seguros: entre el 14 y el 11 (por ejemplo en 54 o 51) tienes margen amplio."
+      ],
+      "callout": {
+        "label": "Atajo visual",
+        "text": "El 11 es el punto medio exacto de la izquierda (a las 9 en punto del reloj); el 14 está justo encima y el 8 justo debajo."
+      }
+    },
+    {
+      "id": "magia-de-los-vecinos-11-14-y-12-9",
+      "heading": "La magia de los vecinos: por qué 52, 54 y 74 son tan seguros",
+      "level": 2,
+      "paragraphs": [
+        "Lo que hace tan inteligentes a los cierres del sector izquierdo es que los números vecinos se protegen entre sí. Mira el ejemplo clásico de 54 puntos con tres dardos: tiras al 14 para dejar D20. Si se te va un poco abajo y clavas el 11 simple, te quedan 43 (aún puedes cuadrar con 11+D16 o 3+D20). Si se te va arriba al 9, quedan 45 (13+D16).",
+        "Y lo mejor ocurre en 52 puntos si tiras al 12: 12 simple deja D20 (40), y si por casualidad metes el Triple 12 (36), te quedan 16 puntos exactos (D8). Es una red de seguridad doble que evita que un triple accidental te haga Bust."
+      ],
+      "bullets": [
+        "52 puntos -> 12 (deja D20) / T12 (deja D8).",
+        "74 puntos -> T14 (deja D16) / 14 simple (deja 60 -> 20+D20).",
+        "82 puntos con 3 dardos -> T14 (deja D20) / 14 simple (deja 68 -> T20+D4 o T16+D10)."
+      ],
+      "callout": {
+        "label": "Cero miedo al triple",
+        "text": "En 52 puntos, tirar al 12 es infalible contra el Bust: el simple deja 40 y el triple deja 16."
+      }
+    },
+    {
+      "id": "errores-tipicos-al-tirar-a-la-izquierda",
+      "heading": "Errores técnicos al girar la puntería hacia el cuadrante izquierdo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores diestros pierden precisión al tirar al 11, al 14 o al 12 porque mantienen el torso rígido apuntando al 20 y giran únicamente la muñeca hacia la izquierda. Ese gesto forzado suele mandar el dardo demasiado a la izquierda hacia el aro exterior o bajo al 8.",
+        "En su lugar, mantén los pies fijos en el oche pero orienta ligeramente el hombro y la mirada hacia el sector elegido. Además, ten en cuenta que el alambre de las cuñas horizontales (como el 11) hace que la cama del triple sea más alta en vertical que ancha en horizontal: apunta con el mismo arco limpio que usas en el Bullseye."
+      ],
+      "bullets": [
+        "No tuerzas la muñeca al soltar: alinea el antebrazo con la nueva línea visual.",
+        "El 11 está a la misma altura exacta que el Bull (1.73 m).",
+        "Si fallas el primer dardo en 14 o 12, comprueba si te fuiste al vecino y corrige suave."
+      ],
+      "callout": {
+        "label": "Alineación limpia",
+        "text": "Si te cuesta el 11 o el 14, mueve un centímetro la vista antes de armar el codo, nunca en el último instante."
+      }
+    },
+    {
+      "id": "rutina-10-minutos-sector-izquierdo",
+      "heading": "Rutina de 10 minutos para automatizar el lado izquierdo",
+      "level": 2,
+      "paragraphs": [
+        "Para que el sector izquierdo deje de parecer territorio desconocido, dedica diez minutos dos días a la semana a jugar «La escalera de la izquierda». Consiste en cerrar consecutivamente 49 (9+D20), 51 (11+D20), 52 (12+D20), 54 (14+D20), 74 (T14+D16) y 82 (T14+D20).",
+        "También puedes jugar un Around the Clock exclusivo de los triples y dobles de la izquierda (16, 8, 11, 14, 9, 12) cantando en voz alta el valor de cada impacto. En apenas dos semanas contarás ese cuadrante con la misma soltura que el 20."
+      ],
+      "bullets": [
+        "Calentamiento: 3 dardos a cada simple de 16, 8, 11, 14, 9 y 12.",
+        "Cierres cortos: 5 rondas seguidas de 52 (12 -> D20) y 54 (14 -> D20).",
+        "Cierres medios: practica 74 y 82 empezando siempre por T14."
+      ],
+      "callout": {
+        "label": "Objetivo práctico",
+        "text": "Cuando cantes 42 al instante al ver un dardo clavado en el T14, habrás dominado el sector izquierdo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué números forman exactamente el sector izquierdo útil en dardos?",
+      "answer": "De abajo hacia arriba en el reloj de la diana estándar están el 16, 8, 11, 14, 9 y 12. Todos ellos son fundamentales tanto para dobles habituales (D16, D8, D12) como para preparar salidas entre 49 y 84 puntos."
+    },
+    {
+      "question": "¿Por qué conviene usar el 14 en cierres como 74 o 82?",
+      "answer": "Porque T14 suma 42 puntos: en 74 deja 32 (D16) y en 82 deja 40 (D20), los dos mejores dobles de toda la diana. Además, si fallas al 14 simple en 74, te quedan 60 puntos, muy fáciles de cerrar en dos dardos (20 + D20)."
+    },
+    {
+      "question": "¿Qué pasa si tiro al 12 con 52 puntos y meto Triple 12?",
+      "answer": "No haces Bust: como T12 vale 36 puntos, 52 - 36 = 16 puntos, dejándote Doble 8 directo con tu siguiente dardo. Es una de las jugadas más seguras de todo el 501."
+    },
+    {
+      "question": "¿Cómo memorizo rápido los triples de 11, 14, 9 y 12?",
+      "answer": "Repítelos en bloques ordenados (T9 = 27, T11 = 33, T12 = 36, T14 = 42) mientras practicas cierres reales de 51, 52, 54, 74 y 82. Asociarlos a una salida concreta fija el número mucho más rápido que estudiar la tabla de multiplicar."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "como-proteger-pared-y-suelo-parquet-dardos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica"
+  ]
+}

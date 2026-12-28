@@ -1,0 +1,232 @@
+{
+  "id": 57,
+  "slug": "reglas-oficiales-dardos-principiantes-puntuacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Reglas Oficiales de los Dardos: Puntuación, Sectores y Turnos",
+  "metaDescription": "Guía desde cero para entender cuánto vale cada sector, los anillos doble y triple, el Bull (25/50) y las normas básicas de partida.",
+  "primaryKeyword": "reglas de los dardos para principiantes puntuacion",
+  "secondaryKeywords": [
+    "reglas de los dardos para principiantes puntuacion guia",
+    "reglas de los dardos para principiantes puntuacion dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas de los dardos para principiantes puntuacion con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Dual Core",
+    "Red Dragon Javelin"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "20-24 g (acero) / 18 g (plástico)",
+    "tipOrBoardType": "Sisal (2,37 m) y Electrónica (2,44 m)",
+    "materialOrTungsten": "85%-90% tungsteno recomendado",
+    "recommendedLevel": "Principiante a liga",
+    "keyAlert": "La puntuación máxima de un turno de 3 dardos es 180 (Triple 20 × 3)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1533,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En los dardos oficiales cada jugador lanza 3 dardos por turno desde detrás de la línea de tiro (2,37 m en acero o 2,44 m en electrónica) hacia una diana centrada a 1,73 metros de altura. La puntuación de cada dardo depende del sector numerado (1 al 20): las zonas amplias valen su valor sencillo, el anillo exterior multiplica por 2 (Doble), el anillo interior multiplica por 3 (Triple) y el centro vale 25 (anillo verde) o 50 puntos (Bull rojo).",
+  "comparisonTable": {
+    "caption": "Valor de cada zona de la diana y normativa básica por modalidad",
+    "headers": [
+      "Zona / Norma",
+      "Valor o regla en Steel Tip",
+      "Valor o regla en Soft Tip"
+    ],
+    "rows": [
+      [
+        "Sector sencillo (interno o externo)",
+        "Valor del número (1 a 20)",
+        "Valor del número (1 a 20)"
+      ],
+      [
+        "Anillo exterior (Doble)",
+        "2 × número (máx. D20 = 40)",
+        "2 × número (máx. D20 = 40)"
+      ],
+      [
+        "Anillo interior (Triple)",
+        "3 × número (máx. T20 = 60)",
+        "3 × número (máx. T20 = 60)"
+      ],
+      [
+        "Centro (Outer Bull / Inner Bull)",
+        "25 pts (verde) / 50 pts (rojo)",
+        "25/50 pts (o 50/50 en algunas ligas)"
+      ],
+      [
+        "Dardo que rebota o cae antes de recoger",
+        "0 puntos (debe quedar clavado)",
+        "Cuenta si el sensor registró el impacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana Oficial",
+      "bestFor": "Aprender desde cero con una diana reglamentaria de sisal que reduce rebotes y dura años",
+      "weightGrams": "4,8 kg",
+      "tipOrBoardType": "Sisal africano profesional con alambre fino",
+      "materialOrTech": "Doble densidad de sisal y sistema de nivelación Rota-Lock",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Medidas y sectores 100% reglamentarios WDF",
+        "Araña de alambre ultrafino sin grapas que minimiza los rebotes",
+        "Aro numérico antirreflejos fácil de girar para repartir el desgaste",
+        "Fijación estable a la pared mediante tres ruedas niveladoras"
+      ],
+      "pros": [
+        "Evita la frustración de los rebotes constantes de las dianas baratas de alambre grueso",
+        "Se instala perfectamente recta en cinco minutos",
+        "Aguanta miles de partidas manteniendo la superficie lisa"
+      ],
+      "cons": [
+        "No lleva marcador electrónico integrado (anotas a mano o con app)",
+        "Conviene añadir un protector de pared alrededor si estás empezando"
+      ],
+      "analysis": "Empezar a jugar en una diana mala de cartón o alambre redondo grueso desanima a cualquiera porque los dardos rebotan sin parar sobre los hierros. La Winmau Blade 6 Dual Core elimina ese problema desde el primer día: su alambre afilado en ángulo guía la punta hacia el interior del sisal y el aro numérico contrastado facilita aprender la disposición de los números. Es una compra que sirve tanto para tus primeras tardes en casa como para competir en serio.",
+      "queryES": "Winmau Blade 6 Dual Core diana",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    },
+    {
+      "name": "Red Dragon Javelin 85% Tungsteno",
+      "badge": "Mejor Primer Juego",
+      "bestFor": "Principiantes que quieren evitar el latón grueso y empezar directamente con tungsteno fino",
+      "weightGrams": "22 g / 24 g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "Tungsteno 85% con agarre anillado continuo",
+      "priceRange": "25 € – 35 €",
+      "keySpecs": [
+        "Barril recto cilíndrico de 85% tungsteno",
+        "Agarre anillado uniforme válido para cualquier colocación de dedos",
+        "Diámetro fino (~6,2 mm) que cabe holgado en triples y dobles",
+        "Incluye cañas y plumas de repuesto listos para jugar"
+      ],
+      "pros": [
+        "Cuesta casi lo mismo que unos dardos de latón pero es infinitamente más preciso",
+        "Peso de 22 g o 24 g ideal para sentir el dardo al aprender",
+        "No te obliga a cambiar de dardos a los dos meses de mejorar"
+      ],
+      "cons": [
+        "Un solo diseño liso sin colores llamativos",
+        "Barril algo largo si tienes manos muy pequeñas"
+      ],
+      "analysis": "El mayor fallo al comprar tus primeros dardos es elegir juegos baratos de latón que vienen gruesos como un rotulador. Los Red Dragon Javelin de 22 o 24 gramos ofrecen tungsteno real al 85% a un precio de iniciación. Su barril fino y recto permite que dos o tres dardos entren juntos en el 20 o en el doble sin chocarse, ayudándote a coger buena técnica desde la primera semana.",
+      "queryES": "Red Dragon Javelin 22g dardos",
+      "queryUS": "Red Dragon Javelin 22g darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-lee-la-diana",
+      "heading": "Cómo se lee la diana y cuánto vale cada anillo",
+      "level": 2,
+      "paragraphs": [
+        "La diana está dividida en 20 sectores numerados del 1 al 20 en un orden específico pensado para castigar la falta de puntería: el 20 está flanqueado por el 1 y el 5, de modo que un fallo pequeño al apuntar arriba se convierte en una puntuación muy baja.",
+        "Cada sector tiene cuatro zonas de puntuación. Las dos cuñas amplias (negra o crema/blanca) valen el valor sencillo del número. El anillo estrecho más exterior es el Doble (multiplica por 2), y el anillo estrecho interior a mitad de camino es el Triple (multiplica por 3)."
+      ],
+      "bullets": [
+        "Anillo exterior = Doble (por ejemplo, Doble 16 = 32 puntos).",
+        "Anillo interior = Triple (por ejemplo, Triple 20 = 60 puntos).",
+        "Anillo verde central (Outer Bull) = 25 puntos.",
+        "Círculo rojo central (Bullseye / Inner Bull) = 50 puntos (cuenta también como doble)."
+      ],
+      "callout": {
+        "label": "Curiosidad útil",
+        "text": "Aunque el Bull rojo vale 50 puntos, el sector más rentable de la diana es el Triple 20 (60 puntos), por eso los profesionales apuntan arriba casi todo el partido."
+      }
+    },
+    {
+      "id": "turnos-linea-tiro-y-faltas",
+      "heading": "Normas de turno, línea de tiro y cuándo cuenta un dardo",
+      "level": 2,
+      "paragraphs": [
+        "Cada turno (llamado visita o mano) consta de un máximo de tres dardos. Al lanzar, ninguno de tus pies puede pisar ni sobrepasar la línea de tiro (oche), aunque sí puedes inclinar todo el torso y el brazo hacia delante por encima de ella.",
+        "En punta de acero, un dardo solo suma si la punta toca la superficie de la diana y el dardo permanece clavado hasta que el jugador lo retira tras terminar su turno. Si un dardo rebota en un alambre o se cae al ir a buscar el tercero, vale cero puntos."
+      ],
+      "bullets": [
+        "Un turno = hasta 3 dardos consecutivos.",
+        "Está prohibido pisar la línea del oche; sí está permitido inclinarse por encima.",
+        "Si un dardo clava en el protector exterior (fuera del alambre del doble), vale 0 puntos."
+      ]
+    },
+    {
+      "id": "como-se-decide-quien-empieza",
+      "heading": "Cómo se decide quién empieza la partida (tiro al Bull)",
+      "level": 2,
+      "paragraphs": [
+        "En partidos oficiales y amistosos, el orden de salida se decide lanzando un dardo cada jugador al centro de la diana (cerca del Bull). Quien clave el dardo más cerca del centro rojo tiene derecho a elegir si sale primero en la primera manga.",
+        "Si el primer jugador clava el dardo en el Bull rojo (50) o en el anillo de 25, puede pedir que se retire su dardo antes de que lance el rival, o dejarlo puesto. Si ambos empatan en el mismo anillo, se repite el lanzamiento en orden inverso."
+      ],
+      "bullets": [
+        "Se lanza 1 dardo cada jugador (middle for diddle / tiro al centro).",
+        "Gana quien quede más cerca del centro exacto, no necesariamente quien sume más.",
+        "En partidos a varias mangas (legs), se alterna quién empieza cada manga."
+      ]
+    },
+    {
+      "id": "principales-modalidades-501-cricket",
+      "heading": "Las dos modalidades principales: 501 y Cricket",
+      "level": 2,
+      "paragraphs": [
+        "Aunque existen decenas de juegos recreativos como el Reloj o el Killer, casi toda la competición gira en torno al 501 y al Cricket. En el 501 ambos jugadores empiezan con 501 puntos y van restando lo que anotan hasta llegar exactamente a 0.",
+        "En el 501 oficial debes terminar obligatoriamente con un Doble o el Bull rojo (Double Out). Si te pasas de cero o te quedas en 1 punto, haces 'Bust' (te pasas) y tu puntuación vuelve a la que tenías antes de empezar ese turno."
+      ],
+      "bullets": [
+        "501 Double Out: restar desde 501 hasta 0 terminando en doble.",
+        "301: versión más rápida habitual en bares y máquinas electrónicas.",
+        "Cricket: abrir, puntuar y cerrar los números del 15 al 20 y el Bull."
+      ]
+    },
+    {
+      "id": "etiqueta-basica-y-seguridad",
+      "heading": "Etiqueta básica y normas de convivencia junto a la diana",
+      "level": 2,
+      "paragraphs": [
+        "Los dardos tienen normas no escritas muy claras para jugar cómodo y seguro. Nunca camines por delante o por el lateral cercano de un jugador que está en la línea de tiro, y evita hacer ruidos bruscos o comentarios mientras apunta.",
+        "Cuando termines tu turno, retira tus tres dardos con suavidad girando ligeramente los de acero para no arrancar fibras de sisal, y cede el paso de inmediato al rival sin quedarte revisando el marcador delante del oche."
+      ],
+      "bullets": [
+        "Espera a que el lanzador termine sus 3 dardos antes de acercarte a recoger o anotar.",
+        "Anota tu puntuación (o canta el total) con claridad antes de sacar los dardos.",
+        "Mantén siempre un perímetro despejado si juegas con niños o mascotas en casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto vale un dardo que se clava en la línea de alambre sin entrar en ningún sector?",
+      "answer": "En la práctica un dardo no puede equilibrarse sobre el canto de un alambre fino; siempre cae hacia un lado u otro. La regla oficial dice que cuenta el sector donde penetra la punta en la superficie de la diana, sin importar hacia qué lado se incline la pluma."
+    },
+    {
+      "question": "¿Qué pasa si un dardo se clava en la parte trasera de otro dardo (Robin Hood)?",
+      "answer": "Si el segundo dardo queda incrustado en la caña o la pluma del primero sin que su punta toque la diana, ese segundo dardo vale 0 puntos (aunque parezca apuntar al triple 20). Solo puntúan los dardos cuya punta está en contacto directo con el tablero."
+    },
+    {
+      "question": "¿Por qué los números de la diana no van ordenados del 1 al 20?",
+      "answer": "El orden clásico fue diseñado en el siglo XIX por Brian Gamlin para penalizar la falta de precisión: los números altos (20, 19, 18) están rodeados de números muy bajos (1, 5, 3, 7, 4), evitando que un tiro desviado siga dando muchos puntos por azar."
+    },
+    {
+      "question": "¿Puedo cambiar de dardos en mitad de una partida?",
+      "answer": "En partidos amistosos suele permitirse, pero en reglamento oficial no puedes cambiar de dardos en mitad de una manga salvo que se rompa un barril o una punta de forma irreparable. Sí puedes cambiar cañas o plumas rotas entre turnos."
+    }
+  ],
+  "relatedSlugs": [
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "mejores-dardos-tungsteno-punta-acero",
+    "mejores-dianas-electronicas-casa"
+  ]
+}

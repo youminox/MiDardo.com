@@ -1,0 +1,217 @@
+{
+  "id": 150,
+  "slug": "reglas-linea-lanzamiento-oche-pisar-inclinarse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Reglas de la Línea de Tiro (Oche): ¿Puedo Inclinarmé?",
+  "metaDescription": "Qué parte del cuerpo puede cruzar el plano vertical del oche y por qué pisar la línea con la punta del zapato anula la tirada oficial.",
+  "primaryKeyword": "reglas linea lanzamiento oche dardos pisar",
+  "secondaryKeywords": [
+    "reglas linea lanzamiento oche dardos pisar guia",
+    "reglas linea lanzamiento oche dardos pisar dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas linea lanzamiento oche dardos pisar con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Laser Oche",
+    "Target Pro Tour Oche Mat"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "Reglamento oficial DRA / WDF / PDC",
+    "tipOrBoardType": "Acero (2,37 m) y Electrónica (2,44 m)",
+    "materialOrTungsten": "Oche físico elevado o línea adhesiva/láser",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La punta del zapato nunca puede pisar ni sobrepasar el borde trasero de la línea, pero el torso y el brazo sí pueden inclinarse por delante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El reglamento oficial de la DRA y la WDF permite inclinarse todo lo que quieras por delante de la línea de lanzamiento (oche) con la cintura, el torso, la cabeza y el brazo lanzador, siempre y cuando tus pies permanezcan completamente detrás del borde trasero de la línea hasta que el dardo abandone tu mano. Pisar la línea plana o apoyar la puntera del zapato por delante de un oche elevado constituye falta de pie y anula los puntos de esa tirada tras un aviso previo.",
+  "comparisonTable": {
+    "caption": "Qué está permitido y qué es falta en la línea de tiro (oche)",
+    "headers": [
+      "Acción del jugador en el oche",
+      "¿Es legal en competición?",
+      "Detalle del reglamento DRA / WDF"
+    ],
+    "rows": [
+      [
+        "Inclinarse con torso y brazo por delante",
+        "Sí, totalmente legal",
+        "Solo los pies están restringidos detrás de la línea"
+      ],
+      [
+        "Apoyar el zapato contra un oche elevado",
+        "Sí, legal",
+        "El listón está para apoyar el lateral o puntera sin subir encima"
+      ],
+      [
+        "Pisar encima de una línea adhesiva plana",
+        "No (falta de pie)",
+        "La medición oficial termina en el borde trasero de la cinta"
+      ],
+      [
+        "Cruzar un pie por el aire sin tocar el suelo",
+        "No si el pie de apoyo pisa o el pie adelantado cruza el plano",
+        "No se permite adelantar el pie sobre la línea antes de soltar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Laser Oche",
+      "badge": "Sin tropiezos en casa",
+      "bestFor": "Proyectar una línea de tiro nítida sin pegar cintas ni atornillar listones al suelo",
+      "weightGrams": "180 g aprox.",
+      "materialOrTech": "Proyector láser regulable fijado a pared o mueble",
+      "tipOrBoardType": "Accesorio universal para acero y electrónica",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Proyecta un haz láser brillante sobre cualquier alfombra o suelo",
+        "Ángulo ajustable para calibrar exactamente 2,37 m o 2,44 m",
+        "Funciona con pilas o adaptador según versión",
+        "No deja residuos adhesivos en parquet ni provoca tropiezos"
+      ],
+      "pros": [
+        "Se ve con total claridad incluso con poca luz ambiente",
+        "Permite despejar el suelo por completo cuando no juegas",
+        "Se adapta en segundos si alternas entre diana de acero y electrónica"
+      ],
+      "cons": [
+        "No ofrece tope físico para apoyar el zapato sin mirar abajo",
+        "Si golpeas la pared donde está fijado puede descalibrarse el ángulo"
+      ],
+      "analysis": "Para pasillos o salones compartidos donde poner un listón de madera atornillado al suelo es impensable, el Winmau Laser Oche resuelve la línea de tiro de forma limpia. Lo montas debajo de la diana, calibras el ángulo una sola vez con el metro a 2,37 metros y proyecta una línea roja nítida en el suelo sin estropear la tarima ni hacer tropezar a nadie.",
+      "queryES": "Winmau Laser Oche linea tiro dardos",
+      "queryUS": "Winmau Laser Oche"
+    },
+    {
+      "name": "Target Pro Tour Oche Mat",
+      "badge": "Referencia de torneo",
+      "bestFor": "Entrenar en casa con tope físico real o marcas reglamentarias exactas",
+      "weightGrams": "3,5 kg aprox.",
+      "materialOrTech": "Goma antideslizante de alta densidad",
+      "tipOrBoardType": "Alfombra de suelo con oche",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Distancias oficiales impresas para punta de acero y soft tip",
+        "Oche físico elevado en versiones específicas o base lista para listón",
+        "Protege parquet y suelos delicados de caídas de dardos",
+        "Fácil de enrollar si necesitas recoger la zona de juego"
+      ],
+      "pros": [
+        "Sensación idéntica a la de los torneos oficiales con listón elevado",
+        "Te permite colocar el pie por tacto sin agachar la cabeza",
+        "Evita resbalones al inclinarte hacia delante"
+      ],
+      "cons": [
+        "Ocupa más espacio que un proyector láser",
+        "Precio superior al de una cinta adhesiva básica"
+      ],
+      "analysis": "La gran diferencia entre una cinta adhesiva y un oche elevado como el de la Target Pro Tour Oche Mat es la memoria muscular: cuando tienes un pequeño listón físico donde apoyar suavemente el lateral del zapato, no necesitas mirar al suelo antes de lanzar. Además, te protege de cometer faltas de pie involuntarias cuando compites en ligas locales.",
+      "queryES": "Target Pro Tour Oche Mat alfombra",
+      "queryUS": "Target Pro Tour Oche Mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "puedo-inclinarme-sobre-el-oche",
+      "heading": "Por qué sí puedes inclinarte por delante de la línea de tiro",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más repetidas entre quienes empiezan a jugar en bares o ligas locales es si el torso o la mano pueden cruzar la línea vertical imaginaria del oche. La respuesta del reglamento oficial es rotunda: sí, puedes inclinarte todo lo que tu equilibrio corporal te permita.",
+        "De hecho, la mayoría de jugadores profesionales inclinan la parte superior del cuerpo entre 15 y 30 centímetros por delante de la línea, acercando el punto de suelta a la diana. Lo único que no puede cruzar la frontera reglamentaria es el calzado sobre el suelo."
+      ],
+      "bullets": [
+        "Tu mano, brazo, cabeza y pecho pueden proyectarse hacia delante sin límite.",
+        "El único requisito es mantener la estabilidad con los pies detrás del oche mientras lanzas."
+      ]
+    },
+    {
+      "id": "regla-exacta-del-calzado-y-liston",
+      "heading": "Qué parte del zapato anula la tirada (cinta plana vs listón elevado)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene entender cómo se mide exactamente el oche para no cometer faltas involuntarias. Los 2,37 metros (en punta de acero) o 2,44 metros (en electrónica) se miden desde el plano vertical de la cara de la diana hasta el borde trasero del listón o de la línea pintada.",
+        "Si juegas con un oche elevado (un listón de madera o goma de entre 3 y 4 cm de alto), puedes apoyar la suela o la puntera contra la cara trasera del listón, pero nunca pisar encima de él. Si juegas sobre una línea adhesiva plana en el suelo, el borde más cercano a ti es el límite: pisar encima de la cinta ya cuenta como invadir la distancia."
+      ],
+      "callout": {
+        "label": "Regla de la sanción",
+        "text": "En torneos oficiales DRA/WDF, el árbitro suele advertir la primera vez que un jugador pisa la línea antes de anular puntos; si reincide en el mismo partido, se anula la tirada infractora."
+      }
+    },
+    {
+      "id": "lanzar-desde-los-lados-del-oche",
+      "heading": "¿Es obligatorio colocarse en el centro o puedo tirarme a un lado?",
+      "level": 2,
+      "paragraphs": [
+        "No es obligatorio lanzar desde el centro exacto de la línea. Un jugador puede situarse en el extremo izquierdo o derecho del oche para buscar un ángulo más cómodo hacia un doble lateral o esquivar un dardo que tapa el triple 20.",
+        "En competición oficial, el oche suele tener al menos 61 centímetros (2 pies) de anchura centrados respecto al Bullseye. Si te desplazas mucho hacia un lado y tus pies salen lateralmente más allá de ese ancho en línea recta, también puedes seguir detrás de la línea imaginaria prolongada hacia los lados, pero nunca adelantarte."
+      ],
+      "bullets": [
+        "Desplazarte unos centímetros a la derecha o izquierda ayuda a abrir ángulo en cierres como D16 o D10.",
+        "En dianas electrónicas con plataforma de suelo o sensor, comprueba que no te sales de la zona autorizada."
+      ]
+    },
+    {
+      "id": "cuando-se-puede-cruzar-el-oche",
+      "heading": "En qué momento puedes cruzar la línea para recoger los dardos",
+      "level": 2,
+      "paragraphs": [
+        "La prohibición de cruzar el oche aplica durante todo el movimiento de lanzamiento hasta que el tercer dardo (o el último dardo de ese turno) ha salido de tu mano y ha impactado o completado su vuelo.",
+        "Dar un paso hacia delante justo antes de soltar el último dardo para «acompañar» el tiro —algo que a veces se ve en partidas informales— es ilegal. Espera a que el dardo clave en la diana antes de adelantar el pie trasero para caminar hacia el tablero."
+      ],
+      "bullets": [
+        "Si se te cae un dardo de la mano accidentalmente detrás del oche y no hace movimiento de tiro hacia la diana, puedes recogerlo y volver a lanzar.",
+        "Si cruzas el oche tras soltar el segundo dardo antes de lanzar el tercero, vuelve a colocarte detrás antes de tirar el último."
+      ]
+    },
+    {
+      "id": "como-colocar-tu-oche-en-casa",
+      "heading": "Cómo instalar un oche preciso en casa sin errores de medida",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno en instalaciones caseras es medir los 2,37 metros desde la pared en lugar de hacerlo desde la cara frontal de la diana. Una diana de sisal mide unos 4 centímetros de grosor más otros 1 o 2 cm del soporte, por lo que medir desde la pared te hace tirar cinco centímetros más lejos de lo oficial.",
+        "Usa una plomada improvisada (un cordel con una llave o peso colgado desde la cara de la diana hasta el suelo) y mide desde esa marca los 2,37 metros exactos, o bien utiliza la diagonal de verificación de 2,93 metros desde el centro del Bullseye hasta el borde trasero del oche."
+      ],
+      "bullets": [
+        "Sisal (acero): 2,37 m en horizontal / 2,93 m en diagonal desde el Bullseye.",
+        "Electrónica (soft tip): 2,44 m en horizontal / 2,98 m en diagonal desde el Bullseye."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo apoyar el pie encima de un oche elevado de madera si mi talón sigue detrás?",
+      "answer": "No. En el reglamento oficial, ninguna parte del calzado puede tocar la parte superior del listón elevado ni el suelo situado por delante de su cara trasera mientras estás lanzando. Solo puedes apoyar la puntera o el lateral contra la parte trasera del oche."
+    },
+    {
+      "question": "¿Cuánto mide de largo y de alto un oche oficial de competición?",
+      "answer": "Según las normas WDF y PDC, un oche elevado debe medir al menos 610 mm de ancho (centrado respecto a la diana) y tener una altura de entre 38 mm y 50 mm para ofrecer un tope claro al pie sin resultar peligroso."
+    },
+    {
+      "question": "¿Qué pasa si lanzo con una muleta, silla de ruedas o lesión en el pie?",
+      "answer": "Las federaciones contemplan adaptaciones reglamentarias para jugadores en silla de ruedas o con movilidad reducida: las ruedas delanteras o el apoyo equivalente deben permanecer detrás del borde trasero de la línea, permitiendo el mismo margen de inclinación del torso."
+    },
+    {
+      "question": "¿Por qué la distancia del oche es distinta en diana de acero y en diana electrónica?",
+      "answer": "La diana de punta de acero usa la medida histórica británica de 7 pies y 9,25 pulgadas (2,37 m), mientras que las dianas electrónicas estandarizaron la medida norteamericana de 8 pies exactos (2,44 m) para compensar dianas ligeramente más grandes en formato 15,5 pulgadas."
+    }
+  ],
+  "relatedSlugs": [
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear",
+    "grosor-plumas-dardos-75-100-150-micras"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 43,
+  "slug": "como-se-juega-al-501-dardos-reglas-double-out",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Cómo se Juega al 501 en Dardos: Double Out y Regla del Bust",
+  "metaDescription": "Todas las reglas oficiales del juego rey de la PDC y los bares: resta de puntos, cierre obligatorio en doble, qué es hacer Bust y estrategia.",
+  "primaryKeyword": "como se juega al 501 en dardos reglas",
+  "secondaryKeywords": [
+    "como se juega al 501 en dardos reglas guia",
+    "como se juega al 501 en dardos reglas dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver como se juega al 501 en dardos reglas con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Dartsmate Elite",
+    "Winmau Blade 6 Triple Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento oficial PDC/WDF)",
+    "tipOrBoardType": "Sisal (acero) y Electrónica (soft tip)",
+    "materialOrTungsten": "Inicio 501 → Cierre exacto en Doble o Bull rojo",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "La partida perfecta más corta de 501 es el mítico '9-darter', aunque en nivel amateur lo normal es cerrar entre 21 y 35 dardos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 501 es la modalidad oficial de los campeonatos profesionales: cada jugador empieza con 501 puntos y lanza tres dardos por turno para ir restando su puntuación hasta llegar exactamente a cero. Puedes empezar sumando desde cualquier sector (Straight In), pero el último dardo que deja el marcador en cero debe ser obligatoriamente un doble (anillo exterior estrecho) o el Bullseye rojo de 50 puntos (Double Out). Si te pasas de cero o te quedas en 1 punto, haces Bust y recuperas tu puntuación anterior.",
+  "comparisonTable": {
+    "caption": "Ejemplos prácticos de cierre (Double Out) y situaciones de Bust en 501",
+    "headers": [
+      "Puntos restantes",
+      "Lanzamiento",
+      "Resultado",
+      "Explicación"
+    ],
+    "rows": [
+      [
+        "40 puntos",
+        "Doble 20 (40)",
+        "¡Ganador! (0 pts)",
+        "Cierre exacto en doble válido"
+      ],
+      [
+        "50 puntos",
+        "Bullseye rojo (50)",
+        "¡Ganador! (0 pts)",
+        "El bull rojo cuenta como doble 25"
+      ],
+      [
+        "32 puntos",
+        "16 simple + D8",
+        "¡Ganador! (0 pts)",
+        "El primer dardo prepara y el segundo cierra"
+      ],
+      [
+        "20 puntos",
+        "Doble 20 (40)",
+        "Bust (vuelve a 20)",
+        "Te pasas de cero; turno anulado"
+      ],
+      [
+        "18 puntos",
+        "17 simple (queda 1)",
+        "Bust (vuelve a 18)",
+        "Quedarse en 1 hace imposible cerrar en doble"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dartsmate Elite",
+      "badge": "Marcador electrónico pro",
+      "bestFor": "Calcular restas, medias de 3 dardos y sugerencias de cierre en 501",
+      "weightGrams": "950 g aprox.",
+      "materialOrTech": "Consola LED de pared con teclado numérico",
+      "tipOrBoardType": "Compatible con cualquier diana de sisal",
+      "priceRange": "110 € – 140 €",
+      "keySpecs": [
+        "Pantalla LED grande legible desde 2,37 metros",
+        "Calcula automáticamente el Checkout (ruta de cierre recomendada)",
+        "Registra media por dardo y por turno de 3 dardos",
+        "Incluye juego contra ordenador (solo) en varios niveles"
+      ],
+      "pros": [
+        "Ahorra errores de cálculo mental en partidas tensas de 501",
+        "Te enseña los caminos de cierre óptimos debajo de 170 puntos",
+        "Modo práctica en solitario contra bot integrado"
+      ],
+      "cons": [
+        "Requiere toma de corriente cercana",
+        "Precio superior al de una app gratuita en tablet"
+      ],
+      "analysis": "El Dartsmate Elite es el clásico marcador electrónico que ves en muchos clubes de punta de acero. Su mayor virtud en partidas de 501 no es solo restar sin equivocaciones, sino mostrar en pantalla la media de tres dardos y la combinación recomendada cuando bajas de 170 puntos, acelerando mucho el aprendizaje de las rutas de cierre.",
+      "queryES": "Dartsmate Elite marcador electronico dardos",
+      "queryUS": "Dartsmate Elite electronic dart scorer"
+    },
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Diana oficial 501",
+      "bestFor": "Jugar al 501 con estándares de torneo PDC en casa",
+      "weightGrams": "5,2 kg aprox.",
+      "materialOrTech": "Sisal triple capa + fibra de carbono + aro láser",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Alambre ultrafino de 60 grados para maximizar el área del T20 y dobles",
+        "Aro numérico mate antirreflejos cortado con láser",
+        "Sistema Rota-Lock para nivelación rápida",
+        "Resistencia superior para sesiones largas de 501"
+      ],
+      "pros": [
+        "Mínimos rebotes cuando atacas el triple 20 o el doble 16",
+        "Números perfectamente visibles sin brillos molestos",
+        "Durabilidad sobresaliente con rotación regular"
+      ],
+      "cons": [
+        "Precio más alto de la gama doméstica",
+        "No incluye marcador ni surround"
+      ],
+      "analysis": "Cuando juegas al 501 en serio, la calidad del alambre de la diana influye directamente en tu puntuación: un alambre fino y biselado como el de la Winmau Blade 6 Triple Core desvía las puntas hacia dentro del triple 20 o del doble 16 en lugar de escupir el dardo al suelo, algo que marca la diferencia entre ganar un leg o perderlo.",
+      "queryES": "Winmau Blade 6 Triple Core diana sisal",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-empieza-partida-501",
+      "heading": "Inicio de la partida: el tiro al centro y la primera ronda",
+      "paragraphs": [
+        "Antes de empezar un partido oficial de 501, ambos jugadores lanzan un dardo al centro para decidir quién sale primero (Middle for Diddle). El dardo que quede más cerca del Bullseye rojo gana la salida, algo muy valioso porque empezar lanzando da ventaja estadística para cerrar el leg antes.",
+        "Cada jugador comienza con 501 puntos en el marcador y va alternando turnos de tres dardos. En el 501 estándar no hace falta ningún doble para empezar a restar (es Straight In): desde el primer dardo, cada punto clavado en la diana se descuenta del total."
+      ],
+      "bullets": [
+        "Anillo exterior estrecho = Doble (vale x2).",
+        "Anillo interior estrecho = Triple (vale x3).",
+        "Outer Bull verde = 25 puntos; Bullseye rojo = 50 puntos (cuenta como doble)."
+      ]
+    },
+    {
+      "id": "regla-del-double-out",
+      "heading": "El cierre obligatorio (Double Out) y cómo llegar a cero",
+      "paragraphs": [
+        "La esencia táctica del 501 aparece cuando te acercas a cero. Para ganar un juego (llamado 'leg'), no basta con sumar los puntos exactos: el dardo que deja tu marcador en 0 debe entrar obligatoriamente en un segmento doble o en el Bullseye rojo de 50 puntos.",
+        "Por ejemplo, si te quedan 40 puntos, debes apuntar al Doble 20. Si te quedan 32, al Doble 16. No puedes cerrar 40 tirando dos veces al 20 simple: el segundo 20 simple te haría pasarte o quedar en situación inválida."
+      ],
+      "bullets": [
+        "Los mejores dobles de cierre son números pares divisibles varias veces: D16 (32), D20 (40) y D8 (16).",
+        "Si fallas un doble entrando en su sector simple (ej. tiras a D20 y das 20), te quedan 20 y bajas a D10.",
+        "El Bullseye rojo (50) es el único número impar que cierra directo."
+      ],
+      "callout": {
+        "label": "Consejo de cierre",
+        "text": "Intenta dejar siempre un número par al bajar de 60 puntos. Si te quedan 36, 32, 24 o 16, incluso fallando dentro del simple seguirás teniendo un doble fácil sin gastar un dardo extra."
+      }
+    },
+    {
+      "id": "que-es-hacer-bust",
+      "heading": "Qué es hacer Bust y cuándo ocurre exactamente",
+      "paragraphs": [
+        "Hacer 'Bust' (pasarse) significa realizar un lanzamiento inválido en la recta final de la partida. Ocurre en tres situaciones concretas: cuando anotas más puntos de los que te quedan (por ejemplo, te quedan 18 y clavas un 20), cuando llegas a cero con un dardo que NO es doble (te quedan 20 y metes 20 simple), o cuando tras tu dardo te queda exactamente 1 punto (no existe doble de 0,5).",
+        "En el instante en que ocurre cualquiera de esos tres casos, tu turno se da por terminado inmediatamente —aunque todavía te queden uno o dos dardos en la mano— y tu marcador vuelve a la cifra exacta que tenías al empezar esa ronda."
+      ],
+      "bullets": [
+        "Pasarse de cero → Bust.",
+        "Llegar a cero con simple o triple → Bust.",
+        "Quedarse con 1 punto → Bust."
+      ]
+    },
+    {
+      "id": "estrategia-basica-bajada-y-cierre",
+      "heading": "Estrategia básica: de los 501 puntos a los cierres por debajo de 170",
+      "paragraphs": [
+        "Durante los primeros 330 puntos de bajada, la estrategia es pura acumulación: la mayoría de jugadores ataca el Triple 20 (60 puntos por dardo, 180 máximo por turno) o el Triple 19 (57 puntos) si el primer dardo tapa el 20.",
+        "A partir de 170 puntos —la puntuación máxima teórica que se puede cerrar en un solo turno de tres dardos: T20 + T20 + Bull rojo— ya no tiras solo a sumar, sino a preparar un buen doble. Si estás en 170 o menos, piensa primero qué número te deja cómodo en D20, D16 o D10."
+      ],
+      "bullets": [
+        "170 es el cierre máximo posible en un turno (T20 - T20 - Bull).",
+        "Los números 169, 168, 166, 165, 163, 162 y 159 son imposibles de cerrar en tres dardos ('números bogey').",
+        "Por debajo de 40, prioriza siempre dejar pares (ej. con 19 puntos tira al 3 para dejar D8, o al 11 para dejar D4)."
+      ]
+    },
+    {
+      "id": "legs-y-sets-en-torneo",
+      "heading": "Cómo se estructuran los partidos: Legs y Sets",
+      "paragraphs": [
+        "Una partida individual de 501 se llama 'leg'. En torneos cortos o ligas de bar suele jugarse al mejor de 3 o 5 legs (el primero que gane 2 o 3 partidas de 501). En campeonatos largos como el Mundial de la PDC se juega por 'sets': cada set suele ganarse al mejor de 5 legs (el primero que llegue a 3 legs gana 1 set).",
+        "Otra norma importante de competición: los dardos deben permanecer clavados en la diana hasta que el jugador o el árbitro recojan la puntuación. Si un dardo se cae al suelo antes de ir a recogerlos, no suma puntos."
+      ],
+      "bullets": [
+        "1 Leg = 1 partida completa de 501 a 0.",
+        "1 Set = normalmente al mejor de 5 legs.",
+        "Un dardo caído o rebotado vale siempre 0 puntos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cerrar una partida de 501 con el Bullseye?",
+      "answer": "Sí, pero únicamente con el círculo rojo interior (Bullseye, que vale 50 puntos y cuenta como doble 25). El anillo verde exterior (Outer Bull, 25 puntos) cuenta como simple, por lo que no sirve para cerrar en Double Out."
+    },
+    {
+      "question": "¿Qué pasa si en mi último turno clavo el doble en el primer dardo?",
+      "answer": "La partida termina inmediatamente en ese mismo instante y ganas el leg. No hace falta lanzar los otros dos dardos que te queden en la mano."
+    },
+    {
+      "question": "¿Qué es un '9-darter' en el 501?",
+      "answer": "Es la partida perfecta en 501 Double Out: llegar desde 501 hasta 0 usando el mínimo teórico absoluto de 9 dardos (tres turnos completos). La combinación más famosa es 180 (T20x3) + 180 (T20x3) + 141 (T20, T19, D12)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "formas-barril-dardos-recto-torpedo-bomba-festoneado",
+    "formas-plumas-dardos-no2-no6-slim-kite-pear"
+  ]
+}

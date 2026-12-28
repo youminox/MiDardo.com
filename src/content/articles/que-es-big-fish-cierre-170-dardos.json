@@ -1,0 +1,222 @@
+{
+  "id": 66,
+  "slug": "que-es-big-fish-cierre-170-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Qué es el Big Fish (170) en Dardos y Cómo Cerrar 161–170",
+  "metaDescription": "Análisis de los cierres máximos del 501 (170, 167, 164, 161): por qué terminan en Bullseye y cuándo conviene preparar en lugar de forzar.",
+  "primaryKeyword": "que es el big fish 170 en dardos",
+  "secondaryKeywords": [
+    "que es el big fish 170 en dardos guia",
+    "que es el big fish 170 en dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que es el big fish 170 en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Luke Littler Gen 1",
+    "Winmau Blade 6 Triple Core"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21g - 24g",
+    "tipOrBoardType": "Punta de acero (regla 501 oficial)",
+    "materialOrTungsten": "90% tungsteno para máxima agrupación",
+    "recommendedLevel": "Intermedio a avanzado",
+    "keyAlert": "Si tu rival está a más de 170 puntos, forzar el Bullseye en 164 o 161 suele ser peor negocio que dejar un doble cómodo como D16 o D20."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Big Fish es el nombre popular que recibe el cierre máximo posible con tres dardos en el juego de 501: exactamente 170 puntos, conseguidos con Triple 20 (60), Triple 20 (60) y el centro rojo o Bullseye (50). Junto con el 167, 164 y 161, forma el exclusivo grupo de cierres por encima de 160 que obligan a rematar en el Bullseye porque ningún doble tradicional del anillo exterior supera los 40 puntos.",
+  "comparisonTable": {
+    "caption": "Rutas oficiales de los cierres máximos del 501 (161 a 170)",
+    "headers": [
+      "Puntos restantes",
+      "Primer dardo",
+      "Segundo dardo",
+      "Dardo de cierre",
+      "Plan B si fallas el 1.er triple"
+    ],
+    "rows": [
+      [
+        "170 (Big Fish)",
+        "T20 (60)",
+        "T20 (60)",
+        "Bull (50)",
+        "Con 20 simple quedas en 150 -> T20/T19 para preparar"
+      ],
+      [
+        "167",
+        "T20 (60)",
+        "T19 (57)",
+        "Bull (50)",
+        "Con 20 simple quedas en 147 -> busca T19/T20"
+      ],
+      [
+        "164",
+        "T20 (60)",
+        "T18 (54)",
+        "Bull (50)",
+        "Alternativa: T19 (57) -> T19 (57) -> Bull (50)"
+      ],
+      [
+        "161",
+        "T20 (60)",
+        "T17 (51)",
+        "Bull (50)",
+        "Con 20 simple quedas en 141 -> T20/T19 para cuadrar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Diana oficial PDC",
+      "bestFor": "Practicar cierres al Bullseye con mínima obstrucción de alambre.",
+      "weightGrams": "5.0 kg aprox.",
+      "tipOrBoardType": "Diana profesional de sisal",
+      "materialOrTech": "Sisal africano triple densidad con base de fibra de carbono",
+      "priceRange": "95 € - 115 € / $105 - $125",
+      "keySpecs": [
+        "Tercera capa trasera comprimida con fibra de carbono",
+        "Anillo metálico del Bullseye ultrafino sin grapas",
+        "Números láser anti-reflejos",
+        "Sistema Rota-Lock para montaje firme"
+      ],
+      "pros": [
+        "El centro rojo tiene una retención impecable incluso con tiros suaves",
+        "Durabilidad extrema en el sector 20 y en la diana central",
+        "La misma superficie exacta que ven los jugadores en televisión"
+      ],
+      "cons": [
+        "Es la diana de sisal más cara de Winmau",
+        "Requiere rotación periódica igual que cualquier otra"
+      ],
+      "analysis": "Cuando intentas clavar el tercer dardo del Big Fish en el centro rojo, el grosor del alambre que separa el 25 del 50 es decisivo. La Winmau Blade 6 Triple Core reduce el perfil de esa corona metálica al mínimo técnico posible, ampliando la superficie útil del Bullseye y evitando rebotes desesperantes en el último dardo de la visita.",
+      "queryES": "Winmau Blade 6 Triple Core diana",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    },
+    {
+      "name": "Target Luke Littler Gen 1",
+      "badge": "Especialista 170",
+      "bestFor": "Agrupar dos T20 pegados y mantener estabilidad al bajar al Bullseye.",
+      "weightGrams": "22g, 23g, 24g",
+      "tipOrBoardType": "Punta de acero Swiss Point",
+      "materialOrTech": "90% tungsteno con Dual Pixel Grip",
+      "priceRange": "95 € - 115 € / $105 - $125",
+      "keySpecs": [
+        "Barril recto largo de 52 mm",
+        "Diámetro fino de 6,5 mm en 23 g",
+        "Puntas intercambiables Swiss Point",
+        "Agarre constante de punta a cola"
+      ],
+      "pros": [
+        "Permite meter dos dardos juntos en T20 dejando visión limpia",
+        "Gran control de transición vertical hacia el centro",
+        "Excelente equilibrio para lanzamientos firmes"
+      ],
+      "cons": [
+        "Precio de gama alta",
+        "Recubrimiento PVD sensible a golpes entre barriles"
+      ],
+      "analysis": "Pocas imágenes simbolizan mejor el Big Fish moderno que los cierres de 170 en televisión con barriles finos de 90% tungsteno. El perfil largo de los Target Luke Littler Gen 1 facilita apoyar los dedos con idéntica referencia tanto al buscar los dos primeros triples arriba como al bajar la mirada hacia el centro de la diana.",
+      "queryES": "Target Luke Littler Gen 1 dardos",
+      "queryUS": "Target Luke Littler Gen 1 darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-del-termino-big-fish",
+      "level": 2,
+      "heading": "Por qué al 170 se le llama Big Fish en el circuito profesional",
+      "paragraphs": [
+        "En la jerga internacional de los dardos, cerrar 170 puntos en una sola visita recibe el apodo de Big Fish (el pez gordo). La expresión se popularizó en las retransmisiones británicas de la PDC cuando los comentaristas y los propios jugadores —especialmente aficionados a la pesca como Wayne Mardle o James Wade— comparaban la rareza y emoción de clavar T20, T20 y Bullseye con atrapar la pieza más grande del río.",
+        "De hecho, en muchos torneos exhibición y partidas televisadas es habitual ver al jugador hacer el gesto de lanzar una caña de pescar y recoger el sedal nada más clavar el dardo rojo en el centro. Es el equivalente en los cierres al mítico juego perfecto de nueve dardos."
+      ]
+    },
+    {
+      "id": "matematica-de-161-a-170",
+      "level": 2,
+      "heading": "La matemática exacta de los cierres entre 161 y 170",
+      "paragraphs": [
+        "Como el doble exterior más alto de la diana es el Doble 20 (40 puntos) y la suma máxima de dos triples es 120 puntos (T20 + T20), cualquier número comprendido entre 161 y 170 que tenga solución matemática exige terminar en el Bullseye de 50 puntos. Eso deja únicamente cuatro números cerrables por encima de 160: 170, 167, 164 y 161.",
+        "Los números intermedios como 169, 168, 166, 165, 163 y 162 son los famosos números bogey: resulta imposible cerrarlos con tres dardos porque no existe ninguna combinación de dos triples y un doble o Bull que sume esa cifra."
+      ],
+      "bullets": [
+        "170 = 60 (T20) + 60 (T20) + 50 (Bull).",
+        "167 = 60 (T20) + 57 (T19) + 50 (Bull).",
+        "164 = 60 (T20) + 54 (T18) + 50 (Bull) o 57 (T19) + 57 (T19) + 50 (Bull).",
+        "161 = 60 (T20) + 51 (T17) + 50 (Bull)."
+      ]
+    },
+    {
+      "id": "estrategia-164-t20-vs-t19",
+      "level": 2,
+      "heading": "El dilema táctico del 164: empezar por T20 o por T19",
+      "paragraphs": [
+        "Aunque la tabla clásica suele mostrar T20 + T18 + Bull para 164, muchos jugadores de élite prefieren arrancar por el Triple 19. ¿El motivo? Si aciertas T19 te quedan 107 y sigues en el mismo sector del 19 para intentar el segundo triple y dejar Bull; si en cambio fallas el T19 y metes un 19 simple, te quedas en 145, un número limpio que puedes bajar con T20 y T15 para dejar un doble par en la siguiente ronda.",
+        "Si empiezas por T20 y fallas al 20 simple, bajas a 144, donde un T20 y T20 te dejarían en 24 (D12). Ambas rutas son válidas, pero elegir T19 evita cambiar de altura entre el primer y el segundo dardo cuando vas a por el cierre directo."
+      ],
+      "callout": {
+        "label": "Consejo táctico",
+        "text": "Cuando te queden 164 o 161 puntos y tu rival todavía esté lejos (por encima de 150), no te vuelvas loco forzando el Bullseye si fallas el primer triple: usa los dos dardos restantes para dejarte 40 (D20) o 32 (D16)."
+      }
+    },
+    {
+      "id": "cuando-preparar-en-lugar-de-forzar",
+      "level": 2,
+      "heading": "Cuándo intentar el Big Fish y cuándo asegurar el siguiente turno",
+      "paragraphs": [
+        "En un partido real de liga o torneo, el ego suele jugar malas pasadas cuando el marcador marca 170 o 167. Imagina que llevas 170, metes el primer T20 (quedan 110) y fallas el segundo tirando al 20 simple (quedan 90). Con un solo dardo en la mano ya no puedes cerrar en esta visita.",
+        "En ese instante, si tu rival está en 180, intentar lucirte tirando al Bullseye para dejar 40 es arriesgado si fallas hacia un número impar como el 17 o el 3. En cambio, tirar al Triple 18 para dejar 36 (D18), o al 20 para dejar 70, mantiene tu cierre limpio. Si por el contrario tu rival está en 32 o 40 esperando para cerrar, sí estás obligado a tirar a Bull o T18 + D18 según tu resto."
+      ]
+    },
+    {
+      "id": "como-entrenar-el-cambio-al-bullseye",
+      "level": 2,
+      "heading": "Cómo entrenar la transición vertical de Triple 20 al centro",
+      "paragraphs": [
+        "Muchos jugadores meten los dos primeros T20 del 170 y luego envían el tercer dardo alto, al 20 o al 1, porque no reajustan la vista ni la elevación del codo al bajar hacia el Bullseye. El centro rojo está exactamente a 107 milímetros por debajo del Triple 20.",
+        "Una rutina excelente dura diez minutos: lanza los dos primeros dardos al Triple 20 (aunque entre uno simple o ninguno) y obliga a tu tercer dardo a atacar siempre el Bullseye. Así educas al hombro a realizar el micro-ajuste vertical sin romper el ritmo del brazo."
+      ],
+      "bullets": [
+        "Mantén los pies y la cadera totalmente inmóviles al cambiar de objetivo.",
+        "Baja ligeramente el codo en lugar de doblar la espalda hacia adelante.",
+        "Haz una pausa de medio segundo para enfocar el alambre del centro rojo antes de soltar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el cierre más alto posible en dardos 501?",
+      "answer": "El cierre máximo posible con tres dardos es 170 puntos, conocido como Big Fish. Se logra acertando dos veces seguidas en el Triple 20 (60 + 60 = 120) y rematando con el tercer dardo en el Bullseye interior rojo (50 puntos)."
+    },
+    {
+      "question": "¿Por qué no se puede cerrar 169 ni 168 en tres dardos?",
+      "answer": "Porque la puntuación máxima que puedes sumar con dos dardos antes del cierre final es 120, y el cierre máximo posible con el tercer dardo es 50 (Bullseye). Al restar 50 o cualquier doble válido de 169 o 168, el resto exige una puntuación que no puede lograrse con dos dardos legales."
+    },
+    {
+      "question": "¿Sirve el Bull verde de 25 puntos para cerrar el Big Fish?",
+      "answer": "No. En la modalidad estándar de 501 con cierre en doble (Double Out), únicamente el centro rojo interior de 50 puntos cuenta como doble válido para finalizar una partida. El anillo verde exterior de 25 puntos cuenta como simple."
+    },
+    {
+      "question": "¿Qué jugador ha logrado más cierres de 170 en televisión?",
+      "answer": "Jugadores como Phil Taylor, Michael van Gerwen, Gary Anderson y James Wade encabezan las estadísticas históricas de la PDC en cierres de 170 en escenario televisado, aunque las nuevas generaciones como Luke Littler y Luke Humphries están acumulando cifras récord por temporada."
+    }
+  ],
+  "relatedSlugs": [
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "target-corona-vision-luz-led-analisis",
+    "target-k-flex-vs-condor-axe"
+  ]
+}

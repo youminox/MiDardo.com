@@ -1,0 +1,220 @@
+{
+  "id": 144,
+  "slug": "como-analizar-lanzamiento-camara-lenta-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Cómo Analizar tu Lanzamiento en Cámara Lenta con el Móvil",
+  "metaDescription": "Checklist de 6 puntos grabándote de frente y de perfil a 120 fps para detectar tirones de muñeca, balanceo corporal o suelta tardía.",
+  "primaryKeyword": "analizar lanzamiento dardos camara lenta movil",
+  "secondaryKeywords": [
+    "analizar lanzamiento dardos camara lenta movil guia",
+    "analizar lanzamiento dardos camara lenta movil dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver analizar lanzamiento dardos camara lenta movil con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Xtreme Stand 2",
+    "Target Corona Vision"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Videoanálisis técnico)",
+    "tipOrBoardType": "Cámara móvil a 120 fps o 240 fps",
+    "materialOrTungsten": "Grabación de perfil y frontal",
+    "recommendedLevel": "Principiante a competitivo",
+    "keyAlert": "No grabes solo el vuelo del dardo: necesitas encuadrar desde tu pie delantero hasta la punta de los dedos al soltar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1489,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Grabar tu lanzamiento en cámara lenta a 120 o 240 fps con el teléfono móvil es la forma más rápida de detectar fallos mecánicos que no percibes mientras lanzas. Coloca el móvil en dos ángulos: de perfil (lado del brazo lanzador) para revisar caída del codo, punto de suelta y follow-through, y de frente (junto a la diana, sin peligro de impacto) para comprobar si tu brazo cruza la línea del ojo o si inclinas la muñeca hacia el 5 o el 1.",
+  "comparisonTable": {
+    "caption": "Guía de ángulos de grabación y qué error técnico revela cada plano",
+    "headers": [
+      "Plano de cámara",
+      "Ajuste recomendado",
+      "Errores visibles principales",
+      "Síntoma típico en la diana"
+    ],
+    "rows": [
+      [
+        "Perfil lateral (brazo lanzador)",
+        "120/240 fps, cuerpo entero hasta la cabeza",
+        "Caída del codo al retroceder, suelta tardía o prematura",
+        "Dardos altos (al T12/T18) o cortos por debajo del T20"
+      ],
+      [
+        "Frontal (protegido bajo la diana)",
+        "120 fps, centrado en hombro, ojo y mano",
+        "Brazo cruzado, inclinación de cabeza o giro de muñeca",
+        "Desviaciones frecuentes al 5 y al 1"
+      ],
+      [
+        "Detalle del agarre (cerca de la mano)",
+        "240 fps, plano medio del brazo armado",
+        "Dedos que se quedan pegados al barril al soltar",
+        "Dardos que colean en vuelo o entran muy inclinados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Corona Vision",
+      "badge": "Luz ideal para 120 fps",
+      "bestFor": "Evitar parpadeos y vídeos oscuros al grabar en cámara lenta dentro de casa",
+      "weightGrams": "1,4 kg aprox.",
+      "materialOrTech": "Aro LED de 360 grados con 123 LEDs sin parpadeo",
+      "tipOrBoardType": "Iluminación para dianas de sisal",
+      "priceRange": "75 € – 90 €",
+      "keySpecs": [
+        "Iluminación uniforme de 360 grados sin sombras duras",
+        "Fijación magnética rápida alrededor de cualquier diana de pelo",
+        "Flujo de luz continua que reduce el grano en grabaciones a 120 fps",
+        "Compatible con surrounds estándar"
+      ],
+      "pros": [
+        "Mejora muchísimo la nitidez de la cámara lenta en habitaciones interiores",
+        "Elimina sombras sobre los dardos clavados para analizar el ángulo de entrada",
+        "Se instala y retira en segundos gracias a sus patas magnéticas"
+      ],
+      "cons": [
+        "No cabe dentro de armarios cerrados",
+        "Ilumina la diana; para el lanzador conviene tener la luz de techo encendida"
+      ],
+      "analysis": "Al grabar a 120 o 240 fotogramas por segundo, el sensor del móvil recibe mucha menos luz por cada fotograma. Si tu habitación está mal iluminada o usas bombillas baratas, el vídeo saldrá oscuro o con bandas parpadeantes (flicker). Un sistema LED estable como el Target Corona Vision, combinado con buena luz ambiente en la zona de tiro, te permite ver con total claridad la posición exacta de tus dedos en el milisegundo de la suelta.",
+      "queryES": "Target Corona Vision luz led diana",
+      "queryUS": "Target Corona Vision dartboard light"
+    },
+    {
+      "name": "Winmau Xtreme Stand 2",
+      "badge": "Soporte estable",
+      "bestFor": "Mover la diana a un punto bien iluminado para grabarte con comodidad",
+      "weightGrams": "6,8 kg aprox.",
+      "materialOrTech": "Trípode metálico regulable con estabilizador de pared",
+      "tipOrBoardType": "Soporte portátil para dianas",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Altura regulable con bloqueo firme a 1,73 m exactos",
+        "Estructura de acero resistente con patas antideslizantes",
+        "Permite orientar la diana hacia una ventana o foco de luz natural",
+        "Plegable para guardar tras la sesión de análisis"
+      ],
+      "pros": [
+        "Facilita grabar planos de perfil amplios sin chocar con paredes laterales",
+        "Muy útil si tu diana fija está en un pasillo estrecho",
+        "Estable incluso en sesiones largas de entrenamiento"
+      ],
+      "cons": [
+        "Requiere espacio para abrir las patas del trípode",
+        "Precio superior al de un soporte de pared fijo"
+      ],
+      "analysis": "Muchos jugadores tienen la diana colgada en un pasillo o pegada a una pared lateral que impide colocar el trípode del móvil de perfil a dos metros. Un soporte portátil como el Winmau Xtreme Stand 2 te permite llevar la diana al centro del salón o junto a una ventana con buena luz natural para hacer sesiones periódicas de videoanálisis sin obstáculos.",
+      "queryES": "Winmau Xtreme Stand 2 soporte diana",
+      "queryUS": "Winmau Xtreme Stand 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-configurar-movil-120-240-fps",
+      "heading": "Cómo configurar el móvil y la luz antes de grabarte",
+      "level": 2,
+      "paragraphs": [
+        "Casi cualquier smartphone actual permite grabar en modo Cámara Lenta a 120 fps o 240 fps. Para analizar un tiro de dardos, 120 fps suele ser suficiente y mantiene mejor calidad de imagen en interiores; reserva los 240 fps únicamente si estás en una habitación muy luminosa o junto a una ventana de día.",
+        "Apoya el teléfono en un trípode barato o sobre una estantería estable a la altura aproximada de tu hombro. No pidas a otra persona que lo sujete a pulso porque el pequeño movimiento de sus manos dificultará comprobar si tu cabeza o tu codo oscilan durante el lanzamiento."
+      ],
+      "bullets": [
+        "Graba al menos 6 o 9 dardos seguidos (dos o tres rondas completas) para no juzgar un tiro aislado.",
+        "Lanza exactamente igual que en una partida real; evita posar para la cámara."
+      ]
+    },
+    {
+      "id": "checklist-6-puntos-perfil-y-frontal",
+      "heading": "Checklist de 6 puntos para revisar en tus vídeos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tengas los clips de perfil y de frente, reprodúcelos deslizando el dedo fotograma a fotograma. No intentes corregirlo todo a la vez; busca el fallo más repetitivo de esta lista de seis comprobaciones.",
+        "Presta especial atención a los milisegundos previos y posteriores a la suelta: ahí es donde se esconden el 80% de las inconsistencias de puntuación."
+      ],
+      "bullets": [
+        "1. Estabilidad de cabeza y tronco: comprueba si tu cabeza se hunde o se adelanta al acelerar el brazo.",
+        "2. Altura del codo en el armado: verifica que el codo no baje ni suba bruscamente al llevar el dardo atrás.",
+        "3. Pausa o ritmo en el punto de retroceso: observa si aceleras desde el mismo sitio en los tres dardos.",
+        "4. Punto exacto de suelta: mira si sueltas siempre al mismo ángulo de extensión del antebrazo.",
+        "5. Dedos al abrir la mano: detecta si el pulgar o el anular tocan el barril una décima de segundo más tarde.",
+        "6. Follow-through completo: asegúrate de que el brazo termina extendido apuntando al objetivo y no se corta a medias."
+      ]
+    },
+    {
+      "id": "que-revela-plano-de-perfil",
+      "heading": "Qué errores detectas al instante en el plano de perfil",
+      "level": 2,
+      "paragraphs": [
+        "El plano lateral es el más revelador para corregir problemas de altura en la diana (dardos que caen en el 20 simple bajo o se van arriba hacia el D20). Al avanzar fotograma a fotograma, marca mentalmente la posición de tu codo respecto a un objeto del fondo, como un cuadro o el marco de una puerta.",
+        "Si ves que tu codo cae dos o tres centímetros cuando llevas la mano hacia el ojo y luego vuelve a subir de golpe al lanzar, estás añadiendo una variable difícil de repetir bajo presión. También verás enseguida si acompañas el tiro con un balanceo del cuerpo hacia delante."
+      ],
+      "callout": {
+        "label": "Truco visual",
+        "text": "Pega una pequeña cinta de pintor en la pared detrás de tu hombro a la altura exacta de tu codo armado; en el vídeo verás al instante si se mueve arriba o abajo."
+      }
+    },
+    {
+      "id": "que-revela-plano-frontal",
+      "heading": "Qué errores detectas en el plano frontal (sin arriesgar el móvil)",
+      "level": 2,
+      "paragraphs": [
+        "Para grabar de frente nunca coloques el móvil a la altura de la diana sin protección. Sitúalo en el suelo o sobre una silla baja justo debajo de la zona de impacto, inclinado hacia arriba, o ligeramente desplazado a un metro hacia un lado de la línea de tiro.",
+        "Este plano desvela las desviaciones laterales hacia el 5 y el 1. Muchos jugadores descubren aquí que su muñeca se tuerce hacia dentro al soltar, o que su codo apunta hacia fuera en lugar de estar alineado debajo del ojo dominante y del dardo."
+      ],
+      "bullets": [
+        "Comprueba que hombro, codo, muñeca y objetivo formen un plano vertical limpio.",
+        "Observa si cierras o aprietas el ojo no dominante justo al acelerar."
+      ]
+    },
+    {
+      "id": "como-corregir-sin-obsesionarse",
+      "heading": "Cómo corregir un fallo detectado sin destruir tu ritmo natural",
+      "level": 2,
+      "paragraphs": [
+        "El mayor peligro del videoanálisis es caer en la parálisis por análisis: intentar cambiar el agarre, el codo, la postura de los pies y el follow-through en la misma tarde. Elige únicamente un ajuste prioritario cada dos semanas.",
+        "Vuelve a grabarte tras cuatro o cinco sesiones practicando ese único cambio. Si los dardos entran más rectos en la diana y tu agrupación mejora aunque el gesto no parezca de libro, quédate con lo que funciona de forma repetible para tu anatomía."
+      ],
+      "bullets": [
+        "Compara vídeos separados por 15 días en lugar de grabarte todos los días.",
+        "Guarda un clip de tu mejor racha de 140 o 180 como referencia personal de tu mecánica sana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor grabar a 120 fps o a 240 fps para analizar dardos?",
+      "answer": "En interiores, 120 fps suele ofrecer el mejor equilibrio entre nitidez, brillo y fluidez para ver la suelta del dardo. Solo conviene subir a 240 fps si cuentas con mucha luz artificial o natural, porque a mayor velocidad de fotogramas la imagen se oscurece más."
+    },
+    {
+      "question": "¿Puedo grabarme solo para ver por qué mis dardos entran torcidos en la diana?",
+      "answer": "Sí, especialmente con el plano de perfil y el detalle de la mano. En cámara lenta verás enseguida si algún dedo roza la cola del barril al soltar o si el dardo sale ya inclinado desde tus dedos por un desequilibrio de caña y pluma."
+    },
+    {
+      "question": "¿Hace falta alguna aplicación especial de pago para analizar el vídeo?",
+      "answer": "No es obligatorio. Con el reproductor nativo de iOS o Android puedes pausar y arrastrar la barra de tiempo fotograma a fotograma. Si quieres dibujar líneas de referencia sobre el codo, existen apps gratuitas de análisis deportivo como Hudl Technique o Kinovea en ordenador."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene grabarse?",
+      "answer": "Lo más productivo es grabarte una vez cada dos o tres semanas, o cuando notes un bajón repentino de puntería sin motivo aparente. Hacerlo a diario suele generar obsesión estética en lugar de fluidez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "como-se-juega-al-301-dardos-reglas-double-in"
+  ]
+}

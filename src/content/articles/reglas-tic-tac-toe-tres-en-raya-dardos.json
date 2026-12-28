@@ -1,0 +1,221 @@
+{
+  "id": 134,
+  "slug": "reglas-tic-tac-toe-tres-en-raya-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Tic-Tac-Toe Darts (Tres en Raya): Reglas para 2 Jugadores",
+  "metaDescription": "Convierte tu pizarra en un tablero táctico de 3x3 con números, dobles y triples para entrenar precisión y estrategia en partidas rápidas.",
+  "primaryKeyword": "reglas tic tac toe tres en raya dardos",
+  "secondaryKeywords": [
+    "reglas tic tac toe tres en raya dardos guia",
+    "reglas tic tac toe tres en raya dardos dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas tic tac toe tres en raya dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Dry Wipe Magnetic Scoreboard",
+    "Red Dragon Amberjack 18"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18g – 25g (acero o electrónica)",
+    "tipOrBoardType": "Diana de sisal o electrónica + pizarra 3x3",
+    "materialOrTungsten": "Cualquier material",
+    "recommendedLevel": "Todos los niveles (ideal para 2 jugadores)",
+    "keyAlert": "Necesitas 3 marcas en la misma casilla (como en Cricket) para conquistar ese cuadro del tres en raya y bloquear al rival."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tic-Tac-Toe Darts (Tres en Raya en dardos) es un juego táctico rápido para 2 jugadores (o dos parejas) que mezcla la mecánica de cierre del Cricket con el clásico tablero de 3×3 casillas. En la pizarra se dibuja una cuadrícula de 9 números (habitualmente del 15 al 20 más Bull, Doble o Triple en el centro). En cada turno lanzas tres dardos para sumar 3 marcas en una misma casilla (sencillo = 1 marca, doble = 2, triple = 3). Quien conquista antes una línea de tres casillas seguidas gana.",
+  "comparisonTable": {
+    "caption": "Ejemplo estándar de cuadrícula 3×3 y valor de las marcas en Tic-Tac-Toe Darts",
+    "headers": [
+      "Columna Izquierda",
+      "Columna Centro",
+      "Columna Derecha",
+      "Regla de conquista"
+    ],
+    "rows": [
+      [
+        "20",
+        "12 (o Cualquier Doble)",
+        "19",
+        "3 marcas cierran la casilla (X u O)"
+      ],
+      [
+        "15",
+        "Bullseye (25/50)",
+        "16",
+        "Centro clave: 25 = 1 marca, 50 = 2 marcas"
+      ],
+      [
+        "18",
+        "13 (o Cualquier Triple)",
+        "17",
+        "Gana quien alinee 3 casillas (horizontal, vertical o diagonal)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Dry Wipe Magnetic Scoreboard",
+      "badge": "Pizarra perfecta",
+      "bestFor": "Dibujar la cuadrícula 3×3 y tachar marcas de X y O con total claridad",
+      "weightGrams": "1,2 kg aprox.",
+      "materialOrTech": "Pizarra blanca borrable magnética",
+      "tipOrBoardType": "Accesorio de pared",
+      "priceRange": "22 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "Superficie blanca amplia donde dibujar tableros 3×3 en diez segundos",
+        "Incluye rotuladores borrables en seco (ideal usar dos colores)",
+        "Limpieza instantánea entre partidas rápidas de 5 minutos",
+        "Fácil montaje junto a cualquier diana de sisal"
+      ],
+      "pros": [
+        "Te permite personalizar las 9 casillas en cada partida",
+        "No genera polvo de tiza ni manchas en las manos",
+        "Sirve para todos los demás juegos de grupo y 501"
+      ],
+      "cons": [
+        "No trae la cuadrícula 3×3 impresa de fábrica",
+        "Hay que reponer rotuladores con el tiempo"
+      ],
+      "analysis": "Como Tic-Tac-Toe Darts es un juego puramente visual basado en una cuadrícula de 3×3, tener una pizarra blanca borrable como la Winmau Dry Wipe Magnetic Scoreboard cambia por completo la comodidad de la partida. En menos de quince segundos trazas las cuatro líneas del tablero, repartes los nueve objetivos y vas anotando con barras y círculos (o con dos rotuladores de distinto color) el progreso de cada jugador hasta cerrar las casillas con una X o una O gigante.",
+      "queryES": "Winmau Dry Wipe pizarra dardos",
+      "queryUS": "Winmau Dry Wipe Magnetic Scoreboard"
+    },
+    {
+      "name": "Red Dragon Amberjack 18 (90%)",
+      "badge": "Precisión en cambios",
+      "bestFor": "Cambiar rápido entre números altos, sectores bajos y el Bullseye",
+      "weightGrams": "22g / 23g / 24g / 26g",
+      "materialOrTech": "90% Tungsteno con bandas de referencia",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "36 € – 48 € / $40 – $54",
+      "keySpecs": [
+        "Barril recto de 90% tungsteno muy manejable en cambios de sector",
+        "Bandas naranja y negro para mantener el mismo agarre en cada visita",
+        "Perfil fino ideal para clavar el triple directo (3 marcas de golpe)",
+        "Incluye cañas TRX y plumas de 100 micras"
+      ],
+      "pros": [
+        "Facilita meter 3 marcas rápidas en una sola visita",
+        "Equilibrio neutro muy cómodo para alternar 20, 15 y Bull",
+        "Gran durabilidad y precio ajustado"
+      ],
+      "cons": [
+        "Solo incluye un juego de cañas y plumas",
+        "No compatible con dianas electrónicas (versión acero)"
+      ],
+      "analysis": "Tic-Tac-Toe Darts premia enormemente la capacidad de cerrar una casilla en una sola visita (por ejemplo, clavando un triple o un doble más un sencillo) antes de que el rival te robe el cuadro. Un juego de dardos recto, fino y noble como los Red Dragon Amberjack 18 te permite agrupar con soltura en cualquier sector de la cuadrícula sin que el grosor del barril te cierre el espacio en los triples.",
+      "queryES": "Red Dragon Amberjack 18 dardos",
+      "queryUS": "Red Dragon Amberjack 18 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-tablero-3x3",
+      "heading": "Cómo montar el tablero 3×3 en menos de un minuto",
+      "level": 2,
+      "paragraphs": [
+        "Dibuja en la pizarra una cuadrícula clásica de tres en raya con 9 casillas. En el formato estándar para jugadores habituales, las esquinas y los laterales se rellenan con los números del Cricket (20, 19, 18, 17, 16 y 15) más dos números adicionales (como 12 y 13, o dos casillas especiales de 'Cualquier Doble' y 'Cualquier Triple'), dejando siempre el Bullseye en la casilla central.",
+        "Si juegas con principiantes o niños, podéis rellenar las 9 casillas con números sencillos del 10 al 20 y bajar el requisito de cierre a 2 marcas por casilla para que las partidas duren apenas cinco minutos."
+      ],
+      "bullets": [
+        "Jugador 1 usa el símbolo X (por ejemplo, rotulador azul).",
+        "Jugador 2 usa el símbolo O (rotulador rojo o negro).",
+        "Se lanza un dardo al centro (Bull) al inicio para decidir quién abre el turno."
+      ]
+    },
+    {
+      "id": "reglas-conquista-y-bloqueo",
+      "heading": "Cómo se conquistan las casillas y qué pasa si el rival ya tiene marcas",
+      "level": 2,
+      "paragraphs": [
+        "Para quedarte con una casilla debes conseguir 3 marcas en el número correspondiente, exactamente igual que al cerrar un número en Cricket: un impacto en el sector sencillo vale 1 marca (/), el doble vale 2 marcas (X parcial) y el triple vale 3 marcas, conquistando la casilla de un solo dardo.",
+        "Un detalle muy importante es qué ocurre cuando un jugador ya ha acumulado 1 o 2 marcas en una casilla y todavía no la ha cerrado. En la regla oficial de Tic-Tac-Toe Darts, las marcas parciales se mantienen independientes para cada jugador: si el rival llega a 3 marcas antes que tú, cierra la casilla con su símbolo definitivo y tus marcas previas quedan anuladas."
+      ],
+      "bullets": [
+        "Una vez que una casilla tiene la X o la O completa, queda bloqueada para el resto de la partida.",
+        "En la casilla central del Bullseye, el anillo verde (25) suma 1 marca y el centro rojo (50) suma 2 marcas."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Puedes repartir tus tres dardos de un mismo turno entre distintas casillas si con el primero cierras un cuadro y quieres empezar a atacar otro inmediatamente."
+      }
+    },
+    {
+      "id": "estrategia-y-empates",
+      "heading": "Estrategia básica y cómo resolver un tablero en empate",
+      "level": 2,
+      "paragraphs": [
+        "Igual que en el tres en raya tradicional, dominar la casilla central (Bullseye) te abre cuatro líneas posibles de victoria: horizontal, vertical y las dos diagonales. Sin embargo, como acertar tres marcas en el Bullseye suele llevar más turnos que cerrar el 20 o el 16, muchas veces conviene empezar cerrando una esquina rápida para forzar al rival a defenderse.",
+        "Cuando ambos jugadores bloquean todas las líneas posibles y nadie puede hacer tres en raya (empate o 'tablero muerto'), gana quien haya conquistado un mayor número total de casillas (5 frente a 4). Si se pacta jugar con casillas comodín, la diversión estratégica sube muchísimo."
+      ],
+      "bullets": [
+        "Ataque rápido: busca un triple en una esquina libre para poner presión inmediata.",
+        "Defensa inteligente: si el rival lleva 2 marcas en una casilla que le daría la victoria, prioriza cerrarla tú antes de seguir abriendo nuevas líneas."
+      ]
+    },
+    {
+      "id": "variante-especial-dobles-triples",
+      "heading": "Variante avanzada: casillas de 'Cualquier Doble' y 'Cualquier Triple'",
+      "level": 2,
+      "paragraphs": [
+        "Cuando dos jugadores de nivel parecido ya dominan los números del 15 al 20, podéis subir la dificultad sustituyendo las casillas del 12 y el 13 por objetivos técnicos: 'Cualquier Doble' en la fila superior y 'Cualquier Triple' en la inferior.",
+        "En esas casillas especiales cada dardo acertado dentro de cualquier doble o triple suma 1 marca (necesitas tres dobles distintos o iguales para cerrar el cuadro). Es una forma fantástica de entrenar cierres sin la monotonía de tirar solo."
+      ],
+      "bullets": [
+        "Ideal como calentamiento de 10 minutos antes de una liga de Cricket o 501.",
+        "También se puede jugar en pareja (2 vs 2) turnando los lanzamientos."
+      ]
+    },
+    {
+      "id": "por-que-funciona-para-entrenar",
+      "heading": "Por qué es uno de los mejores juegos para entrenar en casa en pareja",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces entrenar 501 contra alguien de distinto nivel se vuelve aburrido si uno cierra siempre mucho antes. En Tic-Tac-Toe Darts, incluso si vas por detrás en puntería pura, puedes bloquear las líneas clave del rival y alargar la partida con tensión hasta el último dardo.",
+        "Además, como cada partida dura entre 5 y 10 minutos, invita a jugar al mejor de 3 o de 5 tableros, manteniendo a ambos jugadores concentrados y practicando cambios constantes de sector."
+      ],
+      "callout": {
+        "label": "Tip de entrenamiento",
+        "text": "Si quieres practicar con alguien principiante, dale 1 marca de ventaja en la casilla central del Bullseye desde el inicio para equilibrar el duelo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas marcas hacen falta para ganar una casilla en Tic-Tac-Toe Darts?",
+      "answer": "En la regla estándar hacen falta 3 marcas en el número de esa casilla (exactamente igual que en Cricket): sencillo vale 1, doble vale 2 y triple vale 3. En la casilla del Bullseye, el 25 verde cuenta 1 marca y el 50 rojo cuenta 2."
+    },
+    {
+      "question": "¿Qué pasa si nadie logra hacer tres en raya cuando se llenan las 9 casillas?",
+      "answer": "Se considera un empate de líneas (igual que en el juego de papel). Para desempatar al instante en dardos, gana el jugador que haya conquistado más casillas totales (5 contra 4), o se borra la pizarra y se juega un tablero de desempate."
+    },
+    {
+      "question": "¿Se puede robar una casilla que el rival ya ha cerrado con su X o su O?",
+      "answer": "No. Una vez que un jugador alcanza las 3 marcas en una casilla y coloca su X o su O, esa casilla queda cerrada definitivamente para el resto de la partida y ya no sirve apuntar a ella."
+    },
+    {
+      "question": "¿Se puede jugar al Tic-Tac-Toe en diana electrónica?",
+      "answer": "Sí, algunas dianas electrónicas avanzadas incluyen un modo llamado 'Tic-Tac-Toe' o 'Cricket 3x3' en pantalla, aunque jugarlo en una diana normal dibujando la cuadrícula en pizarra te da libertad total para elegir los 9 objetivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "puntas-conversoras-2ba-soft-tip-a-acero",
+    "winmau-dardos-dianas-mejores-modelos"
+  ]
+}

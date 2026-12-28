@@ -1,0 +1,227 @@
+{
+  "id": 112,
+  "slug": "por-que-dardos-clavan-caidos-angulo-entrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Por Qué tus Dardos se Clavan Caídos o Muy Empinados",
+  "metaDescription": "Cómo influyen el peso trasero de la caña, el tamaño de la pluma y tu centro de gravedad en el ángulo exacto de impacto sobre el sisal.",
+  "primaryKeyword": "por que mis dardos caen hacia abajo en la diana",
+  "secondaryKeywords": [
+    "por que mis dardos caen hacia abajo en la diana guia",
+    "por que mis dardos caen hacia abajo en la diana dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver por que mis dardos caen hacia abajo en la diana con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target K-Flex",
+    "Harrows Supergrip Carbon"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "20 g - 26 g",
+    "tipOrBoardType": "Sisal (Punta de acero)",
+    "materialOrTungsten": "Cañas y plumas de distinto largo/área",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Un dardo caído (cola hacia abajo) bloquea el Triple 20 para los siguientes tiros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1615,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los dardos se clavan caídos (con la cola apuntando al suelo) cuando la parte trasera tiene poca sustentación aerodinámica o demasiado peso respecto a tu velocidad de lanzamiento. Cambiar a plumas de mayor superficie (como las estándar No. 2) o a cañas más cortas y ligeras levanta la cola en la diana. Por el contrario, si se clavan demasiado empinados hacia arriba, conviene acortar la pluma (No. 6 o Slim) o alargar la caña.",
+  "comparisonTable": {
+    "caption": "Cómo corregir el ángulo de entrada modificando caña, pluma y agarre",
+    "headers": [
+      "Ángulo actual en diana",
+      "Problema táctico",
+      "Ajuste de pluma/caña",
+      "Ajuste de agarre"
+    ],
+    "rows": [
+      [
+        "Cola muy caída (apunta al suelo)",
+        "Tapa el Triple 20 y facilita rebotes",
+        "Pluma más grande (No. 2) + caña más corta",
+        "Agarrar ligeramente más adelante del centro"
+      ],
+      [
+        "Ligeramente inclinado arriba (10°-15°)",
+        "Ángulo ideal tipo Phil Taylor / Littler",
+        "Mantener configuración actual",
+        "Suelta limpia sin forzar muñeca"
+      ],
+      [
+        "Muy empinado (apunta al techo)",
+        "Puede rozar el alambre superior del triple",
+        "Pluma más pequeña (No. 6 / Kite) + caña media",
+        "Agarrar un poco más atrás o bajar parábola"
+      ],
+      [
+        "Inconsistente entre dardos",
+        "Vuelo inestable o cañas torcidas",
+        "Pasar a sistema integrado rígido (90°)",
+        "Evitar empujar la cola al soltar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target K-Flex (Sistema Integrado)",
+      "badge": "Vuelo estable a 90°",
+      "bestFor": "Evitar que las plumas cerradas desvíen o hundan la cola del dardo en vuelo.",
+      "weightGrams": "1,4 g - 1,6 g (según longitud)",
+      "tipOrBoardType": "Universal 2BA (acero y electrónica)",
+      "materialOrTech": "Polímero flexible moldeado en una sola pieza",
+      "priceRange": "11 € - 14 € / $12 - $16",
+      "keySpecs": [
+        "Disponible en forma No. 2 (estándar ancha) y No. 6 (algo más compacta)",
+        "Tres longitudes de caña: Corta (19 mm), Intermedia (26 mm) y Media (33 mm)",
+        "Aletas siempre a 90 grados exactos para sustentación uniforme",
+        "Cuello ligeramente flexible que reduce rebotes al chocar en la diana"
+      ],
+      "pros": [
+        "Si tus dardos caen hacia abajo, pasar a K-Flex No. 2 Corta suele levantar la cola al instante",
+        "Nunca se salen las plumas ni hay que recolocar aletas entre turnos",
+        "Peso ligero que no lastra la parte trasera del barril"
+      ],
+      "cons": [
+        "No puedes mezclar una caña de una marca con pluma de otra",
+        "En impactos muy fuertes pueden aparecer pequeñas muescas en el borde"
+      ],
+      "analysis": "Cuando un jugador se queja de que sus dardos se clavan caídos, muchas veces ni siquiera es culpa de su brazo: está usando plumas dobladas que han perdido superficie de sustentación o cañas largas y pesadas de aluminio que tiran de la cola hacia abajo. Montar unas Target K-Flex en talla No. 2 (la más ancha) y longitud Corta o Intermedia garantiza que el aire empuje la cola hacia arriba de forma idéntica en los tres lanzamientos, logrando ese ángulo limpio y ligeramente ascendente que deja libre el espacio inferior del Triple 20.",
+      "queryES": "Target K-Flex plumas integradas",
+      "queryUS": "Target K-Flex integrated flights"
+    },
+    {
+      "name": "Harrows Supergrip Carbon",
+      "badge": "Caña ultraligera y rígida",
+      "bestFor": "Aligerar la parte trasera del dardo manteniendo la libertad de elegir cualquier pluma.",
+      "weightGrams": "0,8 g - 1,1 g",
+      "tipOrBoardType": "Universal 2BA",
+      "materialOrTech": "Compuesto de carbono de alta resistencia con anilla metálica",
+      "priceRange": "5 € - 8 € / $6 - $9",
+      "keySpecs": [
+        "Mucho más ligera que las cañas de aluminio para no hundir la cola",
+        "Disponible en Short (35 mm), Midi (40 mm) y Medium (47 mm)",
+        "Anilla de acero incluida para sujetar firmemente la pluma",
+        "Alta rigidez sin doblarse tras caídas al suelo"
+      ],
+      "pros": [
+        "Aligera el peso trasero respecto a cañas metálicas o de latón",
+        "Permite probar distintas formas de pluma (No. 2, Kite, Pear) por muy poco dinero",
+        "Sujeción muy firme que evita que la pluma salga volando"
+      ],
+      "cons": [
+        "Si golpeas la caña por detrás con otro dardo (Robin Hood) puede partirse la punta",
+        "Requiere montar y ajustar las plumas manualmente"
+      ],
+      "analysis": "Si quieres experimentar paso a paso hasta dar con el ángulo de entrada perfecto, las Harrows Supergrip Carbon son una herramienta barata y eficaz. Al ser notablemente más ligeras que cualquier caña metálica, trasladan el centro de gravedad efectivo hacia delante y ayudan a que la cola no caiga en el último tramo de la parábola. Combínalas con plumas de 100 micras en talla estándar si buscas levantar el dardo, o con plumas Pear si prefieres que entre completamente horizontal.",
+      "queryES": "Harrows Supergrip Carbon canas dardos",
+      "queryUS": "Harrows Supergrip Carbon dart shafts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-angulo-entrada",
+      "heading": "Por qué el ángulo de entrada cambia tus puntuaciones en 501",
+      "level": 2,
+      "paragraphs": [
+        "En la diana no existe un único ángulo obligatorio: Phil Taylor ganaba mundiales clavando los dardos casi caídos hacia abajo, mientras que Luke Littler o Michael Smith entran claramente con la cola hacia arriba. Sin embargo, para la mayoría de jugadores amateurs, un dardo muy caído complica la vida en el Triple 20.",
+        "Cuando el primer dardo queda con la cola colgando hacia el suelo, tapa visualmente la mitad inferior del Triple 20 y crea un 'techo' físico contra el que chocan y rebotan el segundo y el tercer dardo. En cambio, si el dardo entra plano o con una ligera inclinación de 10 a 15 grados hacia arriba, puedes apoyarte encima de él para meter los otros dos."
+      ],
+      "bullets": [
+        "Dardo caído: bloquea el hueco por debajo y aumenta los rebotes en el alambre.",
+        "Dardo plano o levemente ascendente: despeja la ventana superior para agrupar.",
+        "Dardo excesivamente empinado (>30°): puede desviar hacia arriba si roza una pluma."
+      ],
+      "callout": {
+        "label": "No te obsesiones si ya agrupas",
+        "text": "Si tus dardos caen ligeramente pero metes 100 y 140 puntos con naturalidad, no fuerces un cambio radical. Ajusta solo si el primer dardo te estorba sistemáticamente."
+      }
+    },
+    {
+      "id": "fisica-pluma-cana-peso",
+      "heading": "La física del vuelo: tamaño de pluma, longitud de caña y peso trasero",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo con el que el dardo llega al sisal depende de la relación entre su centro de gravedad (donde se concentra la masa) y su centro de presión aerodinámica (donde empuja el aire sobre la pluma). Una pluma grande (estándar No. 2) genera más resistencia y sustentación atrás, frenando la caída de la cola y haciendo que el dardo gire en el aire hasta clavarse más recto o inclinado hacia arriba.",
+        "La longitud de la caña actúa como una palanca. Curiosamente, una caña más corta hace que la pluma actúe antes y con menos inercia trasera, levantando la cola en la mayoría de tiros lentos o medios. Por el contrario, una caña larga y pesada (como las de aluminio) desplaza peso atrás y suele hacer que la cola se hunda si lanzas suave."
+      ],
+      "bullets": [
+        "Para levantar la cola: usa pluma grande (No. 2) + caña corta o intermedia ligera.",
+        "Para bajar la cola (si se clavan muy empinados): usa pluma más pequeña (No. 6, Kite o Slim) + caña larga.",
+        "Evita cañas de aluminio o latón si tus dardos ya tienden a colgar hacia abajo."
+      ]
+    },
+    {
+      "id": "influencia-del-agarre-en-el-barril",
+      "heading": "Dónde agarras el barril: el factor que casi nadie mira",
+      "level": 2,
+      "paragraphs": [
+        "Dos personas con exactamente el mismo dardo pueden clavar los barriles con ángulos opuestos simplemente por el punto de agarre. Si sujetas el barril muy atrás (cerca de la caña), la punta pesada tiende a cabecear hacia abajo nada más salir de la mano, o bien obliga a que la cola describa una parábola más pronunciada.",
+        "Por el contrario, un agarre ligeramente por delante del centro de gravedad permite que el dardo 'tire' de la parte trasera con limpieza, facilitando un vuelo más tenso y una entrada más horizontal."
+      ],
+      "bullets": [
+        "Agarre trasero: suele producir más parábola y riesgo de cola caída si falta velocidad.",
+        "Agarre delantero: favorece vuelos rápidos y planos, con cola nivelada.",
+        "Agarre en el centro: el más neutro para corregir ángulo solo con caña y pluma."
+      ]
+    },
+    {
+      "id": "velocidad-y-parabola-lanzamiento",
+      "heading": "Velocidad de lanzamiento y altura de la parábola",
+      "level": 2,
+      "paragraphs": [
+        "Si lanzas con mucha suavidad y una parábola muy alta (como un globo), por pura gravedad el dardo llega a la diana cayendo en picado, pero muchas veces con la punta por delante y la cola rezagada o viceversa según el momento de la rotación. Si en cambio aceleras ligeramente el antebrazo para dar un tiro más directo, las plumas reciben mayor flujo de aire y estabilizan el ángulo en milisegundos.",
+        "Otro detalle frecuente es soltar el dardo con el dedo índice apuntando hacia abajo o enganchando la cola en la salida, lo que induce un cabeceo violento nada más abandonar la mano."
+      ],
+      "bullets": [
+        "Un tiro excesivamente lento no deja que la pluma trabaje con el aire.",
+        "Grábate de perfil en cámara lenta para ver si el dardo 'cabecea' al salir de los dedos.",
+        "Busca una aceleración progresiva en el codo, no un golpe brusco al final."
+      ]
+    },
+    {
+      "id": "protocolo-pruebas-en-15-minutos",
+      "heading": "Protocolo de 15 minutos para encontrar tu ángulo ideal",
+      "level": 2,
+      "paragraphs": [
+        "No cambies todo a la vez o no sabrás qué ha funcionado. Empieza manteniendo tus barriles y tu agarre natural, y haz series de 15 dardos grabando una foto lateral de cómo quedan clavados en el 20. Primero prueba a cambiar únicamente la caña por una corta de nylon o carbono.",
+        "Si siguen cayendo, cambia la pluma a una estándar No. 2 ancha (o K-Flex No. 2). Solo si después de ajustar pluma y caña la cola sigue apuntando al suelo, valora adelantar unos milímetros el pulgar sobre el barril o probar un barril tipo torpedo con más peso delante."
+      ],
+      "bullets": [
+        "Paso 1: cambia caña pesada/larga por una corta ligera de nylon o carbono.",
+        "Paso 2: pasa a pluma estándar No. 2 ancha para máxima sustentación.",
+        "Paso 3: revisa la limpieza de la suelta sin mover el ángulo de prueba."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo que mis dardos se claven un poco caídos?",
+      "answer": "No necesariamente si ya consigues buenas puntuaciones y agrupaciones. Jugadores legendarios como Phil Taylor jugaban con los dardos muy caídos para usar el primero como 'soporte' superior, aunque para la mayoría resulta más cómodo tenerlos planos o ligeramente inclinados hacia arriba."
+    },
+    {
+      "question": "¿Las puntas más largas cambian el ángulo de entrada?",
+      "answer": "Sí, ligeramente. Pasar de una punta estándar de 26 mm a una de 32 o 35 mm desplaza un poco más de peso y palanca hacia el frente, lo que en muchos casos ayuda a tensar el vuelo y reducir el cabeceo."
+    },
+    {
+      "question": "¿Por qué en diana electrónica mis dardos se clavan rectos y en sisal caídos?",
+      "answer": "En una diana electrónica los segmentos de plástico agarran la punta en el ángulo del agujero, forzando que el dardo quede casi perpendicular a la pared, mientras que el sisal refleja exactamente el ángulo real con el que llegó el dardo."
+    }
+  ],
+  "relatedSlugs": [
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "basculas-precision-pesas-equilibrar-dardos",
+    "mejores-dianas-sisal-profesionales",
+    "mejores-luces-led-diana-sin-sombras"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 96,
+  "slug": "postura-pies-stance-dardos-frontal-45-lateral",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Postura de Pies (Stance) en Dardos: Frontal, 45° o Lateral",
+  "metaDescription": "Ventajas biomecánicas de cada colocación sobre la línea de tiro, reparto de peso 80/20 y cómo alinear hombro, codo y diana.",
+  "primaryKeyword": "postura pies stance dardos frontal lateral",
+  "secondaryKeywords": [
+    "postura pies stance dardos frontal lateral guia",
+    "postura pies stance dardos frontal lateral dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver postura pies stance dardos frontal lateral con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target Pro Tour Oche Mat",
+    "Winmau Laser Oche"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Técnica de postura)",
+    "tipOrBoardType": "Oche 2.37 m (Acero) / 2.44 m (Electrónica)",
+    "materialOrTungsten": "Alineación corporal",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Mantén el 80% del peso en el pie delantero sin levantar el talón de apoyo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1213,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La postura de pies (stance) sobre el oche define la estabilidad de todo el lanzamiento. Existen tres colocaciones principales: la postura lateral (90° respecto a la línea de tiro, muy estable en hombro y codo), la postura a 45° (el equilibrio más natural y cómodo para la mayoría de jugadores) y la postura frontal (pies mirando de frente a la diana, con gran visión binocular pero menor apoyo del hombro). En todas ellas, el secreto biomecánico es cargar entre el 75% y el 80% del peso sobre la pierna delantera para evitar balanceos.",
+  "comparisonTable": {
+    "caption": "Comparativa biomecánica de las tres posturas de pies en el oche",
+    "headers": [
+      "Postura (Stance)",
+      "Ángulo del Pie Delantero",
+      "Ventaja Principal",
+      "Desventaja o Riesgo",
+      "Ejemplo Pro"
+    ],
+    "rows": [
+      [
+        "Frontal (Square)",
+        "0° a 15° mirando al tablero",
+        "Máxima comodidad de cuello y visión",
+        "Tendencia a abrir el codo hacia fuera",
+        "Phil Taylor (híbrido) / Rob Cross"
+      ],
+      [
+        "Diagonal (45°)",
+        "35° a 55° respecto al oche",
+        "Equilibrio natural entre cadera y hombro",
+        "Exige fijar la misma inclinación siempre",
+        "Michael van Gerwen / Luke Littler"
+      ],
+      [
+        "Lateral (Side-on)",
+        "80° a 90° paralelo al oche",
+        "Bloquea el hombro en línea recta al 20",
+        "Mayor tensión cervical al girar la cabeza",
+        "Gary Anderson / Peter Wright"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target Pro Tour Oche Mat",
+      "badge": "Referencia de Entrenamiento",
+      "bestFor": "Marcar la distancia exacta del oche en casa y proteger el suelo de rebotes",
+      "weightGrams": "Alfombra goma alta densidad",
+      "tipOrBoardType": "Marcas oficiales 2.37 m y 2.44 m",
+      "materialOrTech": "Neopreno / goma antideslizante",
+      "priceRange": "45 € - 60 € / $50 - $65",
+      "keySpecs": [
+        "Marcas impresas exactas para Steel Tip y Soft Tip",
+        "Protege el parqué o baldosa frente a caídas de dardos",
+        "Superficie estable para apoyar el pie sin resbalones",
+        "Se enrolla fácilmente tras la sesión"
+      ],
+      "pros": [
+        "Evita tener que medir con cinta métrica cada vez que juegas",
+        "Amortigua puntas de acero y evita roturas en rebotes",
+        "Ayuda a memorizar la colocación exacta del pie delantero"
+      ],
+      "cons": [
+        "No tiene listón físico elevado (oche rígido) salvo que añadas uno",
+        "Ocupa espacio longitudinal de casi 3 metros"
+      ],
+      "analysis": "Entrenar la postura sin una referencia fija en el suelo es inútil porque cada día te colocarás a una distancia o ángulo distinto. El Target Pro Tour Oche Mat resuelve la medición oficial de 2.37 m y 2.44 m y protege el suelo al mismo tiempo.",
+      "queryES": "Target Pro Tour Oche Mat alfombra dardos",
+      "queryUS": "Target Pro Tour Oche Mat dart mat"
+    },
+    {
+      "name": "Winmau Laser Oche",
+      "badge": "Línea Láser Pro",
+      "bestFor": "Salones o espacios compartidos donde no quieres dejar una alfombra fija",
+      "weightGrams": "Proyector compacto de pared",
+      "tipOrBoardType": "Línea láser ajustable",
+      "materialOrTech": "Diodo láser de alta visibilidad",
+      "priceRange": "30 € - 42 € / $35 - $45",
+      "keySpecs": [
+        "Proyecta una línea roja nítida en cualquier suelo",
+        "Ángulo regulable para calibrar 2.37 m o 2.44 m",
+        "Instalación en segundos bajo la diana",
+        "Funciona con pilas estándar"
+      ],
+      "pros": [
+        "Cero obstáculos en el suelo cuando no estás jugando",
+        "Visible incluso con iluminación ambiental media",
+        "Permite ajustar la distancia exacta al milímetro"
+      ],
+      "cons": [
+        "No protege el suelo ante rebotes de punta de acero",
+        "Requiere comprobar la calibración si alguien golpea el proyector"
+      ],
+      "analysis": "Si montas la diana en un salón y no puedes dejar una alfombra extendida todo el día, el Winmau Laser Oche proyecta la línea de tiro directamente sobre el suelo para que coloques tu pie delantero exactamente en el mismo punto.",
+      "queryES": "Winmau Laser Oche linea dardos",
+      "queryUS": "Winmau Laser Oche dart line"
+    }
+  ],
+  "sections": [
+    {
+      "id": "postura-frontal-ventajas-limites",
+      "heading": "Postura frontal (0° - 15°): cuándo funciona y qué vigilar",
+      "level": 2,
+      "paragraphs": [
+        "En la postura frontal colocas la punta del pie dominante apuntando casi directamente hacia la diana, con el cuerpo de frente. Es la posición más intuitiva para principiantes porque permite mirar el objetivo con ambos ojos sin girar el cuello ni forzar la espalda.",
+        "Sin embargo, al tener los hombros paralelos a la diana, resulta más difícil mantener el codo alineado por debajo del ojo dominante. Muchos tiradores frontales tienden a sacar el codo hacia afuera, provocando un lanzamiento en arco lateral que dispersa los dardos entre el 1 y el 5."
+      ],
+      "bullets": [
+        "Recomendada si sufres molestias cervicales o de espalda al girar el torso.",
+        "Vigila que el hombro lanzador avance ligeramente hacia adelante para compensar."
+      ]
+    },
+    {
+      "id": "postura-45-grados-equilibrio",
+      "heading": "Postura a 45°: el estándar más versátil y natural",
+      "level": 2,
+      "paragraphs": [
+        "Colocar el pie delantero en un ángulo aproximado de 45 grados respecto al oche combina lo mejor de ambos mundos. La cadera gira lo justo para adelantar el hombro lanzador en dirección al tablero, pero el cuello mantiene una rotación cómoda para enfocar sin tensión ocular.",
+        "Si observas a la mayoría de campeones modernos como Michael van Gerwen o Luke Littler, casi todos parten de una base cercana a los 45 grados porque permite acercarse unos centímetros más a la diana inclinando sutilmente el tronco sin perder estabilidad en el tobillo."
+      ]
+    },
+    {
+      "id": "postura-lateral-90-grados",
+      "heading": "Postura lateral (90°): máxima alineación mecánica",
+      "level": 2,
+      "paragraphs": [
+        "En la postura lateral pura, el borde exterior del pie delantero queda completamente paralelo a la línea del oche. Esta colocación sitúa el pie, la cadera, el hombro, el codo y la diana exactamente en el mismo plano vertical, eliminando casi por completo los desplazamientos laterales del brazo.",
+        "El peaje de esta precisión geométrica es la exigencia física: obliga a girar la cabeza casi 90 grados hacia el hombro lanzador, lo que puede generar rigidez en el cuello tras partidos largos si no tienes buena movilidad."
+      ],
+      "callout": {
+        "label": "Prueba de alineación",
+        "text": "Si al cerrar los ojos en tu postura lateral y abrirlos tras armar el tiro tu mano apunta al 12 o al 18 en lugar del 20, estás girando demasiado el pie."
+      }
+    },
+    {
+      "id": "reparto-peso-80-20",
+      "heading": "La regla del reparto de peso 80/20 y el pie trasero",
+      "level": 2,
+      "paragraphs": [
+        "Más importante que el ángulo del pie es cómo distribuyes el peso corporal. Carga alrededor del 80% de tu peso sobre la pierna delantera y deja solo un 20% en la pierna trasera como mero estabilizador. Nunca repartas el peso al 50/50.",
+        "Con un reparto 50/50 el cuerpo tiende a oscilar hacia adelante durante la aceleración del brazo, alterando la distancia real respecto a la diana en cada dardo. Mantén la rodilla delantera firme pero sin hiperextenderla."
+      ]
+    },
+    {
+      "id": "donde-colocarse-horizontal-oche",
+      "heading": "Dónde situarse lateralmente sobre el oche según tu ojo dominante",
+      "level": 2,
+      "paragraphs": [
+        "No todo el mundo debe pararse exactamente en el centro matemático de la línea de tiro. Si eres diestro con ojo derecho dominante, situar el pie derecho ligeramente a la izquierda del centro del tablero ayuda a que tu brazo quede justo frente al eje del 20.",
+        "Por el contrario, si tienes dominancia cruzada (mano derecha y ojo izquierdo), desplazarte unos centímetros hacia la derecha sobre el oche facilita alinear el dardo bajo tu ojo izquierdo sin tener que inclinar la cabeza de forma forzada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo levantar el talón del pie trasero al lanzar?",
+      "answer": "Sí, es muy común levantar ligeramente el talón trasero como parte del equilibrio al cargar el 80% del peso delante. Lo que debes evitar a toda costa es despegar el pie trasero del suelo o dar un pequeño salto hacia adelante al soltar el tercer dardo."
+    },
+    {
+      "question": "¿Es legal pisar la línea del oche con la punta del zapato?",
+      "answer": "Según el reglamento oficial, la punta del zapato puede tocar la parte trasera de un oche elevado o llegar justo hasta el borde de la línea pintada, pero nunca sobrepasarla ni pisar por delante de la medida oficial."
+    },
+    {
+      "question": "¿Qué calzado conviene usar para jugar a los dardos?",
+      "answer": "Zapatillas o zapatos de suela plana, firme y estable. Evita chanclas, tacones o deportivas con cámara de aire excesivamente blanda, ya que introducen microbalanceos en el tobillo que afectan la consistencia vertical en la diana."
+    },
+    {
+      "question": "¿Debo cambiar mi postura si me duele la zona lumbar al entrenar?",
+      "answer": "Sí. El dolor lumbar suele indicar que estás inclinando demasiado el torso hacia adelante para acercarte a la diana o que tienes las piernas excesivamente separadas. Acerca ligeramente los pies y mantén la espalda erguida aunque sacrifiques dos centímetros de alcance."
+    }
+  ],
+  "relatedSlugs": [
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "diferencias-aerodinamica-dardos-soft-tip-vs-steel-tip",
+    "espacio-minimo-montar-zona-dardos-casa"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 76,
+  "slug": "que-es-madhouse-doble-1-dardos-como-salir",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Qué es la Madhouse (Doble 1) en Dardos y Cómo Escapar",
+  "metaDescription": "Por qué el Doble 1 desquicia hasta a los campeones mundiales, técnica de ajuste visual para clavarlo y cómo evitar caer en 2 puntos.",
+  "primaryKeyword": "que es la madhouse doble 1 en dardos",
+  "secondaryKeywords": [
+    "que es la madhouse doble 1 en dardos guia",
+    "que es la madhouse doble 1 en dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver que es la madhouse doble 1 en dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Dual Core",
+    "Harrows Assassin 80%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g - 24g (control en aro exterior)",
+    "tipOrBoardType": "Punta de acero sobre sisal / Diana electrónica",
+    "materialOrTungsten": "80% - 90% Tungsteno (barril fino para agrupar)",
+    "recommendedLevel": "Todos los niveles (clave en 501 Double Out)",
+    "keyAlert": "Si fallas por dentro del Doble 1 sumas 1 punto y te pasas (Bust)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1854,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En dardos, la Madhouse («el manicomio») es el apodo popular del Doble 1 (D1), el último cierre posible en modalidades Double Out como 501 o 301 cuando te quedan exactamente 2 puntos. Recibe ese nombre porque no admite margen de error por dentro: si el dardo entra en el 1 simple te pasas (Bust) y pierdes el turno, mientras que si se va ligeramente a la izquierda cae en el Doble 20 o el 20 simple, dejándote atrapado turno tras turno.",
+  "comparisonTable": {
+    "caption": "Riesgo y margen de error de los últimos dobles de cierre en 501",
+    "headers": [
+      "Cierre restante",
+      "Doble objetivo",
+      "Qué pasa si entras en simple",
+      "Riesgo de Bust",
+      "Estrategia recomendada"
+    ],
+    "rows": [
+      [
+        "16 puntos",
+        "Doble 8 (D8)",
+        "Quedan 8 (vas a D4)",
+        "Nulo",
+        "Mantener línea horizontal a la izquierda"
+      ],
+      [
+        "8 puntos",
+        "Doble 4 (D4)",
+        "Quedan 4 (vas a D2)",
+        "Nulo",
+        "Lanzamiento fluido sin frenar el brazo"
+      ],
+      [
+        "4 puntos",
+        "Doble 2 (D2)",
+        "Quedan 2 (caes en D1)",
+        "Nulo",
+        "Evitar pasarse por fuera hacia el 17/3"
+      ],
+      [
+        "2 puntos",
+        "Doble 1 (Madhouse)",
+        "Bust automático",
+        "Máximo",
+        "Apuntar al alambre exterior superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Dual Core",
+      "badge": "Diana de referencia",
+      "bestFor": "Practicar cierres ajustados con mínimo rebote en el alambre exterior",
+      "weightGrams": "Estándar torneo 451 mm",
+      "tipOrBoardType": "Sisal africano de doble densidad",
+      "materialOrTech": "Alambre ultrafino Density Control",
+      "priceRange": "75€ - 95€",
+      "keySpecs": [
+        "Alambre en ángulo de 60 grados que reduce rebotes en el aro de dobles",
+        "Núcleo Dual Core sin costuras para mayor durabilidad en D1, D16 y D20",
+        "Sistema de nivelación Rota-Lock con tres ruedas traseras",
+        "Homologada para competición oficial WDF y uso intensivo en casa"
+      ],
+      "pros": [
+        "Menor tasa de bounce-outs al rozar el alambre del Doble 1",
+        "Cama de dobles limpia y bien delimitada visualmente",
+        "Fácil rotación del aro numérico para repartir el desgaste"
+      ],
+      "cons": [
+        "Precio superior frente a dianas recreativas de alambre redondo",
+        "Requiere rotación semanal si se entrena mucho sobre el mismo sector"
+      ],
+      "analysis": "Cuando estás atrapado en el Doble 1, lo último que necesitas es que un alambre grueso y redondo escupa el dardo justo cuando por fin encuentras la cama. La Winmau Blade 6 Dual Core incorpora el perfil de alambre ultrafino Density Control en ángulo de 60 grados, lo que facilita que el acero resbale hacia dentro del segmento en lugar de rebotar al suelo. Además, su capa exterior de sisal menos comprimida acepta lanzamientos suaves de cierre sin exigir fuerza excesiva en el brazo.",
+      "queryES": "Winmau Blade 6 Dual Core",
+      "queryUS": "Winmau Blade 6 Dual Core dartboard"
+    },
+    {
+      "name": "Harrows Assassin 80%",
+      "badge": "Clásico equilibrado",
+      "bestFor": "Jugadores que buscan un barril fino y predecible en dobles altos",
+      "weightGrams": "22g / 24g",
+      "tipOrBoardType": "Punta de acero (Steel Tip)",
+      "materialOrTech": "Tungsteno 80% con agarre anillado clásico",
+      "priceRange": "32€ - 42€",
+      "keySpecs": [
+        "Perfil recto tradicional con anillos uniformes de agarre medio",
+        "Incluye cañas Alamo y plumas Marathon de serie",
+        "Diámetro contenido que deja visibilidad en el aro superior",
+        "Disponible en pesos de 20g a 26g"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en tungsteno real",
+        "Trayectoria muy noble al lanzar con poca tensión",
+        "Agarre limpio que no se engancha en los dedos al soltar"
+      ],
+      "cons": [
+        "Las cañas de serie se desgastan rápido tras varios Robin Hood",
+        "Agarre suave si tienes las manos muy secas"
+      ],
+      "analysis": "Escapar de la Madhouse exige soltar el dardo con limpieza, sin que el barril se quede pegado a la yema de los dedos por un mecanizado demasiado agresivo. Los Harrows Assassin al 80% de tungsteno ofrecen un anillado clásico de agarre medio que libera el dardo de forma consistente incluso cuando el pulso se acelera por la presión de cerrar el leg. Su diámetro compacto permite ver con claridad el alambre exterior del 1 sin tapar la referencia visual.",
+      "queryES": "Harrows Assassin 80 dardos",
+      "queryUS": "Harrows Assassin 80 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-llama-madhouse",
+      "heading": "Por qué el Doble 1 se ganó el apodo de Madhouse",
+      "level": 2,
+      "paragraphs": [
+        "En el circuito británico de pubs y torneos profesionales, el Doble 1 se conoce desde hace décadas como la Madhouse. La razón es puramente matemática y psicológica: es el único doble de toda la diana desde el que no puedes bajar a un número inferior si fallas hacia el centro. Si tiras a Doble 16 y clavas el 16 simple, pasas a Doble 8; si fallas Doble 4 por dentro, sigues vivo en Doble 2. En 2 puntos, cualquier impacto en el 1 simple provoca un Bust inmediato.",
+        "A esa presión se suma su ubicación incómoda en el reloj de la diana. El sector del 1 está justo a la derecha del 20 y arriba a la derecha, ligeramente inclinado respecto a la vertical perfecta del D20. Para muchos jugadores diestros, ese ángulo obliga a cruzar ligeramente la muñeca o a corregir la puntería después de haber tirado todo el leg en línea recta hacia el 20."
+      ],
+      "bullets": [
+        "Sin red de seguridad: 1 simple = Bust y turno perdido.",
+        "Vecino traicionero: a la izquierda está el 20 (y D20), a la derecha el 18.",
+        "Efecto bola de nieve: cada ronda fallada dispara la tensión en el antebrazo."
+      ],
+      "callout": {
+        "label": "Dato de circuito",
+        "text": "Incluso en la Premier League y el Mundial de la PDC se ven piernas de 6 o 9 dardos seguidos atascados en el D1 cuando dos jugadores coinciden en 2 puntos."
+      }
+    },
+    {
+      "id": "como-caes-en-doble-1",
+      "heading": "Cómo evitar caer en la trampa de los 2 puntos",
+      "level": 2,
+      "paragraphs": [
+        "La mejor forma de ganar en la Madhouse es no entrar en ella. La mayoría de las veces que un jugador acaba en 2 puntos no es por mala suerte, sino por una mala gestión de los cierres entre 3 y 12 puntos, o por intentar un doble sin pensar en qué deja el fallo por dentro.",
+        "Por ejemplo, con 6 puntos restantes, mucha gente tira automáticamente a Doble 3. Si entras en el 3 simple, te quedas en 3 puntos (número impar) y necesitas dos dardos para cerrar (1 + D1). En cambio, tirar a 2 simple para dejar Doble 2, o buscar directamente Doble 2 tras clavar el 2, mantiene una ruta limpia de números pares."
+      ],
+      "bullets": [
+        "Con 10 puntos: D5 es arriesgado porque el 5 simple deja 5 (1 + D2 o 3 + D1). Valora 2 + D4 si solo tienes dos dardos.",
+        "Con 6 puntos: D3 es directo, pero si fallas al 3 simple te atascas en 3. Si tienes tres dardos en la mano, 2 + D2 es más seguro.",
+        "Con 4 puntos: apunta ligeramente hacia el alambre exterior del D2 para no rozar el 4 simple salvo que sea necesario."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Protege siempre los números pares divisibles entre 4 (16, 8, 4). Cada vez que evitas un impar bajo, reduces a la mitad tus visitas al Doble 1."
+      }
+    },
+    {
+      "id": "tecnica-visual-clavar-d1",
+      "heading": "Técnica de ajuste visual para clavar el Doble 1",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al tirar a Doble 1 es apuntar al centro de la cama roja o verde. Como el cerebro teme pasarse al 1 simple y hacer Bust, el jugador suele frenar el brazo o abrir la muñeca en el último milímetro, mandando el dardo por encima del alambre exterior hacia el surround.",
+        "En lugar de mirar el centro de la pastilla, fija la vista exactamente en el alambre exterior del Doble 1, o incluso un milímetro por fuera de la parte central-alta del segmento. Ese punto de mira psicológico te permite soltar el brazo con total naturalidad: si el dardo cae un poco por gravedad, entrará limpio en el doble."
+      ],
+      "bullets": [
+        "Usa el primer dardo como marcador: si queda justo encima del alambre exterior, no cambies la técnica; ajusta solo dos milímetros hacia abajo.",
+        "No cambies la postura de pies: desplazar todo el cuerpo a la derecha suele descalibrar tu suelta habitual.",
+        "Respira y reinicia el ritmo si fallas el primer dardo; tirar los tres en ráfaga por rabia casi siempre acaba en Bust."
+      ],
+      "callout": {
+        "label": "Truco de alineación",
+        "text": "Si tu dardo tiende a caer con la cola baja, apunta al borde superior interior del alambre exterior del D1; si vuela muy plano, apunta al centro-alto del segmento."
+      }
+    },
+    {
+      "id": "errores-mentales-bajo-presion",
+      "heading": "Errores mentales que te mantienen atrapado turno tras turno",
+      "level": 2,
+      "paragraphs": [
+        "La Madhouse es más un duelo mental que técnico. Un jugador que clava el Doble 1 sin problemas durante el calentamiento puede fallar doce dardos seguidos en partido porque cambia su mecánica por miedo al fallo. El síntoma clásico es acortar el backswing (llevar el dardo menos atrás hacia el ojo) y empujarlo en vez de lanzarlo.",
+        "Otro error habitual es reírse o quejarse en exceso tras fallar el primer dardo. Aunque parezca inofensivo, rompe la concentración de los dos dardos restantes en la mano. En 501, cada dardo al Doble 1 es una oportunidad independiente de cerrar el leg; si tu rival está lejos de zona de cierre, tómate un segundo extra para colocar la mano exactamente igual que en el Triple 20."
+      ],
+      "bullets": [
+        "Acortar el recorrido del codo por miedo a pasarse.",
+        "Acelerar el segundo y tercer dardo por frustración.",
+        "Mirar el marcador del rival en mitad de tu turno de cierre."
+      ],
+      "callout": {
+        "label": "Mentalidad de cierre",
+        "text": "Piensa en el D1 como un D20 desplazado media pulgada a la derecha, no como un castigo imposible."
+      }
+    },
+    {
+      "id": "rutina-entrenamiento-salir-d1",
+      "heading": "Rutina de 10 minutos para perder el miedo al Doble 1",
+      "level": 2,
+      "paragraphs": [
+        "La única manera de quitarle mística al Doble 1 es incorporarlo a tu rutina semanal en condiciones similares a las de un partido. No sirve de nada tirar veinte dardos seguidos al D1 sin presión; necesitas simular el coste real del Bust.",
+        "Un ejercicio muy efectivo consiste en jugar «3 vidas en la Madhouse». Empiezas con 3 vidas y tiras tandas de tres dardos al Doble 1. Cada impacto en el doble suma 1 punto; cada dardo en el 1 simple te quita una vida. Cuando pierdes las tres vidas, vuelves a empezar e intentas batir tu récord de aciertos consecutivos."
+      ],
+      "bullets": [
+        "Calentamiento: 3 rondas alternando D20 y D1 para sentir el pequeño giro de muñeca.",
+        "Ejercicio de presión: simula salir desde 3 puntos (1 simple + D1) diez veces seguidas.",
+        "Cierre cruzado: alterna D16, D8, D4, D2 y D1 en una misma serie para automatizar la transición."
+      ],
+      "callout": {
+        "label": "Objetivo semanal",
+        "text": "Si logras clavar al menos un Doble 1 cada dos visitas (33% por turno), dejarás de temer los finales apretados en tu liga."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se llama Madhouse al Doble 1 en dardos?",
+      "answer": "Se llama Madhouse (manicomio en inglés) porque es el último doble posible con 2 puntos restantes y cualquier dardo que entre en el 1 simple provoca un Bust automático. Al no tener ningún número inferior al que bajar para seguir vivo, muchos jugadores se atascan durante varios turnos seguidos."
+    },
+    {
+      "question": "¿Qué pasa si tiro al Doble 1 y doy en el 1 simple o en el 20?",
+      "answer": "Si te quedan 2 puntos y clavas el 1 simple, te quedan 1 punto, lo cual es imposible de cerrar con un doble: haces Bust, pierdes los dardos restantes de ese turno y vuelves a 2 puntos. Si el dardo cae en el 20 simple o el Doble 20, también te pasas y es Bust."
+    },
+    {
+      "question": "¿Cómo es mejor apuntar al Doble 1 para no hacer Bust?",
+      "answer": "Lo más recomendable es fijar la vista en el alambre exterior del Doble 1 en lugar de apuntar al centro de la casilla. Así mantienes un lanzamiento fluido sin miedo a pasarte por dentro; si el dardo cae ligeramente por su propio peso, entrará dentro del doble."
+    },
+    {
+      "question": "¿Cuál es la mejor manera de evitar caer en Doble 1?",
+      "answer": "Gestiona bien los números bajos buscando siempre divisibles entre cuatro como 16, 8 y 4. Cuando tengas 6 puntos, valora tirar a 2 simple para dejar Doble 2 si dispones de tres dardos, evitando quedarte en 3 puntos, que casi siempre te empuja hacia el Doble 1."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "tabla-cierres-checkouts-dardos-170-al-41",
+    "anillos-practica-entrenamiento-punteria-dardos",
+    "dardos-soft-tip-18-gramos-tungsteno",
+    "dianas-magneticas-velcro-seguras-ninos"
+  ]
+}

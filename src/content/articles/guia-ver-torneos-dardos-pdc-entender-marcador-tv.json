@@ -1,0 +1,231 @@
+{
+  "id": 266,
+  "slug": "guia-ver-torneos-dardos-pdc-entender-marcador-tv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Guía para Ver Torneos PDC y Entender el Marcador de TV",
+  "metaDescription": "Qué significan el punto verde de saque, el promedio en directo, las rutas sugeridas en pantalla y los torneos mayores del calendario anual.",
+  "primaryKeyword": "guia entender marcador tv torneos dardos pdc",
+  "secondaryKeywords": [
+    "guia entender marcador tv torneos dardos pdc guia",
+    "guia entender marcador tv torneos dardos pdc dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver guia entender marcador tv torneos dardos pdc con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Triple Core",
+    "Target Omni"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento televisado PDC)",
+    "tipOrBoardType": "501 Double Out (Legs y Sets)",
+    "materialOrTungsten": "Marcador en vivo, 3-Dart Average y Checkouts",
+    "recommendedLevel": "Principiante e intermedio",
+    "keyAlert": "El 'Double Out' obliga a cerrar exactamente a cero con un doble o con el Bull rojo (50); si te pasas o dejas 1, es Bust."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El marcador televisivo de la PDC muestra en todo momento la puntuación restante de cada jugador hacia cero (empezando en 501), los sets y legs ganados, y un pequeño punto verde junto al nombre de quien inició el leg actual (saque). Cuando un jugador entra por debajo de 170 puntos aparece en pantalla la ruta de checkout recomendada (por ejemplo T20-T20-D20 para 160), junto al promedio de tres dardos (3-Dart Average) que mide su ritmo anotador.",
+  "comparisonTable": {
+    "caption": "Elementos principales del marcador de TV en torneos PDC",
+    "headers": [
+      "Indicador en pantalla",
+      "Qué significa exactamente",
+      "Por qué importa en el partido",
+      "Referencia de nivel pro"
+    ],
+    "rows": [
+      [
+        "Punto verde / círculo",
+        "Jugador que sacó primero en el leg",
+        "Quien saca tiene ventaja estadística para cerrar antes",
+        "Mantener el saque es clave"
+      ],
+      [
+        "Sets vs Legs",
+        "Un Set suele ser al mejor de 5 Legs",
+        "En Mundiales se juega a Sets; en Premier a Legs",
+        "Break = ganar el leg con saque rival"
+      ],
+      [
+        "3-Dart Avg",
+        "Media de puntos cada 3 dardos tirados",
+        "Mide la calidad real incluyendo los dobles fallados",
+        "95–105+ puntos de promedio"
+      ],
+      [
+        "Ruta sugerida",
+        "Combinación óptima bajo 170 puntos",
+        "Ayuda al espectador a seguir la estrategia de doble",
+        "El jugador a veces elige ruta alternativa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Diana oficial PDC",
+      "bestFor": "Jugar en casa sobre el mismo tablero que ves en las retransmisiones de la PDC",
+      "weightGrams": "5,1 kg aprox.",
+      "materialOrTech": "Sisal de Kenia en 3 capas + refuerzo de fibra de carbono",
+      "tipOrBoardType": "Diana de sisal profesional (punta de acero)",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Tablero oficial de todos los grandes torneos televisados de la PDC",
+        "Anillo numérico cortado con láser antideslumbrante",
+        "Alambre ultrafino Density Control sin grapas",
+        "Sistema de nivelación trasera Rota-Lock"
+      ],
+      "pros": [
+        "Estética y rendimiento idénticos a los del Ally Pally",
+        "Excelente cierre de agujeros tras entrenamientos largos",
+        "Lectura perfecta de números bajo iluminación LED"
+      ],
+      "cons": [
+        "Precio superior al de la versión Dual Core",
+        "No incluye luz ni protector de pared"
+      ],
+      "analysis": "Cuando ves cualquier Major de la PDC por televisión, el tablero colgado en el escenario es la Winmau Blade 6 Triple Core. Su característico anillo numérico cortado con láser, la ausencia total de grapas en los alambres y la nitidez de sus tintes hacen que distinguir un Triple 20 de un 5 sea inmediato incluso en cámara lenta. Tenerla en casa te permite entrenar exactamente con las mismas tolerancias y sensaciones de los profesionales.",
+      "queryES": "Winmau Blade 6 Triple Core diana oficial",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    },
+    {
+      "name": "Target Omni",
+      "badge": "Autoscoring de casa",
+      "bestFor": "Calcular tu promedio de 3 dardos y seguir tus partidos como en la TV sin anotar a mano",
+      "weightGrams": "1,5 kg aprox. (anillo y cámaras)",
+      "materialOrTech": "Sistema óptico con 4 cámaras HD + anillo LED integrado",
+      "tipOrBoardType": "Compatible con cualquier diana de sisal",
+      "priceRange": "480 € – 550 €",
+      "keySpecs": [
+        "Conteo automático instantáneo al clavarse cada dardo en la diana",
+        "Cálculo en vivo de 3-Dart Average, porcentaje en dobles y rutas sugeridas",
+        "Iluminación LED 360° sin sombras incluida en el mismo aro",
+        "Integración directa con la app DartCounter para jugar online"
+      ],
+      "pros": [
+        "Convierte tu salón en un marcador televisivo automático",
+        "Elimina errores de suma y te muestra el checkout óptimo al instante",
+        "Instalación sencilla con patas magnéticas sobre la diana"
+      ],
+      "cons": [
+        "Inversión elevada pensada para jugadores muy dedicados",
+        "Requiere conexión Wi-Fi y tablet o móvil para ver la interfaz"
+      ],
+      "analysis": "Uno de los motivos por los que los partidos de la PDC resultan tan dinámicos es que el marcador actualiza al instante tu promedio, tus cierres y los puntos restantes. El Target Omni lleva exactamente esa experiencia a tu casa mediante cuatro cámaras integradas en un aro LED que detectan cada impacto en décimas de segundo. Conectado a DartCounter, ves en pantalla tus promedios reales y las rutas de salida sin tocar la calculadora.",
+      "queryES": "Target Omni sistema puntuacion automatica dardos",
+      "queryUS": "Target Omni auto scoring dart system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-el-marcador-sets-legs-saque",
+      "heading": "Sets, Legs y el punto verde de saque: la base del marcador",
+      "level": 2,
+      "paragraphs": [
+        "Cada partida individual desde 501 hasta 0 se llama 'Leg'. En torneos como la Premier League, el World Matchplay o el Grand Slam, el ganador es quien alcanza primero un número determinado de Legs (por ejemplo, al mejor de 19 legs, gana quien llega a 10).",
+        "En cambio, en el Campeonato Mundial de Dardos (Alexandra Palace) y el World Grand Prix se juega por 'Sets'. Normalmente un Set equivale a ganar 3 Legs (al mejor de 5). Junto al nombre de uno de los dos jugadores verás un punto verde o un icono de diana: indica quién tiró primero en ese Leg, un detalle vital porque en dardos profesionales quien saca primero suele ganar alrededor del 65-70% de los legs."
+      ],
+      "bullets": [
+        "Hold of throw: ganar el leg cuando te toca sacar primero.",
+        "Break of throw: ganar un leg en el que sacaba tu rival (equivale a romper el saque en tenis).",
+        "Decider: último leg o set definitivo cuando están empatados al límite."
+      ],
+      "callout": {
+        "label": "Regla del World Grand Prix",
+        "text": "El World Grand Prix es el único torneo mayor con formato 'Double-In, Double-Out': los jugadores deben clavar un doble para empezar a descontar desde 501."
+      }
+    },
+    {
+      "id": "que-es-el-promedio-3-dart-average",
+      "heading": "Qué significa el '3-Dart Average' y por qué sube y baja tanto",
+      "level": 2,
+      "paragraphs": [
+        "El número decimal que aparece debajo del nombre (por ejemplo, 98.45) es el promedio de tres dardos: el total de puntos válidos anotados dividido entre el número total de dardos lanzados, multiplicado por tres.",
+        "Incluye también los dardos fallados intentando cerrar el doble. Por eso verás a un jugador promediar 115 mientras baja hacia la zona de cierre y caer a 99 si falla cuatro o cinco intentos al Doble 16 antes de rematar el leg. En la élite actual, superar 100 de promedio suele garantizar partidos espectaculares."
+      ],
+      "bullets": [
+        "70-80 puntos: nivel alto de liga amateur o club local.",
+        "85-95 puntos: nivel semi-profesional o torneo nacional.",
+        "98-108+ puntos: élite mundial de la PDC en escenarios televisados."
+      ]
+    },
+    {
+      "id": "rutas-de-checkout-en-pantalla",
+      "heading": "Por qué los jugadores a veces ignoran la ruta sugerida en TV",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un jugador baja de 170 puntos (excepto los números imposibles o bogey numbers como 169, 168, 166, 165, 163, 162 y 159), la realización televisiva muestra tres casillas con el camino matemático recomendado. Por ejemplo, para 121 suele aparecer T20 - T11 - D14 o T17 - T18 - D8.",
+        "Sin embargo, a menudo verás al profesional tirar a otro número distinto. No es un error: los jugadores eligen rutas que les dejan su doble favorito (como D16, D20 o D10) o buscan un triple grande que les sirva como comodín si fallan al simple adyacente."
+      ],
+      "bullets": [
+        "Con 132 puntos, muchos pros van a Bull-Bull-D16 en lugar de T20-T20-D6.",
+        "Si un jugador tiene 2 dardos en mano con 82, irá directo a Bull-D16.",
+        "Los comentaristas suelen explicar en vivo por qué prefieren D16 frente a D8 o D10."
+      ]
+    },
+    {
+      "id": "el-nine-darter-la-perfeccion-en-501",
+      "heading": "El '9-Darter': cómo se logra la leg perfecta en televisión",
+      "level": 2,
+      "paragraphs": [
+        "El equivalente al hoyo en uno del golf o al 147 del snooker es cerrar un leg de 501 en el mínimo absoluto de nueve dardos. Al tener que terminar obligatoriamente en un doble o en el Bull de 50, existen varias combinaciones posibles.",
+        "La ruta más clásica en televisión es 180 (T20-T20-T20), seguido de otro 180 (quedan 141) y cierre con T20 - T19 - D12. Otra variante muy querida por el público es cerrar los últimos 144 o 141 pasando por T17 y D18 o el doble Bull."
+      ],
+      "bullets": [
+        "Primeros 6 dardos: casi siempre dos 180 seguidos (360 puntos) o 180 + 177.",
+        "El séptimo dardo suele ir al T20 para dejar 81 (T19-D12).",
+        "Conseguir un 9-darter en torneo mayor suele llevar premio económico extra."
+      ]
+    },
+    {
+      "id": "calendario-torneos-mayores-pdc",
+      "heading": "Los torneos imprescindibles del calendario anual PDC",
+      "level": 2,
+      "paragraphs": [
+        "Si te estás enganchando a las retransmisiones, conviene ubicar los cinco grandes picos del año para no perderte lo mejor. La temporada arranca fuerte en febrero con la Premier League (liga semanal itinerante de los 8 mejores del mundo durante 16 jueves).",
+        "En julio llega el prestigioso World Matchplay en Blackpool; en octubre el World Grand Prix de doble entrada; en noviembre el Grand Slam of Darts; y entre mediados de diciembre y principios de enero, el gran Campeonato Mundial PDC en el Alexandra Palace de Londres."
+      ],
+      "bullets": [
+        "Diciembre-Enero: PDC World Darts Championship (el Mundial).",
+        "Febrero-Mayo: Premier League Darts (cada jueves por la noche).",
+        "Julio: World Matchplay (formato largo solo por legs, exige ganar por 2 de diferencia)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a veces tiran al Triple 19 en lugar del Triple 20?",
+      "answer": "Cuando un jugador mete los dos primeros dardos en el Triple 20 y siente que tapan visualmente la zona roja, suele bajar al Triple 19 para evitar que el tercer dardo rebote chocando contra sus propias plumas. También bajan al T19 cuando buscan combinaciones específicas de cierre."
+    },
+    {
+      "question": "¿Qué pasa si un dardo se cae de la diana antes de recogerlos?",
+      "answer": "Según el reglamento oficial, un dardo solo puntúa si permanece clavado en la diana (o tocando el alambre con la punta) hasta que el jugador los retira tras el canto del árbitro. Si se cae al suelo antes de recogerlo, cuenta como cero puntos."
+    },
+    {
+      "question": "¿Qué significa cuando el árbitro canta 'No Score' o 'Bust'?",
+      "answer": "Ocurre cuando un jugador anota más puntos de los que le quedaban para llegar a cero, se queda en 1 punto (imposible de cerrar porque el doble más bajo es D1 = 2) o llega a cero con un dardo simple en lugar de un doble. En ese caso pierde los tres dardos de esa visita y vuelve al marcador anterior."
+    },
+    {
+      "question": "¿Dónde se pueden ver los torneos de la PDC desde España y Latinoamérica?",
+      "answer": "La plataforma oficial global es PDC.TV mediante suscripción, aunque en España también suelen emitirse grandes torneos en canales deportivos como DAZN o Eurosport según los derechos de cada temporada."
+    }
+  ],
+  "relatedSlugs": [
+    "reglas-oficiales-dardos-principiantes-puntuacion",
+    "mejores-marcadores-electronicos-pizarras-dardos",
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "gran-board-3s-diana-bluetooth-analisis",
+    "karella-cb-90-diana-electronica-armario"
+  ]
+}

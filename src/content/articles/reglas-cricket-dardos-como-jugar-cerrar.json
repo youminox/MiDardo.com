@@ -1,0 +1,240 @@
+{
+  "id": 56,
+  "slug": "reglas-cricket-dardos-como-jugar-cerrar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Reglas del Cricket en Dardos: Cómo Abrir, Cerrar y Puntuar",
+  "metaDescription": "Explicación clara paso a paso del Cricket: números del 15 al 20 más el Bull, significado de las marcas /, X y ⊗ y cuándo ganas la partida.",
+  "primaryKeyword": "reglas del cricket en dardos como se juega",
+  "secondaryKeywords": [
+    "reglas del cricket en dardos como se juega guia",
+    "reglas del cricket en dardos como se juega dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver reglas del cricket en dardos como se juega con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Arachnid Cricket Pro 800",
+    "Viper Illumiscore"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Reglamento oficial)",
+    "tipOrBoardType": "Electrónica (15,5\") y Sisal",
+    "materialOrTungsten": "Sectores 20, 19, 18, 17, 16, 15 y Bull",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Solo puedes puntuar en un número que ya tengas abierto si el rival aún no lo ha cerrado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "11 min de lectura",
+  "wordCount": 2204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el Cricket solo cuentan los números del 15 al 20 y el Bull (centro). Para abrir o cerrar cada sector debes acertarlo tres veces: un anillo sencillo suma 1 marca (/), un doble suma 2 marcas (X) y un triple suma 3 marcas (⊗) de un solo golpe. Una vez que abres un número, cada impacto extra en él suma su valor en puntos mientras tu rival no alcance también 3 marcas para cerrarlo. Gana quien cierre los siete objetivos y termine con igual o mayor puntuación.",
+  "comparisonTable": {
+    "caption": "Sistema oficial de marcas y efecto de cada acierto en Cricket",
+    "headers": [
+      "Símbolo en marcador",
+      "Marcas acumuladas",
+      "Estado del sector",
+      "Efecto táctico en la partida"
+    ],
+    "rows": [
+      [
+        "/ (una barra)",
+        "1 marca",
+        "En progreso",
+        "Necesitas 2 marcas adicionales para abrir o cerrar ese sector"
+      ],
+      [
+        "X (cruz)",
+        "2 marcas",
+        "A punto de abrir",
+        "Basta un sencillo para abrir; un doble o triple ya genera puntos extra"
+      ],
+      [
+        "⊗ (cruz rodeada)",
+        "3 marcas",
+        "Abierto o Cerrado",
+        "Permite puntuar si el rival sigue por debajo de 3 marcas; muerto si ambos llegan a 3"
+      ],
+      [
+        "Bull (25 / 50)",
+        "1 marca (verde) / 2 marcas (rojo)",
+        "Se cierra con 3 marcas",
+        "Cada impacto sobrante suma 25 puntos (exterior) o 50 puntos (centro rojo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arachnid Cricket Pro 800 (Diana Electrónica)",
+      "badge": "Especial Cricket",
+      "bestFor": "Partidas de Cricket en casa con marcador dedicado estilo máquina de bar americana",
+      "weightGrams": "No aplica (diana electrónica 15,5\")",
+      "tipOrBoardType": "Segmentos reglamentarios 15,5 pulgadas para punta blanda",
+      "materialOrTech": "NylonTough de alta durabilidad con pantallas LED dedicadas de Cricket",
+      "priceRange": "170 € – 220 €",
+      "keySpecs": [
+        "Pantallas LED dedicadas que muestran las barras /, X y ⊗ simultáneamente",
+        "39 juegos con múltiples variantes de Cricket (Normal, Cut-Throat, No Score)",
+        "Divisores ultrafinos entre segmentos para reducir rebotes",
+        "Modo hasta 8 jugadores con seguimiento automático de marcas y puntos"
+      ],
+      "pros": [
+        "Visualización clarísima del estado de cada número sin pasar menús ni pantallas",
+        "Segmentos resistentes que soportan bien partidas largas en grupo",
+        "Incluye modo Cut-Throat muy divertido para 3 o 4 jugadores"
+      ],
+      "cons": [
+        "Más ruidosa que una diana con acolchado interno como Gran Board 3s",
+        "No tiene conectividad Bluetooth para jugar online"
+      ],
+      "analysis": "Si el Cricket es tu modalidad favorita para jugar en casa con amigos o pareja, la Arachnid Cricket Pro 800 está pensada exactamente para eso. A diferencia de dianas económicas donde tienes que mirar qué número parpadea en una pantallita diminuta, aquí tienes columnas dedicadas con los iconos tradicionales de Cricket para cuatro jugadores a la vez, de forma que lees la situación táctica desde los 2,37 metros del oche. Sus segmentos de nailon aguantan muy bien el ritmo de rondas al 20 y al 19, sus divisores finos minimizan los rebotes molestos y el modo Cut-Throat añade un punto competitivo genial cuando juegan tres o más personas.",
+      "queryES": "Arachnid Cricket Pro 800 diana",
+      "queryUS": "Arachnid Cricket Pro 800 dartboard"
+    },
+    {
+      "name": "Viper Illumiscore (Marcador Retroiluminado)",
+      "badge": "Marcador Sisal",
+      "bestFor": "Anotar partidas de Cricket y 501 junto a una diana de sisal con máxima visibilidad",
+      "weightGrams": "900 g",
+      "tipOrBoardType": "Accesorio de pared para pizarra junto a diana de sisal",
+      "materialOrTech": "Panel acrílico retroiluminado LED con marco de acabado limpio",
+      "priceRange": "35 € – 50 €",
+      "keySpecs": [
+        "Superficie acrílica iluminada con LED para habitaciones con poca luz",
+        "Plantilla impresa con columnas específicas del 20 al 15 y Bull",
+        "Incluye rotuladores de tiza líquida de borrado rápido",
+        "Alimentación por cable o pilas para instalarlo en cualquier pared"
+      ],
+      "pros": [
+        "Se lee perfectamente desde los 2,37 metros de la línea de lanzamiento",
+        "Facilita llevar el control visual de marcas /, X y ⊗ en steel tip",
+        "Limpieza rápida sin polvo de tiza tradicional en el salón"
+      ],
+      "cons": [
+        "No hace cálculos automáticos (es anotación manual tradicional)",
+        "Conviene limpiarlo al terminar cada sesión para evitar sombras de tinta"
+      ],
+      "analysis": "Jugar al Cricket en diana de sisal tiene mucha más fluidez cuando no dependes de desbloquear el móvil entre turno y turno. El Viper Illumiscore resuelve el clásico problema de las pizarras negras tradicionales en rincones con luz tenue: su panel acrílico retroiluminado hace brillar las marcas /, X y ⊗ desde la línea de tiro, manteniendo la estética clásica de pub y ayudando a ambos jugadores a leer de un vistazo quién tiene ventaja de puntos y qué sector sigue vulnerable.",
+      "queryES": "Viper Illumiscore marcador dardos",
+      "queryUS": "Viper Illumiscore dart scoreboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "objetivo-y-numeros-validos",
+      "heading": "Objetivo del Cricket y los 7 sectores válidos del tablero",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del 501 o el 301, donde cualquier sector de la diana resta puntos, en el Cricket únicamente participan siete objetivos: los números 20, 19, 18, 17, 16, 15 y el Bull (centro). Cualquier dardo que impacte en el resto del tablero —como un Triple 14 o un Doble 12— cuenta como dardo lanzado dentro de tu visita de tres tiros, pero no suma marcas ni añade puntos al marcador.",
+        "El objetivo consiste en cerrar los siete sectores antes que tu rival y finalizar con una puntuación igual o superior a la suya. Cerrar los siete números no basta por sí solo si vas por detrás en el tanteo: en ese caso, la partida continúa y debes seguir puntuando en los números que tu contrincante aún no haya cerrado hasta igualar o superar su marcador.",
+        "El orden en el que cierras los sectores es completamente libre. Aunque la mayoría de jugadores ataca de arriba abajo empezando por el 20 para dominar el número más rentable, puedes saltar al 19, al 18 o incluso al Bull en cualquier momento de la partida según la respuesta de tu oponente."
+      ],
+      "bullets": [
+        "Sectores válidos: 20, 19, 18, 17, 16, 15 y Bull (7 objetivos en total).",
+        "Anillo sencillo = 1 marca (/); anillo doble exterior = 2 marcas (X); anillo triple interior = 3 marcas (⊗).",
+        "En el Bull: anillo verde exterior (25) = 1 marca; diana roja central (50) = 2 marcas."
+      ],
+      "callout": {
+        "label": "Regla clave de sector muerto",
+        "text": "En el instante en que ambos jugadores (o todos los participantes en partidas múltiples) alcanzan 3 marcas en un mismo número, ese sector queda cerrado o muerto: nadie puede volver a sumar puntos en él durante el resto de la manga."
+      }
+    },
+    {
+      "id": "abrir-puntuar-y-cerrar",
+      "heading": "Qué significa abrir, puntuar y cerrar un número paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más habitual entre principiantes consiste en mezclar los verbos abrir y cerrar. Un número pasa a estar abierto para ti cuando acumulas 3 marcas (⊗) y al menos un rival todavía lleva 0, 1 o 2 marcas. Por ejemplo, si abres la partida clavando un Triple 20 con tu primer dardo, completas las 3 marcas de golpe y abres el 20 al instante.",
+        "Con ese número ya abierto a tu favor, cada marca adicional que anotes en el mismo sector multiplica su valor facial en puntos. Si tu segundo dardo entra en el 20 sencillo sumas 20 puntos; si entra en el Doble 20 sumas 40 puntos; y si repites Triple 20 sumas 60 puntos. Esa fuente de puntos solo se apaga cuando tu rival también logra 3 marcas en el 20, cerrándolo definitivamente.",
+        "¿Qué ocurre cuando te falta una sola marca y clavas un doble o un triple? Las marcas sobrantes del mismo dardo nunca se pierden si el sector sigue abierto por el rival. Si tenías X (2 marcas) en el 19 y aciertas un Triple 19 (3 marcas), la primera marca completa tu cierre (⊗) y las dos sobrantes añaden automáticamente 38 puntos a tu favor."
+      ],
+      "bullets": [
+        "Ejemplo de desbordamiento: tienes 1 marca (/) en el 18 y clavas Triple 18 -> 2 marcas cierran tu 18 y 1 marca sobrante suma +18 puntos.",
+        "Nunca puedes sumar puntos en un número que todavía no has completado con tus 3 marcas iniciales.",
+        "En la modalidad recreativa 'Cricket No Score' (sin puntos), el marcador de puntos se ignora y gana el primero en cerrar los 7 sectores."
+      ]
+    },
+    {
+      "id": "cuando-se-gana-la-partida",
+      "heading": "Cuándo termina exactamente una partida oficial de Cricket",
+      "level": 2,
+      "paragraphs": [
+        "La victoria exige cumplir dos requisitos de manera simultánea: tener las tres marcas completas en los siete objetivos (20, 19, 18, 17, 16, 15 y Bull) y poseer una puntuación mayor o igual que la del rival. En el segundo en que cumples ambas condiciones la partida termina inmediatamente, sin necesidad de lanzar los dardos que te queden en la mano.",
+        "Imagina que vas ganando 80 a 60 y solo te falta una marca en el Bull para cerrar. Si con tu primer dardo aciertas el anillo verde (25), ya tienes los 7 sectores cerrados y sigues por delante en puntos: acabas de ganar la manga. En cambio, si vas perdiendo 60 a 80 y cierras el Bull, el partido sigue vivo; deberás lanzar a cualquier número que ya tengas cerrado y que tu rival todavía mantenga abierto para sumar puntos y darle la vuelta al marcador.",
+        "En muchas máquinas recreativas electrónicas y ligas de bar existe un límite máximo de rondas (normalmente 20 rondas). Si ningún jugador logra completar los siete cierres al agotarse la ronda 20, gana quien acumule mayor puntuación en el marcador."
+      ],
+      "bullets": [
+        "Victoria instantánea: 7 sectores cerrados (⊗) + puntuación igual o superior a la del rival.",
+        "Si cierras los 7 pero vas abajo en puntos, no puedes perder el turno: debes puntuar en sectores aún abiertos del contrario.",
+        "En ligas de 20 rondas límite, el desempate tras la última visita se decide por puntos totales y, si persiste el empate, por número de marcas cerradas."
+      ]
+    },
+    {
+      "id": "estrategia-basica-para-ganar",
+      "heading": "Estrategia práctica: cuándo atacar con puntos y cuándo cerrar",
+      "level": 2,
+      "paragraphs": [
+        "El error estratégico que más partidas cuesta a los aficionados es jugar a la defensiva desde el primer turno, dedicándose únicamente a cerrar los números que abre el rival. Si tu contrincante abre el 20 y te saca 60 puntos de ventaja, pasar dos rondas intentando cerrar el 20 mientras él abre el 19 te deja siempre a remolque.",
+        "La regla táctica clásica que enseñan los jugadores experimentados de liga se resume en una frase: si vas por delante en el marcador, cierra los números altos donde pueda responderte; si vas por detrás, abre un número libre alto (como el 19 o el 18) y suma puntos hasta igualar o superar al rival antes de bajar a defender.",
+        "También conviene vigilar la economía del tercer dardo. Si ya tienes el 19 abierto, vas 10 puntos abajo y te queda un último dardo en la mano, suele ser más rentable asegurar un 19 sencillo para ponerte por delante en el marcador que tirar a ciegas por una primera marca solitaria en el 16."
+      ],
+      "bullets": [
+        "Arranca siempre por el 20 o el 19 para controlar los sectores que más castigan con puntos.",
+        "Evita cerrar un número con el tercer dardo si vas perdiendo y tienes opción clara de puntuar en un sector propio abierto.",
+        "No dejes el Bull completamente intacto hasta el final si el rival domina el centro: 3 marcas de 25/50 bajo presión suelen decidir mangas igualadas."
+      ],
+      "callout": {
+        "label": "Consejo de liga",
+        "text": "Si tu rival te lleva más de 40 puntos de ventaja en el 20, no cierres el 20 sin tener antes el 19 o el 18 abierto: de lo contrario te quedarás sin forma rápida de recortar la diferencia."
+      }
+    },
+    {
+      "id": "variante-cut-throat-varios-jugadores",
+      "heading": "Cricket Cut-Throat: cómo funciona la modalidad para 3 o 4 jugadores",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se reúnen tres o cuatro amigos frente a la diana, el Cricket estándar suele desequilibrarse porque dos jugadores se concentran en puntuar mucho mientras un tercero queda rezagado sin opciones matemáticas. Para resolverlo nació la variante Cut-Throat (conocida en España como Cricket a putear o a degüello).",
+        "En Cut-Throat la lógica de los puntos se invierte por completo: cada vez que anotas en un número que tienes abierto, esos puntos no se suman a tu marcador, sino que se cargan como penalización a todos los rivales que todavía no hayan cerrado ese sector. Gana quien cierre los siete objetivos y mantenga la puntuación más baja de la mesa.",
+        "Esta regla convierte cada visita en un ejercicio de diplomacia y táctica pura, porque atacar un número que ya cerró un jugador solo castiga a los demás participantes, generando remontadas constantes hasta el último turno."
+      ],
+      "bullets": [
+        "Objetivo en Cut-Throat: cerrar los 7 sectores y terminar con igual o MENOR puntuación que todos tus oponentes.",
+        "Un impacto extra en el 20 suma +20 puntos simultáneamente a cada jugador que aún no tenga 3 marcas en el 20.",
+        "Es la variante más recomendable para partidas de 3 o 4 personas tanto en diana electrónica como en pizarra manual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En el Cricket vale cualquier triple o solo los números del 15 al 20?",
+      "answer": "Únicamente cuentan los sectores 20, 19, 18, 17, 16, 15 y el Bull. Si clavas un Triple 14 o un Doble 12, el lanzamiento consume uno de tus tres dardos del turno pero no añade ninguna marca ni suma puntos en el marcador."
+    },
+    {
+      "question": "¿Cuántas marcas vale el centro del Bull en el Cricket oficial?",
+      "answer": "Bajo el reglamento oficial, el anillo verde exterior (25) cuenta como 1 marca y el centro rojo interior (50) cuenta como 2 marcas. En algunas dianas electrónicas existe un ajuste opcional de bar llamado 'Bull 50/50' o 'Split Bull' que modifica este comportamiento, por lo que conviene revisar la configuración antes de empezar."
+    },
+    {
+      "question": "¿Si me falta una marca para abrir un número y meto un triple, pierdo las marcas sobrantes?",
+      "answer": "No se pierden mientras al menos un rival siga sin cerrar ese sector. Si tenías dos marcas (X) en el 18 y clavas un Triple 18, la primera marca completa tus tres marcas (⊗) y las otras dos se transforman inmediatamente en 36 puntos (18 + 18)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Cricket y el 501 para entrenar puntería?",
+      "answer": "Son complementarios. El 501 premia la constancia mecánica sobre el Triple 20 y el dominio de los dobles de cierre, mientras que el Cricket obliga a moverte con soltura por siete zonas distintas del tablero (incluyendo el Bull) y a tomar decisiones tácticas en cada visita."
+    }
+  ],
+  "relatedSlugs": [
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "mejores-dardos-punta-plastico-soft-tip",
+    "mejores-dardos-tungsteno-punta-acero"
+  ]
+}

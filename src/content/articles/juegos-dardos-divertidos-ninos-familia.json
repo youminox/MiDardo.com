@@ -1,0 +1,264 @@
+{
+  "id": 170,
+  "slug": "juegos-dardos-divertidos-ninos-familia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Juegos de Dardos Divertidos y Seguros para Niños y Familia",
+  "metaDescription": "Dinámicas adaptadas para sumar puntos, mejorar el cálculo mental infantil y disfrutar tardes en familia con diana electrónica o magnética.",
+  "primaryKeyword": "juegos de dardos para ninos y familia",
+  "secondaryKeywords": [
+    "juegos de dardos para ninos y familia guia",
+    "juegos de dardos para ninos y familia dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver juegos de dardos para ninos y familia con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Viper 777",
+    "Winmau Magnetic Dartboard"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "10g - 16g (seguro / ligero)",
+    "tipOrBoardType": "Magnética, velcro o electrónica soft tip",
+    "materialOrTungsten": "Punta plana imantada o plástico blando",
+    "recommendedLevel": "Familiar, niños (+5 años) y principiantes",
+    "keyAlert": "Ajusta la altura y distancia de lanzamiento para que los más pequeños alcancen el tablero con comodidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1766,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores juegos de dardos para niños y familia sustituyen las reglas estrictas del 501 Double Out por dinámicas rápidas, visuales y cooperativas como Killer, Around the Clock, Halve-It o Shanghái simplificado. Para jugar con seguridad total en casa conviene utilizar una diana magnética o de velcro con niños menores de 8 años, y dar el salto a una diana electrónica de punta blanda a partir de esa edad bajo supervisión adulta, bajando ligeramente la altura del tablero.",
+  "comparisonTable": {
+    "caption": "Juegos recomendados según la edad y el objetivo familiar",
+    "headers": [
+      "Juego",
+      "Edad recomendada",
+      "Número de jugadores",
+      "Qué habilidad trabaja",
+      "Duración media"
+    ],
+    "rows": [
+      [
+        "Around the Clock",
+        "Desde 5 años",
+        "2 a 6 jugadores",
+        "Reconocimiento numérico y puntería",
+        "10 minutos"
+      ],
+      [
+        "Killer (Vidas)",
+        "Desde 7 años",
+        "3 a 8 jugadores",
+        "Estrategia social y emoción grupal",
+        "15 minutos"
+      ],
+      [
+        "301 Sencillo (Straight Out)",
+        "Desde 8 años",
+        "2 a 4 jugadores",
+        "Sumas y restas mentales rápidas",
+        "10 minutos"
+      ],
+      [
+        "Shanghái Familiar",
+        "Desde 7 años",
+        "2 a 6 jugadores",
+        "Multiplicación por 2 y por 3",
+        "12 minutos"
+      ],
+      [
+        "Baseball / Golf",
+        "Desde 8 años",
+        "2 a 4 jugadores",
+        "Control de rondas y precisión",
+        "15 minutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Magnetic Dartboard",
+      "badge": "Seguridad Total +5 Años",
+      "bestFor": "Niños pequeños y juegos de salón sin riesgo alguno para paredes o muebles",
+      "weightGrams": "1.1 kg",
+      "tipOrBoardType": "Diana magnética enrollable / rígida",
+      "materialOrTech": "Dardos con imán plano de neodimio sin punta",
+      "priceRange": "18€ - 28€",
+      "keySpecs": [
+        "Dardos con cabeza plana magnética incapaces de rayar paredes ni herir",
+        "Doble cara en varios modelos (diana clásica y diana de círculos)",
+        "Peso ligero fácil de colgar en cualquier puerta o gancho",
+        "Incluye 6 o 12 dardos en dos colores diferenciados"
+      ],
+      "pros": [
+        "Cero riesgo de accidente incluso en niños de 5 a 7 años",
+        "No hace ruido ni marca puertas, armarios o suelos",
+        "Ideal para iniciar la coordinación mano-ojo en casa"
+      ],
+      "cons": [
+        "Los imanes pueden rebotar si el dardo llega muy inclinado",
+        "No tiene marcador automático"
+      ],
+      "analysis": "La Winmau Magnetic Dartboard resuelve la mayor preocupación de padres y abuelos: disfrutar de la geometría real de una diana sin puntas afiladas ni agujeros en la pared. A diferencia de los juguetes baratos de velcro cuyas pelotas pierden adherencia en dos semanas, los dardos magnéticos de Winmau mantienen un vuelo sorprendentemente estable gracias a su cuerpo equilibrado y su imán plano. Es perfecta para enseñar a los más pequeños los números del 1 al 20 y jugar a Around the Clock en el pasillo o el cuarto de juegos sin supervisión constante.",
+      "queryES": "Winmau diana magnetica ninos",
+      "queryUS": "Winmau Magnetic Dartboard"
+    },
+    {
+      "name": "Viper 777",
+      "badge": "Electrónica Familiar",
+      "bestFor": "Familias con niños mayores de 8 años que quieren cálculo automático y 40+ juegos",
+      "weightGrams": "3.4 kg",
+      "tipOrBoardType": "Electrónica 15.5 pulgadas (Soft Tip)",
+      "materialOrTech": "Segmentos de nylon resistentes + pantalla LCD retroiluminada",
+      "priceRange": "110€ - 150€",
+      "keySpecs": [
+        "Tamaño amplio de 15.5 pulgadas que facilita el acierto infantil",
+        "43 juegos y más de 300 variantes incluyendo Cricket, Killer y 301",
+        "Marcador automático para hasta 8 jugadores simultáneos",
+        "Aro exterior amplio que recoge dardos desviados"
+      ],
+      "pros": [
+        "Calcula automáticamente todas las puntuaciones sin discusiones",
+        "Los segmentos anchos evitan la frustración en principiantes",
+        "Permite jugar en equipos de padres contra hijos"
+      ],
+      "cons": [
+        "Las puntas de plástico requieren supervisión en menores de 8 años",
+        "Produce sonido plástico moderado al impactar"
+      ],
+      "analysis": "Cuando los niños superan la etapa magnética, la Viper 777 es una de las dianas electrónicas familiares más fiables del mercado. Su área de juego de 15.5 pulgadas ofrece segmentos generosos donde es fácil acertar y divertirse desde el primer turno, mientras que su pantalla digital resuelve al instante multiplicaciones, restas de 301 y vidas de Killer. Al aceptar hasta ocho jugadores, permite montar tardes enteras de juegos en reuniones familiares o cumpleaños sin necesidad de saber anotar en pizarra.",
+      "queryES": "Viper 777 diana electronica",
+      "queryUS": "Viper 777 electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "adaptar-altura-y-distancia-para-ninos",
+      "heading": "Cómo adaptar la altura y distancia de la diana para niños",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy habitual al jugar en familia es colocar la diana a la altura oficial de adultos (1.73 metros al centro) y obligar a un niño de siete años a lanzar desde 2.37 metros. Con esa configuración, el niño tiene que lanzar hacia arriba haciendo fuerza con el hombro, pierde precisión y se frustra a los cinco minutos.",
+        "Para que disfruten y desarrollen una buena mecánica, baja la diana temporalmente usando un gancho inferior o un soporte regulable hasta que el centro quede aproximadamente a la altura de sus ojos (entre 1.25 y 1.45 metros). Del mismo modo, coloca una cinta de pintor en el suelo a 1.60 o 1.80 metros como línea de tiro infantil."
+      ],
+      "bullets": [
+        "Niños de 5 a 7 años: centro del bull a 1.25 m y distancia de 1.50 m.",
+        "Niños de 8 a 11 años: centro del bull a 1.45 m y distancia de 1.85 m.",
+        "A partir de 12 años: transición progresiva a los 1.73 m y 2.37 m oficiales.",
+        "Utiliza dos cintas de colores distintos en el suelo para que adultos y niños lancen desde su marca sin mover la diana."
+      ],
+      "callout": {
+        "label": "Truco práctico",
+        "text": "Si no quieres taladrar dos veces la pared, cuelga la diana oficial a 1.73 m y utiliza una tira de cuerda con nudo o un soporte de puerta para bajarla en sesiones familiares."
+      }
+    },
+    {
+      "id": "around-the-clock-el-rey-para-empezar",
+      "heading": "Around the Clock: el mejor juego para aprender los números",
+      "level": 2,
+      "paragraphs": [
+        "Around the Clock (o 'La Vuelta al Reloj') es el punto de partida perfecto porque elimina las restas complicadas y convierte toda la diana en un reto progresivo. Cada jugador debe acertar en orden secuencial los números del 1 al 20, avanzando al siguiente número en cuanto uno de sus tres dardos toca el sector objetivo.",
+        "Con niños pequeños, puedes permitir que cualquier zona del número (sencillo, doble o triple) cuente como un avance. Para adultos que juegan en la misma partida y quieren equilibrar la dificultad, se puede aplicar la regla de que los adultos solo avanzan si aciertan en el sector grande o en un doble."
+      ],
+      "bullets": [
+        "Fomenta la exploración visual de toda la circunferencia de la diana.",
+        "Versión rápida para niños: solo números del 1 al 10 más el centro (Bull).",
+        "Premio extra: acertar un doble permite saltar dos números de golpe.",
+        "Gana quien complete el 20 y termine con un impacto en el centro."
+      ],
+      "callout": {
+        "label": "Variante cooperativa",
+        "text": "Para evitar piques en los más pequeños, jugad todos juntos contra el reloj intentando completar del 1 al 20 en menos de 15 rondas totales."
+      }
+    },
+    {
+      "id": "killer-emocion-en-grupos-grandes",
+      "heading": "Killer: risas y estrategia para 4 a 8 jugadores",
+      "level": 2,
+      "paragraphs": [
+        "Killer es probablemente el juego familiar más divertido cuando hay abuelos, padres e hijos alrededor de la diana. Al inicio, cada participante lanza un dardo con su mano no dominante (la izquierda si es diestro) para asignarse un número al azar en la diana y recibe 3 o 5 vidas.",
+        "Una vez asignados los números, cada jugador debe acertar su propio número para convertirse en 'Killer' (o 'Asesino'). A partir de ese instante, cuando lanza a los números de los demás jugadores, les resta una vida por cada impacto, hasta que solo queda un superviviente."
+      ],
+      "bullets": [
+        "Lanzar con la mano contraria al inicio garantiza números aleatorios y muchas risas.",
+        "Los aciertos en doble quitan 2 vidas y los triples quitan 3 vidas.",
+        "Si te equivocas y das a tu propio número siendo Killer, pierdes una vida propia.",
+        "Ideal para dianas electrónicas como la Viper 777 que llevan la cuenta automática de vidas."
+      ],
+      "callout": {
+        "label": "Regla familiar",
+        "text": "Si un jugador es eliminado rápido, dale una 'segunda oportunidad' si acierta el centro en un turno especial para que nadie quede mirando mucho rato."
+      }
+    },
+    {
+      "id": "shanghai-y-301-calculo-mental",
+      "heading": "Shanghái y 301 Sencillo para agilizar el cálculo mental",
+      "level": 2,
+      "paragraphs": [
+        "Los dardos son una herramienta fantástica para practicar matemáticas sin que parezca deberes escolares. En Shanghái se juegan 7 rondas (números del 1 al 7, o del 10 al 16). En la ronda 1 todos tiran al 1 y suman los puntos obtenidos (1 por sencillo, 2 por doble, 3 por triple); en la ronda 2 todos tiran al 2, y así sucesivamente.",
+        "Por su parte, el 301 Sencillo (sin necesidad de abrir ni cerrar con doble) permite que los niños resten sus propias tiradas de tres en tres hasta llegar exactamente a cero. Si se pasan de cero, simplemente pierden ese turno (Bust) y vuelven a intentarlo en la siguiente ronda."
+      ],
+      "bullets": [
+        "Shanghái enseña a multiplicar mentalmente por 2 y por 3 de forma natural.",
+        "En Shanghái existe victoria instantánea si un jugador logra sencillo, doble y triple del mismo número en un turno.",
+        "El 301 Sencillo dura menos de diez minutos y mantiene la emoción hasta el final.",
+        "Anotar juntos en una pizarra pequeña refuerza la agilidad numérica de los niños."
+      ],
+      "callout": {
+        "label": "Aprendizaje invisible",
+        "text": "Pide al niño que cante en voz alta la suma de sus tres dardos antes de retirarlos de la diana; mejorará su agilidad mental en semanas."
+      }
+    },
+    {
+      "id": "seguridad-materiales-y-entorno",
+      "heading": "Normas básicas de seguridad según el tipo de diana",
+      "level": 2,
+      "paragraphs": [
+        "La seguridad en casa depende de elegir el material adecuado para la edad del grupo. Para menores de 7 u 8 años, las dianas magnéticas o de velcro eliminan cualquier peligro de pinchazo o daño en ojos y muebles. Nunca dejes dardos de punta de acero al alcance de niños pequeños sin supervisión directa.",
+        "Con dianas electrónicas de punta blanda (soft tip), establece una zona clara detrás del lanzador donde deba esperar el resto de la familia. Nadie puede acercarse a recoger dardos caídos ni pasar entre el lanzador y la pared hasta que termine la visita completa de tres dardos."
+      ],
+      "bullets": [
+        "Menores de 8 años: exclusivamente dianas magnéticas o de velcro.",
+        "De 8 a 13 años: dianas electrónicas de punta plástica blanda bajo supervisión.",
+        "A partir de 14 años: aptos para iniciarse en dianas de sisal con normas de club.",
+        "Mantén siempre despejada la zona detrás de puertas que abran hacia el área de tiro."
+      ],
+      "callout": {
+        "label": "Zona de seguridad",
+        "text": "Regla innegociable en casa: solo hay una persona en el oche y nadie cruza la línea de tiro mientras haya dardos en la mano."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A partir de qué edad pueden jugar los niños a los dardos?",
+      "answer": "Desde los 4 o 5 años pueden empezar con dianas de velcro o magnéticas sin punta. A partir de los 8 años suelen tener coordinación suficiente para pasar a una diana electrónica de punta blanda bajo supervisión de un adulto."
+    },
+    {
+      "question": "¿Es mejor una diana de velcro o una magnética para niños?",
+      "answer": "La diana magnética es claramente superior en durabilidad y realismo. El velcro acaba perdiendo adherencia con el polvo y las pelotas no enseñan a lanzar dardos, mientras que los dardos magnéticos mantienen forma de dardo real con imán plano seguro."
+    },
+    {
+      "question": "¿Cómo equilibrar una partida entre un adulto que juega bien y un niño?",
+      "answer": "Puedes dar ventaja en el punto de partida (por ejemplo, el niño empieza en 201 y el adulto en 501), obligar al adulto a cerrar con doble mientras el niño cierra con sencillo, o acercar la línea de tiro del niño."
+    },
+    {
+      "question": "¿Qué juego es el más rápido para jugar en 5 minutos?",
+      "answer": "High Score (a 5 o 7 rondas sumando la mayor cantidad de puntos posible) o una versión corta de Around the Clock del 1 al 10."
+    }
+  ],
+  "relatedSlugs": [
+    "cintas-metricas-niveles-montaje-diana-oche",
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "red-dragon-javelin-dardos-tungsteno-analisis",
+    "target-corona-vision-luz-led-analisis"
+  ]
+}

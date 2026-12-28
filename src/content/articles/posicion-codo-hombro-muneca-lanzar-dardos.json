@@ -1,0 +1,204 @@
+{
+  "id": 100,
+  "slug": "posicion-codo-hombro-muneca-lanzar-dardos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "Posición del Codo y Muñeca: Por Qué Cae el Codo al Lanzar",
+  "metaDescription": "Cómo mantener el hombro bloqueado, convertir el codo en bisagra fija y evitar empujar el dardo hacia abajo en el momento crítico.",
+  "primaryKeyword": "posicion del codo al lanzar dardos",
+  "secondaryKeywords": [
+    "posicion del codo al lanzar dardos guia",
+    "posicion del codo al lanzar dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver posicion del codo al lanzar dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Harrows Supergrip 90%",
+    "Winmau Practice Rings"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g - 24g (ideal para fijar palanca)",
+    "tipOrBoardType": "Acero o Electrónica",
+    "materialOrTungsten": "Biomecánica del brazo",
+    "recommendedLevel": "Principiante a Intermedio",
+    "keyAlert": "Un codo que sube y baja durante el tiro obliga a corregir con la muñeca y arruina la altura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El codo cae al lanzar dardos principalmente por falta de tono muscular en el hombro o por iniciar el retroceso demasiado rápido con un barril pesado. Para corregirlo, debes bloquear el hombro elevando el codo a la altura aproximada del pecho o barbilla antes de mover el antebrazo, convertir el codo en una bisagra fija que solo permita movimiento de vaivén y mantener la muñeca firme (sin quebrarla hacia abajo antes de tiempo) hasta completar la extensión del brazo.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de errores en hombro, codo y muñeca",
+    "headers": [
+      "Articulación",
+      "Posición Correcta",
+      "Fallo Mecánico Común",
+      "Efecto en la Diana"
+    ],
+    "rows": [
+      [
+        "Hombro",
+        "Relajado pero inmóvil durante el tiro",
+        "Bajar o encoger el hombro al acelerar",
+        "Dispersión vertical errática (20 a 3)"
+      ],
+      [
+        "Codo",
+        "Fijo en altura, apuntando al blanco",
+        "Dejar caer el codo en el retroceso",
+        "Tiros cortos debajo del Triple 20"
+      ],
+      [
+        "Muñeca",
+        "Ligeramente flexionada atrás, suelta fluida",
+        "Golpe brusco hacia abajo (latigazo)",
+        "Dardos clavados muy inclinados o bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harrows Supergrip 90%",
+      "badge": "Control de Muñeca",
+      "bestFor": "Sentir el barril con seguridad sin tener que tensar los tendones de la muñeca",
+      "weightGrams": "21g - 26g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "90% Tungsteno con anillado profundo",
+      "priceRange": "40 € - 50 € / $44 - $55",
+      "keySpecs": [
+        "90% tungsteno con agarre intenso y definido",
+        "Perfil recto equilibrado para leer el ángulo de entrada",
+        "Incluye cañas Supergrip resistentes",
+        "Disponible en pesos medios ideales (22g-24g)"
+      ],
+      "pros": [
+        "Reduce la tensión en la muñeca al ofrecer tracción instantánea",
+        "Permite acelerar con suavidad desde un codo fijo",
+        "Muy duradero para sesiones intensas de técnica"
+      ],
+      "cons": [
+        "Las cañas incluidas tienen aros metálicos algo duros al montar plumas",
+        "Puede resultar rugoso si aprietas en exceso"
+      ],
+      "analysis": "Cuando un jugador aprieta el dardo porque siente que resbala, tensa automáticamente los flexores de la muñeca y bloquea el codo. El Harrows Supergrip 90% aporta una tracción segura que te permite relajar la muñeca y dejar que el antebrazo trabaje como un péndulo limpio.",
+      "queryES": "Harrows Supergrip 90 dardos",
+      "queryUS": "Harrows Supergrip 90 tungsten darts"
+    },
+    {
+      "name": "Winmau Practice Rings",
+      "badge": "Entrenamiento de Consistencia",
+      "bestFor": "Medir si tu altura de codo se mantiene estable en series largas",
+      "weightGrams": "Kit ligero de anillos de plástico",
+      "tipOrBoardType": "Pines para diana de sisal",
+      "materialOrTech": "Anillos de precisión progresivos",
+      "priceRange": "12 € - 18 € / $14 - $20",
+      "keySpecs": [
+        "Aros de 5 diámetros distintos para reducir margen de error",
+        "Se fijan sobre cualquier segmento de sisal con pines",
+        "Incluye tabla de progresión de nivel",
+        "Válido para entrenar altura vertical en el 20"
+      ],
+      "pros": [
+        "Obliga a repetir exactamente la misma altura de codo en los tres dardos",
+        "Muy económico y fácil de colocar en segundos",
+        "Excelente feedback visual en entrenamientos cortos"
+      ],
+      "cons": [
+        "Solo apto para dianas de sisal (punta de acero)",
+        "Los pines pueden marcarse si reciben un impacto directo"
+      ],
+      "analysis": "Si quieres comprobar si tu codo se mantiene estable entre el primer y el tercer dardo, colocar un anillo de práctica sobre el 20 grande te da una referencia visual inmediata de dispersión vertical.",
+      "queryES": "Winmau Practice Rings anillos entrenamiento dardos",
+      "queryUS": "Winmau Practice Rings darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cae-el-codo",
+      "heading": "Por qué cae el codo al lanzar y cómo destruye tu regularidad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando armas el tiro, el brazo forma una palanca en 'L'. Si durante el movimiento hacia atrás el codo desciende dos o tres centímetros hacia las costillas, al acelerar hacia adelante te ves obligado a levantarlo de golpe para recuperar la altura del Triple 20.",
+        "Ese doble movimiento convierte un lanzamiento lineal simple en una trayectoria en forma de 'U' muy difícil de sincronizar. Si sueltas una milésima antes de que el codo termine de subir, el dardo queda corto en el 1 o el 5; si lo levantas de más, se va al Doble 20."
+      ],
+      "bullets": [
+        "Causa 1: fatiga en el deltoides tras lanzar más de 45 minutos sin pausas.",
+        "Causa 2: llevar el dardo demasiado atrás tocando el hombro y forzando el brazo.",
+        "Causa 3: intentar dar fuerza al tiro empujando desde el hombro en lugar de usar el antebrazo."
+      ]
+    },
+    {
+      "id": "altura-ideal-codo-y-hombro",
+      "heading": "Cómo fijar la altura correcta del codo sin tensión",
+      "level": 2,
+      "paragraphs": [
+        "No intentes copiar la altura extrema de jugadores profesionales que casi tapan su ojo con el bíceps si tu hombro no está cómodo. La altura natural ideal es aquella en la que el brazo superior queda paralelo al suelo o ligeramente inclinado hacia abajo (unos 10 a 15 grados), formando un ángulo cercano a 90 grados en el codo.",
+        "Mantén el trapecio relajado y el hombro bajo; solo el deltoides sostiene el peso del brazo. Si notas el hombro encogido hacia la oreja, respira hondo y déjalo caer antes de apuntar."
+      ],
+      "callout": {
+        "label": "Ejercicio del espejo",
+        "text": "Practica diez lanzamientos sin dardos frente a un espejo de perfil: observa si tu codo permanece clavado en el mismo punto del reflejo durante todo el vaivén."
+      }
+    },
+    {
+      "id": "papel-muneca-aceleracion",
+      "heading": "El papel real de la muñeca: acompañar, no empujar",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha confusión sobre si se debe usar la muñeca al lanzar. En un tiro técnico limpio, la muñeca se flexiona ligeramente hacia atrás durante la fase de retroceso (como cargando un muelle suave) y acompaña la extensión de forma natural cuando los dedos sueltan el dardo.",
+        "Lo que destruye la precisión es dar un latigazo consciente con la muñeca hacia abajo para intentar ganar velocidad. Ese gesto empuja la cola del dardo hacia arriba y hace que el barril entre clavado en ángulo descendente o se quede corto."
+      ]
+    },
+    {
+      "id": "relacion-peso-dardo-caida-codo",
+      "heading": "¿Puede un dardo demasiado pesado hacer que caiga el codo?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 24 o 26 gramos parecen poca masa en una báscula, sostener el brazo elevado durante un partido largo al mejor de nueve legs fatiga los músculos estabilizadores del hombro. Si notas que en los primeros 15 minutos agrupas muy bien y luego tus dardos empiezan a caer al 19 o al 3, es una señal clara de fatiga.",
+        "Bajar a 21g o 22g suele aliviar de inmediato la carga sobre el hombro y permite mantener el codo fijo durante toda la sesión."
+      ]
+    },
+    {
+      "id": "rutina-corregir-bisagra",
+      "heading": "Rutina de 10 minutos para convertir el codo en una bisagra",
+      "level": 2,
+      "paragraphs": [
+        "Durante diez minutos al inicio de cada entrenamiento, olvídate de sumar puntos. Colócate en el oche, apunta al centro de la diana, haz una pausa consciente de medio segundo con el codo arriba antes de iniciar el retroceso y lanza buscando únicamente que los tres dardos entren paralelos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que el codo suba ligeramente en el follow-through final?",
+      "answer": "Sí, una vez que el dardo ha salido de tu mano, es natural y saludable que el codo suba un par de centímetros por inercia al completar la extensión del brazo. Lo que debes evitar es que el codo baje o suba antes del punto de suelta."
+    },
+    {
+      "question": "¿Debo pegar el codo al costado para tener más estabilidad?",
+      "answer": "No. Pegar el codo a las costillas acorta muchísimo la palanca de lanzamiento y te obliga a tirar con un movimiento forzado hacia arriba. El codo debe quedar libre delante del cuerpo, apuntando hacia la diana."
+    },
+    {
+      "question": "¿Por qué me duele el codo después de jugar a los dardos?",
+      "answer": "El dolor en la cara externa o interna del codo suele aparecer cuando extiendes el brazo de golpe hasta bloquear la articulación con violencia (hiperextensión) en cada lanzamiento. Suaviza el final del follow-through y evita lanzar con demasiada fuerza."
+    },
+    {
+      "question": "¿Qué hago si mi muñeca se gira hacia un lado al soltar?",
+      "answer": "Comprueba que estás sujetando el dardo equilibrado entre el pulgar y el índice sin que el dedo corazón o el anular ejerzan presión lateral. Practica soltar el dardo frente a la cama o un cojín mirando exclusivamente la apertura recta de tus dedos."
+    }
+  ],
+  "relatedSlugs": [
+    "basculas-precision-pesas-equilibrar-dardos",
+    "ceras-resinas-grip-wax-manos-dardos",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "grosor-plumas-dardos-75-100-150-micras",
+    "limite-peso-diana-electronica-18g-vs-20g"
+  ]
+}

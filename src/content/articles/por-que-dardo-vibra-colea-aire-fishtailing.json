@@ -1,0 +1,211 @@
+{
+  "id": 196,
+  "slug": "por-que-dardo-vibra-colea-aire-fishtailing",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plumas-canas-puntas",
+  "title": "Por Qué el Dardo Vibra o Colea en el Aire (Fishtailing)",
+  "metaDescription": "Diagnóstico aerodinámico de por qué el vuelo oscila al soltar y cómo corregirlo cambiando superficie de pluma, longitud de caña o suelta.",
+  "primaryKeyword": "por que el dardo vibra en el aire fishtailing",
+  "secondaryKeywords": [
+    "por que el dardo vibra en el aire fishtailing guia",
+    "por que el dardo vibra en el aire fishtailing dardos",
+    "como mejorar en plumas canas puntas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver por que el dardo vibra en el aire fishtailing con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Condor Axe",
+    "L-Style L-Flight PRO"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18 g – 26 g",
+    "tipOrBoardType": "Punta de acero y punta blanda",
+    "materialOrTungsten": "Plumas No2/No6 + cañas short a medium",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Un dardo que colea pierde energía cinética y entra torcido en la diana, aumentando los rebotes y tapando el triple."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1709,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El fishtailing o coleo del dardo en el aire ocurre cuando el eje del barril no está alineado con el vector de velocidad en el instante de la suelta, o cuando la pluma no genera suficiente resistencia aerodinámica para estabilizar esa desviación en los primeros centímetros de vuelo. También aparece por cañas dobladas, plumas abiertas fuera de 90 grados o un movimiento lateral de muñeca al soltar. Se corrige aumentando la superficie de la pluma (pasando a No2 o No6), acortando la caña o limpiando la suelta.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido del fishtailing según el síntoma observado en el vuelo",
+    "headers": [
+      "Síntoma en el aire o al clavar",
+      "Causa más probable",
+      "Ajuste recomendado en el setup",
+      "Corrección técnica de tiro"
+    ],
+    "rows": [
+      [
+        "La cola oscila de izquierda a derecha todo el recorrido",
+        "Pluma demasiado pequeña para el peso o la velocidad del barril",
+        "Subir de Slim/Kite a No6 o Standard No2",
+        "Evitar girar la muñeca hacia dentro al soltar"
+      ],
+      [
+        "El dardo cabecea arriba-abajo y entra muy caído",
+        "Caña excesivamente larga con barril trasero pesado",
+        "Bajar de Medium (48 mm) a Intermediate (41 mm) o Short (35 mm)",
+        "Acompañar el brazo hacia delante (follow-through)"
+      ],
+      [
+        "Solo colea uno de los tres dardos del juego",
+        "Caña de aluminio doblada, rosca floja o pluma cerrada",
+        "Cambiar caña, revisar junta tórica y usar pluma moldeada a 90°",
+        "Comprobar que el agarre no presiona una aleta al soltar"
+      ],
+      [
+        "Vibra al inicio pero entra recto al final",
+        "Suelta tardía o dedos que rozan el barril de forma desigual",
+        "Probar plumas de 100–150 micras o sistema integrado rígido",
+        "Abrir los dedos al unísono sin pellizcar la parte trasera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Condor Axe",
+      "badge": "Estabilidad máxima",
+      "bestFor": "Eliminar holguras y mantener las aletas clavadas a 90 grados exactos",
+      "weightGrams": "1,45 g – 1,75 g (según longitud)",
+      "materialOrTech": "Polímero rígido moldeado en una sola pieza caña + pluma",
+      "tipOrBoardType": "Rosca 2BA compatible con acero y soft tip",
+      "priceRange": "12 € – 15 €",
+      "keySpecs": [
+        "Ángulo fijo permanente de 90 grados entre aletas",
+        "Material de alta rigidez que no se deforma en el estuche",
+        "Disponible en formas Standard, Small (No6) y Tear Drop",
+        "Tres longitudes de caña: Short (21,5 mm), Medium (27,5 mm) y Long (33,5 mm)"
+      ],
+      "pros": [
+        "Suprime al 100 % las vibraciones por plumas sueltas o mal abiertas",
+        "Resiste impactos traseros sin que salte la pluma al suelo",
+        "Ayuda a detectar de inmediato si el coleo viene de tu mano y no del material"
+      ],
+      "cons": [
+        "Al ser rígida, puede provocar algún desvío si golpeas un dardo ya clavado",
+        "Precio superior al de un juego básico de cañas y plumas"
+      ],
+      "analysis": "Cuando un jugador sospecha que sus dardos colean por culpa de plumas dobladas o cañas que ceden, probar un sistema integrado rígido como Condor Axe despeja la incógnita al instante. Al estar fabricadas en una pieza única con polímero de memoria firme, las cuatro aletas mantienen siempre 90 grados perfectos y un centro de gravedad idéntico entre los tres dardos. Si el problema desaparece al montar Condor Axe, la causa era mecánica; si persiste en forma Standard, sabes con certeza que debes revisar la longitud de la caña o la limpieza de tu suelta.",
+      "queryES": "Condor Axe plumas integradas dardos",
+      "queryUS": "Condor Axe dart flights"
+    },
+    {
+      "name": "L-Style L-Flight PRO",
+      "badge": "Precisión modular",
+      "bestFor": "Ajustar superficie de pluma y conservar el peso ligero del nylon",
+      "weightGrams": "0,75 g aprox. (solo pluma)",
+      "materialOrTech": "Pluma moldeada a 90° con protector integrado y Champagne Ring",
+      "tipOrBoardType": "Compatible con cañas L-Shaft y mayoría de nylon 2BA",
+      "priceRange": "8 € – 11 €",
+      "keySpecs": [
+        "Ángulo estructural fijo a 90° con bordes reforzados",
+        "Hueco central para anillo Champagne Ring anti-Robin Hood",
+        "Amplia variedad de geometrías: L1 Standard, L3 Shape (No6), Kite y Slim",
+        "Menor peso en cola que los sistemas integrados pesados"
+      ],
+      "pros": [
+        "Permite probar distintas superficies de sustentación sin cambiar de caña",
+        "Mantiene la aerodinámica constante tiro tras tiro",
+        "Muy duraderas frente a roces en agrupaciones cerradas"
+      ],
+      "cons": [
+        "Requiere comprar los Champagne Rings aparte si no vienen incluidos",
+        "Conviene usarlas con cañas L-Shaft para el ajuste óptimo"
+      ],
+      "analysis": "Las L-Style L-Flight PRO son la referencia cuando quieres diagnosticar el fishtailing modificando únicamente la superficie de la pluma. Al estar premoldeadas a 90 grados, evitan las asimetrías típicas de las plumas plegables de 75 micras que se cierran en la funda. Pasar de una L3 Shape a una L1 Standard aumenta el par de enderezamiento aerodinámico sin añadir peso excesivo atrás, algo clave si notas que tu dardo entra demasiado plano o cae en picado.",
+      "queryES": "L-Style L-Flight PRO plumas dardos",
+      "queryUS": "L-Style L-Flight PRO dart flights"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es exactamente el fishtailing y cómo distinguirlo del porpoising",
+      "paragraphs": [
+        "En dardos llamamos fishtailing al coleo lateral de la parte trasera del dardo durante su trayectoria hacia la diana, dibujando una pequeña S horizontal parecida al movimiento de la cola de un pez. Aunque el dardo acabe clavándose cerca del objetivo, esa oscilación lateral consume velocidad de avance y provoca que la punta entre en ángulo oblicuo respecto al sisal o a los segmentos de plástico.",
+        "Conviene no confundirlo con el porpoising, que es el cabeceo vertical (arriba y abajo). El fishtailing tiene casi siempre un origen lateral: un desequilibrio entre los dedos en el momento de liberar el barril, un eje torcido o una pluma incapaz de amortiguar el guiño inicial. Si grabas tu lanzamiento a cámara lenta desde detrás o desde arriba, verás enseguida si la cola baila de lado a lado o si sube y baja."
+      ],
+      "bullets": [
+        "Fishtailing: oscilación derecha-izquierda en el plano horizontal.",
+        "Porpoising: cabeceo vertical nariz arriba / nariz abajo.",
+        "Wobble circular: combinación de ambos, frecuente con cañas dobladas."
+      ],
+      "callout": {
+        "label": "Señal en la diana",
+        "text": "Si tus dardos se clavan apuntando sistemáticamente hacia la izquierda o hacia la derecha de forma irregular, no es solo tu ángulo de entrada: estás sufriendo fishtailing en el tramo final del vuelo."
+      }
+    },
+    {
+      "heading": "Causas mecánicas en el dardo: plumas, cañas y centro de gravedad",
+      "paragraphs": [
+        "El primer sospechoso cuando aparece vibración repentina en un juego de dardos que antes volaba limpio es el propio material. Las cañas de aluminio se doblan milímetros tras una caída al suelo o un rebote contra el alambre; ese leve desvío basta para descentrar la pluma respecto al eje de rotación y generar una hélice inestable en pleno aire. Haz rodar cada dardo sobre una mesa lisa: si la punta de la caña oscila, cámbiala de inmediato.",
+        "El segundo factor mecánico es la falta de superficie de frenado atrás. Un barril pesado de 24 o 26 gramos lanzado con fuerza moderada necesita una pluma amplia (Standard No2 o No6) para corregir cualquier microdesviación inicial. Montar plumas Slim o Pear en un barril corto tipo bomba suele agravar el coleo porque el centro de presión queda demasiado cerca del centro de gravedad."
+      ],
+      "bullets": [
+        "Plumas plegables cerradas por debajo de 80°: pierden simetría de sustentación.",
+        "Cañas demasiado largas (Medium o Extra Long): amplifican el brazo de palanca de cualquier error en la suelta.",
+        "Rosca 2BA floja sin junta tórica (O-ring): permite microvibraciones en aluminio."
+      ]
+    },
+    {
+      "heading": "Errores de técnica que provocan coleo al soltar el dardo",
+      "paragraphs": [
+        "Incluso con un setup impecable de Condor Axe o L-Style, una suelta sucia hará que el dardo salga cruzado. El fallo más habitual es la suelta asíncrona: el pulgar abandona el barril una fracción de segundo antes que el índice o el corazón, empujando lateralmente la zona delantera del dardo justo cuando deja la mano.",
+        "Otro error muy frecuente en jugadores que buscan potencia es girar el antebrazo o la muñeca hacia dentro al final de la extensión (pronación brusca). Ese gesto imprime un par lateral que obliga a la pluma a trabajar el doble durante el primer metro de vuelo para intentar alinear el dardo antes de los 2,37 metros."
+      ],
+      "bullets": [
+        "Pellizco tardío con el dedo medio colocado cerca de la punta.",
+        "Alineación cruzada del codo respecto a la línea hombro-diana.",
+        "Tirón brusco hacia un lado al retirar la mano sin completar el follow-through."
+      ]
+    },
+    {
+      "heading": "Protocolo paso a paso para eliminar la vibración en 15 minutos",
+      "paragraphs": [
+        "Antes de cambiar de barriles o desmontar tu técnica entera, aplica un descarte ordenado de menor a mayor coste. Empieza revisando que los tres dardos pesen lo mismo y que las tres cañas estén rectas. Monta unas plumas Standard No2 nuevas o moldeadas a 90 grados y lanza diez rondas de tres dardos apuntando al bull o al T20 sin obsesionarte por la puntuación, fijándote únicamente en si la cola sigue dibujando eses.",
+        "Si con pluma Standard el vuelo se estabiliza pero notas que el dardo entra demasiado plano o cae lento, prueba a mantener esa misma pluma No2 o bajar a No6 acortando un paso la longitud de la caña (por ejemplo, de Medium a Intermediate). Al reducir la longitud total del conjunto, el dardo reacciona más rápido y reduce la amplitud del coleo."
+      ],
+      "callout": {
+        "label": "Regla práctica de ajuste",
+        "text": "Cambia una sola variable cada vez: primero pluma (más superficie), luego longitud de caña (un paso más corta) y por último punto de agarre sobre el barril."
+      }
+    },
+    {
+      "heading": "Cuándo aceptar un ligero ángulo y cuándo seguir corrigiendo",
+      "paragraphs": [
+        "No todos los dardos profesionales vuelan como una flecha láser completamente horizontal. Jugadores de élite como Phil Taylor o Ryan Searle clavan con ángulos muy marcados, pero sus dardos no vibran: siguen una parábola limpia y consistente. Lo peligroso no es que el dardo entre inclinado hacia arriba o hacia abajo, sino que oscile de forma impredecible de un tiro a otro.",
+        "Si tras estabilizar el material sigues viendo coleo en el primer dardo de cada visita, grábate desde la línea de tiro enfocando tu muñeca. En la mayoría de los casos descubrirás que estás soltando antes de completar la extensión del codo o que un dedo roza la caña al abrir la mano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Poner plumas más grandes quita el fishtailing aunque pierda algo de velocidad?",
+      "answer": "Sí. Aumentar la superficie de la pluma (por ejemplo pasar de Slim o Kite a No6 o No2) incrementa la resistencia aerodinámica en la parte trasera y genera mayor par de enderezamiento. Aunque el dardo frene ligeramente en el tramo final, volará mucho más estable y se clavará con un ángulo predecible, mejorando tus agrupaciones."
+    },
+    {
+      "question": "¿Por qué mis dardos de punta blanda vibran más que los de acero?",
+      "answer": "Los dardos de soft tip suelen pesar entre 16 y 20 gramos frente a los 22–26 gramos habituales en acero. Al tener menos masa e inercia, cualquier pequeño roce de los dedos al soltar o una ligera corriente de aire desestabiliza antes el barril. Usar plumas moldeadas a 90 grados ayuda mucho a compensarlo."
+    },
+    {
+      "question": "¿Las cañas giratorias (spinning) eliminan el coleo en el aire?",
+      "answer": "No corrigen un fishtailing causado por una mala suelta o una pluma pequeña. Las cañas spinning sirven para que la pluma rote cuando otro dardo la golpea en la diana y así evitar rebotes, pero en vuelo libre incluso pueden añadir un punto extra de holgura si tienen demasiado juego mecánico."
+    }
+  ],
+  "relatedSlugs": [
+    "longitud-cana-dardos-short-intermediate-medium",
+    "mejores-plumas-integradas-dardos",
+    "target-k-flex-vs-condor-axe",
+    "como-sacar-puntas-plastico-rotas-diana-electronica",
+    "como-se-juega-al-301-dardos-reglas-double-in"
+  ]
+}

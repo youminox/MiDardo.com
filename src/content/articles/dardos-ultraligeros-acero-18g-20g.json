@@ -1,0 +1,281 @@
+{
+  "id": 83,
+  "slug": "dardos-ultraligeros-acero-18g-20g",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "dardos-punta-acero",
+  "title": "Mejores Dardos Ligeros Punta de Acero (18g a 20g)",
+  "metaDescription": "Para jugadores con brazo muy rápido o que vienen de diana electrónica y desean mantener un peso ágil sobre sisal: Red Dragon Featherlite y Harrows 20g.",
+  "primaryKeyword": "mejores dardos ligeros punta de acero 18g 20g",
+  "secondaryKeywords": [
+    "mejores dardos ligeros punta de acero 18g 20g amazon",
+    "mejores dardos ligeros punta de acero 18g 20g opiniones",
+    "Red Dragon Featherlite precio",
+    "comparativa dardos punta acero"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores dardos ligeros punta de acero 18g 20g en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Red Dragon Featherlite",
+    "Harrows Assassin 20g",
+    "Target Bolide 21g"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "18g a 21g (vuelo rápido y ágil)",
+    "tipOrBoardType": "Punta de acero (Steel Tip)",
+    "materialOrTungsten": "80% - 90% Tungsteno",
+    "recommendedLevel": "Jugadores de brazo rápido o transición desde soft-tip",
+    "keyAlert": "Al tener menos masa, exigen una suelta limpia; cualquier duda en la muñeca se nota más en el vuelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "10 min de lectura",
+  "wordCount": 1906,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los dardos ligeros de punta de acero entre 18g y 20g están pensados para lanzadores con brazo muy rápido que buscan una trayectoria tensa o para jugadores de diana electrónica que pasan al sisal sin perder agilidad. Los Red Dragon Featherlite (disponibles desde 12g-18g) son la referencia en ultraligeros de tungsteno; los Harrows Assassin 20g ofrecen el equilibrio clásico más fiable en 20 gramos, y los Target Bolide 21g destacan si quieres acercarte a un peso ágil con sistema Swiss Point.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores dardos ligeros de punta de acero (18g a 21g)",
+    "headers": [
+      "Modelo",
+      "Peso",
+      "Tungsteno",
+      "Medidas aprox.",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "Red Dragon Featherlite",
+        "12g - 18g",
+        "80% - 85%",
+        "43.2 mm x 5.6 mm (según peso)",
+        "Sensación ultraligera y mínima fatiga"
+      ],
+      [
+        "Harrows Assassin 20g",
+        "20g",
+        "80%",
+        "49.0 mm x 6.4 mm",
+        "Transición desde electrónica a sisal"
+      ],
+      [
+        "Target Bolide 21g",
+        "21g",
+        "90%",
+        "50.0 mm x 6.45 mm",
+        "Peso ágil con puntas Swiss Point"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Red Dragon Featherlite",
+      "badge": "Especialista ultraligero",
+      "bestFor": "Jugadores que buscan un dardo verdaderamente ligero (18g o menos) en acero",
+      "weightGrams": "18g (también versiones 12g, 14g, 16g)",
+      "tipOrBoardType": "Punta de acero fija",
+      "materialOrTech": "80% - 85% Tungsteno ultrafino",
+      "priceRange": "30€ - 40€",
+      "keySpecs": [
+        "Gama dedicada exclusivamente a pesos ultraligeros de punta de acero",
+        "Barril sumamente fino que deja muchísimo espacio en el Triple 20",
+        "Anillado sencillo y uniforme de agarre medio",
+        "Incluye cañas TRX y plumas estándar"
+      ],
+      "pros": [
+        "Casi imposible encontrar barriles de acero tan finos a este precio",
+        "Cero fatiga en el brazo tras horas de entrenamiento",
+        "Vuelo rapidísimo para lanzamientos directos"
+      ],
+      "cons": [
+        "Muy sensibles al viento o a una suelta dubitativa",
+        "Menos inercia para perforar dianas de sisal muy duras si lanzas suave"
+      ],
+      "analysis": "La serie Red Dragon Featherlite es prácticamente única en su especie dentro del mercado de punta de acero. Mientras la mayoría de fabricantes cortan sus catálogos de steel-tip en 21g o 22g, Red Dragon ofrece barriles reales de tungsteno en 18 gramos (e incluso menos) con un diámetro diminuto. En la mano se sienten rapidísimos y permiten lanzar con un latigazo limpio de antebrazo sin sentir peso muerto. Eso sí, al pesar tan poco, te exigen compromiso en la suelta: si frenas el brazo a mitad del recorrido, el dardo caerá corto.",
+      "queryES": "Red Dragon Featherlite dardos",
+      "queryUS": "Red Dragon Featherlite tungsten darts"
+    },
+    {
+      "name": "Harrows Assassin 20g",
+      "badge": "Mejor 20g clásico",
+      "bestFor": "Jugadores de diana electrónica (soft-tip) que dan el salto al sisal en 20g",
+      "weightGrams": "20g",
+      "tipOrBoardType": "Punta de acero tradicional",
+      "materialOrTech": "80% Tungsteno con anillado clásico",
+      "priceRange": "32€ - 42€",
+      "keySpecs": [
+        "Peso exacto de 20 gramos, puente perfecto desde los 18g-20g de electrónica",
+        "Barril recto de 49 mm x 6.4 mm muy manejable",
+        "Agarre anillado de fricción media que no engancha en la suelta",
+        "Incluye cañas Alamo y plumas Marathon"
+      ],
+      "pros": [
+        "Transición muy natural desde el dardo electrónico",
+        "Equilibrio centrado y trayectoria predecible",
+        "Precio económico y durabilidad contrastada"
+      ],
+      "cons": [
+        "Las cañas incluidas se rompen con facilidad ante impactos",
+        "Agarre discreto si prefieres un tacto muy agresivo"
+      ],
+      "analysis": "Si llevas años jugando en diana electrónica con dardos de 18g o 19g completos y quieres pasarte a una diana de sisal sin sentir que lanzas una barra de hierro, los Harrows Assassin de 20 gramos son el puente perfecto. Con 49 mm de largo y un anillado clásico, ofrecen el mismo tacto ágil al que estás acostumbrado pero con suficiente masa para clavarse con seguridad en el sisal. Su suelta es limpia y te permite mantener una cadencia rápida entre dardo y dardo sin sobrecargar la muñeca.",
+      "queryES": "Harrows Assassin 20g",
+      "queryUS": "Harrows Assassin 20g tungsten darts"
+    },
+    {
+      "name": "Target Bolide 21g",
+      "badge": "Más moderno (21g)",
+      "bestFor": "Quienes buscan un peso ágil con 90% tungsteno y puntas intercambiables",
+      "weightGrams": "21g",
+      "tipOrBoardType": "Punta de acero Target Swiss Point",
+      "materialOrTech": "90% Tungsteno con fresado radial y sandblast",
+      "priceRange": "52€ - 65€",
+      "keySpecs": [
+        "Tungsteno al 90% en un peso ágil de 21 gramos",
+        "Sistema Swiss Point para cambiar puntas en segundos",
+        "Acabado arenado con ranuras radiales de agarre medio-alto",
+        "Incluye cañas Pro Grip y plumas No.6"
+      ],
+      "pros": [
+        "Gran equilibrio entre ligereza (21g) y estabilidad en el sisal",
+        "Puntas intercambiables ideales para probar largos de 26 o 30 mm",
+        "Excelente acabado y agarre constante"
+      ],
+      "cons": [
+        "No baja de 21g (un gramo por encima del límite de 20g)",
+        "Solo compatible con puntas Swiss Point"
+      ],
+      "analysis": "Aunque técnicamente marca 21 gramos en la báscula, incluimos el Target Bolide 21g porque para muchos jugadores que buscan dardos ligeros es el punto dulce real en punta de acero. Conserva una velocidad de salida muy viva, pero ese gramo adicional respecto al 20g junto al 90% de tungsteno aporta un plus de estabilidad en días de torneo. Además, el sistema Swiss Point te da la tranquilidad de sustituir cualquier punta dañada en medio minuto y el fresado sandblast ofrece un agarre moderno muy superior al de los modelos básicos.",
+      "queryES": "Target Bolide 21g",
+      "queryUS": "Target Bolide 21g Swiss Point darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-dardos-ligeros",
+      "heading": "Quién debería usar dardos ligeros de 18g a 20g en acero",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el estándar de la punta de acero está entre 22g y 24g, hay dos perfiles de jugador que rinden mucho mejor entre 18g y 20g. El primero es el lanzador con brazo muy rápido y explosivo (estilo Ricky Evans): si le das un barril de 26 gramos a alguien que lanza a gran velocidad, el dardo tiende a irse alto o a exigir demasiado esfuerzo de frenado en el codo.",
+        "El segundo perfil es el jugador habitual de diana electrónica en España y Latinoamérica. En soft-tip el límite suele ser 18g-20g totales; pasar de golpe a un 24g de acero obliga a reajustar por completo la fuerza y la parábola."
+      ],
+      "bullets": [
+        "Jugadores con lanzamiento rápido, directo y poco arco.",
+        "Quienes alternan diana electrónica y sisal durante la misma semana.",
+        "Personas con molestias leves en muñeca o codo que buscan menor carga."
+      ],
+      "callout": {
+        "label": "Dato real",
+        "text": "Stephen Bunting ganó el Mundial BDO lanzando con dardos de apenas 12 gramos y luego compitió en la élite PDC entre 12g y 18g."
+      }
+    },
+    {
+      "id": "el-reto-de-la-precision-con-poco-peso",
+      "heading": "La cara B de los 18g-20g: exigen una suelta limpia",
+      "level": 2,
+      "paragraphs": [
+        "Un dardo ligero no perdona las dudas. Como tiene menos inercia que un 24g, cualquier pequeño roce de la yema de los dedos al soltar o una ligera corriente de aire en el local se traduce en un desvío mayor hacia el 1 o el 5.",
+        "Por eso, si eliges 18g o 20g, conviene cuidar especialmente la consistencia de tu agarre y evitar mecanizados extremadamente agresivos que se enganchen en la piel. Una suelta limpia y decidida hacia el blanco es la clave para que vuelen como un láser."
+      ],
+      "bullets": [
+        "No frenes el brazo: el dardo ligero necesita aceleración constante hasta el final.",
+        "Evita agarres excesivamente pegajosos que reten el barril en el último milímetro.",
+        "Si notas que los dardos entran caídos o rebotan en el sisal, sube a 21g-22g."
+      ],
+      "callout": {
+        "label": "Prueba rápida",
+        "text": "Si lanzas suave y el dardo ligero se clava poco profundo o se cae del sisal nuevo, necesitas más peso (22g) o una punta con algo de textura."
+      }
+    },
+    {
+      "id": "diferencia-peso-barril-vs-completo",
+      "heading": "Ojo al peso real: barril de 20g frente a soft-tip de 18g",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que confunde a muchos jugadores que vienen de diana electrónica es cómo se mide el peso. En soft-tip, un dardo de 18 gramos suele referirse al peso total montado (barril de ~16g + punta de plástico + caña + pluma). En punta de acero, en cambio, los 20g anunciados corresponden solo al barril con su punta metálica.",
+        "Eso significa que unos Harrows Assassin 20g de acero pesarán alrededor de 21.5 gramos una vez montados. Si en electrónica usabas un dardo de 18g totales, unos Red Dragon Featherlite de 18g se acercarán mucho más a tu sensación exacta, mientras que unos 20g te darán un punto extra de estabilidad en sisal."
+      ],
+      "bullets": [
+        "Soft-tip 18g total ≈ Steel-tip 16g-18g (barril).",
+        "Soft-tip 20g total ≈ Steel-tip 18g-19g (barril).",
+        "Suma siempre ~1.5g - 2g de caña y pluma al peso de catálogo en acero."
+      ],
+      "callout": {
+        "label": "Equivalencia clave",
+        "text": "Si vienes de electrónica de 18g, un 18g-20g en acero es la transición más fiel; 24g te parecerá demasiado pesado el primer mes."
+      }
+    },
+    {
+      "id": "canas-y-plumas-para-vuelo-ligero",
+      "heading": "Cómo estabilizar dardos ligeros con cañas y plumas",
+      "level": 2,
+      "paragraphs": [
+        "Al tener poca masa en el barril, la proporción de peso y resistencia aerodinámica que aporta la parte trasera (caña y pluma) se vuelve mucho más influyente que en un dardo pesado. Una pluma demasiado grande en un dardo de 16g o 18g puede frenarlo en exceso y hacerlo caer antes de tiempo.",
+        "Por el contrario, las plumas compactas como la No.6, Kite o Pear, combinadas con cañas cortas o intermedias ligeras (nailon o carbono), mantienen la velocidad de salida sin sacrificar estabilidad. Evita cañas pesadas de aluminio o latón en dardos ultraligeros porque desplazarían el centro de gravedad demasiado atrás."
+      ],
+      "bullets": [
+        "Pluma recomendada: No.6 (estándar compacta) o Kite de 100 micras.",
+        "Caña recomendada: Nailon o policarbonato corto/intermedio (evita metal pesado).",
+        "Sistemas integrados ligeros (K-Flex No.6) funcionan muy bien para reducir vibraciones."
+      ],
+      "callout": {
+        "label": "Error típico",
+        "text": "Poner cañas de aluminio largas a un dardo de 18g hace que la cola pese demasiado y el dardo entre mirando hacia arriba."
+      }
+    },
+    {
+      "id": "alternativa-puntas-conversoras-2ba",
+      "heading": "Alternativa: usar tus dardos soft-tip con puntas conversoras",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un juego caro de dardos de diana electrónica (rosca 2BA) de 18g o 20g y solo juegas ocasionalmente en diana de sisal, no siempre hace falta comprar un juego nuevo de acero. Puedes enroscar puntas conversoras de acero o titanio 2BA en tus barriles actuales.",
+        "Sin embargo, si el sisal va a ser tu diana principal en casa, un juego dedicado de punta de acero como el Harrows Assassin 20g o el Red Dragon Featherlite suele ofrecer mejor equilibrio frontal, puntas más finas que dañan menos la diana y cero riesgo de que las roscas se aflojen tras cada ronda."
+      ],
+      "bullets": [
+        "Conversoras de titanio: añaden apenas ~0.8g, mantienen el balance casi intacto.",
+        "Conversoras de acero: añaden ~1.5g - 2g delante, útil si quieres probar más peso.",
+        "Juego dedicado steel-tip: mejor unión fija y sin arandelas que se suelten."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si usas conversoras, pon una micro-junta tórica de goma (O-ring) en la rosca para que no se desenrosquen al impactar."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu juego ligero de 18g a 20g",
+    "paragraphs": [
+      "La elección entre estos tres modelos depende de cuán ligero quieras ir y de cómo lances. Si buscas el peso más bajo posible porque tienes un brazo muy rápido o quieres reproducir exactamente tus dardos ligeros de electrónica, los Red Dragon Featherlite de 18g (o inferiores) son la opción especializada por excelencia en Amazon. Su barril ultrafino deja espacio libre de sobra en la cama del triple.",
+      "Si prefieres un tacto un poco más asentado sin salir de la categoría ágil, los Harrows Assassin 20g son la apuesta más económica y segura para la mayoría. Y si no te importa subir un gramo hasta los 21g a cambio de un 90% de tungsteno con acabado moderno y puntas intercambiables Swiss Point, los Target Bolide 21g ofrecen el conjunto más completo a largo plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los dardos ligeros de 18g-20g para jugar en ligas de punta de acero?",
+      "answer": "Sí, cumplen perfectamente el reglamento oficial, que solo fija un peso máximo (50g) pero no un mínimo. Jugadores profesionales como Stephen Bunting o Ricky Evans han competido al máximo nivel con pesos de entre 12g y 18g."
+    },
+    {
+      "question": "¿Se clavan bien en una diana de sisal unos dardos de 18 gramos?",
+      "answer": "Sí, siempre que la diana sea de sisal de buena calidad y mantengas un lanzamiento fluido sin frenar el brazo. En dianas muy viejas o excesivamente duras y secas, un dardo muy ligero lanzado suave puede rebotar algo más que un 24g."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 18g y 20g en punta de acero?",
+      "answer": "Con 18g el dardo sale más rápido y resulta más sensible a cualquier fallo en la suelta, mientras que 20g añade un punto extra de estabilidad y penetración en el sisal sin perder la sensación de ligereza."
+    },
+    {
+      "question": "¿Puedo usar dardos de 18g con punta de acero en una diana electrónica?",
+      "answer": "No. Aunque pesen lo mismo que un dardo electrónico, la punta de acero fija dañará irremediablemente los segmentos de plástico y la matriz de sensores de la diana electrónica."
+    }
+  ],
+  "relatedSlugs": [
+    "target-luke-littler-gen-1-dardos-analisis",
+    "winmau-mvg-exact-dardos-analisis",
+    "anatomia-dardo-partes-punta-barril-cana-pluma",
+    "como-colgar-y-nivelar-diana-sisal-pared",
+    "como-iluminar-diana-dardos-casa-sin-sombras"
+  ]
+}

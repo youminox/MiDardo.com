@@ -1,0 +1,207 @@
+{
+  "id": 206,
+  "slug": "cierres-aperturas-formato-double-in-world-grand-prix",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "reglas-juegos-competicion",
+  "title": "Estrategia Double In: Qué Doble Elegir para Abrir Partida",
+  "metaDescription": "Por qué D20 y D16 dominan las aperturas en torneos como el World Grand Prix y cómo evitar quedarte atrapado sin abrir tras dos turnos.",
+  "primaryKeyword": "estrategia double in dardos que doble elegir",
+  "secondaryKeywords": [
+    "estrategia double in dardos que doble elegir guia",
+    "estrategia double in dardos que doble elegir dardos",
+    "como mejorar en reglas juegos competicion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver estrategia double in dardos que doble elegir con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Blade 6 Triple Core",
+    "Harrows Supergrip 90%"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "21 g – 25 g",
+    "tipOrBoardType": "Sisal (501 / 301 Double In - Double Out)",
+    "materialOrTungsten": "90 % Tungsteno",
+    "recommendedLevel": "Intermedio y torneo avanzado",
+    "keyAlert": "En Double In, ningún punto cuenta hasta que un dardo entra en un anillo exterior doble o en el Bullseye (50)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1377,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En partidas con formato Double In (como el World Grand Prix o ligas de 301), D20 y D16 son los mejores dobles para abrir porque suman 40 o 32 puntos de golpe y dejan una transición visual muy natural hacia el T20 o el T19. Sin embargo, si fallas tus tres primeros dardos y empiezas a sentir presión, cambiar a un doble lateral más cómodo como D16/D8 (bloque izquierdo) o D18/D10 (bloque derecho) evita bloquearse en un solo segmento y perder dos turnos completos.",
+  "comparisonTable": {
+    "caption": "Comparativa estratégica de los mejores dobles de apertura en Double In",
+    "headers": [
+      "Doble de apertura",
+      "Puntos iniciales",
+      "Transición al siguiente dardo",
+      "Margen de seguridad",
+      "Cuándo elegirlo"
+    ],
+    "rows": [
+      [
+        "D20 (Tops)",
+        "40 pts (quedan 461 en 501)",
+        "Bajar directo en línea recta al T20",
+        "Alto (si caes bajo entras en 20)",
+        "Tu opción #1 si dominas la vertical del 20"
+      ],
+      [
+        "D16",
+        "32 pts (quedan 469 en 501)",
+        "Subir al T20 o pasar al T19 cercano",
+        "Muy alto (parte izquierda cómoda)",
+        "Ideal si tu brazo entra más natural en diagonal"
+      ],
+      [
+        "D18 / D12",
+        "36 o 24 pts",
+        "Cerca del T20 sin cruzar la diana",
+        "Medio-alto",
+        "Plan B si te atascaste en D20 o D16"
+      ],
+      [
+        "Bullseye (50)",
+        "50 pts (quedan 451 en 501)",
+        "Centro visual puro",
+        "Bajo (anillo pequeño)",
+        "Solo exhibición o si el rival ya abrió muy lejos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Blade 6 Triple Core",
+      "badge": "Diana de torneo",
+      "bestFor": "Entrenar aperturas en D20 y D16 con alambre ultrafino sin rebotes",
+      "weightGrams": "5,2 kg aprox.",
+      "materialOrTech": "Sisal keniano Triple Core con alambre de 60° sin grapas",
+      "tipOrBoardType": "Diana de pelo reglamentaria",
+      "priceRange": "90 € – 115 €",
+      "keySpecs": [
+        "Alambre ultrafino en el anillo exterior de dobles",
+        "Sisal de alta densidad que retiene dardos clavados muy cerca del borde",
+        "Sistema de nivelación Rota-Lock incluido",
+        "Anillo numérico cortado con láser"
+      ],
+      "pros": [
+        "Reduce al mínimo los rebotes en el alambre exterior del D20 y D16",
+        "Excelente durabilidad aunque castigues mucho un solo doble",
+        "Estándar oficial de los torneos televisados PDC"
+      ],
+      "cons": [
+        "Precio superior al de una diana de gama media",
+        "Conviene rotarla con frecuencia si practicas sesiones largas de Double In"
+      ],
+      "analysis": "Practicar formato Double In castiga especialmente los segmentos exteriores de D20 y D16, donde el alambre exterior y las fibras del borde sufren mucho más que en el centro de la diana. La Winmau Blade 6 Triple Core resuelve esto con un alambre ultrafino en ángulo de 60 grados que desvía las puntas hacia dentro del doble y un núcleo compacto que cicatriza rápido cuando lanzas decenas de rondas seguidas intentando abrir partida.",
+      "queryES": "Winmau Blade 6 Triple Core diana",
+      "queryUS": "Winmau Blade 6 Triple Core dartboard"
+    },
+    {
+      "name": "Harrows Supergrip 90%",
+      "badge": "Control en dobles",
+      "bestFor": "Jugadores que necesitan agarre firme para clavar el primer dardo en doble",
+      "weightGrams": "22 g, 23 g, 24 g, 25 g",
+      "materialOrTech": "90 % tungsteno con anillos profundos de alto agarre",
+      "tipOrBoardType": "Punta de acero",
+      "priceRange": "42 € – 56 €",
+      "keySpecs": [
+        "Barril recto clásico al 90 % de tungsteno",
+        "Anillos profundos continuos en todo el cuerpo",
+        "Incluye cañas Harrows Supergrip y plumas Marathon",
+        "Excelente relación calidad-precio"
+      ],
+      "pros": [
+        "Sensación de control total en tiros de precisión al borde exterior",
+        "Perfil delgado para meter un triple justo después de abrir",
+        "Muy duraderos y versátiles para cualquier agarre"
+      ],
+      "cons": [
+        "El grip marcado requiere una suelta limpia para no enganchar",
+        "Estética sobria sin recubrimientos de colores"
+      ],
+      "analysis": "En formato Double In, el primer dardo de la visita requiere precisión quirúrgica antes de pasar a modo anotación rápida. Los Harrows Supergrip 90% ofrecen un agarre anillado constante de punta a cola que transmite mucha seguridad cuando estás apuntando a la franja estrecha del D20 o D16 bajo presión.",
+      "queryES": "Harrows Supergrip 90 dardos",
+      "queryUS": "Harrows Supergrip 90 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona exactamente el formato Double In y qué errores cuesta",
+      "paragraphs": [
+        "A diferencia del 501 estándar donde empiezas a restar desde el primer dardo, en el formato Double In (famoso por el World Grand Prix de la PDC y muy habitual en el 301 de ligas y bares) el marcador permanece congelado en 501 o 301 hasta que uno de tus dardos entra en un doble exterior o en el Bullseye (50). El Outer Bull (25) NO sirve para abrir.",
+        "Una vez que un dardo toca doble, ese mismo dardo ya resta su valor y todos los posteriores cuentan con normalidad. Por eso el Double In cambia por completo la psicología del arranque: fallar seis dardos seguidos al principio puede dejarte 200 puntos por detrás antes siquiera de haber empezado a puntuar."
+      ],
+      "bullets": [
+        "Solo abren los 20 dobles del anillo exterior y el Bullseye rojo (50).",
+        "El anillo verde de 25 puntos no abre la partida.",
+        "El dardo con el que abres sí suma/resta puntos inmediatamente."
+      ]
+    },
+    {
+      "heading": "Por qué D20 y D16 dominan las aperturas en el circuito profesional",
+      "paragraphs": [
+        "Si observas a jugadores como Michael van Gerwen, Gerwyn Price o Luke Humphries en el World Grand Prix, verás que más del 80 % abre en D20 (Tops) o en D16. La razón combina geometría y ritmo de tiro: al abrir con D20 en el primer dardo, ya estás alineado en la columna central del 20; tu segundo y tercer dardo solo necesitan bajar unos centímetros en vertical hacia el Triple 20 para firmar una visita de 160.",
+        "Quienes prefieren el D16 aprovechan dos ventajas distintas: es uno de los dobles más cómodos para un tirador diestro porque acompaña la caída natural del codo hacia la izquierda, y además te deja muy cerca del T19 o te permite buscar el T20 sin que el dardo clavado en el D16 tape visualmente el Triple 20."
+      ],
+      "callout": {
+        "label": "Regla mental tras abrir",
+        "text": "Si abres con el primer dardo en D20, no celebres ni cortes el ritmo: respira y baja directo al T20. Esos dos dardos siguientes marcan la diferencia entre una salida normal y un 160."
+      }
+    },
+    {
+      "heading": "El peligro de quedarse atrapado: cuándo cambiar de doble tras fallar",
+      "paragraphs": [
+        "El error táctico número uno en Double In es la cabezonería. Si tiras tres dardos al D20 en tu primera visita y los tres se van altos fuera de la diana o bajos al 20 simple, y en la segunda visita vuelves a fallar los dos primeros al D20, el bloqueo mental está garantizado.",
+        "Los jugadores inteligentes tienen siempre un Plan B predefinido antes de empezar. Si tu primer doble favorito no entra tras tres o cuatro intentos, cambia inmediatamente a tu segundo doble de confianza (por ejemplo de D20 a D16, o de D16 a D10/D18). Cambiar de objetivo visual resetea la mano y rompe la tensión."
+      ]
+    },
+    {
+      "heading": "Alternativas tácticas: D18, D12 y cuándo mirar al 19",
+      "paragraphs": [
+        "No todo es D20 o D16. Jugadores con lanzamientos ligeramente inclinados hacia la derecha suelen abrir con enorme fiabilidad en D18 (36 puntos) o D10 (20 puntos), porque están muy cerca de la zona alta del tablero y permiten seguir anotando en T18 o T20 sin reajustar la postura.",
+        "En partidas de 301 Double In, abrir con D20 o D16 cobra aún más valor que en 501: si abres con D20 y metes dos T20 (160), te quedas en 141 en la primera visita y puedes ganar el leg en seis dardos."
+      ],
+      "bullets": [
+        "D20: 40 puntos, transición vertical directa al T20.",
+        "D16: 32 puntos, nunca estorba al apuntar después al T20.",
+        "D18: 36 puntos, gran alternativa si tus fallos en D20 se van a la derecha."
+      ]
+    },
+    {
+      "heading": "Dos ejercicios específicos para no volver a perder un turno abriendo",
+      "paragraphs": [
+        "Para entrenar Double In de forma realista, no te limites a tirar veinte dardos seguidos al D20: en una partida real nunca tiras veinte seguidos al mismo doble. Haz el ejercicio '1 de 3': ponte como reto abrir con D20 o D16 usando un máximo de tres dardos, y en cuanto metas uno, lanza obligatoriamente los dardos restantes al T20 o T19.",
+        "Ese cambio brusco entre un segmento ancho exterior (doble) y un segmento estrecho interior (triple) en la misma visita es la verdadera clave del Double In."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El anillo verde exterior del centro (25) sirve para abrir en Double In?",
+      "answer": "No. En formato Double In únicamente abre el Bullseye rojo interior (50 puntos), que cuenta como doble, o cualquiera de los veinte dobles del anillo exterior."
+    },
+    {
+      "question": "¿Si abro con el tercer dardo en D20, me cuenta el valor de los dos primeros?",
+      "answer": "No. Los dos primeros dardos que cayeron en simple o triple antes de acertar el doble valen cero puntos. Solo empieza a restar el dardo que entra en el doble (40 puntos en el caso de D20) y los posteriores."
+    },
+    {
+      "question": "¿Es mejor empezar por D20 o por D16 si soy principiante?",
+      "answer": "Si te cuesta mucho mantener la vertical del D20 sin irte fuera del tablero por arriba, empieza por D16 o D8. Aunque D20 suma 8 puntos más, en Double In lo prioritario es abrir en la primera visita para no regalar turnos gratis."
+    }
+  ],
+  "relatedSlugs": [
+    "dianas-magneticas-velcro-seguras-ninos",
+    "como-se-juega-al-301-dardos-reglas-double-in",
+    "como-se-juega-al-501-dardos-reglas-double-out",
+    "longitud-cana-dardos-short-intermediate-medium",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares"
+  ]
+}

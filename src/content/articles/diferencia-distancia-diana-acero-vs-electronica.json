@@ -1,0 +1,222 @@
+{
+  "id": 45,
+  "slug": "diferencia-distancia-diana-acero-vs-electronica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "dianas-electronicas-smart",
+  "title": "Distancia en Diana Electrónica (2,44 m) vs Acero (2,37 m)",
+  "metaDescription": "Por qué la línea de lanzamiento cambia entre dianas de sisal y máquinas soft tip de bar, cómo afecta a tu parábola y qué medida usar en casa.",
+  "primaryKeyword": "distancia diana electronica vs diana de acero",
+  "secondaryKeywords": [
+    "distancia diana electronica vs diana de acero guia",
+    "distancia diana electronica vs diana de acero dardos",
+    "como mejorar en dianas electronicas smart"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver distancia diana electronica vs diana de acero con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Winmau Outshot Dart Mat",
+    "Gran Board 3s"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "N/A (Normativa de distancia)",
+    "tipOrBoardType": "Sisal 2,37 m vs Electrónica 2,44 m",
+    "materialOrTungsten": "7 cm de diferencia horizontal / Altura fija 1,73 m",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Tirar en una diana de sisal desde 2,44 m (por costumbre de bar) hace que tus dardos caigan bajos si ya tienes mecanizado el tiro."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1374,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia oficial de lanzamiento es de 2,37 metros (7 pies y 9,25 pulgadas) en dianas de sisal para punta de acero, y de 2,44 metros (8 pies exactos) en dianas electrónicas de punta de plástico. La altura del Bullseye permanece idéntica en 1,73 metros en ambos casos. Esos 7 centímetros extra en soft tip existen por tradición reglamentaria estadounidense y para compensar el vuelo de dardos más ligeros, modificando ligeramente la caída vertical del dardo.",
+  "comparisonTable": {
+    "caption": "Tabla comparativa de medidas oficiales: Acero (WDF/PDC) vs Electrónica (Soft Tip)",
+    "headers": [
+      "Medida reglamentaria",
+      "Diana de Sisal (Acero)",
+      "Diana Electrónica (Plástico)",
+      "Diferencia"
+    ],
+    "rows": [
+      [
+        "Altura del Bullseye",
+        "1,73 m (173 cm)",
+        "1,73 m (173 cm)",
+        "0 cm (idéntica)"
+      ],
+      [
+        "Distancia horizontal (Oche)",
+        "2,37 m (237 cm)",
+        "2,44 m (244 cm)",
+        "+7 cm en electrónica"
+      ],
+      [
+        "Diagonal Bullseye → Oche",
+        "2,93 m (293,4 cm)",
+        "2,98 m (298,4 cm)",
+        "+5 cm en electrónica"
+      ],
+      [
+        "Diámetro del segmento doble/triple",
+        "8 mm (estrecho)",
+        "~12–13 mm (más ancho en 15,5\")",
+        "Mayor margen en electrónica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Winmau Outshot Dart Mat",
+      "badge": "Doble línea oficial",
+      "bestFor": "Tener marcadas con precisión ambas distancias (2,37 m y 2,44 m) en casa",
+      "weightGrams": "2,8 kg aprox.",
+      "materialOrTech": "Moqueta con base antideslizante y tabla de cierres",
+      "tipOrBoardType": "Alfombra de dardos oficial",
+      "priceRange": "48 € – 62 €",
+      "keySpecs": [
+        "Marcas impresas tanto para acero (2,37 m) como para soft tip (2,44 m)",
+        "Tabla de Outshots (cierres) impresa para consulta rápida",
+        "Protege el suelo de caídas y rebotes",
+        "Base de goma estable que no patina al lanzar"
+      ],
+      "pros": [
+        "Evita medir con cinta cada vez que cambias de modalidad",
+        "Ayuda a memorizar los cierres de 501 mientras juegas",
+        "Fácil de enrollar y guardar"
+      ],
+      "cons": [
+        "Debes alinear bien el borde delantero de la alfombra con la cara de la diana",
+        "La impresión puede desgastarse si pisas siempre con calzado sucio"
+      ],
+      "analysis": "Para quienes entrenan en casa tanto con diana de sisal como con máquina electrónica, la Winmau Outshot Dart Mat es muy práctica porque lleva impresas las dos líneas reglamentarias (7' 9¼\" para acero y 8' para soft tip). Solo tienes que colocar el borde frontal en la plomada exacta de la cara de tu diana y olvidarte de hacer cálculos.",
+      "queryES": "Winmau Outshot Dart Mat alfombra dardos",
+      "queryUS": "Winmau Outshot Dart Mat"
+    },
+    {
+      "name": "Gran Board 3s",
+      "badge": "Referencia soft tip 2,44m",
+      "bestFor": "Competir online desde casa con las medidas oficiales de diana electrónica",
+      "weightGrams": "3,0 kg aprox.",
+      "materialOrTech": "Diana Bluetooth con matriz de 15,5 pulgadas",
+      "tipOrBoardType": "Diana electrónica inteligente",
+      "priceRange": "240 € – 290 €",
+      "keySpecs": [
+        "Diámetro de juego oficial de 15,5 pulgadas (estándar máquina de bar)",
+        "Conexión Bluetooth con app GranBoard para partidas online",
+        "LEDs integrados en el aro exterior",
+        "Almohadillas internas reductoras de ruido"
+      ],
+      "pros": [
+        "Replica exactamente el tamaño de segmentos y distancia de las ligas de bar",
+        "Comunidad online enorme para jugar a cualquier hora",
+        "Registro automático de estadísticas y medias"
+      ],
+      "cons": [
+        "Requiere instalarla a 2,44 m para que el entrenamiento sea fiel a la liga",
+        "Precio elevado frente a dianas electrónicas sin app"
+      ],
+      "analysis": "La Gran Board 3s utiliza el estándar de diana electrónica de 15,5 pulgadas (ligeramente mayor que el tablero de sisal europeo) pensado para lanzarse desde 2,44 metros. Respetar esa distancia de 8 pies en casa es clave si luego compites en ligas presenciales de soft tip, porque garantiza que tu ángulo de tiro y tus referencias visuales coincidan al milímetro.",
+      "queryES": "Gran Board 3s diana electronica",
+      "queryUS": "Gran Board 3s electronic dartboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-dos-medidas",
+      "heading": "Por qué hay 7 centímetros de diferencia entre acero y electrónica",
+      "paragraphs": [
+        "Históricamente, los dardos de punta de acero en el Reino Unido llegaron a tener distintas distancias según la región (7 pies, 7 pies y 6 pulgadas, 8 pies) hasta que en los años setenta la BDO/WDF unificó el estándar internacional en exactamente 2,37 metros (7 pies y 9,25 pulgadas).",
+        "En paralelo, la industria estadounidense de máquinas electrónicas de bar (como Arachnid y las grandes ligas soft tip) estandarizó sus tableros más anchos de 15,5 pulgadas con una línea redonda en sistema imperial: exactamente 8 pies, es decir, 2,44 metros. En España y Latinoamérica, donde conviven bares con máquinas electrónicas y clubes de sisal, ambas medidas siguen vigentes."
+      ],
+      "bullets": [
+        "Sisal / Punta de acero (WDF / PDC): 2,37 metros.",
+        "Electrónica / Soft Tip (8 pies): 2,44 metros.",
+        "Algunas ligas electrónicas europeas antiguas también usaban 2,44 m como norma fija."
+      ]
+    },
+    {
+      "id": "como-afecta-a-tu-parabola",
+      "heading": "Cómo afectan esos 7 centímetros a la parábola del dardo",
+      "paragraphs": [
+        "Siete centímetros parecen insignificantes a simple vista, pero en un lanzamiento repetitivo de precisión representan casi un 3% más de recorrido en el aire. Si tienes memorizado el tiro en diana de sisal a 2,37 m y te pones a tirar en una máquina de bar a 2,44 m con exactamente el mismo impulso, tus dardos caerán aproximadamente 1 o 2 centímetros más bajos —lo suficiente para pasar del Triple 20 al 20 simple.",
+        "A la inversa, si vienes de entrenar toda la semana en electrónica a 2,44 m y llegas a una diana de pelo a 2,37 m, notarás inicialmente que los dardos se van ligeramente altos hacia el Doble 20 hasta que tu cerebro recalibra la fuerza."
+      ],
+      "bullets": [
+        "Pasar de 2,37 m a 2,44 m con igual fuerza → dardo más bajo.",
+        "Pasar de 2,44 m a 2,37 m con igual fuerza → dardo más alto.",
+        "Tu vista necesita 5 o 10 minutos de calentamiento para reajustar el arco."
+      ],
+      "callout": {
+        "label": "Tip práctico",
+        "text": "Si alternas ambas modalidades, calienta siempre 10 minutos lanzando al 20 y al 19 antes de empezar la partida para que tu brazo calibre la distancia de ese día."
+      }
+    },
+    {
+      "id": "tamano-diana-europea-vs-americana",
+      "heading": "El otro factor oculto: el tamaño de la diana (13,2\" vs 15,5\")",
+      "paragraphs": [
+        "Además de la distancia del oche, conviene saber que muchas dianas electrónicas de bar utilizan el estándar americano de 15,5 pulgadas de diámetro de juego (con triples y dobles de unos 12–13 mm de ancho), mientras que todas las dianas de sisal profesionales y algunas electrónicas europeas miden 13,2 pulgadas en el área de puntuación (con triples y dobles de unos 8 mm).",
+        "Por eso, aunque en electrónica tires 7 centímetros más lejos, el segmento objetivo es bastante más grande, lo que explica que los promedios de acierto en soft tip suelan ser más altos."
+      ],
+      "bullets": [
+        "Sisal profesional: área útil de 13,2\" (34 cm) y dobles/triples de 8 mm.",
+        "Electrónica estándar bar: área útil de 15,5\" (39,4 cm) y dobles/triples anchos.",
+        "Electrónica 'torneo inglés': algunas domésticas imitan las medidas de 13,2\"."
+      ]
+    },
+    {
+      "id": "que-medida-poner-en-casa",
+      "heading": "Qué distancia marcar en casa si tienes una u otra diana",
+      "paragraphs": [
+        "La regla es sencilla: respeta siempre la distancia oficial de la diana que hayas colgado en la pared. Si tienes una Winmau Blade 6 o Target Tor de sisal, marca tu línea a 2,37 metros desde la cara frontal del tablero (diagonal de 2,93 m desde el Bullseye).",
+        "Si tienes una Gran Board 3s o una diana electrónica de 15,5 pulgadas, marca 2,44 metros (diagonal de 2,98 m). Nunca pongas una diana de sisal a 2,44 m pensando que 'así entrenas más difícil': solo conseguirás desajustar tu memoria muscular si algún día juegas un torneo de acero."
+      ],
+      "bullets": [
+        "Diana de sisal en casa → 2,37 m exactos.",
+        "Diana electrónica en casa → 2,44 m exactos.",
+        "Si cuelgas ambas en el mismo soporte, usa dos cintas de distinto color en el suelo."
+      ]
+    },
+    {
+      "id": "errores-al-medir-desde-la-pared",
+      "heading": "Cómo medir sin confundirte por el grosor de la diana",
+      "paragraphs": [
+        "Tanto si marcas 2,37 m como 2,44 m, recuerda que las dianas electrónicas suelen ser incluso más gruesas que las de sisal (muchas carcasas sobresalen 5 o 6 cm de la pared). Medir desde el rodapié es un error seguro.",
+        "Usa una plomada desde la cara frontal de los segmentos hasta el suelo para marcar el punto cero, o utiliza directamente la comprobación diagonal desde el centro del Bullseye hasta el borde trasero del oche: 2,93 m para acero y 2,98 m para electrónica."
+      ],
+      "bullets": [
+        "Mide siempre desde la cara frontal de impacto, nunca desde el tabique.",
+        "Diagonal acero: 2,93 m.",
+        "Diagonal electrónica: 2,98 m."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en los bares la diana electrónica está más lejos que la de pelo?",
+      "answer": "Porque las máquinas electrónicas adoptaron la medida reglamentaria estadounidense de 8 pies exactos (2,44 metros), mientras que las federaciones de punta de acero (WDF y PDC) fijaron el estándar británico en 7 pies y 9,25 pulgadas (2,37 metros)."
+    },
+    {
+      "question": "¿La altura de la diana electrónica también cambia respecto a la de acero?",
+      "answer": "No. La altura oficial del centro del Bullseye es exactamente la misma en ambas modalidades: 1,73 metros desde el suelo hasta el centro del círculo rojo."
+    },
+    {
+      "question": "¿A qué distancia tiro si uso puntas conversoras de titanio en una diana de sisal?",
+      "answer": "A 2,37 metros, que es la distancia oficial de las dianas de sisal. La distancia depende siempre del tipo de diana y sus dimensiones de segmento, no del origen del barril que tengas en la mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-dianas-electronicas-casa",
+    "target-omni-vs-scolia-home-2",
+    "mejores-sistemas-autoscoring-camaras-diana",
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que"
+  ]
+}

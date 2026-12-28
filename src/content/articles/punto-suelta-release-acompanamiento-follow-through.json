@@ -1,0 +1,209 @@
+{
+  "id": 102,
+  "slug": "punto-suelta-release-acompanamiento-follow-through",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-cierres-entrenamiento",
+  "title": "El Punto de Suelta (Release) y el Follow-Through en Dardos",
+  "metaDescription": "Por qué frenar el brazo antes de tiempo provoca tiros cortos al 5 o al 1 y cómo entrenar una extensión completa y repetible.",
+  "primaryKeyword": "punto de suelta release y follow through dardos",
+  "secondaryKeywords": [
+    "punto de suelta release y follow through dardos guia",
+    "punto de suelta release y follow through dardos dardos",
+    "como mejorar en tecnica cierres entrenamiento"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver punto de suelta release y follow through dardos con ejemplos prácticos y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Target K-Flex",
+    "Red Dragon Amberjack 18"
+  ],
+  "dartSpecBadge": {
+    "typicalWeight": "22g - 24g",
+    "tipOrBoardType": "Acero o Electrónica",
+    "materialOrTungsten": "85% - 90% Tungsteno",
+    "recommendedLevel": "Todos los niveles",
+    "keyAlert": "Nunca detengas el brazo justo al soltar el dardo; termina siempre extendido hacia la diana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto de suelta (release) es el instante exacto en que todos los dedos se abren a la vez durante la aceleración del antebrazo, aproximadamente a mitad del recorrido antes de estirar el codo por completo. El acompañamiento (follow-through) es la continuación fluida del brazo hasta quedar totalmente extendido apuntando al objetivo. Frenar el brazo en el momento de soltar corta la aceleración, provoca tiros cortos hacia el 5, 1 o 19 y destruye la regularidad bajo presión.",
+  "comparisonTable": {
+    "caption": "Relación entre errores de suelta / follow-through y fallos en la diana",
+    "headers": [
+      "Fallo Técnico",
+      "Qué ocurre en la mano/brazo",
+      "Dónde impacta el dardo",
+      "Corrección Inmediata"
+    ],
+    "rows": [
+      [
+        "Suelta temprana (Early Release)",
+        "Los dedos se abren antes de alinear el antebrazo",
+        "Por encima del Triple 20 (D20 / pared)",
+        "Mantén la pinza un instante más en la subida"
+      ],
+      [
+        "Suelta tardía (Late Release)",
+        "Retienes el barril hasta el final del brazo",
+        "Tiros bajos (19, 3 o fuera por abajo)",
+        "Reduce la presión de agarre un 30%"
+      ],
+      [
+        "Follow-through cortado",
+        "Frenas el codo en seco al soltar",
+        "Falta de fuerza, caída al 5 o 1",
+        "Oblígate a tocar el aire hacia el blanco"
+      ],
+      [
+        "Suelta asimétrica de dedos",
+        "El pulgar se queda pegado tras abrir índice",
+        "Desvío lateral repetido",
+        "Abre todos los dedos hacia afuera a la vez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Target K-Flex",
+      "badge": "Vuelo Sin Interferencias",
+      "bestFor": "Comprobar si tu suelta es limpia gracias a un sistema integrado a 90° perfecto",
+      "weightGrams": "Sistema integrado ligero",
+      "tipOrBoardType": "Rosca 2BA universal",
+      "materialOrTech": "Polímero flexible moldeado caña + pluma",
+      "priceRange": "10 € - 14 € / $12 - $15",
+      "keySpecs": [
+        "Ángulo fijo exacto de 90 grados entre aletas",
+        "Eje flexible que evita rebotes al chocar con otro dardo",
+        "Disponible en longitudes Short, Intermediate y Medium",
+        "Elimina que las plumas se salgan tras tiros repetidos"
+      ],
+      "pros": [
+        "Lectura aerodinámica fiel de tu punto de suelta",
+        "Durabilidad muy superior a las plumas plegables de papel/poliéster",
+        "Reduce los Robin Hood y desvíos por plumas dobladas"
+      ],
+      "cons": [
+        "Si se parte una aleta tras meses de uso, cambias la pieza entera",
+        "Algo más rígido que una pluma fina de 75 micras"
+      ],
+      "analysis": "A veces culpamos a nuestra suelta de un vuelo errático cuando en realidad llevamos una pluma doblada o desalineada. Montar unos Target K-Flex garantiza que las tres unidades vuelen con idéntica aerodinámica para poder evaluar tu release real.",
+      "queryES": "Target K-Flex plumas integradas dardos",
+      "queryUS": "Target K-Flex integrated flights"
+    },
+    {
+      "name": "Red Dragon Amberjack 18",
+      "badge": "Barril Estable de Entrenamiento",
+      "bestFor": "Jugadores que buscan un agarre medio limpio para soltar sin enganches",
+      "weightGrams": "22g - 24g",
+      "tipOrBoardType": "Punta de acero",
+      "materialOrTech": "90% Tungsteno con anillado suave-medio",
+      "priceRange": "38 € - 46 € / $40 - $50",
+      "keySpecs": [
+        "90% tungsteno con perfil recto equilibrado",
+        "Anillado espaciado sin aristas agresivas",
+        "Ideal para entrenar apertura simultánea de dedos",
+        "Incluye cañas y plumas de repuesto"
+      ],
+      "pros": [
+        "Suelta muy limpia sin tirones en la piel",
+        "Excelente equilibrio en pesos de 22g y 24g",
+        "Buena relación calidad-precio en 90% tungsteno"
+      ],
+      "cons": [
+        "Agarre moderado si tienes manos extremadamente secas",
+        "Estética negra y naranja muy llamativa"
+      ],
+      "analysis": "Para perfeccionar el release conviene evitar barriles demasiado agresivos que enganchen la piel. El Red Dragon Amberjack 18 ofrece un anillado limpio y predecible que deja salir el dardo en cuanto abres los dedos.",
+      "queryES": "Red Dragon Amberjack 18 dardos tungsteno",
+      "queryUS": "Red Dragon Amberjack 18 tungsten darts"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-punto-suelta",
+      "heading": "Cuándo exactamente hay que soltar el dardo",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al pensar en el punto de suelta es creer que debes soltar el dardo al final del movimiento, cuando el brazo ya está estirado. En realidad, si esperas a estirar el codo por completo, la trayectoria del dardo ya apunta hacia el suelo.",
+        "La suelta correcta ocurre en plena fase ascendente del antebrazo, aproximadamente cuando el brazo forma un ángulo de entre 120 y 140 grados. En ese instante, el vector de velocidad apunta en una parábola suave hacia el Triple 20."
+      ],
+      "bullets": [
+        "No intentes 'decidir' el milisegundo consciente de abrir los dedos.",
+        "Deja que el ritmo del brazo marque la apertura de forma automática."
+      ]
+    },
+    {
+      "id": "por-que-es-vital-follow-through",
+      "heading": "Por qué el follow-through importa si el dardo ya ha salido",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes se preguntan qué sentido tiene estirar el brazo después de que el dardo ya esté volando hacia la diana. La razón es puramente neuromuscular: si tu cerebro sabe que debe frenar el brazo justo tras soltar, empezará a desacelerar los músculos milisegundos ANTES de que los dedos se abran.",
+        "Esa desaceleración anticipada es la causa número uno de los dardos que se quedan cortos o caen al 19 bajo presión en un doble de cierre. Un follow-through completo asegura que el dardo atraviese el punto de suelta en plena aceleración limpia."
+      ],
+      "callout": {
+        "label": "Señal visual",
+        "text": "Al terminar el lanzamiento, tu mano debe quedar extendida hacia el tablero con los dedos relajados y la palma mirando hacia abajo o ligeramente hacia adentro."
+      }
+    },
+    {
+      "id": "sincronizar-apertura-dedos",
+      "heading": "Cómo evitar que el pulgar o el dedo corazón desvíen el tiro",
+      "level": 2,
+      "paragraphs": [
+        "Para que el dardo vuele recto, todos los dedos en contacto con el barril deben separarse en la misma fracción de segundo. Si el pulgar suelta ligeramente más tarde que el índice, el dardo saldrá girando o desviado hacia un lado.",
+        "Un truco muy eficaz consiste en abrir la mano en forma de flor hacia afuera en lugar de intentar apartar solo un dedo. La relajación previa en el agarre facilita enormemente esta apertura simultánea."
+      ]
+    },
+    {
+      "id": "problemas-bajo-presion-dobles",
+      "heading": "El síndrome del brazo corto al tirar a dobles de cierre",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estás a un solo dardo de ganar la partida (por ejemplo en Doble 16 o Doble 20), la adrenalina hace que los músculos se tensen y el jugador tienda a 'colocar' el dardo frenando el codo. Paradójicamente, querer asegurar el tiro acortando el brazo garantiza fallar por debajo del alambre.",
+        "En los dobles de cierre, exagera conscientemente el follow-through hasta que sientas que casi tocas la diana con la punta de los dedos."
+      ]
+    },
+    {
+      "id": "ejercicio-pausa-y-extension",
+      "heading": "Ejercicio práctico: la pausa de 1 segundo al final del tiro",
+      "level": 2,
+      "paragraphs": [
+        "Durante una serie de 20 minutos, oblígate a mantener el brazo completamente extendido apuntando al segmento durante un segundo entero después de que el dardo se clave en el sisal. No bajes la mano para coger el siguiente dardo hasta oír el impacto en la diana. Este hábito corrige en pocos días los frenazos prematuros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis dardos entran clavados con la cola muy caída en la diana?",
+      "answer": "Suele deberse a una suelta demasiado temprana o a un lanzamiento muy lento con excesiva parábola, aunque también influyen unas plumas demasiado pequeñas o cañas muy largas. Prueba a acelerar ligeramente el antebrazo y completar el follow-through."
+    },
+    {
+      "question": "¿Es malo que los dedos queden muy abiertos tras soltar el dardo?",
+      "answer": "No, al contrario. Muchos grandes campeones como Gary Anderson o Michael Smith abren por completo la mano tras soltar, señal de que no hay tensión residual reteniendo el barril."
+    },
+    {
+      "question": "¿Qué hago si tengo la sensación de no poder soltar el dardo (bloqueo)?",
+      "answer": "Ese bloqueo momentáneo suele ser el inicio de tensión mental o dartitis leve. Reduce el peso de agarre, deja de fijarte en la puntuación durante unos días y entrena lanzando rítmicamente sin hacer pausas largas en el punto de retroceso."
+    },
+    {
+      "question": "¿Influye la longitud de la caña en el punto de suelta?",
+      "answer": "No cambia el momento en que abres los dedos, pero sí altera el equilibrio del dardo en vuelo. Si notas que el dardo tarda en estabilizarse tras soltarlo, pasar de cañas Medium a Intermediate o Short suele dar una sensación más directa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejor-doble-cerrar-d16-vs-d20-regla-pares",
+    "numeros-bogey-dardos-169-159-por-que",
+    "reglas-bobs-27-entrenamiento-dobles-dardos",
+    "longitud-cana-dardos-short-intermediate-medium",
+    "reglas-cricket-dardos-como-jugar-cerrar"
+  ]
+}
