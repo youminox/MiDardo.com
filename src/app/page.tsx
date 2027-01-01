@@ -5,6 +5,7 @@ import Link from "next/link";
 import RavelDartsScrollFilm from "@/components/home/RavelDartsScrollFilm";
 import DartsScoreboard from "@/components/DartsScoreboard";
 import DartsRecommender from "@/components/DartsRecommender";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -118,6 +119,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Digital Scoreboard (301, 501 Double Out + Checkouts & Cricket) */}
       <DartsScoreboard />
+
+      {/* 3b. Live Amazon España Flagship Darts Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Home Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

@@ -1,8 +1,15 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonFetchedAt,
+  pickBestLiveItem,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 
 type BoardType = "sisal" | "electronica-piso" | "smart-online";
 type Experience = "principiante" | "intermedio" | "competitivo";
@@ -451,6 +458,18 @@ export default function DartsRecommender({
   const [material, setMaterial] = useState<MaterialPref>("tungsteno-90");
   const [weight, setWeight] = useState<WeightPref>("23-24g");
   const [budget, setBudget] = useState<BudgetPref>("calidad-precio");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveMap, setLiveMap] = useState<Record<string, AmazonLiveItem | null>>({});
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onChange = (e: Event) => {
+      const detail = (e as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("midardo-region-change", onChange);
+    return () => window.removeEventListener("midardo-region-change", onChange);
+  }, []);
 
   const pubSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
 
@@ -475,6 +494,29 @@ export default function DartsRecommender({
     });
     return scored.sort((a, b) => b.score - a.score).slice(0, 3);
   }, [boardType, experience, material, weight, budget]);
+
+  const resultQueriesSig = useMemo(
+    () => results.map((r) => r.item.queryES).join("::"),
+    [results]
+  );
+
+  useEffect(() => {
+    if (region !== "ES") return;
+    let cancelled = false;
+    fetchAmazonBundle({
+      searchQueries: results.map((r) => r.item.queryES),
+    }).then((bundle) => {
+      if (cancelled) return;
+      const next: Record<string, AmazonLiveItem | null> = {};
+      for (const { item } of results) {
+        next[item.id] = pickBestLiveItem(bundle.searches[item.queryES]);
+      }
+      setLiveMap((prev) => ({ ...prev, ...next }));
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, resultQueriesSig, results]);
 
   const diagnosticNote = useMemo(() => {
     if (boardType === "sisal") {
@@ -660,13 +702,18 @@ export default function DartsRecommender({
             {results.map(({ item, score }, idx) => {
               const matchPct = Math.min(99, Math.max(76, Math.round((score / 107) * 100)));
               const hasReview = pubSet.has(item.reviewSlug);
+              const live = region === "ES" ? liveMap[item.id] || null : null;
+              const showLivePrice = Boolean(region === "ES" && live?.price_display);
+              const thumb = region === "ES" ? live?.image_medium_url || live?.image_large_url : null;
+              const fetchedLabel = showLivePrice ? formatAmazonFetchedAt(live?.fetched_at) : null;
+
               return (
                 <article
                   key={item.id}
                   className="md-card rounded-[2rem] border border-[#100d0c]/12 bg-white p-6"
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3">
-                    <div>
+                  <div className="flex flex-wrap items-start justify-between gap-4">
+                    <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="rounded-full bg-[#100d0c] px-2.5 py-0.5 text-[11px] font-black text-[#ece0d8]">
                           #{idx + 1} · {matchPct}% encaje
@@ -674,12 +721,45 @@ export default function DartsRecommender({
                         <span className="rounded-full bg-[#ece0d8] px-2.5 py-0.5 text-[11px] font-black text-[#100d0c]">
                           {item.categoryLabel}
                         </span>
-                        <span className="text-xs font-black text-[#7a4a00]">{item.priceRange}</span>
+                        {showLivePrice && live?.in_stock && !live?.is_out_of_stock && (
+                          <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-black text-emerald-800">
+                            ✓ En stock
+                          </span>
+                        )}
                       </div>
                       <h3 className="mt-2 text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
                         {item.name}
                       </h3>
+                      {showLivePrice && live?.price_display && (
+                        <div className="mt-2 flex flex-wrap items-baseline gap-2">
+                          <span className="text-xl font-black text-[#100d0c]">
+                            {live.price_display}
+                          </span>
+                          {live.list_price_display &&
+                            live.list_price_display !== live.price_display && (
+                              <span className="text-xs text-[#5b504a] line-through">
+                                {live.list_price_display}
+                              </span>
+                            )}
+                          {typeof live.savings_percentage === "number" &&
+                            live.savings_percentage > 0 && (
+                              <span className="rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-black text-white">
+                                -{live.savings_percentage}%
+                              </span>
+                            )}
+                        </div>
+                      )}
                     </div>
+                    {thumb && (
+                      <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl border border-[#100d0c]/10 bg-white p-2">
+                        <img
+                          src={thumb}
+                          alt={item.name}
+                          loading="lazy"
+                          className="max-h-full max-w-full object-contain"
+                        />
+                      </div>
+                    )}
                   </div>
 
                   <p className="mt-2 text-sm leading-relaxed text-[#3b332f]">{item.whyItFits}</p>
@@ -696,7 +776,14 @@ export default function DartsRecommender({
                   </div>
 
                   <div className="mt-5 flex flex-wrap items-center gap-3">
-                    <AmazonButton queryES={item.queryES} queryUS={item.queryUS} compact />
+                    <AmazonButton
+                      queryES={item.queryES}
+                      queryUS={item.queryUS}
+                      asinES={live?.asin}
+                      liveUrl={live?.detail_page_url}
+                      regionOverride={region}
+                      compact
+                    />
                     {hasReview && (
                       <Link
                         href={`/${item.reviewSlug}/`}
@@ -706,6 +793,11 @@ export default function DartsRecommender({
                       </Link>
                     )}
                   </div>
+                  {showLivePrice && fetchedLabel && (
+                    <p className="mt-2 text-[10px] text-[#5b504a]">
+                      Precio Amazon.es actualizado el {fetchedLabel}. Sujeto a cambios.
+                    </p>
+                  )}
                 </article>
               );
             })}
